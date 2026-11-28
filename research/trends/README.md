@@ -22,7 +22,7 @@ Find topics and angles with real, rising demand in **US > India > UK** that fit 
 Scouts run on a cheaper model; the skeptic and strategist on the main model.
 
 ## Cadence
-Scouts: **once a day, thorough, 05:41 Amsterdam, Sun–Fri** (no run on Saturday = weekly batch day). Strategist: Friday 19:23. Our own channel's numbers come from the existing daily summary / stats files – no extra collection.
+Scouts: **once a day, thorough, 05:41 Amsterdam, Sun–Fri** (no run on Saturday = weekly batch day). Strategist: Friday 17:17 (brief ready ~18:00). Our own channel's numbers come from the existing daily summary / stats files – no extra collection.
 
 ## Production first (user rule, 28 Nov – overrides everything)
 Video production must never be slowed by the radar (Claude weekly usage, GitHub, YouTube API quota).
