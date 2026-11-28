@@ -42,6 +42,14 @@ Video production must never be slowed by the radar (Claude weekly usage, GitHub,
 
 **Fast-lane alert:** score ≥ 21 *and* lifespan `48h` or `weeks` *and* a clear fit → push notification to the user. Expected rarely (target: ≤ 2 per month).
 
+## Improvements (user approved 28 Nov 22:55)
+1. **Lazy baseline:** every hit rate is also compared with the dumb rule "always predict the most common band of the last 4 weeks". The strategist only counts as useful if it beats that rule, not just the batch.
+2. **One voice for recommendations:** the Friday brief is the only place for weekly change proposals; the daily summary reports facts and flags only.
+3. **Data age:** the brief marks numbers FINAL (day-7 reached) or EARLY and draws lessons only from FINAL ones.
+4. **Radar health:** each scout run logs scouts ok x/5, YouTube scout ran/skipped and failed sources in `health.md`; the brief reports it and proposes replacing a source that failed ≥ 3 times.
+5. **Packaging:** the YouTube scout records outliers' title patterns, hooks, thumbnail styles and length in `packaging.md`; at least one weekly recommendation is about packaging (swipe-away and long-video CTR are our main problems).
+6. **End date:** the brief of Fri 18 Dec includes a RADAR VERDICT – keep / cut / expand, with hit rates vs the lazy rule and the batch, recommendations that proved right, health and cost – for the user to decide.
+
 ## Skin in the game – the scoreboard
 The strategist is graded two ways, and every brief starts with both numbers:
 1. **Head-to-head predictions** (`shadow-predictions.csv`): each Friday it predicts the day-7 band (low < 50 · medium 50–200 · high > 200) for every Short and long video going live next week, *without* seeing the batch's own predictions. The daily stats fill `actual_day7`. Its hit rate is compared with the batch's (16–22 Nov: 21%; 23–29 Nov so far: 10%). If it can't beat that, its judgment doesn't earn more say.
@@ -51,7 +59,9 @@ After the trial: topics it picks that we actually make get tracked on watch hour
 
 ## Files
 - `signals.csv` – every scored signal (one row each, with source link)
-- `runs/<date>-<am|pm>.md` – raw notes per scout run
+- `runs/<date>.md` – raw notes per scout run (+ `runs/skipped.md`)
+- `health.md` – one line per run (scouts ok, sources failed)
+- `packaging.md` – outliers' titles, hooks, thumbnails, length
 - `watchlist.md` – rolling top 15 + upcoming calendar
 - `briefs/<date>.md` – Friday brief
 - `shadow-predictions.csv`, `picks.csv` – scoreboard
