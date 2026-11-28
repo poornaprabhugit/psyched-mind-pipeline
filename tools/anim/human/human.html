@@ -65,11 +65,10 @@ function face(p,e,lookX,lookY,blink){
 }
 
 function hairBack(p){if(p.style!=='woman')return;ctx.fillStyle=p.hair;
-  // high ponytail that swings out to the side
-  const sw=Math.sin(NOW*3.1)*10;
-  ctx.beginPath();ctx.moveTo(40,-118);ctx.quadraticCurveTo(150+sw,-130,168+sw,-40);ctx.quadraticCurveTo(178+sw*1.4,40,150+sw*1.6,96);
-  ctx.quadraticCurveTo(156+sw,20,124+sw*0.6,-40);ctx.quadraticCurveTo(100,-80,70,-86);ctx.closePath();ctx.fill();
-  ctx.strokeStyle='rgba(255,255,255,0.10)';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(90,-110);ctx.quadraticCurveTo(150+sw,-100,158+sw*1.2,-10);ctx.stroke();
+  // high ponytail at the back: tail hangs behind the head and peeks out below the right ear
+  const sw=Math.sin(NOW*3.1)*8;
+  ctx.beginPath();ctx.moveTo(-20,-120);ctx.quadraticCurveTo(70,-130,96+sw,-20);ctx.quadraticCurveTo(112+sw*1.3,70,96+sw*1.6,150);
+  ctx.quadraticCurveTo(80+sw,90,64,20);ctx.lineTo(-20,-60);ctx.closePath();ctx.fill();
   // short back hair behind ears
   ctx.beginPath();ctx.ellipse(0,-10,96,104,0,Math.PI*0.9,Math.PI*2.1);ctx.fill();}
 function hairFront(p){ctx.fillStyle=p.hair;
@@ -85,8 +84,9 @@ function hairFront(p){ctx.fillStyle=p.hair;
     ctx.beginPath();ctx.moveTo(-70,-70);
     ctx.quadraticCurveTo(-56,-58,-40,-64);ctx.quadraticCurveTo(-26,-56,-8,-66);ctx.quadraticCurveTo(10,-56,28,-66);ctx.quadraticCurveTo(46,-56,62,-66);ctx.quadraticCurveTo(74,-60,76,-74);
     ctx.lineTo(70,-100);ctx.lineTo(-70,-100);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.ellipse(8,-136,24,14,0,0,7);ctx.fill();
     // scrunchie
-    ctx.fillStyle=C.yel;ctx.beginPath();ctx.ellipse(70,-104,22,15,0.9,0,7);ctx.fill();ctx.fillStyle='#E8A93A';ctx.beginPath();ctx.ellipse(70,-104,10,6,0.9,0,7);ctx.fill();
+    ctx.fillStyle=C.yel;ctx.beginPath();ctx.ellipse(8,-126,26,13,0,0,7);ctx.fill();ctx.fillStyle='#E8A93A';ctx.beginPath();ctx.ellipse(8,-126,12,5,0,0,7);ctx.fill();
     ctx.fillStyle=p.hair;
     // freckles
     ctx.fillStyle='rgba(150,90,60,0.45)';for(const [fx,fy] of [[-46,22],[-36,28],[-52,30],[46,22],[36,28],[52,30]]){ctx.beginPath();ctx.arc(fx,fy,2.4,0,7);ctx.fill();}
@@ -116,6 +116,10 @@ function human(o){
   ctx.fillStyle=p.skin;for(const d of [-1,1]){ctx.beginPath();ctx.ellipse(d*84,4,14,22,0,0,7);ctx.fill();}
   ctx.beginPath();ctx.ellipse(0,0,84,102,0,0,7);ctx.fill();
   const blink=o.blink!=null?o.blink:((NOW+o.x*0.013)%3.7)<0.11;
+  if(o.beard){ctx.save();ctx.fillStyle='rgba(28,18,12,0.38)';ctx.beginPath();
+    ctx.moveTo(-84,10);ctx.quadraticCurveTo(-76,92,0,106);ctx.quadraticCurveTo(76,92,84,10);
+    ctx.quadraticCurveTo(70,50,40,40);ctx.quadraticCurveTo(0,32,-40,40);ctx.quadraticCurveTo(-70,50,-84,10);ctx.closePath();ctx.fill();
+    ctx.fillStyle='rgba(28,18,12,0.75)';ctx.beginPath();ctx.moveTo(-30,46);ctx.quadraticCurveTo(0,30,30,46);ctx.quadraticCurveTo(0,40,-30,46);ctx.fill();ctx.restore();}
   face(p,e,(o.look||[0,0])[0],(o.look||[0,0])[1],blink);
   hairFront(p);
   ctx.restore();
@@ -178,7 +182,7 @@ function segPip(t){room();couchBack(960,820);
   label('A · Pip (now)');caption(t,CAP_PIP);}
 
 function segMan(t){room();couchBack(960,820);const c=common(t);
-  human({x:960,y:1160,s:1.55,who:'man',ex:exAt(TL,t),look:lookAt(t),lookHead:t>5.2?0:(t>1.3?0.4:-0.5),headTilt:t>5.4?-0.06*eo(lin(t,5.4,6)):0,phoneUp:c.pu,buzz:c.buzz,glow:c.glow,slump:eo(lin(t,5.2,6.2))});
+  human({x:960,y:1160,s:1.55,who:'man',beard:window.BEARD,ex:exAt(TL,t),look:lookAt(t),lookHead:t>5.2?0:(t>1.3?0.4:-0.5),headTilt:t>5.4?-0.06*eo(lin(t,5.4,6)):0,phoneUp:c.pu,buzz:c.buzz,glow:c.glow,slump:eo(lin(t,5.2,6.2))});
   couchFront(960,820);meter(1760,330,meterAt(t));bzzText(t,1.2,1220,620);pkgCard(lin(t,3.4,3.9));
   label('B · Drawn man (Arjun)');caption(t,CAP_HE);}
 
@@ -186,7 +190,7 @@ function segMan(t){room();couchBack(960,820);const c=common(t);
 const CAP_BOTH=[[0.2,1.4,'Her phone buzzes.'],[1.5,3.2,'He knows how this ends.'],[3.3,5.2,'She opens it…'],[5.3,9,'Same feeling. Gone.']];
 const TL_HIM=[[0,'calm'],[1.6,'thinking'],[5.3,'happy']];
 function segBoth(t){room();couchBack(960,1100);const c=common(t);
-  human({x:1260,y:1150,s:1.35,who:'man',ex:exAt(TL_HIM,t),look:t<1.4?[-0.7,0.2]:(t<5.3?[-0.5,-1.4]:[-0.9,0.3]),lookHead:-0.5,noPhone:true,headTilt:t>1.6&&t<5.3?-0.08:0});
+  human({x:1260,y:1150,s:1.35,who:'man',beard:window.BEARD,ex:exAt(TL_HIM,t),look:t<1.4?[-0.7,0.2]:(t<5.3?[-0.5,-1.4]:[-0.9,0.3]),lookHead:-0.5,noPhone:true,headTilt:t>1.6&&t<5.3?-0.08:0});
   human({x:680,y:1150,s:1.35,who:'woman',ex:exAt(TL,t),look:lookAt(t),lookHead:t>5.2?0:(t>1.3?0.4:-0.5),headTilt:t>5.4?0.06*eo(lin(t,5.4,6)):0,phoneUp:c.pu,buzz:c.buzz,glow:c.glow,slump:eo(lin(t,5.2,6.2))});
   couchFront(960,1100);meter(1820,330,meterAt(t));bzzText(t,1.2,900,650);pkgCard(lin(t,3.4,3.9),960,150);
   label('C · Maya + Arjun together');caption(t,CAP_BOTH);}
@@ -197,7 +201,7 @@ function sheet(){bg();txt('Expression sheet · Arjun and Maya',960,70,52,C.ink);
   const labelsN=['calm','excited','surprised','let down','bored','thinking (eye roll)'];
   for(let r=0;r<2;r++)for(let i=0;i<6;i++){const x=200+i*304,y=r===0?530:1020;
     ctx.save();ctx.beginPath();rr(x-140,y-390,280,380,26);ctx.fillStyle='rgba(255,255,255,0.06)';ctx.fill();ctx.clip();
-    human({x:x,y:y+300,s:0.9,who:r===0?'man':'woman',ex:EX[names[i]],look:names[i]==='bored'?[0.7,0]:(names[i]==='thinking'?[0.6,-1.4]:[0,0]),noPhone:true,blink:false});ctx.restore();
+    human({x:x,y:y+300,s:0.9,who:r===0?'man':'woman',beard:r===0&&window.BEARD,ex:EX[names[i]],look:names[i]==='bored'?[0.7,0]:(names[i]==='thinking'?[0.6,-1.4]:[0,0]),noPhone:true,blink:false});ctx.restore();
     txt(labelsN[i],x,y+28,30,C.dim);}}
 
 window.frame=function(t){NOW=t;BEATS=[];ctx.setTransform(1,0,0,1,0,0);
