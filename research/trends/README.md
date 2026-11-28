@@ -9,17 +9,27 @@ Find topics and angles with real, rising demand in **US > India > UK** that fit 
 
 | Agent | Runs | Job |
 |---|---|---|
-| **YouTube scout** | morning run only (API quota) | Videos in psychology / self-improvement / brain niches from the last 7 days that beat their own channel's median (outliers), US/IN/GB, via `jobs/research/*.json` → research workflow. Also YouTube search suggestions. |
-| **Search scout** | both runs | Rising Google Trends queries (when reachable), autocomplete, "people also ask". |
-| **Community scout** | both runs | Repeated questions on Reddit (r/psychology, r/getdisciplined, r/decidingtobebetter, r/productivity, r/india, r/AskUK, r/NoStupidQuestions) and Quora. Repeated questions = demand. |
-| **Science & news scout** | both runs | New studies (PsyPost, ScienceDaily, EurekAlert, journals' press pages) and news with a psychology angle. |
-| **Culture & calendar scout** | both runs | Public coverage of what is viral on TikTok / Instagram / X (no scraping – YouTube/platform terms rule), plus a 60-day calendar of US/IN/UK events (New Year, exams, festivals, awareness days, Valentine's…). This is the realistic "prediction" part. |
-| **Analyst** | end of each run | Merges and de-duplicates scout output into `signals.csv` and scores each signal (below). Updates `watchlist.md` (rolling top 15). |
+| **YouTube scout** | daily (skipped if uploads ran/queued – API quota) | Videos in psychology / self-improvement / brain niches from the last 7 days that beat their own channel's median (outliers), US/IN/GB, via `jobs/research/*.json` → research workflow. Also YouTube search suggestions. |
+| **Search scout** | daily | Rising Google Trends queries (when reachable), autocomplete, "people also ask". |
+| **Community scout** | daily | Repeated questions on Reddit (r/psychology, r/getdisciplined, r/decidingtobebetter, r/productivity, r/india, r/AskUK, r/NoStupidQuestions) and Quora. Repeated questions = demand. |
+| **Science & news scout** | daily | New studies (PsyPost, ScienceDaily, EurekAlert, journals' press pages) and news with a psychology angle. |
+| **Culture & calendar scout** | daily | Public coverage of what is viral on TikTok / Instagram / X (no scraping – YouTube/platform terms rule), plus a 60-day calendar of US/IN/UK events (New Year, exams, festivals, awareness days, Valentine's…). This is the realistic "prediction" part. |
+| **Analyst** | end of each daily run | Merges and de-duplicates scout output into `signals.csv` and scores each signal (below). Updates `watchlist.md` (rolling top 15). |
 | **Skeptic** | Friday | Fresh agent that has NOT seen the strategist's reasoning. Attacks each candidate: is the evidence real (open the links)? is demand in our regions or elsewhere? is there a citable study? would it break a channel rule? |
-| **Senior strategist** | Friday | Treats the channel as its own business. Writes the weekly brief: top 5 topics with angle, hook, title, format (Short / long), why now, evidence, and predicted range. Opens every brief with its own scoreboard. |
+| **Senior strategist** | Friday | Treats the channel as its own business. Writes the weekly brief: **first our own channel's week** (what worked / didn't and why, vs niche outliers) and **max 3 recommendations for next week**, then top 5 topics with angle, hook, title, format (Short / long), why now, evidence, and predicted range. Opens every brief with its own scoreboard. |
 | **Scoreboard** | Friday | Grades the strategist's past calls (below). |
 
 Scouts run on a cheaper model; the skeptic and strategist on the main model.
+
+## Cadence
+Scouts: **once a day, thorough, 05:41 Amsterdam, Sun–Fri** (no run on Saturday = weekly batch day). Strategist: Friday 19:23. Our own channel's numbers come from the existing daily summary / stats files – no extra collection.
+
+## Production first (user rule, 28 Nov – overrides everything)
+Video production must never be slowed by the radar (Claude weekly usage, GitHub, YouTube API quota).
+- If any production task (weekly batch, script run, daily summary) failed or hit a usage/rate limit → scouts skip the day (logged in `runs/skipped.md`); the strategist writes a short brief from repo data only.
+- If render / voice / clip search / upload workflows are running or queued, or uploads ran in the last 24 h → no YouTube scout, no workflow triggers.
+- Caps: 5 scouts on the cheaper model, ~30 tool calls each, ~25 min per run; YouTube scout max 15 searches; strategist never calls the YouTube API or GitHub workflows, max 1 sub-agent.
+- The Claude weekly usage meter can't be read by the tasks: if it shows > ~70 % before Thursday, the user says so and the radar is paused (one switch).
 
 ## Scoring a signal (0–5 each, analyst)
 - **demand** – how many people want it (search volume, views, repeated questions)
