@@ -1,0 +1,43 @@
+{
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+10%",
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "ch00",
+   "text": "On Monday morning, Maya makes a promise. A ten-minute walk after lunch. Every single day. She's read that it takes twenty-one days to build a habit. So she draws a calendar with twenty-one boxes, and sticks it on the fridge. Three weeks, she thinks. Then it'll be automatic. Then I won't even have to try. Arjun has heard this before. He has started a lot of habits. Most of them lasted about four days. On day twenty-two, Maya finishes lunch, looks at the door, and still has to talk herself into it. So, was she lied to? Where does twenty-one days even come from? And what actually turns something you have to push yourself to do into something you just do? On Tuesday, we saw that dopamine is the pull that gets you to reach for something. Tonight, we'll see what happens when you no longer need the pull at all."
+  },
+  {
+   "id": "ch01",
+   "text": "The number goes back to a book from nineteen sixty, called Psycho-Cybernetics, by a plastic surgeon named Maxwell Maltz. Maltz noticed that his patients needed about three weeks to get used to their new face after surgery. He wrote that it takes a minimum of about twenty-one days for an old mental image to fade and a new one to form. A minimum. About. And he was talking about getting used to a change, not about building a new habit. But over the years, the story was retold again and again. The minimum and the about fell away. And it became a rule: twenty-one days to build a habit. It's easy to believe. It's short enough to feel exciting, and long enough to sound serious. But nobody had actually tested it. Until much later."
+  },
+  {
+   "id": "ch02",
+   "text": "In two thousand nine, a team at University College London, led by Phillippa Lally, finally put it to the test. Ninety-six volunteers each picked one new healthy behavior. Things like eating a piece of fruit with lunch, drinking a bottle of water, or going for a run before dinner. They did it every day, in the same situation, for twelve weeks. Every day they answered a few questions. Did you do it? And how automatic did it feel? Did you do it without thinking? At first, the feeling of automatic rose quickly. Then it slowed down, and leveled off, like a hill that gets flatter near the top. On average, it took about sixty-six days to reach that top. Not twenty-one. More than two months. And the range was huge. For one person, it took eighteen days. For others, the researchers estimated it would take much longer than the study itself, up to two hundred and fifty-four days. So if Maya's walk still feels like work on day twenty-two, nothing has gone wrong. She's just on the steep part of the hill."
+  },
+  {
+   "id": "ch03",
+   "text": "There was one more finding in that study, and it's good news for Maya. Some people missed a day here and there. And missing one day did not really change how the habit grew. The curve kept going. The clock didn't reset to zero. The people who didn't build a habit were the ones who skipped often, not the ones who slipped once. So the chain on the calendar matters less than people think. What matters is coming back the next day."
+  },
+  {
+   "id": "ch04",
+   "text": "So what is a habit, once it's built? Scientists found a clean way to see it, with rats and a lever. A rat learns that pressing a lever gives it a sugar pellet. Press, sugar. Press, sugar. Then the researchers make the sugar less appealing. They pair it with a mild stomach upset, so the rat goes off the sugar. In a study from nineteen eighty-two, Christopher Adams compared two groups. Rats that had only pressed the lever for a short while pressed much less once they'd gone off the sugar. They were still checking: do I want what this gives me? But rats that had pressed the lever for a long time kept on pressing. The sugar no longer mattered. The lever did. That's what scientists mean by a habit. At first, an action is about the reward, the wanting we saw on Tuesday. With enough repetition, it becomes about the situation. The lever starts the press, all on its own."
+  },
+  {
+   "id": "ch05",
+   "text": "You can see the same thing in people. Researchers at the University of Southern California handed out free popcorn to people walking into a movie theater. Some got fresh popcorn. Some got popcorn that was a week old. Stale, soft, not good. People who didn't usually eat popcorn at the movies ate much less of the stale stuff. Makes sense. It didn't taste good. But people who always ate popcorn at the movies ate about the same amount, fresh or stale. Their hands kept going. The taste didn't matter. The movie theater was the signal, and the habit did the rest. Then the researchers tried something small. They asked some people to eat with their other hand. And suddenly, even the regular popcorn eaters ate less of the stale popcorn. Using the wrong hand broke the autopilot, and they noticed what they were eating."
+  },
+  {
+   "id": "ch06",
+   "text": "And it's not just popcorn. In one diary study, Wendy Wood and her colleagues asked people to write down what they were doing, and what they were thinking about, during the day. About forty-three percent of what people did were things they did almost every day, in the same place. And while doing them, people were often thinking about something else. Brushing teeth. The way to work. Reaching for the phone. A big part of the day, running on autopilot."
+  },
+  {
+   "id": "ch07",
+   "text": "So how do you build the autopilot on purpose? Here are two ideas that have been tested. The first one: plan the situation, not just the goal. Researchers call it an if-then plan. Not, I'll walk more. But, if I finish lunch, then I put on my shoes. Peter Gollwitzer and Paschal Sheeran combined ninety-four tests of plans like this, with more than eight thousand people. If-then plans helped people reach their goals more often, and the effect was medium to large. It makes sense. A habit needs a signal. An if-then plan picks the signal for you. The second idea uses the wanting from Tuesday. At a university gym, Katherine Milkman and her colleagues gave people gripping audiobooks that they could only listen to at the gym. At first, those people went to the gym fifty-one percent more often than a control group. The effect faded over the weeks, especially after a holiday break. But the idea is clever. Pair the thing you should do with something you want. Arjun tries it. His favorite podcast now only plays on his evening walk."
+  },
+  {
+   "id": "ch08",
+   "text": "So, was Maya lied to about twenty-one days? Not on purpose. But the number was never tested, and the first real test found something closer to two months, with big differences from person to person. And what actually makes a habit stick? Not the number of boxes on a calendar. It's the same action, in the same situation, again and again, until the situation starts it for you. Like the lever for the rat. Like the movie theater for the popcorn. That's why Maya ties her walk to lunch, not to the clock. Lunch ends, shoes go on. Missing one day doesn't reset anything. Coming back the next day is what counts. And it may take more than twenty-one days. That's normal. On Tuesday, we saw that dopamine is the pull that gets you started. Tonight, we saw that a habit is what's left when you no longer need the pull. On Saturday, we'll put the two together."
+  }
+ ]
+}
