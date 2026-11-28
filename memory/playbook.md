@@ -164,3 +164,10 @@ Strategists:
 
 - **28 Nov 2026 (user):** the weekly long video goes live **every Saturday at 18:00 Amsterdam** (was Sunday 18:00). All long videos are animated. No "works in any currency" lines anywhere.
 - **28 Nov 2026 (user): option A from the Google Trends research** – long-video titles use the words people search on YouTube (e.g. "dopamine", "overthinking", "habits", "memory"), not "money psychology". See research/2026-11-28-google-trends-topics.md. Starts with the Sat 5 Dec long video.
+- **28 Nov 2026 (user) – long-video trial + one topic:**
+  - **Topic:** Shorts and long videos all on **dopamine & habits** (reward system, why habits stick or break), from Google Trends (strong in US/IN/UK). Studies only, no medical advice.
+  - **Long videos: 3 per week for 3 weeks**: Tue, Thu, Sat 18:00 Amsterdam, **5–7 min** (~800–1,100 words), animated, titles with search words (dopamine, habits…). Dates: Sat 5 Dec (lead-in) + Tue 8 / Thu 10 / Sat 12, Tue 15 / Thu 17 / Sat 19, Tue 22 / Thu 24 / Sat 26 Dec.
+  - Each Short's Related video = the long video on the same sub-topic.
+  - **Stop rule:** if most trial long videos still get < ~100 impressions after 3 weeks, go back to 1/week and put the effort into the Shorts → long bridge. Track per long video: impressions, CTR, avg % viewed, subs.
+  - **Shorts style (animated vs stock) for the 7 Dec week:** user decides after this week's data – do not assume.
+  - Replaces the old rule "1/week until CTR ≥ 4% and avg % ≥ 35–40%": too few impressions to apply it.
