@@ -6,7 +6,7 @@
 - Why Habits Are So Hard to Build (and So Hard to Break)
 **Search words used:** habit, habits, build a habit (Google Trends, YouTube Search, 28 Nov: "habits" is strong in the US and the UK and present in India)
 **Format:** animated (code-drawn bean cast, same look as long 04), 1920×1080, voice en-US-ChristopherNeural +10%, gentle visual humor, serious narration.
-**Length:** ~1,050 words ≈ 6:40 at ~157 wpm. One story (Pip's new habit), one open question.
+**Length:** ~800 words ≈ 5:10 at ~157 wpm (chapter times are estimates; reset from the render). One story (Pip's new habit), one open question.
 **Open question (asked at 0:00, answered in chapter 5):** Pip wants a new habit in 21 days. Is 21 days real, and what actually makes a habit stick?
 **Safety:** research findings only. No medical or diet advice.
 

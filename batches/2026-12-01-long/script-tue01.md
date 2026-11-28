@@ -6,7 +6,7 @@
 - Why Waiting for a Message Feels Better Than Reading It: Dopamine Explained
 **Search words used:** dopamine, pleasure (Google Trends, YouTube Search, 28 Nov: "dopamine" is strong in the US, India and the UK)
 **Format:** animated (code-drawn bean cast, same look as long 04), 1920×1080, voice en-US-ChristopherNeural +10%, gentle visual humor, serious narration.
-**Length:** ~1,000 words ≈ 6:20 at ~157 wpm. One story (one evening with Pip and his phone), one open question.
+**Length:** ~860 words ≈ 5:30 at ~157 wpm (chapter times are estimates; reset from the render). One story (one evening with Pip and his phone), one open question.
 **Open question (asked at 0:00, answered in chapter 5):** Why does Pip feel the biggest rush *before* he reads the message, and almost nothing after?
 **Safety:** research findings only. No medical advice, no claims about ADHD, addiction or treatment. No "dopamine detox" advice.
 
