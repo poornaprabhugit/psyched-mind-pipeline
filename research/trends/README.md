@@ -48,7 +48,7 @@ Video production must never be slowed by the radar (Claude weekly usage, GitHub,
 3. **Data age:** the brief marks numbers FINAL (day-7 reached) or EARLY and draws lessons only from FINAL ones.
 4. **Radar health:** each scout run logs scouts ok x/5, YouTube scout ran/skipped and failed sources in `health.md`; the brief reports it and proposes replacing a source that failed ≥ 3 times.
 5. **Packaging:** the YouTube scout records outliers' title patterns, hooks, thumbnail styles and length in `packaging.md`; at least one weekly recommendation is about packaging (swipe-away and long-video CTR are our main problems).
-6. **End date:** the brief of Fri 18 Dec includes a RADAR VERDICT – keep / cut / expand, with hit rates vs the lazy rule and the batch, recommendations that proved right, health and cost – for the user to decide.
+6. **Verdict:** EARLY verdict in the brief of Fri 4 Dec (health, cost, usefulness – accuracy not gradable yet) and FULL verdict on Fri 18 Dec: a RADAR VERDICT – keep / cut / expand, with hit rates vs the lazy rule and the batch, recommendations that proved right, health and cost – for the user to decide.
 
 ## Skin in the game – the scoreboard
 The strategist is graded two ways, and every brief starts with both numbers:
