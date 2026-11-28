@@ -30,7 +30,20 @@ function bigText(x,y,s,size,col,k){if(k<=0)return;ctx.save();ctx.globalAlpha=cl(
 
 // ================= props =================
 function bubble(x,y,w,h,tailx,taily){ctx.fillStyle='#fff';rr(x,y,w,h,40);ctx.fill();ctx.beginPath();ctx.arc(tailx,taily,14,0,7);ctx.arc(tailx-30,taily+40,9,0,7);ctx.fill();}
-function lab(){bg();ctx.fillStyle='rgba(255,255,255,0.03)';for(let i=0;i<4;i++){ctx.fillRect(0,300+i*120,W,2);}ctx.fillStyle='rgba(255,255,255,0.04)';for(let i=0;i<6;i++){rr(120+i*300,120,220,140,14);ctx.fill();}
+function flask(x,y,s,col){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle='rgba(255,255,255,0.10)';ctx.beginPath();ctx.moveTo(-14,-70);ctx.lineTo(14,-70);ctx.lineTo(14,-30);ctx.lineTo(44,30);ctx.quadraticCurveTo(48,42,36,42);ctx.lineTo(-36,42);ctx.quadraticCurveTo(-48,42,-44,30);ctx.lineTo(-14,-30);ctx.closePath();ctx.fill();
+  ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(-30,5);ctx.lineTo(30,5);ctx.lineTo(42,32);ctx.quadraticCurveTo(44,40,34,40);ctx.lineTo(-34,40);ctx.quadraticCurveTo(-44,40,-42,32);ctx.closePath();ctx.fill();ctx.restore();}
+function tubeRack(x,y){ctx.fillStyle='rgba(255,255,255,0.10)';rr(x-70,y-10,140,22,6);ctx.fill();[C.grn,C.blu,C.pnk,C.yel].forEach((c,i)=>{ctx.fillStyle='rgba(255,255,255,0.12)';rr(x-55+i*34,y-70,20,70,10);ctx.fill();ctx.fillStyle=c;ctx.globalAlpha=0.55;rr(x-55+i*34,y-35,20,35,10);ctx.fill();ctx.globalAlpha=1;});}
+function lab(){bg();
+  // whiteboard with a simple neuron doodle
+  ctx.fillStyle='rgba(255,255,255,0.07)';rr(90,110,420,260,18);ctx.fill();ctx.strokeStyle='rgba(255,255,255,0.18)';ctx.lineWidth=4;
+  ctx.beginPath();ctx.arc(220,240,30,0,7);ctx.moveTo(250,240);ctx.lineTo(420,240);for(const a of [-0.9,-0.3,0.4,1.0]){ctx.moveTo(220+Math.cos(Math.PI+a)*30,240+Math.sin(Math.PI+a)*30);ctx.lineTo(220+Math.cos(Math.PI+a)*80,240+Math.sin(Math.PI+a)*70);}ctx.stroke();
+  for(const yy of [225,255])ctx.beginPath(),ctx.moveTo(420,240),ctx.lineTo(450,yy),ctx.stroke();
+  // shelf with flasks
+  ctx.fillStyle='rgba(255,255,255,0.10)';rr(1380,250,460,16,6);ctx.fill();
+  flask(1440,205,0.9,'rgba(61,220,151,0.45)');flask(1560,205,0.75,'rgba(124,131,253,0.5)');tubeRack(1700,240);
+  // wall clock
+  ctx.strokeStyle='rgba(255,255,255,0.2)';ctx.lineWidth=6;ctx.beginPath();ctx.arc(960,120,44,0,7);ctx.stroke();ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(960,120);ctx.lineTo(960,92);ctx.moveTo(960,120);ctx.lineTo(980,130);ctx.stroke();
+  // floor / bench
   ctx.fillStyle='#2e2866';rr(0,820,W,260,0);ctx.fill();ctx.fillStyle='#3a3378';rr(0,800,W,30,0);ctx.fill();}
 function monkey(x,y,s,mood='calm',lick=0,look=0){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
   const br=Math.sin(NOW*2.3)*3;
