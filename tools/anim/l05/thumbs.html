@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0"><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../helpers.js"></script><script src="human.js"></script>
+<script>
+function outline(s,x,y,size,col,align='left'){ctx.font=`900 ${size}px ${F}`;ctx.textAlign=align;ctx.textBaseline='middle';ctx.lineJoin='round';ctx.lineWidth=size*0.16;ctx.strokeStyle='#120f2e';ctx.strokeText(s,x,y);ctx.fillStyle=col;ctx.fillText(s,x,y);}
+window.thumb=(v)=>{NOW=1.3;ctx.setTransform(1,0,0,1,0,0);bg();
+  const g=ctx.createRadialGradient(560,560,50,560,560,700);g.addColorStop(0,'rgba(255,214,110,0.35)');g.addColorStop(1,'rgba(255,214,110,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  if(v==='A'){human({x:560,y:1560,s:2.35,who:'man',ex:EX.excited,look:[0.4,0.9],lookHead:0.3,phoneUp:1,glow:1,buzz:1,blink:false});
+    outline('THE BUZZ',990,360,150,C.yel);outline('BEATS THE',990,520,110,'#fff');outline('MESSAGE',990,660,130,'#fff');}
+  else{ctx.fillStyle='#FFE7A3';ctx.fillRect(0,0,W,H);ctx.fillStyle='#2b2462';ctx.fillRect(W/2,0,W/2,H);
+    // left: bulb lit with spark, right: juice drop, no spark
+    const gg=ctx.createRadialGradient(480,560,20,480,560,380);gg.addColorStop(0,'rgba(255,255,255,0.9)');gg.addColorStop(1,'rgba(255,231,163,0)');ctx.fillStyle=gg;ctx.fillRect(0,0,W/2,H);
+    ctx.save();ctx.translate(480,600);ctx.scale(4,4);ctx.fillStyle='#FFC94D';ctx.beginPath();ctx.arc(0,0,46,0,7);ctx.fill();ctx.fillStyle='#8F8AB8';rr(-24,36,48,36,8);ctx.fill();ctx.restore();
+    for(let i=0;i<8;i++){const a=i*Math.PI/4;ctx.strokeStyle='#FF6B6B';ctx.lineWidth=22;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(480+Math.cos(a)*250,560+Math.sin(a)*250);ctx.lineTo(480+Math.cos(a)*330,560+Math.sin(a)*330);ctx.stroke();}
+    ctx.save();ctx.translate(1440,600);ctx.scale(8,8);ctx.fillStyle='#FF9A3C';ctx.beginPath();ctx.moveTo(0,-26);ctx.quadraticCurveTo(22,4,0,18);ctx.quadraticCurveTo(-22,4,0,-26);ctx.fill();ctx.restore();
+    outline('DOPAMINE FIRES',480,140,104,'#FF6B6B','center');outline('…meh',1440,140,120,'#C9C4FF','center');outline('THE SIGNAL',480,980,96,'#2b2462','center');outline('THE REWARD',1440,980,96,'#FFC94D','center');}
+  return cv.toDataURL('image/jpeg',0.93);};
+</script></body></html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../helpers.js"></script>
+<script src="human.js"></script>
+<script>
+// ================= framework (same as long 04) =================
+let CH=0, WORDS=[], DUR=0, TAIL=0;
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9$%-]/g,'');
+function A(phrase,occ=1){const ps=phrase.split(' ').map(norm);let c=0;
+  for(let i=0;i<WORDS.length;i++){let ok=true;for(let j=0;j<ps.length;j++){if(!WORDS[i+j]||norm(WORDS[i+j].w)!==ps[j]){ok=false;break;}}
+    if(ok){c++;if(c===occ)return WORDS[i].start;}}
+  console.log('MISSING',CH,phrase);return 1e9;}
+const L=(t,a,d=0.4)=>eo(cl((t-a)/d));
+const between=(t,a,b)=>t>=a&&t<b;
+function fadeK(t,a,b,d=0.4){return Math.min(L(t,a,d),1-L(t,b,d));}
+function chapterLabel(s){ctx.save();ctx.globalAlpha=0.75;ctx.font=`bold 30px ${F}`;const w=ctx.measureText(s).width;
+  ctx.fillStyle='rgba(255,255,255,0.08)';rr(40,34,w+44,56,28);ctx.fill();txt(s,62,63,30,C.ink,'left','bold');ctx.restore();}
+function title(t0,t,text,sub,hold=4.5,col=C.ink){const k=Math.min(L(t,t0,0.5),1-L(t,t0+hold,0.5));if(k<=0)return;ctx.save();ctx.globalAlpha=k;
+  ctx.fillStyle='rgba(10,8,30,0.85)';ctx.fillRect(0,0,W,H);ctx.translate(W/2,H/2-30);ctx.scale(mix(0.9,1,k),mix(0.9,1,k));
+  txt(text,0,0,72,col,'center','900');if(sub)txt(sub,0,95,42,C.yel,'center','bold');ctx.restore();}
+function comic(x,y,word,k,col=C.yel,size=80,rot=-0.12){if(k<=0||k>=1)return;const s=back(cl(k*3));ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.scale(s,s);
+  ctx.globalAlpha=1-Math.max(0,(k-0.75)/0.25);ctx.lineWidth=10;ctx.strokeStyle='#1a1630';ctx.font=`900 ${size}px ${F}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.strokeText(word,0,0);txt(word,0,0,size,col,'center','900');ctx.restore();}
+function nameCard(t,t0,name,sub,x=960,y=150){const k=fadeK(t,t0,t0+5);if(k<=0)return;ctx.save();ctx.globalAlpha=k;ctx.translate(x,y+(1-k)*20);
+  ctx.font=`900 44px ${F}`;const w=Math.max(ctx.measureText(name).width,ctx.measureText(sub).width*0.8)+80;
+  ctx.fillStyle='rgba(255,255,255,0.10)';rr(-w/2,-60,w,120,24);ctx.fill();txt(name,0,-16,44,C.ink,'center','900');txt(sub,0,30,30,C.yel,'center','bold');ctx.restore();}
+function chip(x,y,s,col,k,size=40,fg='#1a1630'){if(k<=0)return;ctx.save();ctx.translate(x,y);const sc=back(cl(k));ctx.scale(sc,sc);ctx.globalAlpha=cl(k*2);
+  ctx.font=`900 ${size}px ${F}`;const w=ctx.measureText(s).width+60;ctx.fillStyle=col;rr(-w/2,-size*0.85,w,size*1.7,size*0.85);ctx.fill();txt(s,0,2,size,fg,'center','900');ctx.restore();}
+function bigText(x,y,s,size,col,k){if(k<=0)return;ctx.save();ctx.globalAlpha=cl(k);ctx.translate(x,y+(1-k)*16);txt(s,0,0,size,col,'center','900');ctx.restore();}
+
+// ================= props =================
+function bubble(x,y,w,h,tailx,taily){ctx.fillStyle='#fff';rr(x,y,w,h,40);ctx.fill();ctx.beginPath();ctx.arc(tailx,taily,14,0,7);ctx.arc(tailx-30,taily+40,9,0,7);ctx.fill();}
+function lab(){bg();ctx.fillStyle='rgba(255,255,255,0.03)';for(let i=0;i<4;i++){ctx.fillRect(0,300+i*120,W,2);}ctx.fillStyle='rgba(255,255,255,0.04)';for(let i=0;i<6;i++){rr(120+i*300,120,220,140,14);ctx.fill();}
+  ctx.fillStyle='#2e2866';rr(0,820,W,260,0);ctx.fill();ctx.fillStyle='#3a3378';rr(0,800,W,30,0);ctx.fill();}
+function monkey(x,y,s,mood='calm',lick=0,look=0){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
+  const br=Math.sin(NOW*2.3)*3;
+  ctx.fillStyle='#8A5A3B';rr(-120,-250+br,240,270,100);ctx.fill();ctx.fillStyle='#E6B98F';ctx.beginPath();ctx.ellipse(0,-90+br,70,90,0,0,7);ctx.fill();ctx.fillStyle='#8A5A3B';               // body
+  ctx.beginPath();ctx.arc(-120,-330,46,0,7);ctx.arc(120,-330,46,0,7);ctx.fill();  // ears
+  ctx.fillStyle='#E6B98F';ctx.beginPath();ctx.arc(-120,-330,26,0,7);ctx.arc(120,-330,26,0,7);ctx.fill();
+  ctx.fillStyle='#8A5A3B';ctx.beginPath();ctx.arc(0,-330,120,0,7);ctx.fill();      // head
+  ctx.fillStyle='#E6B98F';ctx.beginPath();ctx.ellipse(0,-300,92,84,0,0,7);ctx.fill();ctx.beginPath();ctx.ellipse(-40,-360,46,40,0,0,7);ctx.ellipse(40,-360,46,40,0,0,7);ctx.fill();
+  const bl=((NOW+x*0.01)%3.3)<0.1;
+  ctx.fillStyle='#1a1008';for(const d of [-1,1]){ctx.beginPath();ctx.ellipse(d*38+look*8,-360,13,bl?2:(mood==='shock'?17:14),0,0,7);ctx.fill();}
+  ctx.fillStyle='#fff';for(const d of [-1,1]){if(!bl){ctx.beginPath();ctx.arc(d*38+look*8+4,-365,4,0,7);ctx.fill();}}
+  ctx.fillStyle='#6b4229';ctx.beginPath();ctx.arc(-10,-318,5,0,7);ctx.arc(10,-318,5,0,7);ctx.fill();
+  ctx.strokeStyle='#5a3420';ctx.lineWidth=7;ctx.lineCap='round';ctx.beginPath();
+  if(mood==='happy'){ctx.arc(0,-292,34,0.15*Math.PI,0.85*Math.PI);ctx.stroke();if(lick>0){ctx.fillStyle='#FF7F9A';ctx.beginPath();ctx.ellipse(18,-258,14,8+lick*8,0.3,0,7);ctx.fill();}}
+  else if(mood==='sad'){ctx.arc(0,-250,26,1.2*Math.PI,1.8*Math.PI);ctx.stroke();}
+  else if(mood==='shock'){ctx.fillStyle='#3a1414';ctx.beginPath();ctx.ellipse(0,-272,14,18,0,0,7);ctx.fill();}
+  else {ctx.moveTo(-22,-272);ctx.quadraticCurveTo(0,-264,22,-272);ctx.stroke();}
+  ctx.restore();}
+function tube(x,y,k=1){ctx.save();ctx.globalAlpha=k;ctx.strokeStyle='#B9B4E0';ctx.lineWidth=14;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x+220,y-320);ctx.quadraticCurveTo(x+60,y-330,x+40,y-200);ctx.stroke();
+  ctx.fillStyle='#B9B4E0';rr(x+200,y-420,90,130,16);ctx.fill();ctx.fillStyle='#FF9A3C';rr(x+208,y-380,74,82,10);ctx.fill();txt('JUICE',x+245,y-400,20,'#1a1630');ctx.restore();}
+function drop(x,y,s=1,col='#FF9A3C'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(0,-26);ctx.quadraticCurveTo(22,4,0,18);ctx.quadraticCurveTo(-22,4,0,-26);ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,0.6)';ctx.beginPath();ctx.ellipse(-6,0,4,7,0,0,7);ctx.fill();ctx.restore();}
+function bulb(x,y,on,s=1){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
+  if(on>0){const g=ctx.createRadialGradient(0,0,10,0,0,140);g.addColorStop(0,`rgba(255,226,122,${0.7*on})`);g.addColorStop(1,'rgba(255,226,122,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,140,0,7);ctx.fill();}
+  ctx.fillStyle=on>0?'#FFE27A':'#5b5590';ctx.beginPath();ctx.arc(0,0,46,0,7);ctx.fill();ctx.fillStyle='#8F8AB8';rr(-24,36,48,36,8);ctx.fill();ctx.restore();}
+// oscilloscope: phases {marks:[[pos,'light'|'juice'|'nojuice']], spikes:[[pos,amp]]}, reveal k 0..1
+function scope(x,y,w,h,ph,k,label='Dopamine cell'){ctx.save();ctx.fillStyle='#0f0d24';rr(x,y,w,h,24);ctx.fill();ctx.strokeStyle='#3a3378';ctx.lineWidth=6;rr(x,y,w,h,24);ctx.stroke();
+  txt(label,x+30,y+38,28,C.dim,'left','bold');
+  const bx=x+40,bw=w-80,by=y+h*0.62;
+  ctx.strokeStyle='rgba(255,255,255,0.12)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(bx,by);ctx.lineTo(bx+bw,by);ctx.stroke();
+  for(const [p,kind] of ph.marks){const mx=bx+bw*p;if(p>k)continue;ctx.strokeStyle='rgba(255,255,255,0.25)';ctx.setLineDash([8,8]);ctx.beginPath();ctx.moveTo(mx,y+70);ctx.lineTo(mx,y+h-20);ctx.stroke();ctx.setLineDash([]);
+    if(kind==='light')bulb(mx,y+90,1,0.42);else if(kind==='juice')drop(mx,y+92,1.1);else{drop(mx,y+92,1.1,'rgba(255,154,60,0.25)');ctx.strokeStyle=C.cor;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(mx-22,y+70);ctx.lineTo(mx+22,y+114);ctx.stroke();}}
+  // spikes: background firing + bursts + dips
+  ctx.strokeStyle=C.grn;ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(bx,by);
+  const N=220;for(let i=0;i<=N;i++){const p=i/N;if(p>k)break;let amp=0;
+    const r=Math.sin(i*12.9898)*43758.5453%1;const base=Math.abs(r)>0.82?0.18:0;
+    let dip=false;for(const [sp,a] of ph.spikes){const d=Math.abs(p-sp);if(a>0&&d<0.035){amp=Math.max(amp,a*(i%2?1:0.6));}if(a<0&&d<0.06)dip=true;}
+    const v=dip?0:Math.max(base,amp);const px=bx+bw*p;ctx.lineTo(px,by);if(v>0){ctx.lineTo(px,by-v*h*0.5);ctx.lineTo(px+2,by);}}
+  ctx.stroke();
+  for(const [sp,a] of ph.spikes){if(a<0&&sp<k){const mx=bx+bw*sp;ctx.fillStyle='rgba(255,107,107,0.18)';rr(mx-bw*0.06,by-20,bw*0.12,40,10);ctx.fill();}}
+  ctx.restore();}
+function rat(x,y,s,mood='calm',walk=null,flip=false,col='#C9C4D8'){ctx.save();ctx.translate(x,y);ctx.scale(s*(flip?-1:1),s);
+  const st=walk!=null?Math.sin(walk*Math.PI*2):0;
+  ctx.strokeStyle='#E8A0B0';ctx.lineWidth=8;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-120,-40);ctx.quadraticCurveTo(-220,-10,-200,-90);ctx.stroke();
+  ctx.fillStyle=col;ctx.beginPath();ctx.ellipse(-20,-70,130,80,0,0,7);ctx.fill();
+  ctx.strokeStyle='#E8A0B0';ctx.lineWidth=10;ctx.beginPath();ctx.moveTo(-70,-10);ctx.lineTo(-70+st*14,10);ctx.moveTo(40,-10);ctx.lineTo(40-st*14,10);ctx.stroke();
+  ctx.fillStyle=col;ctx.beginPath();ctx.ellipse(110,-110,70,60,0.2,0,7);ctx.fill();
+  ctx.beginPath();ctx.arc(80,-170,34,0,7);ctx.fill();ctx.fillStyle='#F2B8C6';ctx.beginPath();ctx.arc(80,-170,20,0,7);ctx.fill();
+  ctx.fillStyle='#E8A0B0';ctx.beginPath();ctx.arc(176,-100,12,0,7);ctx.fill();
+  ctx.fillStyle='#1a1008';const bl=((NOW+x*0.01)%3.1)<0.1;ctx.beginPath();ctx.ellipse(126,-126,9,bl?2:10,0,0,7);ctx.fill();
+  ctx.strokeStyle='#5a4050';ctx.lineWidth=5;ctx.beginPath();
+  if(mood==='happy'){ctx.arc(146,-92,16,0.1*Math.PI,0.9*Math.PI);ctx.stroke();ctx.fillStyle='#FF7F9A';ctx.beginPath();ctx.ellipse(150,-70,8,6+3*Math.sin(NOW*9),0,0,7);ctx.fill();}
+  else if(mood==='sleepy'){ctx.moveTo(136,-84);ctx.lineTo(160,-86);ctx.stroke();}
+  else {ctx.moveTo(136,-86);ctx.quadraticCurveTo(148,-80,160,-86);ctx.stroke();}
+  ctx.strokeStyle='rgba(90,64,80,0.6)';ctx.lineWidth=3;for(const d of [-8,0,8]){ctx.beginPath();ctx.moveTo(176,-100+d);ctx.lineTo(220,-106+d*1.6);ctx.stroke();}
+  ctx.restore();}
+function floatHearts(x,y,t,t0){for(let i=0;i<4;i++){const k=((t-t0)*0.6+i*0.25)%1;txt('♥',x+Math.sin(k*8+i)*40-60+i*40,y-k*220,36+18*(1-k),C.cor,'center','900');}}
+function bowl(x,y,s=1){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle='#FFC94D';ctx.beginPath();ctx.ellipse(0,-30,70,30,0,0,7);ctx.fill();
+  ctx.fillStyle='#FF6B6B';ctx.beginPath();ctx.moveTo(-90,-30);ctx.lineTo(90,-30);ctx.lineTo(60,30);ctx.lineTo(-60,30);ctx.closePath();ctx.fill();ctx.restore();}
+function bigPhone(x,y,s,content,k=1){if(k<=0)return;ctx.save();ctx.translate(x,y);const sc=s*mix(0.85,1,eo(cl(k)));ctx.scale(sc,sc);ctx.globalAlpha=cl(k*2);
+  ctx.fillStyle='#14121c';rr(-170,-320,340,640,46);ctx.fill();ctx.fillStyle='#FBF7F2';rr(-150,-290,300,580,30);ctx.fill();content();ctx.restore();}
+function notif(y,icon,col,text,sub){ctx.fillStyle='#fff';rr(-136,y-48,272,96,20);ctx.fill();ctx.strokeStyle='rgba(0,0,0,0.08)';ctx.lineWidth=3;rr(-136,y-48,272,96,20);ctx.stroke();
+  ctx.fillStyle=col;ctx.beginPath();ctx.arc(-92,y,30,0,7);ctx.fill();txt(icon,-92,y+2,30,'#fff','center','900');txt(text,-48,y-14,24,'#1a1630','left','900');if(sub)txt(sub,-48,y+18,20,'#6b6790','left','bold');}
+function card3(x,y,w,h,head,big,col,k,hl=0){if(k<=0)return;ctx.save();ctx.translate(x,y+(1-eo(cl(k)))*40);ctx.globalAlpha=cl(k*2);
+  if(hl>0){ctx.shadowColor=col;ctx.shadowBlur=60*hl;}ctx.fillStyle='rgba(255,255,255,0.09)';rr(-w/2,-h/2,w,h,30);ctx.fill();ctx.shadowBlur=0;
+  ctx.strokeStyle=col;ctx.lineWidth=hl>0?8:4;rr(-w/2,-h/2,w,h,30);ctx.stroke();txt(head,0,-h/2+60,40,col,'center','900');if(big)txt(big,0,10,96,C.ink,'center','900');ctx.restore();}
+function arrowDown(x,y,k,col=C.cor){if(k<=0)return;ctx.save();ctx.globalAlpha=cl(k);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x-30,y);ctx.lineTo(x+30,y);ctx.lineTo(x+30,y+60);ctx.lineTo(x+60,y+60);ctx.lineTo(x,y+120);ctx.lineTo(x-60,y+60);ctx.lineTo(x-30,y+60);ctx.closePath();ctx.fill();ctx.restore();}
+
+EX.reading={by:2,ti:0,open:0.55,sq:0.1,cv:0.3,mo:0,mw:0.9,asym:0,sm:0,mx:0};
+// couch scene: o={arjun:{...}, maya:{...}, meterA, meterM}
+function couch(o){room();couchBack(960,1100);
+  if(o.maya)human(Object.assign({x:1260,y:1150,s:1.35,who:'woman'},o.maya));
+  if(o.arjun)human(Object.assign({x:680,y:1150,s:1.35,who:'man'},o.arjun));
+  couchFront(960,1100);
+  if(o.meterA!=null){meter(130,330,o.meterA,'RUSH');}
+  if(o.meterM!=null){meter(1790,330,o.meterM,'RUSH');}}
+
+// ================= chapters =================
+const CHAPTERS=[];
+// ---- 0: cold open ----
+CHAPTERS[0]={label:'',draw(t){
+  const tBuzz=A('buzzes'),tWatch=A('watch his face'),tWide=A('his eyes go wide'),tHand=A('his hand is already'),tOpens=A('then he opens it'),
+    tDel=A('delivery update'),tGone=A('the feeling is gone'),tMaya=A('next to him'),tSeen=A('shes seen this'),tStrange=A('heres the strange part'),
+    tMsg=A('the message'),tLike=A('the like'),tRew=A('the reward'),tPleas=A('the pleasure chemical'),tSci=A('scientists believed'),tMeas=A('started measuring'),tStory=A('very different story'),tQ=A('so heres our question');
+  if(t<tStrange-0.2){
+    const pu=eio(lin(t,tHand,tHand+0.8));const buzz=between(t,tBuzz-0.1,tBuzz+0.9)?1:0;const glow=t>tBuzz-0.1?1:0;
+    const exA=exAt([[0,'calm'],[tBuzz,'surprised'],[tWide,'excited'],[tDel,'letdown'],[tGone+0.8,'bored']],t);
+    const lookA=t<tBuzz?[-0.6,0.2]:(t<tGone+0.8?[0.5,0.8]:[0.2,0]);
+    const mt=t<tBuzz?0.1:(t<tDel?mix(0.1,0.97,eo(lin(t,tBuzz,tWide+0.6))):mix(0.97,0.04,eo(lin(t,tDel,tGone+0.6))));
+    const exM=exAt([[0,'reading'],[tSeen,'thinking'],[tSeen+2.2,'reading']],t);
+    couch({arjun:{ex:exA,look:lookA,lookHead:t>tBuzz&&t<tGone+0.8?0.35:-0.2,phoneUp:pu,buzz,glow,slump:eo(lin(t,tGone,tGone+1)),headTilt:t>tGone+0.8?-0.05:0},
+           maya:{book:true,noPhone:true,ex:exM,look:t>tSeen&&t<tSeen+2.2?[0.4,-1.4]:[-0.2,1.8],lookHead:0.1},meterA:mt});
+    bzzText(t,tBuzz-0.1,900,560);if(t<tMaya-0.3)pkgCard(lin(t,tDel-0.3,tDel+0.2),700,180);
+    // fade card at the end of the couch part
+  } else {
+    bg();
+    const k1=L(t,tStrange,0.5);
+    // "good feeling comes from getting the thing"
+    card3(560,560,360,360,'MESSAGE','✉',C.blu,L(t,tMsg,0.4));card3(960,560,360,360,'LIKE','♥',C.cor,L(t,tLike,0.4));card3(1360,560,360,360,'REWARD','★',C.yel,L(t,tRew,0.4));
+    bigText(960,200,'"The good feeling comes from getting it"',48,C.ink,k1*(1-L(t,tPleas-0.6,0.4)));
+    bigText(960,200,'DOPAMINE = PLEASURE?',80,C.yel,L(t,tPleas-0.5,0.4));
+    // lab measuring
+    if(t>tSci){const k=L(t,tSci,0.4);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(23,20,58,0.92)';ctx.fillRect(0,250,W,700);ctx.restore();
+      scope(460,360,1000,420,{marks:[],spikes:[[0.5,0.8]]},lin(t,tMeas,tMeas+2.5),'Measuring a dopamine cell…');}
+    stamp(1300,820,'PLOT TWIST',L(t,tStory,0.5),C.cor,90,-0.1);
+    // the question
+    const kq=L(t,tQ,0.5);if(kq>0){ctx.save();ctx.globalAlpha=kq;ctx.fillStyle='rgba(10,8,30,1)';ctx.fillRect(0,0,W,H);
+      txt('Why is the rush BEFORE the message,',960,330,62,C.ink,'center','900');txt('and almost gone AFTER?',960,420,62,C.ink,'center','900');
+      // mini timeline
+      const tx0=560,tx1=1360,ty=700;ctx.strokeStyle='rgba(255,255,255,0.25)';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(tx0-60,ty);ctx.lineTo(tx1+60,ty);ctx.stroke();
+      txt('BZZ',tx0,ty+60,36,C.yel);txt('READ',tx1,ty+60,36,C.dim);
+      ctx.strokeStyle=C.yel;ctx.lineWidth=10;ctx.beginPath();const kk=lin(t,tQ+0.6,tQ+2.6);for(let i=0;i<=60;i++){const p=i/60;if(p>kk)break;const x=mix(tx0-60,tx1+60,p);const v=Math.exp(-Math.pow((p-0.18)/0.1,2))*1+0.05;i?ctx.lineTo(x,ty-v*200):ctx.moveTo(x,ty-v*200);}ctx.stroke();
+      ctx.restore();}
+  }
+}};
+// ---- 1: juice experiment ----
+CHAPTERS[1]={label:'The juice experiment',draw(t){
+  lab();const tSch=A('wolfram schultz'),tSetup=A('the setup was simple'),tDrop=A('a drop of fruit juice'),tLove=A('monkeys love'),tNowhere=A('out of nowhere'),
+    tBurst=A('a quick burst'),tJB=A('juice burst'),tRD=A('reward dopamine'),tSignal=A('added a signal'),tWhile=A('after a while'),tMoved=A('the burst moved'),
+    tFired=A('now fired when the light'),tArr=A('juice itself arrived'),tBarely=A('barely reacted'),tSweet=A('just as sweet'),tNot=A('wasnt excited'),tSig2=A('the signal that juice');
+  const mx=520,my=800;
+  // drop events
+  let mood='calm',lick=0;const drops=[tDrop+0.6,tNowhere,tJB-0.6,tArr+0.2];const lights=[tFired-0.2];
+  tube(mx,my,L(t,tSetup-0.5,0.5));
+  for(const d0 of drops){const k=lin(t,d0,d0+0.6);if(k>0&&k<1)drop(mx+40,my-200+k*120,1.2);if(t>d0+0.55&&t<d0+2.2){mood='happy';lick=Math.abs(Math.sin((t-d0)*8));}}
+  const lightOn=t>tSignal+0.4?(t>tWhile&&t<tFired-0.2?0:(between(t,tSignal+0.4,tSignal+2.4)||between(t,tFired-0.2,tArr+0.6)?1:0)):0;
+  if(t>tSignal)bulb(mx-260,my-470,lightOn,1.1);
+  if(between(t,tLove,tLove+2))floatHearts(mx,my-430,t,tLove);
+  monkey(mx,my,1.15,mood,lick,0.6);ctx.fillStyle='#4a4290';rr(mx-260,my-10,520,60,16);ctx.fill();
+  // scope phases
+  if(t<tWhile){scope(980,300,860,420,{marks:[[0.5,'juice']],spikes:[[0.5,1]]},lin(t,tNowhere-0.4,tNowhere+1.6));
+    chip(1410,800,'Juice → burst',C.grn,L(t,tJB,0.4),40);
+    if(t>tJB-0.6){scope(980,300,860,420,{marks:[[0.25,'juice'],[0.75,'juice']],spikes:[[0.25,1],[0.75,1]]},lin(t,tJB-0.8,tJB+1.2),'Dopamine cell · surprise juice');}
+    if(between(t,tRD,tRD+1.2))comic(mx+120,my-260,'smack!',(t-tRD)/1.2,C.cor,50,0.1);}
+  else{scope(980,300,860,420,{marks:[[0.3,'light'],[0.7,'juice']],spikes:[[0.3,1]]},lin(t,tFired-0.6,tArr+1.4),'Dopamine cell · after training');
+    chip(1410,800,'Burst at the LIGHT',C.yel,L(t,tMoved,0.4),40);chip(1410,900,'Juice: almost nothing',C.dim,L(t,tBarely,0.4),34,'#fff');}
+  // fast forward
+  const kf=fadeK(t,tWhile,tMoved);if(kf>0){ctx.save();ctx.globalAlpha=kf;txt('⏩ weeks of training',1410,240,44,C.yel,'center','900');ctx.restore();}
+  nameCard(t,tSch,'Wolfram Schultz and team','monkey studies · 1980s–1990s',1410,180);
+  title(tNot,t,'Excited by the SIGNAL','not the juice itself',5.0,C.yel);
+}};
+// ---- 2: no juice / prediction ----
+CHAPTERS[2]={label:'When the juice doesn\'t come',draw(t){
+  const tMean=A('a little mean'),tNoJ=A('gave no juice'),tQuiet=A('went quiet'),tDip=A('a dip'),tBetter=A('better than i expected'),tExact=A('exactly what i expected'),
+    tWorse=A('worse than i expected'),tPred=A('prediction signal'),tGuess=A('makes a guess'),tThink=A('now think about'),tBuzzL=A('the buzz is the light'),
+    tMsgJ=A('the message is the juice'),tLearn=A('has learned'),tAtBuzz=A('comes at the buzz'),tTurns=A('turns out to be'),tNoJ2=A('no juice',2);
+  if(t<tThink-0.2){lab();const mx=520,my=800;tube(mx,my,1);
+    const on=between(t,tMean+0.6,tNoJ+3)?1:0;bulb(mx-260,my-470,on,1.1);
+    const mood=t>tNoJ+0.8&&t<tBetter?'sad':(t>tMean+0.6&&t<tNoJ+0.8?'happy':'calm');
+    monkey(mx,my,1.15,mood,0,0.6);ctx.fillStyle='#4a4290';rr(mx-260,my-10,520,60,16);ctx.fill();if(between(t,tNoJ+0.4,tNoJ+2))comic(mx+90,my-200,'…?',(t-tNoJ-0.4)/1.6,C.ink,70,0);
+    if(t<tBetter-0.3){scope(980,300,860,420,{marks:[[0.3,'light'],[0.7,'nojuice']],spikes:[[0.3,1],[0.7,-1]]},lin(t,tMean+0.4,tQuiet+1.2),'Dopamine cell · light, then NO juice');
+      chip(1410,800,'A dip',C.cor,L(t,tDip,0.4),44,'#fff');}
+    else{ // three outcomes
+      const rows=[[tBetter,'Better than I expected','▲ burst',C.grn],[tExact,'Exactly what I expected','— nothing',C.dim],[tWorse,'Worse than I expected','▼ dip',C.cor]];
+      rows.forEach(([a,s1,s2,col],i)=>{const k=L(t,a,0.4);if(k<=0)return;ctx.save();ctx.globalAlpha=k;ctx.translate(1410,330+i*170+(1-k)*20);ctx.fillStyle='rgba(255,255,255,0.08)';rr(-420,-62,840,124,24);ctx.fill();
+        txt(s1,-390,0,38,C.ink,'left','900');txt(s2,390,0,40,col,'right','900');ctx.restore();});
+      chip(1410,860,'PREDICTION SIGNAL',C.yel,L(t,tPred,0.5),48);
+      if(t>tGuess){const k=L(t,tGuess,0.4);ctx.save();ctx.globalAlpha=k;bubble(260,120,380,150,560,300);txt('My guess: juice?',450,195,40,'#1a1630');ctx.restore();}
+    }
+  } else {
+    const tm=t;const mt=t<tAtBuzz?0.1:(t<tTurns?mix(0.1,0.96,eo(lin(t,tAtBuzz,tAtBuzz+0.6))):mix(0.96,0.05,eo(lin(t,tTurns+0.6,tTurns+1.6))));
+    const ex=exAt([[0,'calm'],[tAtBuzz,'excited'],[tTurns+0.6,'letdown']],t);
+    couch({arjun:{ex,look:[0.5,0.8],lookHead:0.35,phoneUp:t>tBuzzL?eio(lin(t,tAtBuzz,tAtBuzz+0.7)):0,buzz:between(t,tAtBuzz-0.2,tAtBuzz+0.8)?1:0,glow:t>tAtBuzz-0.2?1:0},
+      maya:{book:true,noPhone:true,ex:EX.reading,look:[-0.2,1.8],lookHead:0.1},meterA:mt});
+    // mapping overlay
+    const k1=L(t,tBuzzL,0.4),k2=L(t,tMsgJ,0.4);
+    if(k1>0){ctx.save();ctx.globalAlpha=k1*(1-L(t,tAtBuzz-0.3,0.4));ctx.fillStyle='rgba(10,8,30,0.7)';rr(1180,90,640,300,30);ctx.fill();
+      bulb(1300,190,1,0.8);txt('=',1430,190,70,C.ink);txt('BZZ',1610,190,70,C.yel,'center','900');
+      if(k2>0){ctx.globalAlpha*=k2;drop(1300,310,1.6);txt('=',1430,310,70,C.ink);txt('message',1610,310,56,C.ink,'center','900');}ctx.restore();}
+    bzzText(t,tAtBuzz-0.2,880,560);pkgCard(lin(t,tTurns,tTurns+0.4),700,128);
+    chip(700,282,'= no juice',C.cor,L(t,tNoJ2,0.4),46,'#fff');
+  }
+}};
+// ---- 3: wanting vs liking ----
+CHAPTERS[3]={label:'Wanting is not liking',draw(t){
+  lab();const tBR=A('kent berridge'),tRats=A('with rats'),tRemoved=A('removed almost all'),t99=A('ninety-nine percent'),tExpect=A('they expected'),tNoDop=A('no dopamine no pleasure'),
+    tSugar=A('sugar water'),tFaces=A('happy little faces'),tLiked=A('they still liked it'),tLost=A('what they lost'),tWouldnt=A('wouldnt even eat'),
+    tSplit=A('split reward'),tLiking=A('liking the pleasure'),tWanting=A('and wanting'),tConc=A('they concluded');
+  nameCard(t,tBR,'Kent Berridge & Terry Robinson','rat studies · 1998 review',960,150);
+  if(t<tSplit-0.3){
+    const kR=L(t,tRats,0.5);
+    bigText(960,420,'Is it about pleasure at all?',64,C.yel,fadeK(t,0.6,tRats));
+    const happy=t>tSugar+0.8&&t<tLost+0.2;const run=t>tLost+0.6?lin(t,tLost+0.6,tLost+2.6):0;
+    const NX=mix(1150,1430,eo(run)),LX=470;
+    if(kR>0){ctx.save();ctx.globalAlpha=kR;
+      rat(LX,780,1.05,happy||t>tLost?'happy':'calm',null,false,'#B5B0C8');
+      rat(NX,780,1.05,happy?'happy':'calm',run>0&&run<1?t*2.2:null,false);
+      txt('almost no dopamine',LX,880,30,C.cor);txt('normal rat',NX,880,30,C.dim);ctx.restore();}
+    if(t>tRemoved){const k=lin(t,tRemoved,t99+0.6);ctx.fillStyle='rgba(255,255,255,0.1)';rr(760,420,40,280,20);ctx.fill();ctx.fillStyle=C.grn;const hh=280*(1-0.99*eo(k));rr(760,700-hh,40,Math.max(hh,6),20);ctx.fill();txt('dopamine',780,390,26,C.dim);}
+    bigText(LX,420,'up to −99%',80,C.cor,fadeK(t,t99,tExpect));
+    chip(960,260,'Expected: no dopamine → no fun?',C.blu,fadeK(t,tExpect,tSugar),44,'#fff');
+    for(const x of [LX,1150]){const k=lin(t,tSugar,tSugar+0.7);if(k>0&&k<1)drop(x+110,560+k*120,1.2,'#9FE3FF');}
+    if(happy){floatHearts(LX+120,560,t,tFaces);floatHearts(1270,560,t,tFaces);}
+    chip(960,260,'They still LIKED it ♥',C.cor,fadeK(t,tLiked,tLost),46,'#fff');
+    if(t>tLost){bowl(1720,820,1.1);}
+    chip(960,260,'But lost the WANTING',C.yel,L(t,tLost+0.4,0.4),46);
+    if(t>tWouldnt)comic(560,560,'zzz',((t-tWouldnt)%2)/1.4,C.dim,50,0.1);
+  } else {
+    const kA=L(t,tLiking,0.5),kB=L(t,tWanting,0.5),kC=L(t,tConc,0.5);
+    card3(620,560,620,480,'LIKING',null,C.cor,kA);if(kA>0){ctx.save();ctx.globalAlpha=kA;txt('♥',620,520,130,C.cor,'center','900');txt('the pleasure',620,640,40,C.ink);txt('in the moment',620,690,40,C.ink);ctx.restore();}
+    card3(1300,560,620,480,'WANTING',null,C.yel,kB,kC);if(kB>0){ctx.save();ctx.globalAlpha=kB;txt('→',1300,520,130,C.yel,'center','900');txt('the pull to',1300,640,40,C.ink);txt('reach for it',1300,690,40,C.ink);ctx.restore();}
+    chip(1300,880,'↑ needs dopamine',C.yel,kC,44);
+    bigText(960,180,'Two parts of reward',60,C.ink,L(t,tSplit,0.5));
+  }
+}};
+// ---- 4: the maybe effect ----
+CHAPTERS[4]={label:'The maybe effect',draw(t){
+  const tLater=A('in a later study'),tAlways=A('always meant juice'),tHalf=A('half the time'),tNever=A('no juice at all'),tRose=A('slowly rose'),tStrong=A('strongest when'),
+    tLook=A('now look at'),tBoring=A('most buzzes are boring'),tGreat=A('some are great'),tFriend=A('a message from a friend'),tLikeP=A('a like on his photo'),tNever2=A('never knows'),
+    tMaya=A('its not just arjun'),tMayaB=A('mayas phone buzzes'),tPockets=A('in their pockets'),tAll=A('all evening long');
+  if(t<tLook-0.2){lab();
+    bigText(960,420,'Why is the phone so hard to put down?',62,C.yel,fadeK(t,0.6,tLater));
+    const tCert=A('was certain'),tImp=A('it was impossible'),tFif=A('fifty-fifty picture');
+    const hl=(i)=>i===0?fadeK(t,tCert,tImp-0.1):(i===2?fadeK(t,tImp,tFif-0.1):(t>tFif?1:0));
+    const dim=(i)=>t>tCert&&hl(i)<0.5?0.45:1;
+    ctx.save();ctx.globalAlpha=dim(0);card3(460,430,360,400,'ALWAYS','✓',C.grn,L(t,tAlways,0.4),hl(0));ctx.restore();
+    ctx.save();ctx.globalAlpha=dim(1);card3(960,430,360,400,'HALF','?',C.yel,L(t,tHalf,0.4),hl(1));ctx.restore();
+    ctx.save();ctx.globalAlpha=dim(2);card3(1460,430,360,400,'NEVER','✗',C.cor,L(t,tNever,0.4),hl(2));ctx.restore();
+    // monkey watching the screen (small, back view feel)
+    if(t>tLater&&t<tStrong)monkey(960,1075,0.45,t>tFif?'shock':'calm',0,1);
+    // activity lines under each card
+    if(t>tCert){for(const [i,x] of [[0,460],[1,960],[2,1460]]){const kk=i===1?lin(t,tRose,tRose+3.5):1;ctx.strokeStyle=i===1?C.yel:'rgba(255,255,255,0.35)';ctx.lineWidth=7;ctx.beginPath();
+      for(let j=0;j<=40;j++){const p=j/40;const xx=x-150+p*300;const yy=700-(i===1?Math.max(0,Math.min(p,kk))*90:0);j?ctx.lineTo(xx,yy):ctx.moveTo(xx,yy);}ctx.stroke();}}
+    if(t>tAlways)txt('100%',460,590,40,C.dim);if(t>tHalf)txt('50%',960,590,40,C.dim);if(t>tNever)txt('0%',1460,590,40,C.dim);
+    if(t>tRose&&t<tStrong)txt('dopamine build-up while waiting',960,770,34,C.yel,'center','900');
+    if(t>tStrong){const k=L(t,tStrong,0.5);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(23,20,58,0.94)';ctx.fillRect(0,0,W,H);
+      txt('Build-up is strongest at 50/50',960,180,58,C.yel,'center','900');
+      const x0=460,x1=1460,y0=820;ctx.strokeStyle='rgba(255,255,255,0.3)';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x1,y0);ctx.stroke();
+      txt('0% chance',x0,y0+50,32,C.dim);txt('50%',960,y0+50,32,C.dim);txt('100%',x1,y0+50,32,C.dim);
+      ctx.strokeStyle=C.yel;ctx.lineWidth=12;ctx.beginPath();const kk=lin(t,tStrong+0.3,tStrong+2.3);for(let i=0;i<=60;i++){const p=i/60;if(p>kk)break;const x=mix(x0,x1,p),y=y0-4*p*(1-p)*460;i?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();
+      if(kk>=1){ctx.fillStyle=C.yel;ctx.beginPath();ctx.arc(960,y0-460,16,0,7);ctx.fill();txt('"I truly don\'t know"',960,y0-530,40,C.ink);}ctx.restore();}
+    nameCard(t,tLater,'Fiorillo, Tobler & Schultz','monkey study · 2003',960,140);
+  } else {
+    const mayaOn=t>tMayaB-0.2;const exA=exAt([[0,'excited']],t);
+    const exM=mayaOn?exAt([[0,'calm'],[tMayaB,'surprised'],[tMayaB+0.8,'excited']],t):EX.calm;
+    couch({arjun:{ex:exA,look:[0.5,0.8],lookHead:0.35,phoneUp:1,glow:1,buzz:0},
+      maya:mayaOn?{ex:exM,look:[-0.5,0.8],lookHead:-0.35,phoneUp:eio(lin(t,tMayaB+0.3,tMayaB+1.0)),buzz:between(t,tMayaB-0.2,tMayaB+0.7)?1:0,glow:1}:{book:true,noPhone:true,ex:EX.calm,look:[-0.2,0.9],lookHead:0.1},
+      meterA:0.85+0.08*Math.sin(t*3),meterM:mayaOn?mix(0.1,0.9,eo(lin(t,tMayaB,tMayaB+0.8))):null});
+    // notification slot machine on Arjun's phone
+    const kP=fadeK(t,tBoring-0.4,tMaya);
+    bigPhone(1700,520,0.8,()=>{const items=[['▣',C.brn,'Package','boring'],['%',C.dim,'Sale ends!','boring'],['S',C.blu,'Sam: hey!','great'],['♥',C.cor,'New like','great']];
+      const stage=t<tGreat?0:(t<tFriend?1:(t<tLikeP?2:3));
+      for(let i=0;i<=stage;i++){const [ic,col,tx,tag]=items[i];const yy=-200+i*120;notif(yy,ic,col,tx,tag==='great'?'★ great':'meh');}
+      if(t>tNever2){txt('next one: ?',0,300-60,40,'#7C83FD','center','900');}},kP);
+    if(t>tPockets){const k=L(t,tPockets,0.5);for(const x of [680,1260])comic(x,220,'?',0.3,C.yel,120*k,0);}
+    bzzText(t,tMayaB-0.2,1450,560);
+  }
+}};
+// ---- 5: the answer ----
+CHAPTERS[5]={label:'The answer',draw(t){
+  const tBack=A('back to our question'),tNever=A('was never about the message'),tPay=A('pay attention'),tPeaks=A('it peaks'),tOnce=A('once arjun reads'),
+    tLowers=A('quietly lowers'),tNext=A('until the next buzz'),tLikingH=A('liking is how good'),tWantingH=A('wanting is how hard'),tNotSame=A('not the same thing'),
+    tNotice=A('notice the pull'),tGuessB=A('making a guess'),tThu=A('on thursday'),tHabit=A('into a habit');
+  const down=t>tNotice-0.3;const buzz2=between(t,tNext,tNext+0.8)||between(t,tNotice+0.2,tNotice+1.0);
+  const exA=exAt([[0,'calm'],[tOnce,'bored'],[tNext,'surprised'],[tNext+0.7,'calm'],[tNotice+1.0,'happy']],t);
+  const exM=exAt([[0,'calm'],[tNotice+1.0,'happy']],t);
+  couch({arjun:{ex:exA,look:t>tNotice+1.0?[0,0]:[0.5,0.8],lookHead:t>tNotice+1.0?0:0.3,phoneUp:down?mix(0.6,0,eo(lin(t,tNotice-0.3,tNotice+0.2))):0.6,buzz:buzz2?1:0,glow:buzz2?1:0},
+    maya:{ex:exM,look:t>tNotice+1.0?[-0.3,0]:[-0.2,0.9],lookHead:0.1,book:true,noPhone:true}});
+  // question again at the start
+  {const kq=fadeK(t,0.2,tPay-0.3);if(kq>0){ctx.save();ctx.globalAlpha=kq;ctx.fillStyle='rgba(10,8,30,0.9)';rr(360,60,1200,200,40);ctx.fill();txt('Why the rush BEFORE the message?',960,160,54,C.ink,'center','900');ctx.restore();}}
+  // answer panel
+  const kA=fadeK(t,tNever,tLikingH-0.4);if(kA>0){ctx.save();ctx.globalAlpha=kA;ctx.translate(140,0);ctx.fillStyle='rgba(10,8,30,0.85)';rr(160,40,1600,300,40);ctx.fill();
+    txt('Dopamine = "pay attention, something good MIGHT come"',960,100,44,C.ink,'center','900');
+    const x0=340,x1=1580,y0=290;ctx.strokeStyle='rgba(255,255,255,0.25)';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x1,y0);ctx.stroke();
+    txt('BZZ',560,y0+28,28,C.yel);txt('maybe…',960,y0+28,28,C.yel);txt('READ',1360,y0+28,28,C.dim);
+    const kk=lin(t,tPeaks,tPeaks+2);ctx.strokeStyle=C.yel;ctx.lineWidth=10;ctx.beginPath();for(let i=0;i<=80;i++){const p=i/80;if(p>kk)break;const x=mix(x0,x1,p);const v=0.06+Math.exp(-Math.pow((p-0.18)/0.09,2))+0.55*Math.exp(-Math.pow((p-0.5)/0.18,2))*(p<0.82?1:0);i?ctx.lineTo(x,y0-v*130):ctx.moveTo(x,y0-v*130);}ctx.stroke();
+    if(t>tLowers){txt('next guess: a bit lower',1360,150,32,C.cor,'center','900');arrowDown(1360,170,L(t,tLowers,0.4)*0.7);}
+    ctx.restore();}
+  // liking vs wanting
+  const kL=fadeK(t,tLikingH,tNotice-0.4);if(kL>0){ctx.save();ctx.globalAlpha=kL;ctx.fillStyle='rgba(10,8,30,0.85)';rr(260,50,1400,240,40);ctx.fill();
+    txt('♥ LIKING',600,130,58,C.cor,'center','900');txt('how good it feels',600,210,36,C.ink);
+    if(t>tWantingH){txt('→ WANTING',1320,130,58,C.yel,'center','900');txt('how hard it pulls',1320,210,36,C.ink);}
+    ctx.restore();stamp(960,170,'≠',L(t,tNotSame,0.4),C.ink,120,0);}
+  bzzText(t,tNext,860,600);bzzText(t,tNotice+0.2,860,620);
+  if(t>tNotice+0.4&&t<tThu)chip(960,180,'Notice the pull.',C.yel,L(t,tNotice+0.4,0.4),56);
+  // Thursday teaser
+  const kT=L(t,tThu,0.5);if(kT>0){ctx.save();ctx.globalAlpha=kT;ctx.fillStyle='rgba(10,8,30,0.85)';rr(400,40,1120,200,40);ctx.fill();
+    txt('THURSDAY',960,100,38,C.yel,'center','900');txt('How a habit forms (and why it\'s not 21 days)',960,175,42,C.ink,'center','900');ctx.restore();}
+}};
+// camera pushes and sound effects
+Object.assign(CHAPTERS[0],{cam(){return [[A('watch his face'),3.2,1.45,700,520],[A('next to him'),3.0,1.15,1260,560]];},
+  sfx(){return [[A('buzzes')-0.1,'buzz'],[A('his eyes go wide'),'ding'],[A('delivery update')-0.3,'pop'],[A('the feeling is gone'),'wah'],[A('very different story'),'thud']];}});
+Object.assign(CHAPTERS[1],{cam(){return [[A('monkeys love')-0.2,2.2,1.25,520,520]];},
+  sfx(){return [[0.05,'whoosh'],[A('juice burst')-0.05,'pop'],[A('a drop of fruit juice')+1.1,'pop'],[A('out of nowhere')+0.55,'pop'],[A('added a signal')+0.4,'ding'],[A('now fired when the light')-0.2,'ding'],[A('juice itself arrived')+0.75,'pop']];}});
+Object.assign(CHAPTERS[2],{cam(){return [[A('gave no juice')+0.3,2.4,1.25,560,520]];},
+  sfx(){return [[0.05,'whoosh'],[A('a dip'),'bonk'],[A('a little mean')+0.6,'ding'],[A('gave no juice')+0.5,'wah'],[A('comes at the buzz')-0.2,'buzz'],[A('turns out to be'),'pop']];}});
+Object.assign(CHAPTERS[3],{sfx(){return [[0.05,'whoosh'],[A('sugar water')+0.6,'pop'],[A('what they lost')+0.6,'slide'],[A('they concluded'),'ding']];}});
+Object.assign(CHAPTERS[4],{sfx(){return [[0.05,'whoosh'],[A('fifty-fifty picture'),'ding'],[A('some are great'),'pop'],[A('a message from a friend'),'pop'],[A('a like on his photo'),'pop'],[A('mayas phone buzzes')-0.2,'buzz']];}});
+Object.assign(CHAPTERS[5],{sfx(){return [[0.05,'whoosh'],[A('until the next buzz'),'buzz'],[A('not the same thing'),'thud'],[A('notice the pull')+0.2,'buzz'],[A('on thursday'),'ding']];}});
+
+// ================= API =================
+window.setChapter=(n,words,dur)=>{CH=n;WORDS=words;DUR=dur;BEATS=[];return 0;};
+function camAt(c,t){let z=1.02+0.02*Math.sin(t*0.21),cx=W/2+40*Math.sin(t*0.13),cy=H/2+16*Math.sin(t*0.17);if(c.cam)for(const [a,d,zz,x,y] of c.cam()){const k=Math.min(L(t,a,0.6),1-L(t,a+d,0.7));if(k>0){z=mix(z,zz,k);cx=mix(cx,x,k);cy=mix(cy,y,k);}}return [z,cx,cy];}
+window.sfxList=()=>{const c=CHAPTERS[CH];return c.sfx?c.sfx():[];};
+window.frame=(t)=>{NOW=t;const c=CHAPTERS[CH];const [z,cx,cy]=camAt(c,t);ctx.setTransform(1,0,0,1,0,0);
+  const ee=CH===5?L(t,DUR-8.8,0.9):0;if(ee>0){bg();ctx.save();ctx.translate(mix(0,60,ee),mix(0,440,ee));ctx.scale(mix(1,0.55,ee),mix(1,0.55,ee));ctx.beginPath();rr(0,0,W,H,ee*40);ctx.clip();}
+  ctx.save();ctx.translate(cx,cy);ctx.scale(z,z);ctx.translate(-cx,-cy);
+  c.draw(t);ctx.restore();if(ee>0){ctx.restore();}if(c.label&&ee<0.5)chapterLabel(c.label);
+  const f=Math.min(cl(t/0.3),cl((DUR-t)/0.3));if(f<1){ctx.fillStyle=`rgba(10,8,30,${1-f})`;ctx.fillRect(0,0,W,H);}
+  return cv.toDataURL('image/jpeg',0.9);};
+</script></body></html>
