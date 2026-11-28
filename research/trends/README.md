@@ -52,7 +52,7 @@ Video production must never be slowed by the radar (Claude weekly usage, GitHub,
 
 ## Skin in the game – the scoreboard
 The strategist is graded two ways, and every brief starts with both numbers:
-1. **Head-to-head predictions** (`shadow-predictions.csv`): each Friday it predicts the day-7 band (low < 50 · medium 50–200 · high > 200) for every Short and long video going live next week, *without* seeing the batch's own predictions. The daily stats fill `actual_day7`. Its hit rate is compared with the batch's (16–22 Nov: 21%; 23–29 Nov so far: 10%). If it can't beat that, its judgment doesn't earn more say.
+1. **Head-to-head predictions** (`shadow-predictions.csv`): every **Sunday** (first scout run after the Saturday batch has written the scripts, before Monday's first video) it predicts the **day-1** band (low < 50 · medium 50–200 · high > 200 views in ~24 h – the batch's own metric, so the contest is fair and graded within days) for every video going live that week, reading the scripts with the batch's predictions filtered out. The Friday brief grades them (`actual_day1`). Week 0 (30 Nov–6 Dec, predicted 28 Nov) was not blind and is excluded from the headline. Its hit rate is compared with the batch's (16–22 Nov: 21%; 23–29 Nov so far: 10%). If it can't beat that, its judgment doesn't earn more say.
 2. **Demand forecasts** (`picks.csv`): for each shortlisted topic it predicts whether demand will be higher in 4 weeks (Trends / YouTube outliers). Checked on `check_date`.
 
 After the trial: topics it picks that we actually make get tracked on watch hours, avg % viewed and subs per 1,000 views.
@@ -65,6 +65,9 @@ After the trial: topics it picks that we actually make get tracked on watch hour
 - `watchlist.md` – rolling top 15 + upcoming calendar
 - `briefs/<date>.md` – Friday brief
 - `shadow-predictions.csv`, `picks.csv` – scoreboard
+
+## Fixes after the first run (28 Nov)
+Skeptic gets the candidates pasted into its prompt (not just a file); blind predictions moved to Sunday and the batch's calls filtered out; `git pull --rebase` before every push; fallback if the repo-attach step is missing; busy check falls back from gh → public REST → git log, and if nothing works the YouTube scout is skipped (fail safe). Study numbers count only when checked on the paper or its official abstract. The strategist reports setup problems but never edits tasks.
 
 ## Rules (same as the rest of the pipeline)
 Fact-based: every signal has a source link; "no data" beats a guess. No scraping of logged-in platforms. Proposals only – strategy changes wait for the user.
