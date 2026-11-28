@@ -6,7 +6,7 @@
 // ---------- drawn humans: Arjun (man) and Maya (woman) ----------
 const P={
   man:{skin:'#B07A52',skinD:'#94633F',hair:'#1E1510',shirt:'#E8A93A',shirtD:'#C98A1F',lip:'#7A3E2E',iris:'#3B2416',style:'man'},
-  woman:{skin:'#E5B48F',skinD:'#CC9670',hair:'#4A2A1A',shirt:'#2FA69A',shirtD:'#1F8277',lip:'#B5485A',iris:'#4A3020',style:'woman'}
+  woman:{skin:'#E5B48F',skinD:'#CC9670',hair:'#5A3220',shirt:'#FF7A6B',shirtD:'#E05A4D',lip:'#C2455C',iris:'#4A3020',style:'woman'}
 };
 const EX={
   calm:     {by:0,  ti:0,  open:1.0, sq:0.1, cv:0.35,mo:0,  mw:1.0, asym:0,sm:0,mx:0},
@@ -65,20 +65,31 @@ function face(p,e,lookX,lookY,blink){
 }
 
 function hairBack(p){if(p.style!=='woman')return;ctx.fillStyle=p.hair;
-  ctx.beginPath();ctx.moveTo(-94,-30);ctx.quadraticCurveTo(-118,90,-100,150);ctx.quadraticCurveTo(-60,170,-40,140);ctx.lineTo(40,140);ctx.quadraticCurveTo(60,170,100,150);ctx.quadraticCurveTo(118,90,94,-30);ctx.closePath();ctx.fill();}
+  // high ponytail that swings out to the side
+  const sw=Math.sin(NOW*3.1)*10;
+  ctx.beginPath();ctx.moveTo(40,-118);ctx.quadraticCurveTo(150+sw,-130,168+sw,-40);ctx.quadraticCurveTo(178+sw*1.4,40,150+sw*1.6,96);
+  ctx.quadraticCurveTo(156+sw,20,124+sw*0.6,-40);ctx.quadraticCurveTo(100,-80,70,-86);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(255,255,255,0.10)';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(90,-110);ctx.quadraticCurveTo(150+sw,-100,158+sw*1.2,-10);ctx.stroke();
+  // short back hair behind ears
+  ctx.beginPath();ctx.ellipse(0,-10,96,104,0,Math.PI*0.9,Math.PI*2.1);ctx.fill();}
 function hairFront(p){ctx.fillStyle=p.hair;
   if(p.style==='man'){ctx.beginPath();ctx.moveTo(-86,-8);ctx.quadraticCurveTo(-96,-96,-30,-118);ctx.quadraticCurveTo(10,-132,50,-114);ctx.quadraticCurveTo(98,-92,86,-8);
     ctx.quadraticCurveTo(80,-50,64,-66);ctx.quadraticCurveTo(10,-90,-34,-74);ctx.quadraticCurveTo(-70,-62,-78,-30);ctx.closePath();ctx.fill();
     // quiff
     ctx.beginPath();ctx.moveTo(-40,-110);ctx.quadraticCurveTo(10,-150,70,-112);ctx.quadraticCurveTo(20,-122,-40,-110);ctx.fill();
   }
-  else{ctx.beginPath();ctx.moveTo(-92,0);ctx.quadraticCurveTo(-104,-104,-20,-122);ctx.quadraticCurveTo(80,-130,96,-30);ctx.lineTo(92,0);
-    ctx.quadraticCurveTo(84,-56,40,-74);ctx.quadraticCurveTo(-10,-92,-50,-72);ctx.quadraticCurveTo(-80,-56,-84,-10);ctx.closePath();ctx.fill();
-    // side-swept fringe
-    ctx.beginPath();ctx.moveTo(-60,-80);ctx.quadraticCurveTo(10,-100,80,-58);ctx.quadraticCurveTo(30,-84,-30,-84);ctx.fill();
-    // side locks
-    ctx.beginPath();ctx.moveTo(-92,-30);ctx.quadraticCurveTo(-104,40,-86,110);ctx.lineTo(-74,110);ctx.quadraticCurveTo(-84,30,-78,-20);ctx.fill();
-    ctx.beginPath();ctx.moveTo(92,-30);ctx.quadraticCurveTo(104,40,86,110);ctx.lineTo(74,110);ctx.quadraticCurveTo(84,30,78,-20);ctx.fill();
+  else{ // pulled-back hair with playful bangs
+    ctx.beginPath();ctx.moveTo(-90,-6);ctx.quadraticCurveTo(-100,-108,-10,-124);ctx.quadraticCurveTo(84,-128,96,-20);ctx.lineTo(90,-6);
+    ctx.quadraticCurveTo(84,-60,60,-72);ctx.lineTo(-60,-72);ctx.quadraticCurveTo(-84,-60,-90,-6);ctx.closePath();ctx.fill();
+    // bangs: three soft points above the brows
+    ctx.beginPath();ctx.moveTo(-70,-70);
+    ctx.quadraticCurveTo(-56,-58,-40,-64);ctx.quadraticCurveTo(-26,-56,-8,-66);ctx.quadraticCurveTo(10,-56,28,-66);ctx.quadraticCurveTo(46,-56,62,-66);ctx.quadraticCurveTo(74,-60,76,-74);
+    ctx.lineTo(70,-100);ctx.lineTo(-70,-100);ctx.closePath();ctx.fill();
+    // scrunchie
+    ctx.fillStyle=C.yel;ctx.beginPath();ctx.ellipse(70,-104,22,15,0.9,0,7);ctx.fill();ctx.fillStyle='#E8A93A';ctx.beginPath();ctx.ellipse(70,-104,10,6,0.9,0,7);ctx.fill();
+    ctx.fillStyle=p.hair;
+    // freckles
+    ctx.fillStyle='rgba(150,90,60,0.45)';for(const [fx,fy] of [[-46,22],[-36,28],[-52,30],[46,22],[36,28],[52,30]]){ctx.beginPath();ctx.arc(fx,fy,2.4,0,7);ctx.fill();}
     // earring
     ctx.fillStyle=C.yel;ctx.beginPath();ctx.arc(-84,40,5,0,7);ctx.arc(84,40,5,0,7);ctx.fill();}
 }
@@ -95,7 +106,7 @@ function human(o){
   // hoodie / collar detail
   ctx.fillStyle=p.shirtD;
   if(p.style==='man'){ctx.beginPath();ctx.ellipse(0,sh+6,70,26,0,0,Math.PI);ctx.fill();ctx.strokeStyle=p.shirtD;ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(-16,sh+30);ctx.lineTo(-20,sh+110);ctx.moveTo(16,sh+30);ctx.lineTo(20,sh+110);ctx.stroke();}
-  else {ctx.beginPath();ctx.moveTo(-46,sh-4);ctx.quadraticCurveTo(0,sh+56,46,sh-4);ctx.lineTo(36,sh-4);ctx.quadraticCurveTo(0,sh+40,-36,sh-4);ctx.fill();}
+  else {ctx.fillStyle='rgba(255,255,255,0.85)';for(let k=0;k<4;k++){ctx.fillRect(-124,sh+70+k*70,248,18);}ctx.fillStyle=p.shirtD;ctx.beginPath();ctx.ellipse(0,sh+2,52,18,0,0,Math.PI);ctx.fill();}
   // neck
   ctx.fillStyle=p.skinD;rr(-26,sh-58,52,62,14);ctx.fill();
   // head
