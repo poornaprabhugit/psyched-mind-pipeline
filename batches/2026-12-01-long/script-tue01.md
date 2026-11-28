@@ -6,22 +6,22 @@
 - Why Waiting for a Message Feels Better Than Reading It: Dopamine Explained
 **Search words used:** dopamine, pleasure (Google Trends, YouTube Search, 28 Nov: "dopamine" is strong in the US, India and the UK)
 **Format:** animated (code-drawn bean cast, same look as long 04), 1920×1080, voice en-US-ChristopherNeural +10%, gentle visual humor, serious narration.
-**Length:** ~860 words ≈ 5:30 at ~157 wpm (chapter times are estimates; reset from the render). One story (one evening with Pip and his phone), one open question.
-**Open question (asked at 0:00, answered in chapter 5):** Why does Pip feel the biggest rush *before* he reads the message, and almost nothing after?
+**Length:** ~860 words ≈ 5:30 at ~157 wpm (chapter times are estimates; reset from the render). One story (one evening with Arjun and his phone), one open question.
+**Open question (asked at 0:00, answered in chapter 5):** Why does Arjun feel the biggest rush *before* he reads the message, and almost nothing after?
 **Safety:** research findings only. No medical advice, no claims about ADHD, addiction or treatment. No "dopamine detox" advice.
 
 ---
 
 ## 0 · Cold open (0:00)
-> **VO:** Pip's phone buzzes. One message. He doesn't know who it's from yet.
+> **VO:** Arjun's phone buzzes. One message. He doesn't know who it's from yet.
 > Watch his face. His eyes go wide. His hand is already moving. For one second, that little buzz is the most exciting thing in the room.
 > Then he opens it. It's a delivery update. Your package is on its way.
 > And the feeling is gone. Just like that.
 > Here's the strange part. Most people would say the good feeling comes from getting the thing. The message, the like, the reward. That's what dopamine is, right? The pleasure chemical?
 > Scientists believed that too. Then they started measuring it. And what they found tells a very different story.
-> So here's our question for tonight. Why does Pip feel the biggest rush before he reads the message, and almost nothing after?
+> So here's our question for tonight. Why does Arjun feel the biggest rush before he reads the message, and almost nothing after?
 
-*Animation:* dark living room, Pip on the couch. Phone buzzes with a glow; a small "rush meter" next to Pip jumps to the top. He opens it: "Your package is on its way 📦". Meter drops to the bottom. Title card.
+*Animation:* dark living room, Arjun on the couch. Phone buzzes with a glow; a small "rush meter" next to Arjun jumps to the top. He opens it: "Your package is on its way 📦". Meter drops to the bottom. Title card.
 
 ## 1 · The juice experiment (0:55)
 > **VO:** In the 1980s and 90s, a scientist named Wolfram Schultz and his team listened in on single dopamine cells in the brains of monkeys.
@@ -39,10 +39,10 @@
 > At the exact moment the juice should have arrived, the dopamine cells went quiet. Quieter than normal. A dip.
 > So these cells weren't just saying: here is something good. They were saying something smarter. Better than I expected. Exactly what I expected. Or, worse than I expected.
 > That's why scientists call it a prediction signal. Your brain makes a guess about what's coming, and dopamine reports how the real thing compares.
-> Now think about Pip's phone. The buzz is the light. The message is the juice. His brain has learned that the buzz might mean something good. So the burst comes at the buzz.
+> Now think about Arjun's phone. The buzz is the light. The message is the juice. His brain has learned that the buzz might mean something good. So the burst comes at the buzz.
 > And when the message turns out to be a delivery update? That's a little bit of no juice.
 
-*Animation:* light flashes, juice straw stays dry; spark counter drops below the line, a sad little "boop" sound. Cut to Pip: buzz = lightbulb icon over the phone, message = juice drop that turns into a cardboard box.
+*Animation:* light flashes, juice straw stays dry; spark counter drops below the line, a sad little "boop" sound. Cut to Arjun: buzz = lightbulb icon over the phone, message = juice drop that turns into a cardboard box.
 *Source:* Schultz, Dayan & Montague (1997).
 
 ## 3 · Wanting is not liking (3:05)
@@ -61,26 +61,26 @@
 > In a later study, Schultz's team showed monkeys different pictures. One picture always meant juice. One meant juice half the time. One meant no juice at all.
 > When the juice was certain, there was nothing to wonder about. When it was impossible, same thing. But with the fifty-fifty picture, the dopamine cells did something new. Their activity slowly rose while the monkey waited, all the way up to the moment the juice might come.
 > That build-up was strongest when the odds were exactly fifty-fifty. When the monkey truly didn't know.
-> Now look at Pip's phone. Most buzzes are boring. Some are great. A message from a friend. A like on his photo. He never knows which one it will be.
+> Now look at Arjun's phone. Most buzzes are boring. Some are great. A message from a friend. A like on his photo. He never knows which one it will be.
 > That's a fifty-fifty picture in his pocket. All evening long.
 
-*Animation:* three cards: ✅ always / ❓ half / ❌ never. Over the ❓ card a "waiting bar" slowly fills up. Then Pip's phone: a slot-machine style roll of notification icons (box, heart, friend, ad), stopping at random.
+*Animation:* three cards: ✅ always / ❓ half / ❌ never. Over the ❓ card a "waiting bar" slowly fills up. Then Arjun's phone: a slot-machine style roll of notification icons (box, heart, friend, ad), stopping at random.
 *Source:* Fiorillo, Tobler & Schultz (2003), Science 299:1898–1902. (Monkey study; the phone comparison is our example, not part of the study.)
 
 ## 5 · The answer (5:10)
-> **VO:** So, back to our question. Why does Pip feel the biggest rush before he reads the message, and almost nothing after?
+> **VO:** So, back to our question. Why does Arjun feel the biggest rush before he reads the message, and almost nothing after?
 > Because the rush was never about the message. Dopamine is the brain's way of saying: pay attention, something good might be coming. It peaks at the signal and the maybe, not at the moment you get it.
-> Once Pip reads a boring update, the maybe is gone. And his brain quietly lowers its guess for next time. Until the next buzz.
+> Once Arjun reads a boring update, the maybe is gone. And his brain quietly lowers its guess for next time. Until the next buzz.
 > Liking is how good something feels. Wanting is how hard it pulls. And they're not the same thing.
 > Next time your phone buzzes, notice the pull. That pull is your brain making a guess, before anything has even happened.
 > On Thursday, we'll look at the other side of this: how something you do again and again stops needing any pull at all, and turns into a habit.
 
-*Animation:* recap board with three icons: lightbulb (the signal), ❓ (the maybe), ❤️ vs ➡️ (liking vs wanting). Pip puts the phone face-down, it buzzes, he smiles knowingly at the camera. End screen: Subscribe + Thursday's video.
+*Animation:* recap board with three icons: lightbulb (the signal), ❓ (the maybe), ❤️ vs ➡️ (liking vs wanting). Arjun puts the phone face-down, it buzzes, he smiles knowingly at the camera. End screen: Subscribe + Thursday's video.
 
 ---
 
 ## Description
-Dopamine is often called the pleasure chemical. The research says something else. In this animated video, Pip's phone buzzes and we follow three real studies: monkeys, fruit juice and the cells that fire before the reward (Schultz, Dayan & Montague, 1997); rats that still liked sugar with almost no dopamine (Berridge & Robinson, 1998); and why "maybe" keeps the brain waiting (Fiorillo, Tobler & Schultz, 2003).
+Dopamine is often called the pleasure chemical. The research says something else. In this animated video, Arjun's phone buzzes and we follow three real studies: monkeys, fruit juice and the cells that fire before the reward (Schultz, Dayan & Montague, 1997); rats that still liked sugar with almost no dopamine (Berridge & Robinson, 1998); and why "maybe" keeps the brain waiting (Fiorillo, Tobler & Schultz, 2003).
 
 Chapters
 0:00 Why the buzz feels better than the message
@@ -100,6 +100,6 @@ This video explains research findings. It is not medical advice.
 **Tags:** dopamine, what does dopamine do, dopamine explained, dopamine not pleasure, wanting vs liking, reward system, brain, psychology, why I check my phone, notifications brain
 **Pinned comment:** What's the last buzz that turned out to be a delivery update? 📦 Tell us below.
 **Thumbnail ideas (Test & compare):**
-- A: Pip staring at a glowing phone, eyes huge; big text "IT'S NOT PLEASURE".
+- A: Arjun staring at a glowing phone, eyes huge; big text "IT'S NOT PLEASURE".
 - B: split image: lightbulb vs juice drop, a brain spark over the lightbulb only; text "DOPAMINE FIRES HERE".
 **Related video for Shorts:** next week's dopamine Shorts link here.
