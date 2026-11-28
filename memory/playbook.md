@@ -163,3 +163,4 @@ Strategists:
 
 
 - **28 Nov 2026 (user):** the weekly long video goes live **every Saturday at 18:00 Amsterdam** (was Sunday 18:00). All long videos are animated. No "works in any currency" lines anywhere.
+- **28 Nov 2026 (user): option A from the Google Trends research** – long-video titles use the words people search on YouTube (e.g. "dopamine", "overthinking", "habits", "memory"), not "money psychology". See research/2026-11-28-google-trends-topics.md. Starts with the Sat 5 Dec long video.
