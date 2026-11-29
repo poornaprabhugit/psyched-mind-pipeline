@@ -20,6 +20,20 @@ _Rolling top 15 signals + 60-day calendar. Rewritten by the analyst after every 
 | 14 | 14 | new | Overstimulated vs overwhelmed | weeks | https://www.citizen.co.za/lifestyle/health/what-is-emotional-flooding-google-trends-search-term/ |
 | 15 | 14 | new | Hinglish school "psychology tricks" (IN) | weeks | https://www.youtube.com/watch?v=IZWuJYb_uaA |
 
+## Angles (top 5 signals, max 2 each)
+_Test mode: ideas only – nothing here feeds the batch. Each angle cites its evidence; no study numbers until checked on the paper. Signals without evidence for an angle are skipped._
+
+1. **Dopamine detox / "reset your dopamine in 2027"**
+   - Long, myth vs science: "Dopamine detox: what the research actually says" – evidence: search phrase "dopamine detox" (Exploding Topics, 33.1K/mo) https://explodingtopics.com/topic/dopamine-detox-bahgXiiE?period=120 – study: not yet chosen/verified.
+   - Short, the New Year "reset" claim: can a few days off really reset your brain? – evidence: outlier title "Do This to Completely Reset Your Brain's Dopamine in 2027" (253K views, 13× median) https://www.youtube.com/watch?v=il-AP6c0g6M – study: not yet chosen/verified.
+2. **New Year resolutions / habit restart** – skipped: no current evidence (only 2018 search data and a calendar listing).
+3. **Why can't I stop scrolling**
+   - Short, the "one more swipe" moment: why stopping is harder than starting – evidence: real question "Why can't I stop scrolling on my phone even when I want to?" https://www.quora.com/Why-cant-I-stop-scrolling-on-my-phone-even-when-I-want-to – study: not yet chosen/verified.
+   - Short or long, phones vs goals: why the phone pulls harder than a goal you care about – evidence: real question "Why are we addicted to our phones but not to our goals?" https://www.quora.com/Why-are-we-addicted-to-our-phones-but-not-to-our-goals – study: not yet chosen/verified.
+4. **Spotify Wrapped = your habits as data** – skipped: evidence is a release date only (no search phrase, outlier or question).
+5. **"I haven't done much this year"**
+   - Short, forgetting our own wins at year end – evidence: Reels trend phrase "I feel like I haven't done much this year" (Later, 20 Nov 2026) https://later.com/blog/instagram-reels-trends/ – study: not yet chosen/verified.
+
 ## Calendar (30 Nov 2026 – 28 Jan 2027)
 - Mon 30 Nov – Cyber Monday (US)
 - Tue 1 Dec – Giving Tuesday
