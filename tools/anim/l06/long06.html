@@ -182,7 +182,7 @@ const CHAPTERS=[];
 CHAPTERS[0]={label:'',draw(t){
   const tProm=A('makes a promise'),tWalk=A('a ten-minute walk'),tRead=A('shes read'),tDraws=A('so she draws'),tFridge=A('on the fridge'),tThree=A('three weeks'),
     tAuto=A('then itll be automatic'),tArjun=A('arjun has heard'),tStarted=A('he has started'),tFour=A('about four days'),t22=A('on day twenty-two'),tDoor=A('looks at the door'),
-    tTalk=A('talk herself into it'),tLied=A('was she lied to'),tWhere=A('where does twenty-one'),tWhat=A('and what actually'),tTue=A('on tuesday'),tTonight=A('tonight well see');
+    tTalk=A('talk herself into it'),tLied=A('was she lied to'),tWhere=A('where does twenty-one'),tWhat=A('and what actually'),tTue=A('on tuesday'),tTonight=A('today well see');
   if(t<tLied-0.2){
     const fill=t<tDraws?0:(t<t22?Math.floor(mix(0,21,eo(lin(t,tThree,tArjun)))):21);
     const exM=exAt([[0,'calm'],[tProm,'happy'],[tAuto,'excited'],[t22,'calm'],[tDoor,'letdown'],[tTalk,'bored']],t);
@@ -196,13 +196,16 @@ CHAPTERS[0]={label:'',draw(t){
       hs.forEach(([n,d],i)=>{const kk=lin(t,tStarted+0.4+i*0.3,tStarted+1.2+i*0.3);txt(n,1060,215+i*36,26,C.dim,'left','bold');ctx.fillStyle=C.cor;rr(1260,202+i*36,Math.max(8,d*90*kk),24,12);ctx.fill();txt(d+' days',1280+d*90*kk,215+i*36,24,C.ink,'left','900');});ctx.restore();}
     chip(560,200,'Day 22',C.cor,fadeK(t,t22,tLied),46,'#fff');
   } else {
-    bg();
-    const k1=L(t,tLied,0.4);bigText(960,260,'Was she lied to?',72,C.yel,k1);
-    bigText(960,400,'Where does "21 days" come from?',52,C.ink,L(t,tWhere,0.4));
-    bigText(960,520,'What makes a habit stick?',52,C.ink,L(t,tWhat,0.4));
-    if(t>tTue){const k=L(t,tTue,0.5);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(10,8,30,0.9)';ctx.fillRect(0,600,W,480);
-      txt('Tuesday: dopamine = the PULL',960,720,52,C.yel,'center','900');ctx.restore();
-      if(t>tTonight)bigText(960,860,'Tonight: when you no longer need the pull',50,C.ink,L(t,tTonight,0.5));}
+    const kq=1-L(t,tTue-0.2,0.4),kd=L(t,tTue+0.3,0.4);
+    homeScene({cal:{n:21,f:21},door:0,drop:1,
+      maya:{ex:exAt([[0,'letdown'],[tWhere,'thinking'],[tTue,'calm'],[tTonight,'happy']],t),look:t<tTue?[1,-0.3]:[0.6,0],lookHead:0.4},
+      arjun:{ex:exAt([[0,'calm'],[tWhere,'thinking'],[tTonight,'happy']],t),look:[-0.8,0],lookHead:-0.3}});
+    ctx.save();ctx.globalAlpha=Math.min(1,L(t,tLied-0.2,0.4));ctx.fillStyle='rgba(10,8,30,0.9)';rr(330,110,1260,330,30);ctx.fill();ctx.restore();
+    if(kq>0){ctx.save();ctx.globalAlpha=kq;bigText(960,185,'Was she lied to?',64,C.yel,L(t,tLied,0.4));
+      bigText(960,285,'Where does "21 days" come from?',48,C.ink,L(t,tWhere,0.4));
+      bigText(960,375,'What makes a habit stick?',48,C.ink,L(t,tWhat,0.4));ctx.restore();}
+    if(kd>0){ctx.save();ctx.globalAlpha=kd;txt('Tuesday: dopamine = the PULL',960,220,54,C.yel,'center','900');ctx.restore();
+      if(t>tTonight)bigText(960,330,'Today: when you no longer need the pull',46,C.ink,L(t,tTonight,0.5));}
   }}};
 // ---- 1: where 21 days came from ----
 CHAPTERS[1]={label:'Where "21 days" came from',draw(t){bg();
@@ -223,13 +226,13 @@ CHAPTERS[1]={label:'Where "21 days" came from',draw(t){bg();
     xs.forEach((x,i)=>{const k=cl(kk*4-i);if(k<=0)return;miniHead(x,780,0.55,i%2?'woman':'man',i===3?EX.excited:EX.calm,[0.6,0]);speech(x,450,i===0?470:380,words[i],k,i===0?28:34);});
     if(t>tFell)txt('"minimum" and "about" dropped out',960,180,40,C.dim,'center','bold');
     chip(560,1000,'short enough to excite',C.yel,L(t,tShort,0.4),36);chip(1360,1000,'long enough to sound serious',C.blu,L(t,tLong,0.4),36,'#fff');
-    stamp(960,560,'NEVER TESTED',L(t,tNobody,0.5),C.cor,90,-0.1);
+    stamp(960,850,'NEVER TESTED',L(t,tNobody,0.5),C.cor,90,-0.1);
   }}};
 // ---- 2: the 12-week experiment ----
 CHAPTERS[2]={label:'The 12-week experiment',draw(t){bg();
   const tTeam=A('a team at'),tLally=A('phillippa lally'),t96=A('ninety-six volunteers'),tFruit=A('a piece of fruit'),tWater=A('a bottle of water'),tRun=A('going for a run'),
     tEvery=A('they did it every day'),tQ=A('every day they answered'),tDid=A('did you do it',1),tHow=A('how automatic'),tFirst=A('at first'),tSlow=A('it slowed down'),
-    tAvg=A('on average'),tNot21=A('not twenty-one'),tRange=A('the range was huge'),t18=A('eighteen days'),t254=A('fifty-four days'),tIf=A('so if mayas walk');
+    tAvg=A('for the typical'),tNot21=A('not twenty-one'),tRange=A('the range was huge'),t18=A('eighteen days'),t254=A('fifty-four days'),tIf=A('so if mayas walk');
   nameCard(t,tLally,'Phillippa Lally and team','University College London · 2009',960,150);
   if(t<tFirst-0.3){const kp=L(t,t96,0.5);if(kp>0){ctx.save();ctx.globalAlpha=kp;for(let i=0;i<96;i++){const r=Math.floor(i/16),c=i%16;const col=[C.blu,C.pnk,C.grn,C.yel][(i*7)%4];personDot(520+c*58,330+r*70,1.4,col);}ctx.restore();}
     if(t>tFruit)icon('apple',600,820,1.3);bigText(600,900,'fruit with lunch',30,C.ink,L(t,tFruit,0.3));
@@ -248,7 +251,7 @@ CHAPTERS[2]={label:'The 12-week experiment',draw(t){bg();
   }}};
 // ---- 3: the missed day ----
 CHAPTERS[3]={label:'The missed day',draw(t){
-  const tGood=A('good news'),tMissed=A('some people missed'),tDid=A('did not really change'),tCurve=A('the curve kept going'),tReset=A('didnt reset'),tSkip=A('skipped often'),
+  const tGood=A('good news'),tMissed=A('some people missed'),tDid=A('did not really change'),tCurve=A('the curve kept going'),tReset=A('didnt reset'),tSkip=1e9,
     tChain=A('the chain'),tNext=A('coming back the next day'),tRain=A('it rains'),tTears=A('almost tears'),tTen=A('on day ten');
   if(t<tChain-0.3){bg();graphHill(360,860,1200,480,1,1,0,0);
     // gap marker on the curve
@@ -266,9 +269,9 @@ CHAPTERS[3]={label:'The missed day',draw(t){
 // ---- 4: the rat and the lever ----
 CHAPTERS[4]={label:'What a habit is',draw(t){lab();
   const tClean=A('a clean way'),tLearn=A('a rat learns'),tPS=A('press sugar'),tPS2=A('press sugar',2),tLess=A('less appealing'),tUpset=A('mild stomach upset'),tOff=A('goes off the sugar'),
-    tAdams=A('christopher adams'),tShort=A('for a short while'),tChecking=A('still checking'),tLongT=A('for a long time'),tNoLonger=A('no longer mattered'),tLever=A('the lever did'),
+    tAdams=A('researchers compared'),tShort=A('for a short while'),tChecking=A('still checking'),tLongT=A('for a long time'),tNoLonger=A('no longer mattered'),tLever=A('the lever did'),
     tMean=A('scientists mean by a habit'),tFirst=A('at first'),tSit=A('it becomes about the situation'),tOwn=A('all on its own');
-  nameCard(t,tAdams,'Christopher Adams','rat studies · 1982',960,150);
+  nameCard(t,tAdams,'Adams, 1982','rats and a lever',960,150);
   if(t<tAdams-0.3){lever(1150,800,false);
     const presses=[tPS,tPS2];let pr=false;for(const p of presses){if(between(t,p,p+0.3))pr=true;const k=lin(t,p+0.3,p+0.9);if(k>0&&k<1)pellet(1150,700+k*90);}
     lever(1150,800,pr);rat(760,800,1.1,t>tOff?'calm':'happy',null,false);
@@ -281,19 +284,19 @@ CHAPTERS[4]={label:'What a habit is',draw(t){lab();
     const press=(p)=>Math.sin(t*9+p)>0.6;
     ctx.fillStyle='rgba(255,255,255,0.05)';rr(80,260,860,620,30);ctx.fill();rr(980,260,860,620,30);ctx.fill();
     txt('trained a SHORT while',510,320,36,C.blu,'center','900');txt('trained a LONG time',1410,320,36,C.yel,'center','900');
-    if(t>tShort){lever(720,800,false);rat(380,800,0.85,'calm',null,false);if(t>tChecking)comic(380,520,'?',0.3,C.blu,90,0);chip(510,940,'pressed much less',C.blu,L(t,tShort+1.5,0.4),34,'#fff');}
-    if(t>tLongT){const p=press(0);lever(1620,800,p);rat(1280,800,0.85,'calm',null,false);if(p)comic(1620,660,'click',0.3,C.yel,40,0);chip(1410,940,'kept on pressing',C.yel,L(t,tLongT+1.2,0.4),34);}
+    {lever(720,800,false);rat(380,800,0.85,'calm',null,false);if(t>tChecking)comic(380,520,'?',0.3,C.blu,90,0);chip(510,940,'pressed much less',C.blu,L(t,tShort+1.5,0.4),34,'#fff');}
+    {const p=press(0);lever(1620,800,p);rat(1280,800,0.85,'calm',null,false);if(p)comic(1620,660,'click',0.3,C.yel,40,0);if(t>tLongT)chip(1410,940,'kept on pressing',C.yel,L(t,tLongT+1.2,0.4),34);}
     if(t>tNoLonger)stamp(1410,520,'SUGAR? WHATEVER',L(t,tNoLonger,0.4),C.cor,46,-0.1);
     if(t>tLever)chip(1410,420,'the LEVER does it',C.grn,L(t,tLever,0.4),38);
   } else {
     const k1=L(t,tFirst,0.5),k2=L(t,tSit,0.5);
-    card3(620,560,620,460,'AT FIRST',null,C.yel,k1);if(k1>0){ctx.save();ctx.globalAlpha=k1;txt('→',620,520,120,C.yel,'center','900');txt('about the reward',620,640,40,C.ink);txt('(the wanting)',620,690,34,C.dim);ctx.restore();}
-    card3(1300,560,620,460,'WITH REPETITION',null,C.grn,k2,L(t,tOwn,0.4));if(k2>0){ctx.save();ctx.globalAlpha=k2;txt('⚙',1300,520,120,C.grn,'center','900');txt('about the situation',1300,640,40,C.ink);txt('(the cue starts it)',1300,690,34,C.dim);ctx.restore();}
-    bigText(960,200,'What scientists call a habit',56,C.ink,L(t,tMean-0.2,0.5));
+    card3(620,610,620,440,'AT FIRST',null,C.yel,k1);if(k1>0){ctx.save();ctx.globalAlpha=k1;txt('→',620,570,120,C.yel,'center','900');txt('about the reward',620,690,40,C.ink);txt('(the wanting)',620,740,34,C.dim);ctx.restore();}
+    card3(1300,610,620,440,'WITH REPETITION',null,C.grn,k2,L(t,tOwn,0.4));if(k2>0){ctx.save();ctx.globalAlpha=k2;txt('⚙',1300,570,120,C.grn,'center','900');txt('about the situation',1300,690,40,C.ink);txt('(the cue starts it)',1300,740,34,C.dim);ctx.restore();}
+    bigText(960,290,'What scientists call a habit',56,C.ink,L(t,tMean-0.2,0.5));
   }}};
 // ---- 5: stale popcorn ----
 CHAPTERS[5]={label:'The stale popcorn',draw(t){
-  const tSame=A('the same thing in people'),tUSC=A('university of southern'),tFresh=A('some got fresh'),tOld=A('a week old'),tStale=A('stale soft'),tDidnt=A('who didnt usually'),
+  const tSame=A('the same thing in people'),tUSC=A('researchers handed'),tFresh=A('some got fresh'),tOld=A('a week old'),tStale=A('stale soft'),tDidnt=A('who didnt usually'),
     tTaste=A('it didnt taste good'),tAlways=A('always ate popcorn'),tHands=A('their hands kept going'),tSignal=A('the movie theater was the signal'),tSmall=A('something small'),
     tOther=A('their other hand'),tSudden=A('and suddenly'),tWrong=A('using the wrong hand'),tNoticed=A('noticed what they were eating');
   cinema();nameCard(t,tUSC,'Neal, Wood, Wu & Kurlander','movie-theater study · 2011',960,190);
@@ -306,11 +309,11 @@ CHAPTERS[5]={label:'The stale popcorn',draw(t){
   // hand-to-mouth popcorn for Arjun (autopilot)
   if(t>tAlways&&t<tSudden){const k=((t-tAlways)*1.4)%1;if(k<0.6){const x=mix(1340,1300,k/0.6),y=mix(900,560,k/0.6);pellet(x,y,'#FFF6E0');}
     chip(1300,300,'AUTOPILOT',C.grn,1,34);}
-  if(t>tFresh){const k=L(t,tFresh,0.4);ctx.save();ctx.globalAlpha=k*(1-L(t,tDidnt-0.3,0.4));ctx.fillStyle='rgba(10,8,30,0.85)';rr(560,320,800,170,26);ctx.fill();
-    txt('FRESH',760,405,54,C.yel,'center','900');if(t>tOld)txt('1 WEEK OLD',1160,405,54,C.dim,'center','900');ctx.restore();}
+  if(t>tFresh){const k=L(t,tFresh,0.4);ctx.save();ctx.globalAlpha=k*(1-L(t,tDidnt-0.3,0.4));ctx.fillStyle='rgba(10,8,30,0.85)';rr(560,110,800,120,26);ctx.fill();
+    txt('FRESH',760,170,50,C.yel,'center','900');if(t>tOld)txt('1 WEEK OLD',1160,170,50,C.dim,'center','900');ctx.restore();}
   chip(620,300,'Not a regular: ate less',C.blu,fadeK(t,tTaste,tSmall),32,'#fff');
   chip(1300,380,'Regular: same amount',C.yel,fadeK(t,tHands,tSmall),32);
-  chip(960,250,'The THEATER is the signal',C.ink,fadeK(t,tSignal,tSmall),36);
+  chip(960,170,'The THEATER is the signal',C.ink,fadeK(t,tSignal,tSmall),36);
   if(t>tOther){chip(1300,300,'other hand →',C.cor,fadeK(t,tOther,tWrong),36,'#fff');}
   if(t>tWrong)chip(1300,300,'autopilot OFF: "ew, stale!"',C.cor,L(t,tWrong,0.4),32,'#fff');
 }};
@@ -319,11 +322,16 @@ CHAPTERS[6]={label:'How much is autopilot?',draw(t){bg();
   const tWood=A('wendy wood'),tDiary=A('write down'),t43=A('forty-three percent'),tElse=A('something else'),tTeeth=A('brushing teeth'),tWay=A('the way to work'),tPhone=A('reaching for the phone'),
     tCuts=A('cuts both ways'),tGood=A('a good habit'),tBad=A('a bad one');
   nameCard(t,tWood,'Wendy Wood and colleagues','diary studies · 2002',960,150);
-  if(t>tDiary&&t<t43){const k=L(t,tDiary,0.4);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='#FFFDF6';rr(660,300,600,520,20);ctx.fill();for(let i=0;i<7;i++){ctx.fillStyle='rgba(0,0,0,0.12)';rr(700,370+i*62,520*lin(t,tDiary+i*0.25,tDiary+i*0.25+0.5),12,6);ctx.fill();}ctx.restore();}
+  if(t<t43-0.2){const km=1-L(t,t43-0.6,0.4);ctx.save();ctx.globalAlpha=km;human({x:520,y:1150,s:1.25,who:'woman',book:1,ex:t>tDiary?EX.thinking:EX.calm,look:[0.4,0.8],lookHead:0.2});
+    ctx.fillStyle='#FFFDF6';rr(900,330,720,520,20);ctx.fill();txt('My day',1260,385,36,'#2b2462','center','900');
+    const ents=['7:30  brushed teeth','8:05  bus to work','8:40  checked phone','12:30  lunch','12:50  checked phone','18:10  bus home'];
+    ents.forEach((e,i)=>{const a0=0.6+i*((tDiary+3)-0.6)/6,kk=lin(t,a0,a0+0.8);if(kk<=0)return;ctx.save();ctx.beginPath();ctx.rect(940,410+i*68,640*kk,60);ctx.clip();txt(e,950,445+i*68,32,'#2b2462','left','bold');ctx.restore();});
+    ctx.restore();}
+  if(false){const k=L(t,tDiary,0.4);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='#FFFDF6';rr(660,300,600,520,20);ctx.fill();for(let i=0;i<7;i++){ctx.fillStyle='rgba(0,0,0,0.12)';rr(700,370+i*62,520*lin(t,tDiary+i*0.25,tDiary+i*0.25+0.5),12,6);ctx.fill();}ctx.restore();}
   if(t>t43){donut(560,560,200,0.43,lin(t,t43,t43+1.5));txt('done almost daily, same place',560,850,32,C.ink);}
   if(t>tElse)chip(560,940,'mind on something else',C.blu,L(t,tElse,0.4),32,'#fff');
   const items=[[tTeeth,'tooth','brushing teeth'],[tWay,'bus','the way to work'],[tPhone,'phone','reaching for the phone']];
-  items.forEach(([a,ic,lab_],i)=>{const k=L(t,a,0.4);if(k<=0)return;ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(255,255,255,0.07)';rr(1040,300+i*170,760,140,24);ctx.fill();icon(ic,1130,370+i*170,1.2);txt(lab_,1220,370+i*170,40,C.ink,'left','900');txt('AUTO',1740,370+i*170,30,C.grn,'right','900');ctx.restore();});
+  items.forEach(([a,ic,lab_],i)=>{const k=L(t,a,0.4);if(k<=0)return;ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(255,255,255,0.07)';rr(1040,300+i*170,830,140,24);ctx.fill();icon(ic,1130,370+i*170,1.2);txt(lab_,1220,370+i*170,40,C.ink,'left','900');txt('AUTO',1850,370+i*170,30,C.grn,'right','900');ctx.restore();});
   if(t>tCuts){const k=L(t,tCuts,0.5);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(10,8,30,0.92)';ctx.fillRect(0,0,W,H);
     txt('Autopilot cuts both ways',960,300,64,C.yel,'center','900');if(t>tGood)chip(620,560,'keeps good habits going',C.grn,L(t,tGood,0.4),44);if(t>tBad)chip(1300,700,'…and bad ones too',C.cor,L(t,tBad,0.4),44,'#fff');ctx.restore();}
 }};
@@ -350,9 +358,9 @@ CHAPTERS[7]={label:'Building it on purpose',draw(t){
     treadmill();human({x:960,y:1160,s:1.15,who:'man',noPhone:true,headphones:t>tAudio,ex:t>tAudio?EX.happy:EX.calm,look:[0,0],headTilt:Math.sin(t*6)*0.02});ctx.fillStyle='#2b2462';rr(520,900,880,180,20);ctx.fill();
     chip(500,320,'audiobooks ONLY at the gym',C.yel,L(t,tAudio,0.4),34);
     if(t>t51){const k=L(t,t51,0.5);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(10,8,30,0.9)';rr(1260,240,580,420,26);ctx.fill();txt('gym visits (at first)',1550,290,30,C.dim,'center','bold');
-      ctx.fillStyle=C.dim;rr(1360,600-200,120,200,10);ctx.fill();txt('control',1420,630,26,C.dim);ctx.fillStyle=C.yel;const hh=302*eo(k);rr(1600,600-hh,120,hh,10);ctx.fill();txt('+51%',1660,600-hh-30,40,C.yel,'center','900');txt('audiobook',1660,630,26,C.yel);ctx.restore();}
+      ctx.fillStyle=C.dim;rr(1360,600-142,120,142,10);ctx.fill();txt('control',1420,630,26,C.dim);ctx.fillStyle=C.yel;const hh=215*eo(k);rr(1600,600-hh,120,hh,10);ctx.fill();txt('+51%',1660,600-hh-30,40,C.yel,'center','900');txt('audiobook',1660,630,26,C.yel);ctx.restore();}
     if(t>tFaded){const k=L(t,tFaded,0.5);ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(10,8,30,0.9)';rr(80,420,560,240,26);ctx.fill();txt('over the weeks',360,460,28,C.dim);ctx.strokeStyle=C.yel;ctx.lineWidth=8;ctx.beginPath();for(let i=0;i<=40;i++){const x=120+i*12,y=520+i*2.2+(i>30?(i-30)*4:0);i?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();if(t>tHoliday){txt('holiday',520,640,26,C.cor,'center','900');}ctx.restore();}
-    chip(960,230,'Pair a SHOULD with a WANT',C.grn,L(t,tPair,0.4),42);
+    chip(780,230,'Pair a SHOULD with a WANT',C.grn,L(t,tPair,0.4),42);
   } else {street();human({x:960,y:1170,s:1.35,who:'man',noPhone:true,headphones:true,ex:EX.happy,look:[0.6,0],lookHead:0.2,headTilt:Math.sin(t*5)*0.03});hedge();
     for(let i=0;i<3;i++){const k=((t*0.8)+i/3)%1;txt('♪',1160+k*120,560-k*200,50,C.yel,'center','900');}
     chip(960,220,'Podcast: only on the evening walk',C.yel,L(t,tPod,0.4),40);}
@@ -365,46 +373,46 @@ CHAPTERS[8]={label:'Fresh starts',draw(t){bg();
   if(t>tTied&&t<tVer){const k=L(t,tTied,0.4);ctx.save();ctx.globalAlpha=k;icon('house',700,560,2.2);ctx.strokeStyle=C.ink;ctx.lineWidth=6;ctx.setLineDash([12,10]);ctx.beginPath();ctx.moveTo(820,560);ctx.lineTo(1120,560);ctx.stroke();ctx.setLineDash([]);icon('shoe',1220,560,1.6);
     if(t>tBreaks){ctx.strokeStyle=C.cor;ctx.lineWidth=12;ctx.beginPath();ctx.moveTo(940,500);ctx.lineTo(1000,620);ctx.stroke();txt('old signals gone',960,700,40,C.cor,'center','900');}ctx.restore();}
   nameCard(t,tVer,'Verplanken & Roy','field experiment · 2016',960,150);
-  if(t>t800&&t<tNew-0.3){const k=L(t,t800,0.4);ctx.save();ctx.globalAlpha=k;for(let i=0;i<80;i++){const r=Math.floor(i/20),c=i%20;const moved=c>=10;personDot(420+c*56+(moved?60:0),330+r*72,1.2,moved&&t>tMoved?C.yel:C.dim);}
-    if(t<tEight){txt('800 people in England',960,640,36,C.ink);if(t>tMoved){icon('house',1400,690,1.0);txt('just moved',1400,770,30,C.yel,'center','900');}}ctx.restore();
+  if(t>tVer+0.6&&t<tNew-0.3){const k=L(t,tVer+0.6,0.4);ctx.save();ctx.globalAlpha=k;for(let i=0;i<80;i++){const r=Math.floor(i/20),c=i%20;const moved=c>=10;personDot(420+c*56+(moved?60:0),330+r*72,1.2,moved&&t>tMoved?C.yel:C.dim);}
+    if(t<tEight){if(t>t800)txt('800 people in England',960,640,36,C.ink);if(t>tMoved){icon('house',1400,690,1.0);txt('just moved',1400,770,30,C.yel,'center','900');}}ctx.restore();
     if(t>tEight){const kb=L(t,tEight,0.4);ctx.save();ctx.globalAlpha=kb;ctx.fillStyle='rgba(10,8,30,0.92)';rr(360,620,1200,300,26);ctx.fill();txt('greener habits after 8 weeks (with the intervention)',960,670,30,C.dim,'center','bold');
-      ctx.fillStyle=C.dim;rr(620,880-90,140,90,10);ctx.fill();txt('stayed',690,905,26,C.dim);ctx.fillStyle=C.yel;const hh=(t>tBetter?160:90)*eo(kb);rr(1160,880-hh,140,hh,10);ctx.fill();txt('just moved',1230,905,26,C.yel);
+      ctx.fillStyle=C.dim;rr(620,880-75,140,75,10);ctx.fill();txt('stayed',690,905,26,C.dim);ctx.fillStyle=C.yel;const hh=(t>tBetter?130:75)*eo(kb);rr(1160,880-hh,140,hh,10);ctx.fill();txt('just moved',1230,905,26,C.yel);
       if(t>tBetter)txt('worked better',1230,880-hh-30,30,C.yel,'center','900');ctx.restore();}
     if(t>tWindow){const kw=L(t,tWindow,0.4);ctx.save();ctx.globalAlpha=kw;ctx.fillStyle='rgba(10,8,30,0.95)';ctx.fillRect(0,0,W,H);txt('Window after a move:',960,420,56,C.ink,'center','900');if(t>tThree)txt('about 3 months',960,520,72,C.yel,'center','900');ctx.restore();}}
-  if(t>tNew-0.3){const its=[[tNew,'house','a new home'],[tJob,'brief','a new job'],[tSchool,'school','a new school year']];
-    its.forEach(([a,ic,lab_],i)=>{const k=L(t,a,0.4);if(k<=0)return;ctx.save();ctx.globalAlpha=k;card3(520+i*440,520,380,380,lab_.toUpperCase(),null,[C.yel,C.blu,C.grn][i],1);icon(ic,520+i*440,540,2.0);ctx.restore();});
+  if(t>tNew-0.3){const its=[[tNew,'house','new home'],[tJob,'brief','new job'],[tSchool,'school','new school year']];
+    its.forEach(([a,ic,lab_],i)=>{const k=L(t,a,0.4);if(k<=0)return;ctx.save();ctx.globalAlpha=k;card3(500+i*460,520,420,380,lab_.toUpperCase(),null,[C.yel,C.blu,C.grn][i],1);icon(ic,500+i*460,540,2.0);ctx.restore();});
     chip(960,860,'old signals gone → room for a new habit',C.yel,L(t,tLand-0.4,0.4),40);}
 }};
 // ---- 9: the answer ----
 CHAPTERS[9]={label:'The answer',draw(t){
   const tSo=A('so was maya'),tNotP=A('not on purpose'),tNever=A('never tested'),tTwo=A('closer to two months'),tWhat=A('and what actually'),tNotBox=A('not the number of boxes'),
     tSame=A('the same action'),tStarts=A('starts it for you'),tRat=A('the lever for the rat'),tPop=A('the movie theater for the popcorn'),tTies=A('maya ties her walk'),tLunch=A('lunch ends'),
-    tMiss=A('missing one day'),tBack=A('coming back the next'),tMay=A('it may take'),tNormal=A('thats normal'),tTue=A('on tuesday'),tTon=A('tonight we saw'),tSat=A('on saturday');
+    tMiss=A('missing one day'),tBack=A('coming back the next'),tMay=A('it may take'),tNormal=A('thats normal'),tTue=A('on tuesday'),tTon=A('today we saw'),tSat=A('next time');
   const tEnd=DUR-8.6,wv=L(t,tEnd+0.3,0.6);
   const shoes=t>tLunch+0.6;
   homeScene({cal:{n:66,f:t>tTies?Math.floor(mix(22,40,lin(t,tTies,tNormal))):22},door:t>tLunch&&t<tMiss?eo(lin(t,tLunch+0.5,tLunch+1.3)):(t>tMiss?0:null),drop:1,
     maya:{ex:t>tEnd?EX.happy:exAt([[0,'thinking'],[tNotP,'calm'],[tTies,'happy']],t),look:t>tEnd?[0,0]:[0.6,0],lookHead:0.2,wave:L(t,tEnd+0.7,0.6)},
     arjun:{ex:t>tEnd?EX.happy:EX.calm,look:t>tEnd?[0,0]:[-0.6,0],lookHead:-0.2,wave:wv,headphones:true}});
-  const panel=(a,b,draw)=>{const k=fadeK(t,a,b);if(k<=0)return;ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(10,8,30,0.88)';rr(160,110,1600,260,36);ctx.fill();draw();ctx.restore();};
-  panel(tSo,tWhat-0.3,()=>{txt('21 days?',560,200,60,C.cor,'center','900');if(t>tNever)stamp(560,290,'never tested',1,C.cor,40,-0.05);if(t>tTwo){txt('→ first real test: ~2 months',1220,240,48,C.yel,'center','900');}});
-  panel(tWhat,tTies-0.3,()=>{txt('What makes a habit stick?',960,170,40,C.dim,'center','bold');if(t>tSame)txt('same action + same situation + repeat',960,250,50,C.ink,'center','900');if(t>tStarts)txt('→ until the situation starts it for you',960,320,40,C.yel,'center','900');});
+  const panel=(a,b,draw)=>{const k=fadeK(t,a,b);if(k<=0)return;ctx.save();ctx.globalAlpha=k;ctx.fillStyle='rgba(10,8,30,0.88)';rr(380,110,1160,260,36);ctx.fill();draw();ctx.restore();};
+  panel(tSo,tWhat-0.3,()=>{txt('21 days?',600,200,56,C.cor,'center','900');if(t>tNever)stamp(600,290,'never tested',1,C.cor,40,-0.05);if(t>tTwo){txt('→ first real test: ~2 months',1150,240,42,C.yel,'center','900');}});
+  panel(tWhat,tTies-0.3,()=>{txt('What makes a habit stick?',960,170,40,C.dim,'center','bold');if(t>tSame)txt('same action + same situation + repeat',960,250,44,C.ink,'center','900');if(t>tStarts)txt('→ until the situation starts it for you',960,320,40,C.yel,'center','900');});
   chip(560,450,'lever → rat',C.blu,fadeK(t,tRat,tTies-0.3),34,'#fff');chip(1360,450,'theater → popcorn',C.cor,fadeK(t,tPop,tTies-0.3),34,'#fff');
-  panel(tTies,tMay-0.3,()=>{txt('IF lunch ends',640,240,56,C.yel,'center','900');txt('THEN shoes go on',1280,240,56,C.ink,'center','900');if(t>tMiss)txt('missed a day? come back the next one',960,320,36,C.grn,'center','900');});
-  panel(tMay,tTue-0.3,()=>{txt('21 days',640,240,64,C.cor,'center','900');ctx.strokeStyle=C.cor;ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(500,240);ctx.lineTo(780,240);ctx.stroke();txt('~66 days (18–254)',1240,240,60,C.grn,'center','900');});
-  panel(tTue,tEnd,()=>{txt('dopamine = the PULL that starts you',960,190,46,C.yel,'center','900');if(t>tTon)txt('habit = what\'s left when you don\'t need the pull',960,270,42,C.ink,'center','900');if(t>tSat)txt('Saturday: putting the two together',960,340,32,C.dim,'center','bold');});
+  panel(tTies,tMay-0.3,()=>{txt('IF lunch ends',690,240,52,C.yel,'center','900');txt('THEN shoes go on',1230,240,52,C.ink,'center','900');if(t>tMiss)txt('missed a day? come back the next one',960,320,36,C.grn,'center','900');});
+  panel(tMay,tTue-0.3,()=>{txt('21 days',650,240,60,C.cor,'center','900');ctx.strokeStyle=C.cor;ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(530,240);ctx.lineTo(770,240);ctx.stroke();txt('~66 days (18–254)',1190,240,54,C.grn,'center','900');});
+  panel(tTue,tEnd,()=>{txt('dopamine = the PULL that starts you',960,190,44,C.yel,'center','900');if(t>tTon)txt('habit = what\'s left when you don\'t need the pull',960,270,38,C.ink,'center','900');if(t>tSat)txt('Next time: putting the two together',960,340,32,C.dim,'center','bold');});
 }};
 // camera pushes and sound effects
 Object.assign(CHAPTERS[0],{cam(){return [[A('arjun has heard'),2.6,1.18,1320,560],[A('on day twenty-two'),3.2,1.18,820,560]];},
   sfx(){return [[A('so she draws'),'pop'],[A('three weeks'),'ding'],[A('on day twenty-two'),'thud'],[A('was she lied to'),'boing']];}});
 Object.assign(CHAPTERS[1],{sfx(){return [[0.05,'whoosh'],[A('a book from'),'pop'],[A('a minimum',2),'ding'],[A('fell away'),'slide'],[A('nobody had actually'),'thud']];}});
-Object.assign(CHAPTERS[2],{sfx(){return [[0.05,'whoosh'],[A('ninety-six volunteers'),'pop'],[A('on average'),'ding'],[A('not twenty-one'),'thud']];}});
+Object.assign(CHAPTERS[2],{sfx(){return [[0.05,'whoosh'],[A('ninety-six volunteers'),'pop'],[A('for the typical'),'ding'],[A('not twenty-one'),'thud']];}});
 Object.assign(CHAPTERS[3],{sfx(){return [[0.05,'whoosh'],[A('didnt reset'),'ding'],[A('it rains'),'brr'],[A('on day ten'),'ding']];}});
 Object.assign(CHAPTERS[4],{sfx(){return [[0.05,'whoosh'],[A('press sugar'),'plink'],[A('press sugar',2),'plink'],[A('mild stomach upset'),'wah'],[A('for a long time')+0.8,'plink'],[A('no longer mattered'),'thud']];}});
 Object.assign(CHAPTERS[5],{sfx(){return [[0.05,'whoosh'],[A('some got fresh'),'pop'],[A('their other hand'),'boing'],[A('and suddenly'),'wah']];}});
 Object.assign(CHAPTERS[6],{sfx(){return [[0.05,'whoosh'],[A('forty-three percent'),'ding'],[A('cuts both ways'),'thud']];}});
 Object.assign(CHAPTERS[7],{sfx(){return [[0.05,'whoosh'],[A('but if i finish'),'pop'],[A('medium to large'),'ding'],[A('fifty-one percent'),'ding'],[A('his favorite podcast'),'pop']];}});
 Object.assign(CHAPTERS[8],{sfx(){return [[0.05,'whoosh'],[A('a routine breaks'),'thud'],[A('worked better'),'ding'],[A('room to land'),'pop']];}});
-Object.assign(CHAPTERS[9],{sfx(){return [[0.05,'whoosh'],[A('never tested'),'thud'],[A('lunch ends'),'pop'],[A('on saturday'),'ding']];}});
+Object.assign(CHAPTERS[9],{sfx(){return [[0.05,'whoosh'],[A('never tested'),'thud'],[A('lunch ends'),'pop'],[A('next time'),'ding']];}});
 
 // ================= API =================
 window.setChapter=(n,words,dur)=>{CH=n;WORDS=words;DUR=dur;BEATS=[];return 0;};
