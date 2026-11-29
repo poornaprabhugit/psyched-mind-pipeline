@@ -1,0 +1,26 @@
+{
+ "video_queries": [
+  "psychology",
+  "dopamine",
+  "habits",
+  "brain facts",
+  "human behavior"
+ ],
+ "regions": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "video_duration": "any",
+ "published_after": "2026-11-22T00:00:00Z",
+ "handles": [
+  "Psych2go",
+  "BrainyDose",
+  "TopThink",
+  "ZackDFilms",
+  "Inkexplainer96"
+ ],
+ "min_subs": 100000,
+ "max_channels": 20,
+ "uploads": 30
+}
