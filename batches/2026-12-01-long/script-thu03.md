@@ -1,5 +1,7 @@
 # Long video 06 · Thu 3 Dec 2026, 18:00 Amsterdam · ANIMATED (2D Arjun & Maya) · dopamine & habits (trial video 2 of 3 this week)
 
+**UPLOADED 29 Nov:** https://youtu.be/pJdT54vPlMg · scheduled Thu 3 Dec 18:00 Amsterdam · A/B thumbnails · end screen (subscribe + best-for-viewer video, last 8 s) · AI use: No. Pinned comment after it goes public.
+
 **Title:** How Long It Really Takes to Build a Habit (Not 21 Days)
 **Other title options:** The 21-Day Habit Myth: What the Research Really Says · Why Habits Are So Hard to Build (and So Hard to Break)
 **Search words used:** habit, habits, build a habit (Google Trends / YouTube Search, 28 Nov)

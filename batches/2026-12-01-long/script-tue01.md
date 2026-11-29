@@ -1,5 +1,7 @@
 # Long video 05 · Tue 1 Dec 2026, 18:00 Amsterdam · ANIMATED · dopamine & habits (trial video 1 of 3 this week)
 
+**UPLOADED 29 Nov:** https://youtu.be/rOEvsvAUwVU · scheduled Tue 1 Dec 18:00 Amsterdam · A/B thumbnails · end screen (subscribe + best-for-viewer video, last 8 s) · AI use: No. Pinned comment after it goes public.
+
 **Recommended title:** What Dopamine Really Does (It's Not Pleasure)
 **Other title options:**
 - Dopamine Isn't the Pleasure Chemical. Here's What It Does
