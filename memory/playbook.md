@@ -130,6 +130,12 @@ Priority order: **1. United States · 2. India · 3. United Kingdom** (focus on 
 - **Monthly (first Saturday):** re-run the research (YouTube Help/blog updates, YPP thresholds, policy changes, 2–3 strategist sources), update this file, log the change below.
 - **Old videos:** once a month, re-package the worst-CTR long video (new thumbnail/title via Test & compare).
 
+## 8b. Instagram & Facebook (user decision, 29 Nov 2026)
+- **YouTube is the main channel; Meta is a low-effort mirror.** Same videos (the _igfb versions), no separate Meta videos – production first. Evidence: FB gives every reel ~200–330 views whatever the topic (stuck song, our YouTube hit, got ~216 on FB / ~125 on IG); IG is all-or-nothing; 9 FB follows in two weeks.
+- **Meta test from the 7–13 Dec week (one variable):** on half of the Instagram reels (balanced by angle and slot), end the caption with a "Send this to someone who…" line that fits the topic. Reason: Instagram's head names watch time, likes per reach and sends per reach as the top signals; sends weigh most for reaching non-followers. Log which reels have the line; compare IG views and sends per reach (Insights) after 7 days.
+- **Check before 7 Dec:** can Business Suite schedule Instagram *trial reels* (shown to non-followers first)? If yes, propose them as a later test – not in the same week as the send-line test.
+- Same weak point as YouTube: only 29% of FB viewers pass 3 s → the hook work on YouTube is the main lever on Meta too.
+
 ## Sources
 
 YouTube (official):
@@ -152,6 +158,7 @@ Strategists:
 - Shorts length survey (Adobe Express, 507 creators, Mar 2026): https://www.adobe.com/express/learn/blog/youtube-shorts-length-study
 
 ## Change log
+- 2026-11-29: §8b added – Meta is a low-effort mirror of YouTube; send-line caption test on half the IG reels from the 7–13 Dec week; check trial-reel scheduling (user approved).
 - 2026-11-11: first version.
 - 2026-11-15: added §0 Target audience (user rule): US > India > UK > Canada > EU; American spelling, plain English, slots for US + India.
 - 2026-11-15: added §00 How we decide (user rule): fact-based, research before decisions, no assumptions; user thoughts are inputs, not decisions.
