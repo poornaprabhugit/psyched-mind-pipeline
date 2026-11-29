@@ -34,12 +34,12 @@ S={
 def build(chapters):
     starts=[];acc=0
     for n in chapters: starts.append(acc);acc+=adur(n)+GAP
-    total=np.zeros(int((acc+1)*SR))
+    total=np.zeros(int((acc+9.5)*SR))
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path='/usr/bin/google-chrome');pg=b.new_page(viewport={'width':1920,'height':1080})
         pg.goto('file:///home/claude/anim/l05/long05.html')
         for n,st in zip(chapters,starts):
-            w=json.load(open(V+f'ch{n:02d}.words.json'));pg.evaluate(f"setChapter({n},{json.dumps(w)},{adur(n)+GAP})")
+            w=json.load(open(V+f'ch{n:02d}.words.json'));pg.evaluate(f"setChapter({n},{json.dumps(w)},{adur(n)+GAP+(8 if n==chapters[-1] else 0)})")
             for t,name in pg.evaluate("sfxList()"):
                 if t>1e6: continue
                 snd=S[name]();i=int((st+t)*SR);total[i:i+len(snd)]+=snd[:max(0,len(total)-i)]*0.5

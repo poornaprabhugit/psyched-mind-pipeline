@@ -334,16 +334,32 @@ Object.assign(CHAPTERS[2],{cam(){return [[A('gave no juice')+0.3,2.4,1.25,560,52
   sfx(){return [[0.05,'whoosh'],[A('a dip'),'bonk'],[A('a little mean')+0.6,'ding'],[A('gave no juice')+0.5,'wah'],[A('comes at the buzz')-0.2,'buzz'],[A('turns out to be'),'pop']];}});
 Object.assign(CHAPTERS[3],{sfx(){return [[0.05,'whoosh'],[A('sugar water')+0.6,'pop'],[A('what they lost')+0.6,'slide'],[A('they concluded'),'ding']];}});
 Object.assign(CHAPTERS[4],{sfx(){return [[0.05,'whoosh'],[A('fifty-fifty picture'),'ding'],[A('some are great'),'pop'],[A('a message from a friend'),'pop'],[A('a like on his photo'),'pop'],[A('mayas phone buzzes')-0.2,'buzz']];}});
-Object.assign(CHAPTERS[5],{sfx(){return [[0.05,'whoosh'],[A('until the next buzz'),'buzz'],[A('not the same thing'),'thud'],[A('notice the pull')+0.2,'buzz'],[A('on thursday'),'ding']];}});
+Object.assign(CHAPTERS[5],{sfx(){return [[DUR-7.4,'pop'],[DUR-7.15,'pop'],[DUR-6.9,'pop'],[DUR-6.4,'plink'],[DUR-5.4,'pat'],[DUR-4.4,'ding'],[0.05,'whoosh'],[A('until the next buzz'),'buzz'],[A('not the same thing'),'thud'],[A('notice the pull')+0.2,'buzz'],[A('on thursday'),'ding']];}});
 
 // ================= API =================
 window.setChapter=(n,words,dur)=>{CH=n;WORDS=words;DUR=dur;BEATS=[];return 0;};
 function camAt(c,t){let z=1.02+0.02*Math.sin(t*0.21),cx=W/2+40*Math.sin(t*0.13),cy=H/2+16*Math.sin(t*0.17);if(c.cam)for(const [a,d,zz,x,y] of c.cam()){const k=Math.min(L(t,a,0.6),1-L(t,a+d,0.7));if(k>0){z=mix(z,zz,k);cx=mix(cx,x,k);cy=mix(cy,y,k);}}return [z,cx,cy];}
 window.sfxList=()=>{const c=CHAPTERS[CH];return c.sfx?c.sfx():[];};
+// like / share / subscribe call to action in the end hold (right side stays free for YouTube end-screen elements)
+function ctaRow(t){const k0=DUR-7.4,pressL=DUR-6.4,pressS=DUR-5.4,sub=DUR-4.4;
+  const btn=(i,cx,w,col,draw)=>{const k=eo(cl(lin(t,k0+i*0.25,k0+i*0.25+0.35)));if(k<=0)return;ctx.save();ctx.translate(cx,350);ctx.scale(k,k);draw();ctx.restore();};
+  btn(0,380,190,C.blu,()=>{const on=t>pressL,p=on?1+0.18*Math.sin(Math.PI*cl(lin(t,pressL,pressL+0.35))):1;ctx.scale(p,p);
+    ctx.fillStyle=on?C.blu:'rgba(255,255,255,0.12)';rr(-95,-34,190,68,34);ctx.fill();
+    ctx.save();ctx.translate(-14,0);ctx.fillStyle='#fff';rr(-62,-6,14,28,4);ctx.fill();ctx.beginPath();ctx.moveTo(-44,-6);ctx.lineTo(-34,-26);ctx.quadraticCurveTo(-26,-30,-26,-20);ctx.lineTo(-28,-8);ctx.lineTo(-12,-8);ctx.quadraticCurveTo(-4,-6,-6,2);ctx.lineTo(-10,18);ctx.quadraticCurveTo(-12,22,-18,22);ctx.lineTo(-44,22);ctx.closePath();ctx.fill();ctx.restore();
+    txt('Like',34,0,30,'#fff','center','900');});
+  btn(1,600,190,C.grn,()=>{const w=t>pressL+0.5?Math.sin((t-pressL-0.5)*18)*0.15*Math.max(0,1-(t-pressL-0.5)*1.5):0;
+    ctx.fillStyle='rgba(255,255,255,0.12)';rr(-95,-34,190,68,34);ctx.fill();ctx.save();ctx.translate(-54,0);ctx.rotate(w);ctx.fillStyle='#fff';
+    ctx.beginPath();ctx.moveTo(4,-20);ctx.lineTo(24,-2);ctx.lineTo(4,16);ctx.lineTo(4,6);ctx.quadraticCurveTo(-14,4,-24,18);ctx.quadraticCurveTo(-20,-8,4,-10);ctx.closePath();ctx.fill();ctx.restore();
+    txt('Share',32,0,30,'#fff','center','900');});
+  btn(2,875,300,'#FF3B3B',()=>{const done=t>sub,pr=t>pressS&&t<sub?0.92:1;ctx.scale(pr,pr);
+    ctx.fillStyle=done?'rgba(255,255,255,0.16)':'#FF3B3B';rr(-150,-34,300,68,34);ctx.fill();
+    txt(done?'SUBSCRIBED':'SUBSCRIBE',done?-14:0,0,30,'#fff','center','900');
+    if(done){const r=Math.sin((t-sub)*20)*0.35*Math.max(0,1-(t-sub)*1.2);ctx.save();ctx.translate(118,0);ctx.rotate(r);ctx.fillStyle=C.yel;ctx.beginPath();ctx.moveTo(-12,10);ctx.quadraticCurveTo(-12,-16,0,-16);ctx.quadraticCurveTo(12,-16,12,10);ctx.closePath();ctx.fill();ctx.fillRect(-15,8,30,5);ctx.beginPath();ctx.arc(0,17,4,0,7);ctx.fill();ctx.restore();}});
+}
 window.frame=(t)=>{NOW=t;const c=CHAPTERS[CH];const [z,cx,cy]=camAt(c,t);ctx.setTransform(1,0,0,1,0,0);
   const ee=CH===5?L(t,DUR-8.8,0.9):0;if(ee>0){bg();ctx.save();ctx.translate(mix(0,60,ee),mix(0,440,ee));ctx.scale(mix(1,0.55,ee),mix(1,0.55,ee));ctx.beginPath();rr(0,0,W,H,ee*40);ctx.clip();}
   ctx.save();ctx.translate(cx,cy);ctx.scale(z,z);ctx.translate(-cx,-cy);
-  c.draw(t);ctx.restore();if(ee>0){ctx.restore();ctx.save();ctx.globalAlpha=L(t,DUR-8.0,0.6);txt('Thanks for watching!',600,240,64,C.ink,'center','900');txt('Liking ≠ wanting. Notice the pull.',600,320,38,C.yel,'center','bold');ctx.restore();}if(c.label&&ee<0.5)chapterLabel(c.label);
+  c.draw(t);ctx.restore();if(ee>0){ctx.restore();ctx.save();ctx.globalAlpha=L(t,DUR-8.0,0.6);txt('Thanks for watching!',600,165,64,C.ink,'center','900');txt('Liking ≠ wanting. Notice the pull.',600,240,38,C.yel,'center','bold');ctx.restore();ctaRow(t);}if(c.label&&ee<0.5)chapterLabel(c.label);
   const f=Math.min(cl(t/0.3),cl((DUR-t)/0.3));if(f<1){ctx.fillStyle=`rgba(10,8,30,${1-f})`;ctx.fillRect(0,0,W,H);}
   return cv.toDataURL('image/jpeg',0.9);};
 </script></body></html>
