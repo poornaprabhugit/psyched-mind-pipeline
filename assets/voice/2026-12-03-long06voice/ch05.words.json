@@ -42,681 +42,651 @@
 {
 "w": "Researchers",
 "start": 2.682,
-"end": 3.295
-},
-{
-"w": "at",
-"start": 3.307,
-"end": 3.375
-},
-{
-"w": "the",
-"start": 3.386,
-"end": 3.432
-},
-{
-"w": "University",
-"start": 3.443,
-"end": 4.011
-},
-{
-"w": "of",
-"start": 4.023,
-"end": 4.102
-},
-{
-"w": "Southern",
-"start": 4.114,
-"end": 4.432
-},
-{
-"w": "California",
-"start": 4.443,
-"end": 4.989
+"end": 3.284
 },
 {
 "w": "handed",
-"start": 5.0,
-"end": 5.295
+"start": 3.295,
+"end": 3.568
 },
 {
 "w": "out",
-"start": 5.307,
-"end": 5.466
+"start": 3.58,
+"end": 3.75
 },
 {
 "w": "free",
-"start": 5.477,
-"end": 5.682
+"start": 3.761,
+"end": 3.955
 },
 {
 "w": "popcorn",
-"start": 5.693,
-"end": 6.216
+"start": 3.966,
+"end": 4.466
 },
 {
 "w": "to",
-"start": 6.227,
-"end": 6.318
+"start": 4.477,
+"end": 4.568
 },
 {
 "w": "people",
-"start": 6.33,
-"end": 6.636
+"start": 4.58,
+"end": 4.886
 },
 {
 "w": "walking",
-"start": 6.648,
-"end": 7.034
+"start": 4.898,
+"end": 5.273
 },
 {
 "w": "into",
-"start": 7.045,
-"end": 7.239
+"start": 5.284,
+"end": 5.489
 },
 {
 "w": "a",
-"start": 7.25,
-"end": 7.295
+"start": 5.5,
+"end": 5.545
 },
 {
 "w": "movie",
-"start": 7.307,
+"start": 5.557,
+"end": 5.83
+},
+{
+"w": "theater",
+"start": 5.841,
+"end": 6.273
+},
+{
+"w": "Some",
+"start": 7.057,
+"end": 7.375
+},
+{
+"w": "got",
+"start": 7.386,
 "end": 7.58
 },
 {
-"w": "theater",
-"start": 7.591,
-"end": 8.023
-},
-{
-"w": "Some",
-"start": 8.807,
-"end": 9.125
-},
-{
-"w": "got",
-"start": 9.136,
-"end": 9.33
-},
-{
 "w": "fresh",
-"start": 9.341,
-"end": 9.636
+"start": 7.591,
+"end": 7.886
 },
 {
 "w": "popcorn",
-"start": 9.648,
-"end": 10.261
+"start": 7.898,
+"end": 8.511
 },
 {
 "w": "Some",
-"start": 11.045,
-"end": 11.352
+"start": 9.295,
+"end": 9.602
 },
 {
 "w": "got",
-"start": 11.364,
-"end": 11.557
+"start": 9.614,
+"end": 9.807
 },
 {
 "w": "popcorn",
-"start": 11.568,
-"end": 12.091
+"start": 9.818,
+"end": 10.341
 },
 {
 "w": "that",
-"start": 12.102,
-"end": 12.205
+"start": 10.352,
+"end": 10.455
 },
 {
 "w": "was",
-"start": 12.216,
-"end": 12.33
+"start": 10.466,
+"end": 10.58
 },
 {
 "w": "a",
-"start": 12.341,
-"end": 12.409
+"start": 10.591,
+"end": 10.659
 },
 {
 "w": "week",
-"start": 12.42,
-"end": 12.636
+"start": 10.67,
+"end": 10.886
 },
 {
 "w": "old",
-"start": 12.648,
-"end": 13.023
+"start": 10.898,
+"end": 11.273
 },
 {
 "w": "Stale",
-"start": 13.807,
-"end": 14.375
+"start": 12.057,
+"end": 12.625
 },
 {
 "w": "soft",
-"start": 14.568,
-"end": 15.068
+"start": 12.818,
+"end": 13.318
 },
 {
 "w": "not",
-"start": 15.205,
-"end": 15.466
+"start": 13.455,
+"end": 13.716
 },
 {
 "w": "good",
-"start": 15.477,
-"end": 15.841
+"start": 13.727,
+"end": 14.091
 },
 {
 "w": "People",
-"start": 16.625,
-"end": 16.955
+"start": 14.875,
+"end": 15.205
 },
 {
 "w": "who",
-"start": 16.966,
-"end": 17.057
+"start": 15.216,
+"end": 15.307
 },
 {
 "w": "didn't",
-"start": 17.068,
-"end": 17.295
+"start": 15.318,
+"end": 15.545
 },
 {
 "w": "usually",
-"start": 17.307,
-"end": 17.67
+"start": 15.557,
+"end": 15.92
 },
 {
 "w": "eat",
-"start": 17.682,
-"end": 17.864
+"start": 15.932,
+"end": 16.114
 },
 {
 "w": "popcorn",
-"start": 17.875,
-"end": 18.398
+"start": 16.125,
+"end": 16.648
 },
 {
 "w": "at",
-"start": 18.409,
-"end": 18.477
+"start": 16.659,
+"end": 16.727
 },
 {
 "w": "the",
-"start": 18.489,
-"end": 18.557
+"start": 16.739,
+"end": 16.807
 },
 {
 "w": "movies",
-"start": 18.568,
-"end": 18.977
+"start": 16.818,
+"end": 17.227
 },
 {
 "w": "ate",
-"start": 18.989,
-"end": 19.159
+"start": 17.239,
+"end": 17.409
 },
 {
 "w": "much",
-"start": 19.17,
-"end": 19.42
+"start": 17.42,
+"end": 17.67
 },
 {
 "w": "less",
-"start": 19.432,
-"end": 19.682
+"start": 17.682,
+"end": 17.932
 },
 {
 "w": "of",
-"start": 19.693,
-"end": 19.773
+"start": 17.943,
+"end": 18.023
 },
 {
 "w": "the",
-"start": 19.784,
-"end": 19.852
+"start": 18.034,
+"end": 18.102
 },
 {
 "w": "stale",
-"start": 19.864,
-"end": 20.17
+"start": 18.114,
+"end": 18.42
 },
 {
 "w": "stuff",
-"start": 20.182,
-"end": 20.625
+"start": 18.432,
+"end": 18.875
 },
 {
 "w": "Makes",
-"start": 21.409,
-"end": 21.716
+"start": 19.659,
+"end": 19.966
 },
 {
 "w": "sense",
-"start": 21.727,
-"end": 22.193
+"start": 19.977,
+"end": 20.443
 },
 {
 "w": "It",
-"start": 22.977,
-"end": 23.125
+"start": 21.227,
+"end": 21.375
 },
 {
 "w": "didn't",
-"start": 23.136,
-"end": 23.375
+"start": 21.386,
+"end": 21.625
 },
 {
 "w": "taste",
-"start": 23.386,
-"end": 23.682
+"start": 21.636,
+"end": 21.932
 },
 {
 "w": "good",
-"start": 23.693,
-"end": 24.034
+"start": 21.943,
+"end": 22.284
 },
 {
 "w": "But",
-"start": 24.818,
-"end": 25.0
+"start": 23.068,
+"end": 23.25
 },
 {
 "w": "people",
-"start": 25.011,
-"end": 25.307
+"start": 23.261,
+"end": 23.557
 },
 {
 "w": "who",
-"start": 25.318,
-"end": 25.443
+"start": 23.568,
+"end": 23.693
 },
 {
 "w": "always",
-"start": 25.455,
-"end": 25.875
+"start": 23.705,
+"end": 24.125
 },
 {
 "w": "ate",
-"start": 25.886,
-"end": 26.057
+"start": 24.136,
+"end": 24.307
 },
 {
 "w": "popcorn",
-"start": 26.068,
-"end": 26.58
+"start": 24.318,
+"end": 24.83
 },
 {
 "w": "at",
-"start": 26.591,
-"end": 26.659
+"start": 24.841,
+"end": 24.909
 },
 {
 "w": "the",
-"start": 26.67,
-"end": 26.739
+"start": 24.92,
+"end": 24.989
 },
 {
 "w": "movies",
-"start": 26.75,
-"end": 27.159
+"start": 25.0,
+"end": 25.409
 },
 {
 "w": "ate",
-"start": 27.17,
-"end": 27.341
+"start": 25.42,
+"end": 25.591
 },
 {
 "w": "about",
-"start": 27.352,
-"end": 27.568
+"start": 25.602,
+"end": 25.818
 },
 {
 "w": "the",
-"start": 27.58,
-"end": 27.659
+"start": 25.83,
+"end": 25.909
 },
 {
 "w": "same",
-"start": 27.67,
-"end": 27.92
+"start": 25.92,
+"end": 26.17
 },
 {
 "w": "amount",
-"start": 27.932,
-"end": 28.295
+"start": 26.182,
+"end": 26.545
 },
 {
 "w": "fresh",
-"start": 28.568,
-"end": 28.932
+"start": 26.818,
+"end": 27.182
 },
 {
 "w": "or",
-"start": 28.943,
-"end": 29.08
+"start": 27.193,
+"end": 27.33
 },
 {
 "w": "stale",
-"start": 29.091,
-"end": 29.568
+"start": 27.341,
+"end": 27.818
 },
 {
 "w": "Their",
-"start": 30.352,
-"end": 30.545
+"start": 28.602,
+"end": 28.795
 },
 {
 "w": "hands",
-"start": 30.557,
-"end": 30.886
+"start": 28.807,
+"end": 29.136
 },
 {
 "w": "kept",
-"start": 30.898,
-"end": 31.148
+"start": 29.148,
+"end": 29.398
 },
 {
 "w": "going",
-"start": 31.159,
-"end": 31.58
+"start": 29.409,
+"end": 29.83
 },
 {
 "w": "The",
-"start": 32.364,
-"end": 32.5
+"start": 30.614,
+"end": 30.75
 },
 {
 "w": "taste",
-"start": 32.511,
-"end": 32.852
+"start": 30.761,
+"end": 31.102
 },
 {
 "w": "didn't",
-"start": 32.864,
-"end": 33.057
+"start": 31.114,
+"end": 31.307
 },
 {
 "w": "matter",
-"start": 33.068,
-"end": 33.466
+"start": 31.318,
+"end": 31.716
 },
 {
 "w": "The",
-"start": 34.25,
-"end": 34.375
+"start": 32.5,
+"end": 32.625
 },
 {
 "w": "movie",
-"start": 34.386,
-"end": 34.682
+"start": 32.636,
+"end": 32.932
 },
 {
 "w": "theater",
-"start": 34.693,
-"end": 35.068
+"start": 32.943,
+"end": 33.318
 },
 {
 "w": "was",
-"start": 35.08,
-"end": 35.227
+"start": 33.33,
+"end": 33.477
 },
 {
 "w": "the",
-"start": 35.239,
-"end": 35.33
+"start": 33.489,
+"end": 33.58
 },
 {
 "w": "signal",
-"start": 35.341,
-"end": 35.761
+"start": 33.591,
+"end": 34.011
 },
 {
 "w": "and",
-"start": 35.977,
-"end": 36.045
+"start": 34.227,
+"end": 34.295
 },
 {
 "w": "the",
-"start": 36.057,
-"end": 36.114
+"start": 34.307,
+"end": 34.364
 },
 {
 "w": "habit",
-"start": 36.125,
-"end": 36.477
+"start": 34.375,
+"end": 34.727
 },
 {
 "w": "did",
-"start": 36.489,
-"end": 36.625
+"start": 34.739,
+"end": 34.875
 },
 {
 "w": "the",
-"start": 36.636,
-"end": 36.705
+"start": 34.886,
+"end": 34.955
 },
 {
 "w": "rest",
-"start": 36.716,
-"end": 37.182
+"start": 34.966,
+"end": 35.432
 },
 {
 "w": "Then",
-"start": 37.966,
-"end": 38.227
+"start": 36.216,
+"end": 36.477
 },
 {
 "w": "the",
-"start": 38.239,
-"end": 38.318
+"start": 36.489,
+"end": 36.568
 },
 {
 "w": "researchers",
-"start": 38.33,
-"end": 38.909
+"start": 36.58,
+"end": 37.159
 },
 {
 "w": "tried",
-"start": 38.92,
-"end": 39.193
+"start": 37.17,
+"end": 37.443
 },
 {
 "w": "something",
-"start": 39.205,
-"end": 39.557
+"start": 37.455,
+"end": 37.807
 },
 {
 "w": "small",
-"start": 39.568,
-"end": 40.011
+"start": 37.818,
+"end": 38.261
 },
 {
 "w": "They",
-"start": 40.795,
-"end": 40.977
+"start": 39.045,
+"end": 39.227
 },
 {
 "w": "asked",
-"start": 40.989,
-"end": 41.273
+"start": 39.239,
+"end": 39.523
 },
 {
 "w": "some",
-"start": 41.284,
-"end": 41.477
+"start": 39.534,
+"end": 39.727
 },
 {
 "w": "people",
-"start": 41.489,
-"end": 41.761
+"start": 39.739,
+"end": 40.011
 },
 {
 "w": "to",
-"start": 41.773,
-"end": 41.864
+"start": 40.023,
+"end": 40.114
 },
 {
 "w": "eat",
-"start": 41.875,
-"end": 42.102
+"start": 40.125,
+"end": 40.352
 },
 {
 "w": "with",
-"start": 42.114,
-"end": 42.227
+"start": 40.364,
+"end": 40.477
 },
 {
 "w": "their",
-"start": 42.239,
-"end": 42.409
+"start": 40.489,
+"end": 40.659
 },
 {
 "w": "other",
-"start": 42.42,
-"end": 42.602
+"start": 40.67,
+"end": 40.852
 },
 {
 "w": "hand",
-"start": 42.614,
-"end": 43.034
+"start": 40.864,
+"end": 41.284
 },
 {
 "w": "And",
-"start": 43.818,
-"end": 43.989
+"start": 42.068,
+"end": 42.239
 },
 {
 "w": "suddenly",
-"start": 44.0,
-"end": 44.5
+"start": 42.25,
+"end": 42.75
 },
 {
 "w": "even",
-"start": 44.75,
-"end": 44.932
+"start": 43.0,
+"end": 43.182
 },
 {
 "w": "the",
-"start": 44.943,
-"end": 45.023
+"start": 43.193,
+"end": 43.273
 },
 {
 "w": "regular",
-"start": 45.034,
-"end": 45.386
+"start": 43.284,
+"end": 43.636
 },
 {
 "w": "popcorn",
-"start": 45.398,
-"end": 45.875
+"start": 43.648,
+"end": 44.125
 },
 {
 "w": "eaters",
-"start": 45.886,
-"end": 46.261
+"start": 44.136,
+"end": 44.511
 },
 {
 "w": "ate",
-"start": 46.273,
-"end": 46.455
+"start": 44.523,
+"end": 44.705
 },
 {
 "w": "less",
-"start": 46.466,
-"end": 46.705
+"start": 44.716,
+"end": 44.955
 },
 {
 "w": "of",
-"start": 46.716,
-"end": 46.795
+"start": 44.966,
+"end": 45.045
 },
 {
 "w": "the",
-"start": 46.807,
-"end": 46.875
+"start": 45.057,
+"end": 45.125
 },
 {
 "w": "stale",
-"start": 46.886,
-"end": 47.216
+"start": 45.136,
+"end": 45.466
 },
 {
 "w": "popcorn",
-"start": 47.227,
-"end": 47.841
+"start": 45.477,
+"end": 46.091
 },
 {
 "w": "Using",
-"start": 48.625,
-"end": 48.966
+"start": 46.875,
+"end": 47.216
 },
 {
 "w": "the",
-"start": 48.977,
-"end": 49.068
+"start": 47.227,
+"end": 47.318
 },
 {
 "w": "wrong",
-"start": 49.08,
-"end": 49.375
+"start": 47.33,
+"end": 47.625
 },
 {
 "w": "hand",
-"start": 49.386,
-"end": 49.716
+"start": 47.636,
+"end": 47.966
 },
 {
 "w": "broke",
-"start": 49.727,
-"end": 49.955
+"start": 47.977,
+"end": 48.205
 },
 {
 "w": "the",
-"start": 49.966,
-"end": 50.057
+"start": 48.216,
+"end": 48.307
 },
 {
 "w": "autopilot",
-"start": 50.068,
-"end": 50.716
+"start": 48.318,
+"end": 48.966
 },
 {
 "w": "and",
-"start": 50.932,
-"end": 51.011
+"start": 49.182,
+"end": 49.261
 },
 {
 "w": "they",
-"start": 51.023,
-"end": 51.114
+"start": 49.273,
+"end": 49.364
 },
 {
 "w": "noticed",
-"start": 51.125,
-"end": 51.523
+"start": 49.375,
+"end": 49.773
 },
 {
 "w": "what",
-"start": 51.534,
-"end": 51.648
+"start": 49.784,
+"end": 49.898
 },
 {
 "w": "they",
-"start": 51.659,
-"end": 51.773
+"start": 49.909,
+"end": 50.023
 },
 {
 "w": "were",
-"start": 51.784,
-"end": 51.909
+"start": 50.034,
+"end": 50.159
 },
 {
 "w": "eating",
-"start": 51.92,
-"end": 52.295
+"start": 50.17,
+"end": 50.545
 }
 ]
