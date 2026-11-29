@@ -1,3 +1,4 @@
 # Radar health
 
 _One line per scout run: scouts ok x/5 · YouTube scout ran/skipped (why) · sources failed._
+- 2026-11-29: HEALTH: scouts ok 3/5 (search, culture & calendar, YouTube; science & news returned 0 verified signals, community 1 weak signal – page fetches refused with PROVENANCE_REQUIRED in this unattended run) · YouTube scout ran (channel-research workflow success, 15 searches, no quotaExceeded; requested handles missing from result, no IN/GB-specific discovery) · busy-check method used: gh CLI (no runs in_progress/queued; last upload-type run none in 24 h) · sources failed: reddit.com/old.reddit.com (fetch refused), psypost.org, sciencedaily.com, eurekalert.org, digest.bps.org.uk, trends.google.com, youtube.com watch pages, drikpanchang.com, trendhaus.ai · Sunday blind predictions: skipped – week 0 (30 Nov–6 Dec) already predicted 28 Nov; first blind set Sun 6 Dec
