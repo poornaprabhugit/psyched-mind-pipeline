@@ -97,7 +97,7 @@ Priority order: **1. United States · 2. India · 3. United Kingdom** (focus on 
 **Script structure** (MrBeast memo + George Blackman) [Pro]:
 - **0:00–0:30 — the most important part.** Open on the payoff/problem immediately; no "welcome to the channel", no logo sting. Confirm the title's promise in the first 5–10 s (critical for viewers arriving from a Short) [YT].
 - **Per item = setup → tension → payoff.** Setup gives the next 30–60 s stakes ("this is why you…"), tension reveals info gradually, payoff is a clear "aha", then go straight into the next setup.
-- **Re-engagement beats** around ~3 min and ~6 min: the most surprising study or a "number 1 changes how you…" tease.
+- **Re-hook every 60–90 s** (user, 30 Nov 2026; replaces "re-engagement beats at ~3 and ~6 min"): a new question, a twist, an open loop, or a do-it-now moment ("pause and think of…"). Mark each one in the script with its timestamp, e.g. `[RE-HOOK 1:15 – twist]`. No gap over ~90 s without one. Every open loop is paid off in the video (no clickbait). Source: creator advice (@Become_Viral, 30 Nov), not a YouTube rule – check it against our retention graphs once a long video has a few hundred views: a drop just before a mark = too late, a drop right after = the re-hook fell flat.
 - **Back half stays strong:** don't put weak items last. Strongest item last.
 - **Don't signal the ending.** No "to wrap up"; end quickly after the final payoff with a 5–10 s pointer to one specific next video.
 - Use AI to draft the skeleton and order; rewrite the actual lines for voice and specificity.
@@ -158,6 +158,7 @@ Strategists:
 - Shorts length survey (Adobe Express, 507 creators, Mar 2026): https://www.adobe.com/express/learn/blog/youtube-shorts-length-study
 
 ## Change log
+- 2026-11-30 (user approved): §6 long-video scripts re-hook every 60–90 s with timestamped marks; review checks for gaps > 90 s. First use: Sat 5 Dec long video (script Fri 4 Dec).
 - 2026-11-29: §8b added – Meta is a low-effort mirror of YouTube; send-line caption test on half the IG reels from the 7–13 Dec week; check trial-reel scheduling (user approved).
 - 2026-11-11: first version.
 - 2026-11-15: added §0 Target audience (user rule): US > India > UK > Canada > EU; American spelling, plain English, slots for US + India.
