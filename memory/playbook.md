@@ -64,6 +64,8 @@ Priority order: **1. United States · 2. India · 3. United Kingdom** (focus on 
 - **Curiosity gap:** a specific, concrete promise beats a topic label ("Why you forget why you walked in" > "The doorway effect").
 - **80/20:** ~80% of videos are close to what already works for our audience, ~20% experiments.
 - Mine comments and Q&A answers for future topics [YT].
+- **Follow up a breakout (user, 30 Nov 2026):** a Short whose day-7 views are ≥ 3× the median of our last 10 Shorts, or a long video with ≥ 3× the views of our median long video at the same age, gets 3–5 follow-ups on the same theme spread over the next 2 batches – each with its own study, angle and everyday moment (never a clone, playbook §1). Same format as the breakout where possible (opening type, length, style). If the theme is outside the current topic (e.g. the dopamine & habits trial), the batch proposes it to the user instead. Source: creator advice (@Become_Viral, 30 Nov); we already did it by hand after the stuck-song and one-word Shorts. Track follow-ups vs the breakout in memory/scoreboard.md.
+- **Outlier packaging for long videos (user, 30 Nov 2026, from the 5 Dec batch):** long-video titles and thumbnail ideas use the niche outliers in research/trends/packaging.md (title patterns, length, format) as one input, next to the search words – learn the pattern, never copy a title. Not for Shorts hooks while the action-opening test runs (that would be a second variable). The trend radar itself stays in test mode.
 - Predict each video's performance before upload (low / medium / high) and write it in the upload sheet, so we learn from surprises instead of overreacting.
 
 ## 5. Shorts — script & edit
@@ -158,6 +160,7 @@ Strategists:
 - Shorts length survey (Adobe Express, 507 creators, Mar 2026): https://www.adobe.com/express/learn/blog/youtube-shorts-length-study
 
 ## Change log
+- 2026-11-30 (user approved): §4 follow-up rule for breakouts (≥ 3× median → 3–5 follow-ups over 2 batches); §4 long-video packaging uses research/trends/packaging.md outliers from the 5 Dec batch (Shorts hooks excluded during the action-opening test); daily summary reads long-video retention against the [RE-HOOK] marks.
 - 2026-11-30 (user approved): §6 long-video scripts re-hook every 60–90 s with timestamped marks; review checks for gaps > 90 s. First use: Sat 5 Dec long video (script Fri 4 Dec).
 - 2026-11-29: §8b added – Meta is a low-effort mirror of YouTube; send-line caption test on half the IG reels from the 7–13 Dec week; check trial-reel scheduling (user approved).
 - 2026-11-11: first version.
