@@ -42,6 +42,58 @@ Video production must never be slowed by the radar (Claude weekly usage, GitHub,
 
 **Fast-lane alert:** score ≥ 21 *and* lifespan `48h` or `weeks` *and* a clear fit → push notification to the user. Expected rarely (target: ≤ 2 per month).
 
+### Scoring key – rubric v1 (user, 30 Nov 2026)
+_Goal: the same signal gets the same score on any day, so accuracy can be checked later. Scouts may suggest numbers; the **analyst sets every score from this key only**. Each number must name the measurement it rests on in the `signal` text (e.g. "D4: 33.1K searches/mo · V0: marked Peaked · C2 unchecked · F5"). Take the **highest level the evidence reaches**; every piece of evidence needs a link. Signals scored before 30 Nov are pre-rubric._
+
+**Demand: how many people want it now**
+| | evidence (any one, in US/IN/UK or global) |
+|---|---|
+| 5 | ≥ 100K searches/month · a video on it with ≥ 1M views in the last 30 days · a poll showing ≥ 25% of adults in a target country want or do it |
+| 4 | 20K–100K searches/month · video 250K–1M views (last 30 days) · ≥ 3 threads/posts with ≥ 500 upvotes or comments each |
+| 3 | 5K–20K searches/month · video 50K–250K views · ≥ 3 independent sources ask or cover it (no counts) |
+| 2 | 1–2 sources mention it, below the numbers above |
+| 1 | no data (no link with a count, and fewer than 3 sources) |
+| 0 | evidence that almost nobody cares (< 1K searches/month, outliers flop) |
+
+**Velocity: direction over the last 7–30 days**
+| | evidence |
+|---|---|
+| 5 | a dated metric at least doubled in the last 7 days · or a confirmed dated event within the next 7 days |
+| 4 | dated metric up ≥ 50% over 30 days · or a confirmed event 8–21 days ahead |
+| 3 | rising without a % (new trend lists, new coverage in the window) · or a seasonal peak that past years show starts within 30 days |
+| 2 | flat / steady (evergreen coverage, no change) |
+| 1 | no data (nothing dated in the last 30 days) |
+| 0 | falling: marked "peaked", down ≥ 30%, or the event has passed |
+
+**Competition: how well YouTube already covers our angle (5 = gap)**
+Check: the top 10 YouTube results for the main search phrase (YouTube scout data or a YouTube search), last 12 months; count videos on the same angle with ≥ 100K views.
+| | evidence |
+|---|---|
+| 5 | 0–1 such videos |
+| 4 | 2–3 |
+| 3 | 4–6 |
+| 2 | 7–9 · **or not checked** (write "unchecked" – assume crowded) |
+| 1 | 10 of 10, or a channel with ≥ 1M subs covered it in the last 30 days |
+
+**Fit: one point for each box ticked (max 5)**
+1. a psychology or brain mechanism (not general life tips or motivation)
+2. an everyday moment people in the US/India/UK know
+3. a citable peer-reviewed study exists (named; numbers verified later on the paper)
+4. matches the current topic focus (trial: dopamine & habits) **or** a pattern that already worked for us (memory/scoreboard.md "Working")
+5. no medical, financial-advice or YouTube-policy risk
+Cap: if box 5 fails (medical/financial/policy risk), fit is **max 2**.
+
+**Lifespan:** `48h` = tied to a dated event in the next 7 days or a news spike · `weeks` = a seasonal or social trend expected to last 2–8 weeks · `evergreen` = a question people asked a year ago and will ask a year from now.
+
+**Ties:** in the watchlist, rank equal scores by fit, then by velocity.
+
+### Checking the key (calibration)
+- `picks.csv` already checks demand 4 weeks later. On top of that, the **Friday brief** checks signals scored 28+ days earlier: did signals scored ≥ 18 grow (Trends / outliers / more coverage) more often than those scored ≤ 14? Did velocity 4–5 signals actually keep rising? Report it in one line ("rubric check").
+- If a level never or always fires, or high scores don't beat low scores, the strategist **proposes** a change (thresholds, weights, alert bar). The user approves it, and it is logged below with the date and a new version number. Old rows keep their version; never re-score history silently.
+
+### Rubric changes
+- **v1 – 30 Nov 2026 (user):** first fixed key (above). Alert bar unchanged at ≥ 21. First run under v1: 1 Dec 2026. On that run the watchlist marks changed scores "v1" instead of an arrow (the change comes from the key, not the trend); normal arrows from 2 Dec. Sample re-scores of 30 Nov signals under v1: New Year resolutions 20 → 20 (D5 poll 31% · V3 seasonal · C2 unchecked · F5); dopamine detox 18 → 17 (C1: 5M-sub channel covered it in Nov); Spotify Wrapped 17 → 16 (D3 no count · V5 event in 2 days · F3 no named study, not the trial topic).
+
 ## Improvements (user approved 28 Nov 22:55)
 1. **Lazy baseline:** every hit rate is also compared with the dumb rule "always predict the most common band of the last 4 weeks". The strategist only counts as useful if it beats that rule, not just the batch.
 2. **One voice for recommendations:** the Friday brief is the only place for weekly change proposals; the daily summary reports facts and flags only.
