@@ -1,0 +1,26 @@
+# Settings change log (docs vs reality, user rule 29 Nov 2026)
+
+_YouTube's docs describe intent; our own numbers are the final judge. Every settings/upload change is logged here. The daily summary flags any unusual move in the 1–7 days after a change (channel daily views, Shorts-feed share, avg stayed / avg % viewed, long-video impressions or CTR, traffic-source mix shifting > ~30% vs the previous 7-day average) as "coincides with <change> – cannot prove cause". After 14 days with no unusual move → verdict "no visible effect"._
+
+**Caveat for the 28 Nov block:** all 28 Nov changes landed together, in the same week as the animated-vs-stock Shorts test and the start of the 3-long-videos/week trial. Their effects cannot be separated – watch for sudden jumps or drops only.
+
+| date | what changed | videos affected | what YouTube's docs say it does | what we will watch | verdict |
+|---|---|---|---|---|---|
+| 2026-11-28 | Channel description written | channel | Helps viewers + search understand the channel; small ranking signal at most | channel-page / search traffic share | open (check by 12 Dec) |
+| 2026-11-28 | Upload default tags #motivation/#shorts removed | new uploads + 39 older Shorts | Tags play a minimal role in discovery (YouTube Help) | Shorts-feed share, day-1 views of 30 Nov+ Shorts | open (check by 12 Dec) |
+| 2026-11-28 | "Altered content: No" set on 39 older Shorts (was Yes) | 39 older Shorts | AI label does not limit reach (YouTube) | Late views on older Shorts; Shorts-feed share | open (check by 12 Dec) |
+| 2026-11-28 | Playlists tidied (4 Shorts moved) | 4 Shorts | Playlists help session watch time | Playlist traffic (4 views lifetime) | open (check by 12 Dec) |
+| 2026-11-28 | Related video set on Shorts: older Shorts → long 03 "Why Your Brain Forgets Things On Purpose"; 30 Nov–6 Dec Shorts → long 04 | ~39 older Shorts; 14 Shorts of 30 Nov–6 Dec | YouTube calls Related video the most effective Shorts→long bridge; outside reports: ~10% click-through (one creator test) vs "sometimes under 1%" | Long 03 / long 04 views from Shorts ÷ views of the linking Shorts (weekly click-through %) | open – see click-through log below |
+| 2026-11-28 | Home-tab spotlight = long 04 | channel page | Featured video for returning/new visitors on the channel page | Long 04 views from channel page | open (check by 12 Dec) |
+| 2026-11-28 | Custom hook-card thumbnails on the 14 new Shorts | 30 Nov–6 Dec Shorts | Shorts thumbnails show on channel page/search, not in the Shorts feed | Search / channel-page views of those Shorts | open (check by 20 Dec) |
+| 2026-11-28 | End screens on long videos (Subscribe + another video) | long 04 (+ 05, 06) | End screens drive subs and next views | End-screen clicks (Studio), subs from long videos | open |
+| 2026-11-29 | Long 05 + long 06 uploaded and scheduled (Tue 1 Dec / Thu 3 Dec 18:00 Amsterdam), 2 thumbnails each for Test & compare, end hold with Like/Share/Subscribe buttons | long 05, long 06 | Test & compare picks the thumbnail with the most watch time share | Impressions + CTR in first 2 days (bar: long 02 ~80, long 03 ~6–18) | open (from 1 Dec) |
+
+## Related video click-through (Shorts → long), weekly
+
+| week | long video | views from Shorts / Related | views of the linking Shorts | click-through % | source |
+|---|---|---|---|---|---|
+| 29–30 Nov (first day after links) | long 03 | ≤1 (long 03 total +1 view, any source) | ~138 (+views on older Shorts that link to long 03, 29→30 Nov) | ≤ ~0.7% (upper bound; n tiny) | live counts; the API traffic split per long video is not collected by our stats workflow and Analytics lags to 27 Nov → user asked to read Studio "Related video" clicks |
+
+## Flags (1–7 days after a logged change)
+- 2026-11-30: channel views +321 in 24 h vs ~800/day average of the previous 7 days (−60%) – coincides with the 28 Nov settings block – cannot prove cause. Same range as other days without a breakout Short (26 Nov +173, 28 Nov +452); the two Shorts of 29 Nov (47, 111 day-1) sit near the weekly median (88.5). Analytics (Shorts-feed share, avg % viewed) only runs to 27 Nov → no read yet on those.
