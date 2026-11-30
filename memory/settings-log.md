@@ -15,6 +15,7 @@ _YouTube's docs describe intent; our own numbers are the final judge. Every sett
 | 2026-11-28 | Custom hook-card thumbnails on the 14 new Shorts | 30 Nov–6 Dec Shorts | Shorts thumbnails show on channel page/search, not in the Shorts feed | Search / channel-page views of those Shorts | open (check by 20 Dec) |
 | 2026-11-28 | End screens on long videos (Subscribe + another video) | long 04 (+ 05, 06) | End screens drive subs and next views | End-screen clicks (Studio), subs from long videos | open |
 | 2026-11-29 | Long 05 + long 06 uploaded and scheduled (Tue 1 Dec / Thu 3 Dec 18:00 Amsterdam), 2 thumbnails each for Test & compare, end hold with Like/Share/Subscribe buttons | long 05, long 06 | Test & compare picks the thumbnail with the most watch time share | Impressions + CTR in first 2 days (bar: long 02 ~80, long 03 ~6–18) | open (from 1 Dec) |
+| 2026-12-01 / 12-03 (planned, user approved 30 Nov) | Related video re-pointed by topic once long 05/06 are public: B02 (snack now vs later) → long 05 dopamine; B04 (why things take longer) → long 06 habits; money Shorts stay on long 04. Home-tab spotlight + end screens of older long videos → newest long video at each go-live | B02, B04; channel page; long 04/05 end screens | Related video on the same topic = most relevant bridge | Click-through per long video (table below) – note the split makes per-long numbers smaller | planned – confirm when done |
 
 ## Related video click-through (Shorts → long), weekly
 
