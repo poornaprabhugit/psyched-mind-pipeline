@@ -161,6 +161,7 @@ Strategists:
 - Shorts length survey (Adobe Express, 507 creators, Mar 2026): https://www.adobe.com/express/learn/blog/youtube-shorts-length-study
 
 ## Change log
+- 2026-11-30 (info, user): YouTube Studio research tab – our audience's top searches + Shorts content gaps saved in research/2026-11-30-studio-research-tab.md. Weekly batch + strategist: treat as first-party demand evidence when picking topics (inside the current topic rule; avoid the items marked careful).
 - 2026-11-30 (user chose option 1): §6 "one thing to try today" ending on every long video, as a content standard (not a test); first use Sat 5 Dec.
 - 2026-11-30 (user approved): Sat 26 Dec long video = New Year's resolutions ("Why New Year's Resolutions Fail (And the Kind That Works)" or similar), written by the 19 Dec batch from strategist brief 2026-11-28 candidate #1 (skeptic-fixed: effect small, V = 0.11; 55% reported success – never say "most fail by February" or "doubled"). Inside the dopamine & habits topic. Source of the idea: trend radar watchlist #1 + creator thread.
 - 2026-11-30 (user approved): §4 follow-up rule for breakouts (≥ 3× median → 3–5 follow-ups over 2 batches); §4 long-video packaging uses research/trends/packaging.md outliers from the 5 Dec batch (Shorts hooks excluded during the action-opening test); daily summary reads long-video retention against the [RE-HOOK] marks.
