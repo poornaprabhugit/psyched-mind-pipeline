@@ -28,3 +28,19 @@ Source: research/trend-2026-11-29.json (20 channels, 50 uploads each, outlier = 
 | RASSISMUS in der Schule (qCoDJFUFIug) | GameChanger AI (154K) | 364K vs 67K = 5.4x | German all-caps topic + emoji + hashtag block | title only | unknown | 26s | Short (German) |
 | LOGIK von FRAUEN (PNF_jPbEp8U) | GameChanger AI | 356K vs 67K = 5.3x | German all-caps relationship stereotype | title only | unknown | 25s | Short (German) |
 | Class Monitor Se Kaise Deal Kare? 3 Psychology Tricks (-AFBJH3OZp4) | Qrax Mind | 222K vs 42K = 5.2x | Hinglish school-scenario question + "N tricks" | title only | unknown | 56s | Short |
+
+## 2026-12-01 (trend scout)
+Source: research/trend-2026-12-01.json (15 searches: psychology, dopamine, habits, new year resolutions, doomscrolling × US/IN/GB; 20 channels, 30 uploads each; outlier = published ≥ 24 Nov and views ≥ 3× channel median). 34 outliers, 24 dropped as off-niche (Fox News 9, kids songs 7, brand trivia 4, food/medical 4). The JSON has no descriptions, and youtube.com / i.ytimg.com fetches were blocked (permission not answered), so hook = title only and thumbnail = unknown. Handles Psych2go/BrainyDose/TopThink/ZackDFilms/Inkexplainer96 again missing (likely cut by max_channels after sorting by search hits – see runs/2026-12-01.md). No dopamine or doomscrolling outlier this week.
+
+| video | channel | views vs median | title pattern | hook / first line | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| Do Your Friends REALLY Respect You? 3 Psychology Tests (h7Ch553A_QI, 26 Nov) | Qrax Mind (208K) | 780K vs 41K = 18.8x | Provocative social question + "N Psychology Tests" (repeat from 29 Nov, still climbing) | title only | unknown | 59s | Short |
+| Principal bhi tumhari RESPECT karega! Ye 4 RULES apna lo (IZWuJYb_uaA, 25 Nov) | Qrax Mind | 774K vs 41K = 18.7x | Hinglish: authority figure will respect you + "N rules" | title only | unknown | 53s | Short (Hinglish) |
+| Your Birth Month Reveals Your Bad Habit! Is Yours Accurate? (KahLdXYnaBo, 25 Nov) | World Compare (127K) | 794K vs 96K = 8.2x | "Your [X] reveals your [habit]" + "Is yours accurate?" (comment bait) | title only | unknown | 78s | Short |
+| Class Monitor Se Kaise Deal Kare? 3 Psychology Tricks (-AFBJH3OZp4, 27 Nov) | Qrax Mind | 300K vs 41K = 7.2x | Hinglish school-scenario question + "N tricks" | title only | unknown | 56s | Short |
+| Your Child Is Highly Intelligent If They Have These 7 Habits! (YzuT_m86CZ4, 24 Nov) | Jot Tv (1.28M) | 366K vs 54K = 6.8x | "You/your child is X if … N habits" | title only | unknown | 66s | Short |
+| Your First Letter Reveals Your Habit! (FrRmJTsCGTo, 24 Nov) | World Compare | 454K vs 96K = 4.7x | Same "reveals your habit" quiz frame | title only | unknown | 83s | Short |
+| Does This Happen to You Too?! (MYP7cA0kGKk, 29 Nov) | Jot Tv | 225K vs 54K = 4.2x | Relatable-moment question ("you too?") | title only | unknown | 33s | Short |
+| 2027 Goals: New Year Planning & Goal Setting (cHzQlQAPycA, 24 Nov) | Lavendaire (2.69M) | 54K vs 13K = 4.1x | "[Next year] Goals:" + plain keyword title | title only | unknown | 7:42 | Long |
+| If Your Crush Say 'Hi' (WEe-7tsJC88, 27 Nov) | Unlock The Mind (100K) | 1.49M vs 372K = 4.0x | "If your crush [does X]" situation | title only | unknown | 39s | Short |
+| He Only Needed to Hear One Answer (xm7RztGwZI8, 29 Nov) | The Alpha Mind (1.14M) | 964K vs 306K = 3.1x | Story tease (open loop) + relationship hashtags | title only | unknown | 59s | Short |
