@@ -44,3 +44,18 @@ Source: research/trend-2026-12-01.json (15 searches: psychology, dopamine, habit
 | 2027 Goals: New Year Planning & Goal Setting (cHzQlQAPycA, 24 Nov) | Lavendaire (2.69M) | 54K vs 13K = 4.1x | "[Next year] Goals:" + plain keyword title | title only | unknown | 7:42 | Long |
 | If Your Crush Say 'Hi' (WEe-7tsJC88, 27 Nov) | Unlock The Mind (100K) | 1.49M vs 372K = 4.0x | "If your crush [does X]" situation | title only | unknown | 39s | Short |
 | He Only Needed to Hear One Answer (xm7RztGwZI8, 29 Nov) | The Alpha Mind (1.14M) | 964K vs 306K = 3.1x | Story tease (open loop) + relationship hashtags | title only | unknown | 59s | Short |
+
+## 2026-12-02 (trend scout)
+Source: research/trend-2026-12-02.json (15 searches: psychology, new year resolutions, dopamine detox, why can't i stop scrolling, procrastination study × US/IN/GB; 20 channels, up to 50 uploads each; outlier = published ≥ 25 Nov and views ≥ 3× channel median). Watch pages could not be opened (permission refused), so hooks = title only, thumbnails unknown. Repeats from 1 Dec are shown with today's views.
+
+| video | channel | views vs median | title pattern | hook / first line | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| Principal bhi tumhari RESPECT karega! (IZWuJYb_uaA, 25 Nov) | Qrax Mind (210K) | 898K vs 41.8K = 21.5x | Hinglish: authority figure will respect you + "4 RULES" (repeat, growing) | title only | unknown | 53s | Short |
+| Do Your Friends REALLY Respect You? 3 Psychology Tests (h7Ch553A_QI, 26 Nov) | Qrax Mind | 805K vs 41.8K = 19.3x | Provocative social question + "N Psychology Tests" (repeat) | title only | unknown | 59s | Short |
+| Class Monitor Se Kaise Deal Kare? 3 Psychology Tricks (-AFBJH3OZp4, 27 Nov) | Qrax Mind | 347K vs 41.8K = 8.3x | Hinglish school scenario + "N tricks" (repeat) | title only | unknown | 56s | Short |
+| 4 Psychology Tricks That Feel Like Mind Reading (Rf3LFNrig8w, 25 Nov) | StyledByAva (581K) | 498K vs 109K = 4.6x | "N psychology tricks that feel like [superpower]" | title only | unknown | 24s | Short |
+| If Your Crush Say 'Hi' (WEe-7tsJC88, 27 Nov) | Unlock The Mind (100K) | 1.62M vs 383K = 4.2x | "If your crush [does X]" (repeat) | title only | unknown | 39s | Short |
+| He Only Needed to Hear One Answer (xm7RztGwZI8, 29 Nov) | The Alpha Mind (1.14M) | 1.06M vs 274K = 3.9x | Story cliffhanger (repeat) | title only | unknown | 59s | Short |
+| Don't Start January. Install It in December (xcpPJTu4iPI, 28 Nov) | A Brain O Conscious (182K) | 33.5K vs 6.7K = 5.0x | Contrarian imperative "Don't X. Do Y" + month timing | title only | unknown | 15:42 | Long |
+| Get More Out of Your Brain (NTOiNngBu1A, 28 Nov) | Dr Lee Warren (266K) | 88K vs 15.9K = 5.6x | Plain benefit promise | title only | unknown | 2:09 | Short (vertical, >60s) |
+| LOGIK von FRAUEN / RASSISMUS in der Schule / WEN würdest DU wählen (PNF_jPbEp8U, qCoDJFUFIug, 2OSRTlhV93A, 25–27 Nov) | GameChanger AI (156K) | 441K / 424K / 317K vs 70K = 6.3x / 6.0x / 4.5x | German all-caps topic + pick-one question + hashtag block | title only | unknown | 25–27s | Short (DE, off-region) |
