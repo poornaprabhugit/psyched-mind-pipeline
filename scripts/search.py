@@ -16,6 +16,8 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import glob
+import re
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -23,6 +25,19 @@ KEY = os.environ.get("PIXABAY_API_KEY", "")
 BAD = ("ai generated", "ai-generated", "cartoon", "animation", "animated", "3d", "render",
        "green screen", "greenscreen", "chroma", "illustration", "vector", "loop video")
 PER_LINE = 8
+MIN_W = 1920  # real-look standard (user, 3 Dec 2026): Full HD or better; 1280 only to fill a thin line
+
+
+def used_before():
+    """Pixabay IDs already used in any earlier job (jobs/*/*.json) - never reuse a clip across videos."""
+    ids = set()
+    for f in glob.glob("jobs/*/*.json"):
+        try:
+            s = open(f, encoding="utf-8").read()
+        except Exception:
+            continue
+        ids.update(int(x) for x in re.findall(r"cdn\.pixabay\.com/video/\d{4}/\d\d/\d\d/(\d+)-", s))
+    return ids
 TW, TH = 180, 320  # 9:16 thumbnail cell
 
 
@@ -59,11 +74,14 @@ def ok(hit):
     return hit.get("duration", 0) >= 3 and not any(b in text for b in BAD)
 
 
-def pick_url(v):
-    large = v.get("large") or {}
-    if large.get("url") and (large.get("size") or 0) < 40_000_000 and large.get("width", 0) >= 1280:
-        return large["url"]
-    return (v.get("medium") or {}).get("url") or large.get("url")
+def pick_url(v, min_w=MIN_W):
+    """Sharpest file under 40 MB that is at least min_w wide (short side for vertical clips)."""
+    for k in ("large", "medium"):
+        f = v.get(k) or {}
+        side = max(f.get("width", 0), f.get("height", 0))
+        if f.get("url") and (f.get("size") or 0) < 40_000_000 and side >= min_w:
+            return f["url"]
+    return None
 
 
 def thumb(v):
@@ -92,7 +110,8 @@ def crop916(img, landscape=False):
 def main(job_path, outdir):
     os.makedirs(outdir, exist_ok=True)
     job = json.load(open(job_path, encoding="utf-8"))
-    used = set()
+    used = used_before()
+    print(f"{len(used)} clips used in earlier videos are skipped", flush=True)
     try:
         font = ImageFont.truetype("DejaVuSans-Bold.ttf", 22)
     except Exception:
@@ -121,7 +140,8 @@ def main(job_path, outdir):
                         else:
                             if not ok(hit):
                                 continue
-                            url, th = pick_url(hit["videos"]), thumb(hit["videos"])
+                            url = pick_url(hit["videos"], MIN_W if rnd == 0 else 1280)
+                            th = thumb(hit["videos"])
                         if url and th:
                             used.add(hit["id"])  # never offer the same clip twice in one job
                             taken += 1
