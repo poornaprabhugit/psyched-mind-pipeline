@@ -1,0 +1,505 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "It's eleven at night. You're on the couch, scrolling.",
+     "queries": [
+      "woman scrolling phone on couch at night",
+      "man lying on sofa using smartphone dark room",
+      "face lit by phone screen at night"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "You're not even enjoying it. Same videos, same posts. Your eyes feel tired.",
+     "queries": [
+      "bored woman scrolling phone",
+      "tired man rubbing eyes holding phone",
+      "close up thumb scrolling smartphone screen"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "So you put the phone down. Good.",
+     "queries": [
+      "woman puts phone down on table",
+      "phone placed face down on sofa",
+      "man sets smartphone aside"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Thirty seconds later, it's back in your hand. It didn't buzz. You didn't decide. Your hand just went.",
+     "queries": [
+      "hand picks up phone from table",
+      "woman reaching for phone on couch",
+      "man grabs smartphone without looking"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "So if the scrolling isn't even fun anymore, what is still pulling your hand?",
+     "queries": [
+      "slow push in hand holding phone",
+      "woman scrolling phone blank expression",
+      "hand reaching toward phone close up"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "This week, we've been building up to that question.",
+     "queries": [
+      "clock on wall night",
+      "living room lamp evening",
+      "city apartment window night"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "On Tuesday, we saw that dopamine is the pull. It's about wanting something, not enjoying it.",
+     "queries": [
+      "phone notification lights up on table",
+      "woman looking at phone excited",
+      "smartphone screen lighting up dark"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "On Thursday, we saw that a habit is what's left when you no longer need the pull.",
+     "queries": [
+      "woman walking after lunch",
+      "man tying shoes",
+      "person brushing teeth morning routine"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "Tonight, we put the two together.",
+     "queries": [
+      "woman on sofa looking at phone in hand",
+      "man staring at phone thinking",
+      "phone in hand close up couch"
+     ]
+    },
+    {
+     "n": 10,
+     "text": "Four studies answer it. And the last one points to one small thing you can try tonight, the second your hand starts to move.",
+     "queries": [
+      "hand hovering over phone",
+      "finger about to touch phone screen",
+      "woman hand stops before picking up phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Start with the phone itself.",
+     "queries": [
+      "smartphone on wooden table",
+      "phone lying on desk close up",
+      "black smartphone on table"
+     ]
+    },
+    {
+     "n": 12,
+     "text": "Two researchers in London gave thirty-seven young adults small cameras to wear, and filmed about two hundred hours of their everyday life.",
+     "queries": [
+      "young people using phones in cafe",
+      "students with smartphones London street",
+      "young man using phone on bus"
+     ]
+    },
+    {
+     "n": 13,
+     "text": "Then they looked at what started each of the more than eleven hundred times someone used their phone.",
+     "queries": [
+      "crowd of people looking at their phones",
+      "office worker picks up phone",
+      "woman checks phone at desk"
+     ]
+    },
+    {
+     "n": 14,
+     "text": "Only eleven percent started with a notification. Eighty-nine percent started with the person. No buzz. No sound. Just a hand.",
+     "queries": [
+      "hand picks up silent phone",
+      "woman picks up phone at work without notification",
+      "man reaching for phone in kitchen"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "One person later said: I don't even remember picking it up.",
+     "queries": [
+      "woman watching laptop screen surprised",
+      "man watching video on laptop",
+      "person looking at laptop thinking"
+     ]
+    },
+    {
+     "n": 16,
+     "text": "On Tuesday, the buzz was the signal. But most of the time, there is no buzz. Something else is the signal now.",
+     "queries": [
+      "phone on table not ringing",
+      "quiet smartphone screen off",
+      "woman glancing at phone on desk"
+     ]
+    },
+    {
+     "n": 17,
+     "text": "Pause for a second. Think of the last time you picked up your phone today without a buzz. Where were you? What were you doing just before?",
+     "queries": [
+      "woman pausing thinking eyes closed",
+      "man looking up thinking",
+      "person standing still thinking in kitchen"
+     ]
+    },
+    {
+     "n": 18,
+     "text": "Hold on to that moment. We'll come back to it.",
+     "queries": [
+      "woman nodding slightly",
+      "man smiles thinking",
+      "hand on chin thinking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 19,
+     "text": "So why would a hand keep reaching for something that has stopped feeling good?",
+     "queries": [
+      "hand reaching into bowl of chips",
+      "woman bored eating snack",
+      "man reaching for snack without looking"
+     ]
+    },
+    {
+     "n": 20,
+     "text": "A team in California had thirty-two adults press keys on a computer to win chocolate candies or corn chips, some for one day, some for three days.",
+     "queries": [
+      "person pressing keys on keyboard",
+      "colorful chocolate candies",
+      "bowl of corn chips"
+     ]
+    },
+    {
+     "n": 21,
+     "text": "Then they ate one of the snacks until they didn't enjoy it anymore, and went back to the keys.",
+     "queries": [
+      "woman eating chips until full",
+      "man pushes plate away full",
+      "person eating chocolate candies"
+     ]
+    },
+    {
+     "n": 22,
+     "text": "After one day, people pressed less for the snack they were tired of. That makes sense. They didn't want it anymore.",
+     "queries": [
+      "woman shakes head no to food",
+      "finger pressing key slowly",
+      "man refuses snack"
+     ]
+    },
+    {
+     "n": 23,
+     "text": "But after three days, people pressed just as much for the snack they were tired of as for the one they still wanted.",
+     "queries": [
+      "fingers typing fast on keyboard",
+      "hand pressing button repeatedly",
+      "close up keyboard typing"
+     ]
+    },
+    {
+     "n": 24,
+     "text": "Their hands weren't checking anymore. The reward had stopped mattering.",
+     "queries": [
+      "hands typing automatically",
+      "person typing while looking away",
+      "man typing without looking at keyboard"
+     ]
+    },
+    {
+     "n": 25,
+     "text": "That may be your eleven p.m. scroll. You've done it so many times that the action no longer checks whether it's fun.",
+     "queries": [
+      "woman scrolling phone in bed at night",
+      "thumb scrolling social media",
+      "man in bed with phone light"
+     ]
+    },
+    {
+     "n": 26,
+     "text": "But if the reward isn't in control anymore, then what is? To find out, scientists looked inside the brain.",
+     "queries": [
+      "scientist in lab coat at microscope",
+      "researcher looking at computer data in lab",
+      "brain MRI scan on screen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 27,
+     "text": "At MIT, Ann Graybiel's team recorded brain cells in rats learning a maze shaped like a T. A sound told them to turn left or right, and a bit of chocolate waited at the end.",
+     "queries": [
+      "white lab rat",
+      "rat in maze",
+      "laboratory rat running"
+     ]
+    },
+    {
+     "n": 28,
+     "text": "The cells were in the striatum, deep in the brain. It's one of the areas where Tuesday's rats lost their dopamine.",
+     "queries": [
+      "brain model anatomy",
+      "human brain model rotating",
+      "neuroscience lab brain model"
+     ]
+    },
+    {
+     "n": 29,
+     "text": "As the rats learned the maze, the activity changed. It bunched up at the start of the run, and at the end.",
+     "queries": [
+      "rat running",
+      "mouse running fast",
+      "rat close up whiskers"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "The response to the turn in the middle got weaker. As if the brain had packed the whole run into one chunk. Go. Done.",
+     "queries": [
+      "light switch on off",
+      "door opening and closing",
+      "start stop button press"
+     ]
+    },
+    {
+     "n": 31,
+     "text": "And that new pattern stayed the same for weeks.",
+     "queries": [
+      "calendar pages turning",
+      "days passing timelapse",
+      "sunrise sunset timelapse city"
+     ]
+    },
+    {
+     "n": 32,
+     "text": "Now think of your phone. Pick up, unlock, scroll, put down. After hundreds of times, that may be one chunk too.",
+     "queries": [
+      "hand unlocks phone face id",
+      "person unlocks smartphone with fingerprint",
+      "puts phone back in pocket"
+     ]
+    },
+    {
+     "n": 33,
+     "text": "That's why the very beginning may matter most. Once the chunk starts, the rest just runs.",
+     "queries": [
+      "hand reaching for phone slow motion",
+      "finger touches phone",
+      "woman picks up phone"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "So the habit doesn't need the reward. But what happened to the wanting, all that dopamine from Tuesday? Did it just disappear?",
+     "queries": [
+      "woman looking out window thinking at night",
+      "man sitting alone thinking",
+      "empty couch living room night"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 35,
+     "text": "Not quite. Something seems to stay behind.",
+     "queries": [
+      "footprints in sand",
+      "mark on wall close up",
+      "fingerprint on glass"
+     ]
+    },
+    {
+     "n": 36,
+     "text": "At Johns Hopkins, people searched a screen for a red or a green shape, and one color usually paid five cents, the other just one cent.",
+     "queries": [
+      "person looking at computer screen focused",
+      "red and green lights",
+      "coins on table close up"
+     ]
+    },
+    {
+     "n": 37,
+     "text": "Then the money stopped. Now they searched for a different shape, and they were told to ignore the colors.",
+     "queries": [
+      "woman staring at monitor",
+      "eyes moving close up",
+      "man concentrating at computer"
+     ]
+    },
+    {
+     "n": 38,
+     "text": "But when the old five-cent color showed up, it still grabbed their attention and slowed them down. Only by a split second, but on average, every time.",
+     "queries": [
+      "eye close up looking sideways",
+      "woman eyes glance to side",
+      "red light flashing"
+     ]
+    },
+    {
+     "n": 39,
+     "text": "In a follow-up, people came back days later, some up to three weeks later. The old money color still pulled.",
+     "queries": [
+      "calendar weeks",
+      "person returning to office desk",
+      "man sitting down at computer"
+     ]
+    },
+    {
+     "n": 40,
+     "text": "No more money. No more reward. But the signal that once meant reward kept its pull.",
+     "queries": [
+      "empty wallet",
+      "red traffic light at night",
+      "phone glowing on sofa"
+     ]
+    },
+    {
+     "n": 41,
+     "text": "Remember Tuesday: dopamine helps the brain learn which signals matter. This study didn't measure dopamine, but it shows a learned signal can keep its pull after the reward stops.",
+     "queries": [
+      "smartphone lighting up on couch",
+      "phone on armrest of sofa",
+      "phone on nightstand next to bed"
+     ]
+    },
+    {
+     "n": 42,
+     "text": "Now go back to the moment you pictured earlier. The place, the time, what you were doing. That was your signal.",
+     "queries": [
+      "woman sitting on couch looking at phone on table",
+      "living room at night lamp",
+      "kitchen counter with phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 43,
+     "text": "So, back to our question. If the scrolling isn't even fun anymore, what is still pulling your hand?",
+     "queries": [
+      "woman scrolling phone on couch at night",
+      "hand holding phone close up dark",
+      "man on sofa with phone"
+     ]
+    },
+    {
+     "n": 44,
+     "text": "At first, it really was the reward. That's the wanting, the dopamine pull from Tuesday.",
+     "queries": [
+      "woman excited reading phone",
+      "man smiling at phone message",
+      "phone notification happy"
+     ]
+    },
+    {
+     "n": 45,
+     "text": "But after hundreds of repeats, the control moved. The situation starts the action. The brain runs it as one chunk. It stops checking whether the reward is still good. And the old signals keep catching your eye.",
+     "queries": [
+      "woman sits on couch picks up phone at night",
+      "hand reaches for phone automatically",
+      "woman unlocks phone without looking"
+     ]
+    },
+    {
+     "n": 46,
+     "text": "Dopamine helps a habit get started. The habit keeps it going, even after the fun is gone.",
+     "queries": [
+      "two paths in park",
+      "sunset fading light",
+      "woman walking away calm"
+     ]
+    },
+    {
+     "n": 47,
+     "text": "So waiting until it stops being fun may not stop it. It already isn't fun.",
+     "queries": [
+      "bored woman on phone",
+      "man yawning holding phone",
+      "tired person in bed phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 48,
+     "text": "So what helps in that first second? Researchers at Duke followed students for one to two weeks as they tried to control habits they didn't want.",
+     "queries": [
+      "students on campus",
+      "student writing in notebook diary",
+      "young woman writing journal"
+     ]
+    },
+    {
+     "n": 49,
+     "text": "For strong habits, people did best when they watched for the moment and thought: don't do it. That went better than avoiding the situation, and much better than doing nothing.",
+     "queries": [
+      "hand raised stop gesture close up",
+      "man shakes head no",
+      "hand pulls back from phone"
+     ]
+    },
+    {
+     "n": 50,
+     "text": "If you want to try what they found, tonight: pick one small habit you'd like less of. When you feel it start, your hand moving, your thumb on the screen, think the words: don't do it. Then notice what happens.",
+     "queries": [
+      "hand stops before picking up phone",
+      "woman puts phone down and smiles",
+      "person leaves phone on table and walks away"
+     ]
+    },
+    {
+     "n": 51,
+     "text": "And if you missed Tuesday's video on what dopamine really does, it's on the screen now. It's the pull behind everything you saw tonight.",
+     "queries": [
+      "phone screen lights up dark room",
+      "woman picks up phone smiling",
+      "city lights at night"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -221,3 +221,8 @@ Evidence: Shorts-feed viewers average 7 s on ~30 s Shorts; only 8 of 34 views we
 - Stock arm 17.9–21.9 s, animated arm 14.3–17.4 s (shorter voice timing after pause tightening; not a test variable, noted for the verdict ~13 Dec).
 - **28 Nov, uploads (in Studio via Chrome):** all 14 Shorts for 30 Nov–6 Dec scheduled with titles, descriptions, tags, playlist, not-for-kids, altered content No. Long 04 scheduled **Sat 28 Nov 18:00** (moved from Sun by the user) with end screen (Subscribe + "Why Your Brain Forgets Things On Purpose"). Related video can only be set once long 04 is public (Studio lists public videos only) → set after 18:00.
 - **Decided 28 Nov (user):** long video every **Saturday 18:00**; no "works in any currency" lines anywhere. Weekly batch task now also writes next Saturday's long-video script.
+
+## Decided 4 Dec (user, ~23:30 Amsterdam)
+- **Long 07 script (Sat 5 Dec) approved** – user: "Ok, good! I'll follow your suggestion" (keep the Sat 5 Dec script as is). Clip search started 4 Dec 23:3x (jobs/2026-12-04-long/search.json); render overnight; upload still needs the user.
+- **Sat 12 Dec long = repetition test** (user agreed to the suggestion): one story built on our two biggest Shorts' concept (repeated word 1,377 / stuck song 1,173 – both repetition), new studies; Tue 8 + Thu 10 stay dopamine & habits. Compare on 19 Dec.
+- User expected next week's scripts (Shorts + Tue/Thu) on Friday to render overnight; they were scheduled for the Sat 07:52 batch. Written in the 4 Dec evening session instead.
