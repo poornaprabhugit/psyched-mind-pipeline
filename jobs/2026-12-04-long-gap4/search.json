@@ -1,0 +1,50 @@
+{
+ "videos": [
+  {
+   "id": "G4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 45,
+     "text": "But after hundreds of repeats, the control moved. The situation starts the action. The brain runs it as one chunk. It stops checking whether the reward is still good. And the old signals keep catching your eye.",
+     "queries": [
+      "hand reaching phone",
+      "phone on armrest",
+      "woman sofa phone evening"
+     ],
+     "photos": true
+    },
+    {
+     "n": 46,
+     "text": "Dopamine helps a habit get started. The habit keeps it going, even after the fun is gone.",
+     "queries": [
+      "phone face down table",
+      "woman relaxing couch book",
+      "sunset window"
+     ],
+     "photos": true
+    },
+    {
+     "n": 49,
+     "text": "For strong habits, people did best when they watched for the moment and thought: don't do it. That went better than avoiding the situation, and much better than doing nothing.",
+     "queries": [
+      "stop hand",
+      "hand stop gesture",
+      "woman stop sign hand"
+     ],
+     "photos": true
+    },
+    {
+     "n": 50,
+     "text": "If you want to try what they found, tonight: pick one small habit you'd like less of. When you feel it start, your hand moving, your thumb on the screen, think the words: don't do it. Then notice what happens.",
+     "queries": [
+      "phone left on table",
+      "woman puts phone away",
+      "phone on desk"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
