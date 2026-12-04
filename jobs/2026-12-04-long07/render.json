@@ -14,8 +14,8 @@
     {
      "text": "You're not even enjoying it. Same videos, same posts. Your eyes feel tired.",
      "clips": [
-      "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4",
-      "https://cdn.pixabay.com/video/2015/09/09/735-138808018_large.mp4"
+      "https://pixabay.com/get/g78c96d0206dad8ef7032cb50fe7b24c72395112497799862bd7e5a113dc947df59a75e81c4dc0c8f515f263284ffd8eaa65054c1f59e4bbb7ed93794a7de95a1_1280.jpg",
+      "https://pixabay.com/get/g53bdbb9ba76f0cf8f20389252b5b6c009b9439495b8a3ab4b867f4a3b6350d4c119984c87ff6e734531557c1be5d53e3db8073c6868a623e712250b9e5c991a8_1280.jpg"
      ]
     },
     {
@@ -40,7 +40,6 @@
     {
      "text": "This week, we've been building up to that question.",
      "clips": [
-      "https://cdn.pixabay.com/video/2022/10/03/133446-757025511_large.mp4",
       "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_large.mp4"
      ]
     },
@@ -256,7 +255,8 @@
     {
      "text": "The response to the turn in the middle got weaker. As if the brain had packed the whole run into one chunk. Go. Done.",
      "clips": [
-      "https://pixabay.com/get/g74a34b555193b9a6446dc6c0739bea70cda525fc5d493db24575df0344a92c9154c4ffe91116fc41d830d61bd8f9dfa44563e156903890c689d24034ae129c26_1280.jpg"
+      "https://pixabay.com/get/g74a34b555193b9a6446dc6c0739bea70cda525fc5d493db24575df0344a92c9154c4ffe91116fc41d830d61bd8f9dfa44563e156903890c689d24034ae129c26_1280.jpg",
+      "https://pixabay.com/get/ge186d23d7d5e01ad561d34c21ebc3519619758c781479bb815119e9f4e60f2960f87b94d3b93e609e22ca8a201655350c7d135dfd6b5b104ede92dd70a772da8_1280.jpg"
      ]
     },
     {
@@ -282,7 +282,6 @@
     {
      "text": "So the habit doesn't need the reward. But what happened to the wanting, all that dopamine from Tuesday? Did it just disappear?",
      "clips": [
-      "https://cdn.pixabay.com/video/2026/11/08/387827_large.mp4",
       "https://cdn.pixabay.com/video/2022/07/05/123168-727221430_large.mp4"
      ]
     }
@@ -392,7 +391,7 @@
      "text": "But after hundreds of repeats, the control moved. The situation starts the action. The brain runs it as one chunk. It stops checking whether the reward is still good. And the old signals keep catching your eye.",
      "clips": [
       "repo:assets/2026-12-04-long/d45_recap.mp4",
-      "https://pixabay.com/get/g8a89a65176f2003746b6aba2020c75f86a4c135052908508ff2079126ef9586cb640f35b0d16606701b5af99414f735f4e1945dbef0764f3fc28292cffdaee51_1280.jpg"
+      "https://pixabay.com/get/g40981a5ab5ace35862f2e055effee2c1a76dbe5d9bd9ac970db02cd07b99cf67cbbfc650caa08871a103cb6779a0c4df7d54f5230e3c72b3d63bd5774ae53797_1280.jpg"
      ]
     },
     {
@@ -484,5 +483,5 @@
    "L6"
   ]
  },
- "note": "long 07 v2: stock added to the card-heavy ending (L45, L46, L49, L50)"
+ "note": "long 07 v3: review round 1 fixes (bored L2, no logo clock, no AI-look lake, real phone photo L45, 2nd clip L30, 14-s cards)"
 }
