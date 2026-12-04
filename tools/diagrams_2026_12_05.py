@@ -4,7 +4,7 @@ Usage: python tools/diagrams_2026_12_05.py <outdir>"""
 import os, subprocess, sys, random
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS, DUR, ANIM = 1920, 1080, 30, 6.0, 1.6
+W, H, FPS, DUR, ANIM = 1920, 1080, 30, 14.0, 1.6
 BG, Y, WHITE, GREY, RED, BLUE, GREEN = (17, 17, 20), (255, 230, 0), (240, 240, 240), (125, 125, 135), (235, 80, 70), (70, 140, 230), (70, 190, 110)
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
