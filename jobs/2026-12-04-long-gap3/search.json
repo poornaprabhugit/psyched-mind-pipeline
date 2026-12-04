@@ -1,0 +1,70 @@
+{
+ "videos": [
+  {
+   "id": "G3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 3,
+     "text": "So you put the phone down. Good.",
+     "queries": [
+      "phone on table",
+      "smartphone on sofa",
+      "phone face down"
+     ],
+     "photos": true
+    },
+    {
+     "n": 19,
+     "text": "So why would a hand keep reaching for something that has stopped feeling good?",
+     "queries": [
+      "potato chips",
+      "chips bowl",
+      "snack hand"
+     ],
+     "photos": true
+    },
+    {
+     "n": 30,
+     "text": "The response to the turn in the middle got weaker. As if the brain had packed the whole run into one chunk. Go. Done.",
+     "queries": [
+      "light switch",
+      "on off switch",
+      "power button"
+     ],
+     "photos": true
+    },
+    {
+     "n": 31,
+     "text": "And that new pattern stayed the same for weeks.",
+     "queries": [
+      "calendar",
+      "calendar page",
+      "planner calendar"
+     ],
+     "photos": true
+    },
+    {
+     "n": 40,
+     "text": "No more money. No more reward. But the signal that once meant reward kept its pull.",
+     "queries": [
+      "empty wallet",
+      "red light night",
+      "phone glowing dark"
+     ],
+     "photos": true
+    },
+    {
+     "n": 51,
+     "text": "And if you missed Tuesday's video on what dopamine really does, it's on the screen now. It's the pull behind everything you saw tonight.",
+     "queries": [
+      "phone dark room",
+      "smartphone night",
+      "phone screen light"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
