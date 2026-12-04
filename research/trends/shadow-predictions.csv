@@ -1,18 +1,18 @@
 week_of,item,type,strategist_band,batch_band,actual_day1,strategist_hit,batch_hit,baseline_band,baseline_hit,note
-2026-11-30,B01 Lost wallet (Mon 30 Nov 12:00; animated),short,medium,,,,,,,concrete dilemma + $; but animated arm is untested and runs 14-17 s; base rate says medium (6 of 10 last week)
-2026-11-30,B02 Healthy later junk now (Mon 30 Nov 16:00; stock),short,medium,,,,,,,universal food moment; no number on the card
-2026-11-30,B03 Turning down free money (Tue 1 Dec 12:00; stock),short,low,,,,,,,"ultimatum game is a lab game, not a daily moment; abstract money Shorts ($75K 40, old stuff 56, tips 18) sat low"
-2026-11-30,B04 Takes longer (Tue 1 Dec 16:00; animated),short,medium,,,,,,,very relatable; card is a number question students know
-2026-11-30,B05 Stranger on the train (Wed 2 Dec 12:00; animated),short,medium,,,,,,,social moment; no tension in the first frame
-2026-11-30,B06 Drive 20 min to save $5 (Wed 2 Dec 16:00; stock),short,high,,,,,,,"yes/no money question the viewer answers in 1 s, like lost ticket (669) and free chocolate (902); 16:00 slot did best last week"
-2026-11-30,B07 Pre-checked box (Thu 3 Dec 12:00; stock),short,low,,,,,,,defaults/nudge is a form-filling moment; weak pull in the first second
-2026-11-30,B08 Text an old friend (Thu 3 Dec 16:00; animated),short,medium,,,,,,,"warm, relatable; no surprise number"
-2026-11-30,B09 Experience vs thing (Fri 4 Dec 12:00; animated),short,medium,,,,,,,similar idea (spend $40) did 146
-2026-11-30,B10 Scarf vs coat (Fri 4 Dec 16:00; stock),short,medium,,,,,,,$ contrast card but needs a second to parse
-2026-11-30,B11 Thank-you note (Sat 5 Dec 12:00; stock),short,medium,,,,,,,gentle; Saturday 12:00 mid-range so far
-2026-11-30,B12 Ordering after friends (Sat 5 Dec 16:00; animated),short,medium,,,,,,,restaurant moment everyone has had
-2026-11-30,B13 Best vs good-enough job (Sun 6 Dec 12:00; animated),short,low,,,,,,,job search is abstract; correlational study; no visual hook
-2026-11-30,B14 Coin flip (Sun 6 Dec 16:00; stock),short,medium,,,,,,,curiosity gap is decent but the payoff is a big-life-choice story
-2026-11-30,Long 05 What Dopamine Really Does (Tue 1 Dec 18:00),long,low,,,,,,,long 02 = 5 views and long 03 = 4 views after 1+ week; search title helps but no subscriber base (11 subs) to seed it
-2026-11-30,Long 06 How Long It Really Takes to Build a Habit (Thu 3 Dec 18:00),long,low,,,,,,,same reach problem; searched words (habit) may add a few search views
-2026-11-30,Long 07 trial video 3 (Sat 5 Dec 18:00; script due 4 Dec),long,low,,,,,,,same reach problem; script not written yet
+2026-11-30,B01 Lost wallet (Mon 30 Nov 12:00; animated),short,medium,high,34 (low),no,no,medium,no,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. concrete dilemma + $; but animated arm is untested and runs 14-17 s; base rate says medium (6 of 10 last week)"
+2026-11-30,B02 Healthy later junk now (Mon 30 Nov 16:00; stock),short,medium,medium,17 (low),no,no,medium,no,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. universal food moment; no number on the card"
+2026-11-30,B03 Turning down free money (Tue 1 Dec 12:00; stock),short,low,medium,58 (medium),no,yes,medium,yes,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. ultimatum game is a lab game, not a daily moment; abstract money Shorts ($75K 40, old stuff 56, tips 18) sat low"
+2026-11-30,B04 Takes longer (Tue 1 Dec 16:00; animated),short,medium,medium,99 (medium),yes,yes,medium,yes,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. very relatable; card is a number question students know"
+2026-11-30,B05 Stranger on the train (Wed 2 Dec 12:00; animated),short,medium,medium,101 (medium),yes,yes,medium,yes,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. social moment; no tension in the first frame"
+2026-11-30,B06 Drive 20 min to save $5 (Wed 2 Dec 16:00; stock),short,high,high,45 (low),no,no,medium,no,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. yes/no money question the viewer answers in 1 s, like lost ticket (669) and free chocolate (902); 16:00 slot did best last week"
+2026-11-30,B07 Pre-checked box (Thu 3 Dec 12:00; stock),short,low,low,21 (low),yes,yes,medium,no,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. defaults/nudge is a form-filling moment; weak pull in the first second"
+2026-11-30,B08 Text an old friend (Thu 3 Dec 16:00; animated),short,medium,medium,14 (low),no,no,medium,no,"WEEK 0, NOT BLIND (made 28 Nov as day-7 call); graded on day-1 4 Dec. warm, relatable; no surprise number"
+2026-11-30,B09 Experience vs thing (Fri 4 Dec 12:00; animated),short,medium,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). similar idea (spend $40) did 146"
+2026-11-30,B10 Scarf vs coat (Fri 4 Dec 16:00; stock),short,medium,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). $ contrast card but needs a second to parse"
+2026-11-30,B11 Thank-you note (Sat 5 Dec 12:00; stock),short,medium,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). gentle; Saturday 12:00 mid-range so far"
+2026-11-30,B12 Ordering after friends (Sat 5 Dec 16:00; animated),short,medium,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). restaurant moment everyone has had"
+2026-11-30,B13 Best vs good-enough job (Sun 6 Dec 12:00; animated),short,low,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). job search is abstract; correlational study; no visual hook"
+2026-11-30,B14 Coin flip (Sun 6 Dec 16:00; stock),short,medium,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). curiosity gap is decent but the payoff is a big-life-choice story"
+2026-11-30,Long 05 What Dopamine Really Does (Tue 1 Dec 18:00),long,low,n/a (batch made no long-video call),2 (low),yes,,low,yes,"WEEK 0, NOT BLIND; long baseline = low (all earlier longs low on day 1). long 02 = 5 views and long 03 = 4 views after 1+ week; search title helps but no subscriber base (11 subs) to seed it"
+2026-11-30,Long 06 How Long It Really Takes to Build a Habit (Thu 3 Dec 18:00),long,low,n/a (batch made no long-video call),3 (low),yes,,low,yes,"WEEK 0, NOT BLIND; long baseline = low (all earlier longs low on day 1). same reach problem; searched words (habit) may add a few search views"
+2026-11-30,Long 07 trial video 3 (Sat 5 Dec 18:00; script due 4 Dec),long,low,,,,,,,"WEEK 0, NOT BLIND; not yet gradable on 4 Dec (day-1 pending). same reach problem; script not written yet"
