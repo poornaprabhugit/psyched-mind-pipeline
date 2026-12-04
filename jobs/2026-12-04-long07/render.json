@@ -391,13 +391,15 @@
     {
      "text": "But after hundreds of repeats, the control moved. The situation starts the action. The brain runs it as one chunk. It stops checking whether the reward is still good. And the old signals keep catching your eye.",
      "clips": [
-      "repo:assets/2026-12-04-long/d45_recap.mp4"
+      "repo:assets/2026-12-04-long/d45_recap.mp4",
+      "https://pixabay.com/get/g8a89a65176f2003746b6aba2020c75f86a4c135052908508ff2079126ef9586cb640f35b0d16606701b5af99414f735f4e1945dbef0764f3fc28292cffdaee51_1280.jpg"
      ]
     },
     {
      "text": "Dopamine helps a habit get started. The habit keeps it going, even after the fun is gone.",
      "clips": [
-      "repo:assets/2026-12-04-long/c46_both.mp4"
+      "repo:assets/2026-12-04-long/c46_both.mp4",
+      "https://pixabay.com/get/g74a5fb2afbfd03a5ab5e08afef6c2f86699e75b12b6ef3012d080a3d89dfbfce9cf34ad184375ad782ee1916fe97538deeaac3adfd640e6de33af7ff0d2cf44c_1280.jpg"
      ]
     },
     {
@@ -435,13 +437,16 @@
     {
      "text": "For strong habits, people did best when they watched for the moment and thought: don't do it. That went better than avoiding the situation, and much better than doing nothing.",
      "clips": [
+      "https://pixabay.com/get/gc7f3ba78bd98dabca583478fd6b0a60ff528165f19f0602d15bb0d23d4039e25b4a225f6038f2eefcaae6605e106c695749f7d198b4add879655454271ec1362_1280.jpg",
       "repo:assets/2026-12-04-long/c49_dont.mp4"
      ]
     },
     {
      "text": "If you want to try what they found, tonight: pick one small habit you'd like less of. When you feel it start, your hand moving, your thumb on the screen, think the words: don't do it. Then notice what happens.",
      "clips": [
-      "repo:assets/2026-12-04-long/c50_try.mp4"
+      "https://pixabay.com/get/g1c871f316524412bafe302208415a130257268664b16f4081b0e7fda87d5b23edd25b1e0370db0bccef33bef0bcdb1d84b28b310e9648f7908808bd683e8e925_1280.jpg",
+      "repo:assets/2026-12-04-long/c50_try.mp4",
+      "https://pixabay.com/get/g4629cb72ef3c86adeeadc44994d2f0056447ebceb555b73391a5be8403c92a7f6bbd03e6c88ea9dea63805e9e2b0f52920ecafa75fdbfbfc13a50fc9f73215aa_1280.jpg"
      ]
     },
     {
@@ -479,5 +484,5 @@
    "L6"
   ]
  },
- "note": "long 07 Sat 5 Dec, first real-look stock long (approved 4 Dec)"
+ "note": "long 07 v2: stock added to the card-heavy ending (L45, L46, L49, L50)"
 }
