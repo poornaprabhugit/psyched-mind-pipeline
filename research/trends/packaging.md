@@ -73,3 +73,18 @@ Source: research/trend-2026-12-03.json (20 channels, last 50 uploads each; outli
 | 5 Powerful Psychology Rules That Make People Respect and Value You More (ZmTZN_Aom7A, 27 Nov) | Businessmarket (266K) | 269,063 vs 70,290 = 3.8x | "N powerful rules that make people…" | title only | unknown | 6s (quirk) | Short |
 | Daily Morning Gratitude \| Short Affirmations (NdcIrIWPsEk, 29 Nov) | Wake Me Up (323K) | 34,228 vs 11,343 = 3.0x | routine + format label | title only | unknown | 1:15 | Short (likely) |
 Pattern this run: long-video outliers pair a **deadline (Before 2027) with a short time promise (30 days)**; Shorts keep using a number + personal-stakes question.
+
+### 2026-12-04 (trend-2026-12-04.json; window since 27 Nov; hooks/thumbnails not in the data – title only)
+| Title (videoId, date) | Channel (subs) | views vs median = Nx | title pattern | hook / first line | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| If Your Crush Say "Hi" 🤫 #psychology #shorts (WEe-7tsJC88, 27 Nov) – update | @unlockthemindyt (101K) | 1.84M vs 391K = 4.7x | conditional "If [person] does X" + emoji | title only | unknown | 39s | Short |
+| He Only Needed to Hear One Answer #relationships #brokentrust #selfrespect (xm7RztGwZI8, 29 Nov) | @thealphamind-z1c (1.14M) | 1.17M vs 228K = 5.2x | curiosity-gap story ("only needed…") | title only | unknown | 59s | Short |
+| Their Entire Case Fell Apart the Moment He Spoke #powerofwords #communication (WXvlxaBokkU, 1 Dec) | @thealphamind-z1c (1.14M) | 1.07M vs 228K = 4.7x | dramatic outcome statement | title only | unknown | 60s | Short |
+| 8 Sadhguru Teachings That Can Completely Transform Your Life & Mindset (-njQ5EWqqpE, 27 Nov) | @businessmarket5218 (267K) | 1.02M vs 60K = 16.9x | "N [guru] teachings that can transform…" | title only | unknown | 6s (quirk) | Short |
+| Chanakya's Age-Wise Life Lessons: What You Must Do at Every Stage of Life (JjdWFtawvYU, 29 Nov) | @businessmarket5218 (267K) | 704K vs 60K = 11.7x | famous figure + "what you must do at every stage" | title only | unknown | 6s (quirk) | Short |
+| 5 Life Lessons by Rameshbhai Oza That Can Bring Peace, Wisdom & Happiness (xYy-W_Oc4b4, 1 Dec) | @businessmarket5218 (267K) | 660K vs 60K = 10.9x | numbered list + guru name + 3 benefits | title only | unknown | 6s (quirk) | Short |
+| 7 Money Habits That Keep Poor People Broke (_L0syyOC23E, 28 Nov) | @businessmarket5218 (267K) | 446K vs 60K = 7.4x | numbered list + "poor people" contrast | title only | unknown | 6s (quirk) | Short |
+| 5 Sigma Rules to Become Rich (-mgaJSS0_M4, 30 Nov) | @businessmarket5218 (267K) | 401K vs 60K = 6.6x | numbered "rules" | title only | unknown | 6s (quirk) | Short |
+| किसी के सहारे अपनी जिंदगी मत बांध लेना \| Misaligned Dependency Trap (KEI-BxFQjdw, 1 Dec) | @deeplifeleson (110K) | 240K vs 76K = 3.1x | Hindi imperative + "\| <concept> Trap" | title only ("Don't tie your life to someone else's support") | unknown | 2:07 | Short |
+| How to Stop Feeling Sleepy While Studying? (5 Simple Habits) (UB1x3WaLwwE, 28 Nov) | @scienceandfuneducation (1.99M) | 188K vs 25K = 7.6x | "How to…?" question + "(N Simple Habits)" | title only | unknown | 15:39 | Long |
+Pattern this run: English Shorts outliers are **relationship curiosity-gap stories** (no study); India outliers are **numbered lists with a famous name or a contrast** ("poor people", "every stage of life"); the only dopamine hit in the data is the Hindi "**<X> Trap**" naming (1.58M, 6 Nov). Long: "How to…? (N Simple Habits)" for students in exam season.
