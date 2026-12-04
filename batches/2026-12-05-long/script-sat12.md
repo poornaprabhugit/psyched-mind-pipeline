@@ -23,34 +23,34 @@ Pattern notes (research/trends/packaging.md): outliers pair an everyday "does th
 - **A – the loop:** real stock frame of a woman at a kitchen sink or desk, eyes shut, hands pressed to her temples, mid-annoyance (a song she can't stop). Warm, busy background. Text (yellow #FFE600 on a dark band): **"ALL. DAY. LONG."** – adds the "it won't leave" feeling, doesn't repeat the title. Frame from the L4 clip once picked.
 - **B – the word:** tight close-up of a man's face, mouth open mid-word, eyebrows pulled together in confusion; plain light background (high contrast, looks nothing like A). Text: **"MILK? MILK? MILK?"** – the do-it-now from L1, invites the viewer to try it. Frame from the L1–L3 clips.
 
-**Open question (asked 0:19, answered 4:08–4:57):** *Why does repeating something make a song stick, but make a word fall apart?*
+**Open question (asked 0:19, answered 4:06–4:56):** *Why does repeating something make a song stick, but make a word fall apart?*
 
 **Format:** real Pixabay film clips (Full HD+), each matched literally to its line, every clip new to the channel (search.py skips earlier jobs); our layer: study/number cards (🟨) and code-drawn diagrams (DIAGRAM, same style as tools/diagrams_2026_11_21.py: #111114 background, #FFE600 accents, above the subtitle zone). Voice en-US-ChristopherNeural +10%. 1920×1080, −14 LUFS, cut every 3–6 s, a hard visual change at every [RE-HOOK]. **No music under L2 or the song lines** (no song audio at all – we only name songs; no copyrighted music).
-**Length:** 947 words ≈ 6:01 at 157 wpm (≈ 6:10–6:30 rendered). Timestamps are estimates; reset them from the render.
+**Length:** 943 words ≈ 6:00 at 157 wpm (≈ 6:10–6:30 rendered). Timestamps are estimates; reset them from the render.
 **One story:** one ordinary day – a word you repeat goes strange, a song you never chose plays all day – followed through four studies to one answer: slow repeats build a loop, fast repeats wear out a link.
 **Safety:** research findings only. No medical advice, no OCD/clinical claims, no "cure". The narrator never claims to be an expert. Disclosure: Altered content = No (real stock + standard TTS).
 
 ## 2 · Re-hook check (playbook §6 – no gap > 90 s, every loop paid off)
 | Mark | Time | Type | Paid off at |
 |---|---|---|---|
-| L6 | 0:25 | open loop – "one of them found what people say actually helps" | L41–L44 (4:57–5:51) |
-| L11 | 0:56 | question – why *that* song? | L12–L16 (1:03–1:43) |
-| L17 | 1:43 | twist + question – catchy isn't enough; what makes it *stuck*? | L18–L23 (1:53–2:46) |
-| L24 | 2:46 | twist – repetition builds songs… so why does "milk" break? | L25–L32 (2:52–3:58) |
-| L33 | 3:58 | do-it-now – hum the song you thought of; notice it has no meaning to check | L38 (4:43) |
-| L40 | 4:57 | question – what helps when the loop won't stop? (re-opens L6) | L41–L44 |
-| L44 | 5:39 | [TRY TODAY] | – |
+| L6 | 0:25 | open loop – "one of them found what people say actually helps" | L41–L44 (4:56–5:50) |
+| L11 | 0:57 | question – why *that* song? | L12–L16 (1:03–1:42) |
+| L17 | 1:42 | twist + question – catchy isn't enough; what makes it *stuck*? | L18–L23 (1:52–2:45) |
+| L24 | 2:45 | twist – repetition builds songs… so why does "milk" break? | L25–L32 (2:51–3:56) |
+| L33 | 3:56 | do-it-now – hum the song you thought of; notice it has no meaning to check | L38 (4:41) |
+| L40 | 4:56 | question – what helps when the loop won't stop? (re-opens L6) | L41–L44 |
+| L44 | 5:37 | [TRY TODAY] | – |
 
-Gaps after the opening: 31 / 47 / 63 / 72 / 59 / 42 s – none over 90 s. The open question (0:19, repeated as a card at 4:08) is answered at 4:08–4:57. Every loop is paid off.
+Gaps after the opening: 32 / 45 / 63 / 71 / 60 / 41 s – none over 90 s. The open question (0:19, repeated as a card at 4:06) is answered at 4:06–4:56. Every loop is paid off.
 
 ## 3 · Chapters (estimated)
 0:00 Why your brain gets stuck on repeat
 0:32 Almost everyone gets them
 1:03 What makes a song sticky
-1:43 New songs, on repeat
-2:46 Why "milk" falls apart
-4:08 The answer
-4:57 What people say helps
+1:42 New songs, on repeat
+2:45 Why "milk" falls apart
+4:06 The answer
+4:56 What people say helps
 
 ## 4 · Script
 Legend: **L#** line · `m:ss` estimated start · 🔎 2–3 Pixabay queries (the visible everyday action) · 🟨 our on-screen layer (STUDY/NUMBER CARD or code-drawn DIAGRAM). Lines without 🟨 are stock only.
@@ -65,7 +65,7 @@ Legend: **L#** line · `m:ss` estimated start · 🔎 2–3 Pixabay queries (the
 &nbsp;&nbsp;🔎 "pouring milk into glass" · "milk carton in fridge" · "woman drinking milk kitchen"  
 &nbsp;&nbsp;🟨 **CARD: MILK MILK MILK… (word repeats, letters slowly drift apart)**  
 
-**L3** `0:07` Around now, it stops sounding like a word. It's just a strange noise.  
+**L3** `0:07` Around now, it may stop sounding like a word. It's just a strange noise.  
 &nbsp;&nbsp;🔎 "confused man frowning" · "woman puzzled expression close up" · "person tilting head confused"  
 
 **L4** `0:12` A song stuck in your head does the opposite. It repeats all day, and it won't fall apart.  
@@ -98,151 +98,151 @@ Legend: **L#** line · `m:ss` estimated start · 🔎 2–3 Pixabay queries (the
 &nbsp;&nbsp;🔎 "man playing guitar at home" · "woman listening to music with headphones on bus" · "girl practicing piano"  
 &nbsp;&nbsp;🟨 **CARD: more music → more stuck songs (a link, not a cause)**  
 
-**[RE-HOOK 0:56 – question (why that song?)]** · visual change: hard cut
-**L11** `0:56` So a stuck song is normal. But why that song? Why not the one you actually love?  
+**[RE-HOOK 0:57 – question (why that song?)]** · visual change: hard cut
+**L11** `0:57` So a stuck song is normal. But why that song? Why not the one you actually love?  
 &nbsp;&nbsp;🔎 "woman scrolling music playlist on phone" · "man choosing song on phone" · "car radio dial close up"  
 
 
 ### 2 · What makes a song sticky (1:03)
 
-**L12** `1:03` Music researchers in the UK asked three thousand people to name the songs that got stuck in their heads. Then they compared a hundred of those songs with a hundred similar songs nobody named.  
+**L12** `1:03` Music researchers asked three thousand people to name the songs that got stuck in their heads. Then they compared a hundred of those songs with a hundred similar songs nobody named.  
 &nbsp;&nbsp;🔎 "sheet music close up" · "music producer at mixing desk" · "vinyl records on shelf"  
 &nbsp;&nbsp;🟨 **STUDY CARD: 3,000 people · 100 stuck songs vs 100 similar songs (Jakubowski et al., 2017)**  
 
-**L13** `1:16` The stuck songs were usually faster. And their shape was common: the tune goes up, then comes back down, like "Twinkle, Twinkle, Little Star".  
+**L13** `1:15` The stuck songs were usually faster. And their shape was common: the tune goes up, then comes back down, like "Twinkle, Twinkle, Little Star".  
 &nbsp;&nbsp;🔎 "mother singing to baby" · "child playing toy xylophone" · "fingers playing piano keys close up"  
 &nbsp;&nbsp;🟨 **DIAGRAM: melody line rises, then falls (an arch) · label "faster + common shape"**  
 
-**L14** `1:25` But they also had something unexpected: a surprising jump, or more repeated notes than a normal pop song.  
+**L14** `1:24` But they also had something unexpected: a surprising jump, or more repeated notes than a normal pop song.  
 &nbsp;&nbsp;🔎 "singer hitting high note" · "guitarist playing on stage" · "drummer hitting drums close up"  
 &nbsp;&nbsp;🟨 **DIAGRAM (same arch): one sudden jump + a run of repeated dots**  
 
-**L15** `1:32` Easy to follow, with one small surprise. That may be what makes a tune easy for your brain to replay.  
+**L15** `1:31` Easy to follow, with one small surprise. That may be what makes a tune easy for your brain to replay.  
 &nbsp;&nbsp;🔎 "woman singing along in car" · "man singing in shower" · "friends singing together at party"  
 
-**L16** `1:40` The song named most often? Lady Gaga's "Bad Romance".  
+**L16** `1:39` The song named most often? Lady Gaga's "Bad Romance".  
 &nbsp;&nbsp;🔎 "dance club crowd lights" · "woman dancing in living room" · "concert crowd hands up"  
 &nbsp;&nbsp;🟨 **CARD: Most named: "Bad Romance" (no audio)**  
 
-**[RE-HOOK 1:43 – twist + question (catchy isn't enough – what makes it stuck?)]** · visual change: new card / hard cut
-**L17** `1:43` But a catchy tune isn't the whole story. So what turns a catchy song into a stuck one? One team tested it with brand-new songs.  
+**[RE-HOOK 1:42 – twist + question (catchy isn't enough – what makes it stuck?)]** · visual change: new card / hard cut
+**L17** `1:42` But a catchy tune isn't the whole story. So what turns a catchy song into a stuck one? One team tested it with brand-new songs.  
 &nbsp;&nbsp;🔎 "person putting on headphones" · "headphones on desk" · "student with headphones in library"  
 
 
-### 3 · New songs, on repeat (1:53)
+### 3 · New songs, on repeat (1:52)
 
-**L18** `1:53` They played forty-four people the choruses of four new songs, each looped one to four times. The next day, people tried to remember short strings of numbers while each song played, and just after.  
+**L18** `1:52` They played forty-four people the choruses of four new songs, each looped one to four times. The next day, people tried to remember short strings of numbers while each song played, and just after.  
 &nbsp;&nbsp;🔎 "young woman listening with headphones at computer" · "numbers on computer screen" · "person typing numbers on keyboard"  
 &nbsp;&nbsp;🟨 **STUDY CARD: 44 people · 4 new songs · each looped 1–4 times · next day: number memory test (Killingly & Lacherez, 2023)**  
 
-**L19** `2:06` About half said one of those songs had come back on its own between the two visits. A song they had never heard until the day before.  
+**L19** `2:05` About half said one of those songs had come back on its own between the two visits. A song they had never heard until the day before.  
 &nbsp;&nbsp;🔎 "woman humming while cooking" · "man humming walking to work" · "woman brushing teeth humming"  
 &nbsp;&nbsp;🟨 **NUMBER CARD: 52% – a brand-new song came back by itself**  
 
-**L20** `2:16` And the more times a song had been played, the more it tended to get in the way of remembering the numbers. It wasn't the same for every song.  
+**L20** `2:15` And the more times a song had been played, the more it tended to get in the way of remembering the numbers. It wasn't the same for every song.  
 &nbsp;&nbsp;🔎 "frustrated man at computer" · "woman losing focus at desk" · "person rubbing forehead at laptop"  
 &nbsp;&nbsp;🟨 **DIAGRAM: 4 bars (played 1× / 2× / 3× / 4×) – trend up, "tended to"; small note "varied by song". Pattern only, no made-up values**  
 
-**L21** `2:27` By the second day, people also felt more like singing along to all four songs.  
+**L21** `2:26` By the second day, people also felt more like singing along to all four songs.  
 &nbsp;&nbsp;🔎 "woman singing along with headphones" · "man tapping steering wheel singing" · "girl singing into hairbrush"  
 
-**L22** `2:33` That may be your morning. A chorus you heard a few times yesterday, now playing while you try to focus.  
+**L22** `2:32` That may be your morning. A chorus you heard a few times yesterday, now playing while you try to focus.  
 &nbsp;&nbsp;🔎 "woman at office desk distracted" · "man trying to concentrate on laptop" · "student reading book distracted"  
 
 **L23** `2:40` So for songs, repetition builds something. Each repeat may make the loop a little stronger.  
 &nbsp;&nbsp;🔎 "stacking blocks one by one" · "bricklayer laying bricks" · "hands building tower of stones"  
 &nbsp;&nbsp;🟨 **CARD: SONG + repeats → a stronger loop**  
 
-**[RE-HOOK 2:46 – twist (then why does "milk" break?)]** · visual change: new card / hard cut
-**L24** `2:46` But then why does repeating "milk" do the opposite? Shouldn't the word get stronger too?  
+**[RE-HOOK 2:45 – twist (then why does "milk" break?)]** · visual change: new card / hard cut
+**L24** `2:45` But then why does repeating "milk" do the opposite? Shouldn't the word get stronger too?  
 &nbsp;&nbsp;🔎 "glass of milk on table" · "milk carton close up" · "confused woman looking at milk"  
 
 
-### 4 · Why "milk" falls apart (2:52)
+### 4 · Why "milk" falls apart (2:51)
 
-**L25** `2:52` In a study we covered in a Short, people who said a word out loud for fifteen seconds rated it as less meaningful afterward.  
+**L25** `2:51` In a study we covered in a Short, people who said a word out loud for fifteen seconds rated it as less meaningful afterward.  
 &nbsp;&nbsp;🔎 "man speaking slowly mouth close up" · "woman repeating words to herself" · "person talking alone in room"  
 &nbsp;&nbsp;🟨 **CARD: From our Short: 15 seconds out loud → less meaning**  
 
-**L26** `3:01` But what exactly wears out? The sound? The meaning? Or something in between?  
+**L26** `3:00` But what exactly wears out? The sound? The meaning? Or something in between?  
 &nbsp;&nbsp;🔎 "frayed rope close up" · "old worn shoe sole" · "thread breaking close up"  
 
-**L27** `3:06` Two researchers in the US showed people a category word, like "fruit", ten times in one short block. Each time, people decided fast: does the next word, like "apple", belong to it?  
+**L27** `3:05` Two researchers showed people a category word, like "fruit", ten times in one short block. Each time, people decided fast: does the next word, like "apple", belong to it?  
 &nbsp;&nbsp;🔎 "bowl of fruit on table" · "person clicking mouse fast at computer" · "apple on kitchen counter"  
 &nbsp;&nbsp;🟨 **DIAGRAM: screen – "FRUIT" → "APPLE?" → ✓ / ✗ · "×10 in one block" (Tian & Huber, 2010)**  
 
-**L28** `3:18` At first they got faster. But by the last few repeats, they were slower than with fresh categories.  
+**L28** `3:16` At first they got faster. But by the last few repeats, they were slower than with fresh categories.  
 &nbsp;&nbsp;🔎 "finger pressing key slowly" · "woman hesitating at computer" · "hand hovering over keyboard"  
 &nbsp;&nbsp;🟨 **DIAGRAM (same): speed line – faster early, slower by the last repeats**  
 
-**L29** `3:25` Then two changes. When only the meaning repeated, with a new fruit word each time, there was no slowdown.  
+**L29** `3:23` Then two changes. When only the meaning repeated, with a new fruit word each time, there was no slowdown.  
 &nbsp;&nbsp;🔎 "pear apple banana on table" · "fruit stand at market" · "hand picking fruit from bowl"  
 &nbsp;&nbsp;🟨 **DIAGRAM: PEAR → APPLE, GRAPE → APPLE… "same meaning, new word = no slowdown"**  
 
-**L30** `3:32` And when people only checked if two words were the same word, the repeated word didn't slow them down either.  
+**L30** `3:30` And when people only checked if two words were the same word, the repeated word didn't slow them down either.  
 &nbsp;&nbsp;🔎 "two matching signs side by side" · "woman comparing two papers" · "person checking list with pen"  
 &nbsp;&nbsp;🟨 **DIAGRAM: APPLE = APPLE? "same word, no meaning check = no slowdown"**  
 
-**L31** `3:40` So the word wasn't broken, and the meaning wasn't broken. What got tired seems to be the link between them.  
+**L31** `3:38` So the word wasn't broken, and the meaning wasn't broken. What got tired seems to be the link between them.  
 &nbsp;&nbsp;🔎 "plug pulled from socket" · "hands letting go of each other" · "loose cable close up"  
 &nbsp;&nbsp;🟨 **DIAGRAM: "MILK" (word) ——link—— 🥛 (meaning); the link fades, both ends stay**  
 
-**L32** `3:48` That may be what you felt at the start. You could still hear "milk". You still know what milk is. The two just stopped connecting so easily.  
+**L32** `3:46` That may be what you felt at the start. You could still hear "milk". You still know what milk is. The two just stopped connecting so easily.  
 &nbsp;&nbsp;🔎 "woman pouring milk into coffee" · "milk in glass close up" · "man shrugging confused"  
 
-**[RE-HOOK 3:58 – do-it-now (hum the song; pays off at L38)]** · visual change: new card / hard cut
-**L33** `3:58` Now try this. Quietly hum the song you thought of earlier. Notice that you don't need to think about what it means. It just plays.  
+**[RE-HOOK 3:56 – do-it-now (hum the song; pays off at L38)]** · visual change: new card / hard cut
+**L33** `3:56` Now try this. Quietly hum the song you thought of earlier. Notice that you don't need to think about what it means. It just plays.  
 &nbsp;&nbsp;🔎 "woman humming eyes closed" · "man humming quietly at desk" · "person humming while walking"  
 &nbsp;&nbsp;🟨 **DO-IT-NOW CARD: Hum your stuck song. Does it need a meaning?**  
 
 
-### 5 · The answer (4:08)
+### 5 · The answer (4:06)
 
-**L34** `4:08` Back to our question. Why does repeating make a song stick, but make a word fall apart?  
+**L34** `4:06` Back to our question. Why does repeating make a song stick, but make a word fall apart?  
 &nbsp;&nbsp;🔎 "woman eyes closed hands on temples" · "man staring out window" · "person in kitchen thinking"  
 &nbsp;&nbsp;🟨 **QUESTION CARD (same as L5)**  
 
-**L35** `4:14` Putting these studies together, the difference may be what gets repeated, and how fast.  
+**L35** `4:12` Putting these studies together, the difference may be what gets repeated, and how fast.  
 &nbsp;&nbsp;🔎 "clock second hand close up" · "sand timer" · "metronome swinging"  
 
-**L36** `4:19` The song repeats over minutes and days. Yesterday, this morning, in a store. Each time, your memory of the sound may get a little stronger, until your brain can play it on its own.  
+**L36** `4:17` The song repeats over minutes and days. Yesterday, this morning, in a store. Each time, your memory of the sound may get a little stronger, until your brain can play it on its own.  
 &nbsp;&nbsp;🔎 "shopping in supermarket" · "woman with earbuds walking morning" · "radio in kitchen"  
 
-**L37** `4:32` The word repeats two or three times a second. The same link from sound to meaning fires again and again, with no break, and it gets tired.  
+**L37** `4:30` The word repeats two or three times a second. The same link from sound to meaning fires again and again, with no break, and it may get tired.  
 &nbsp;&nbsp;🔎 "man speaking fast close up" · "woman talking quickly" · "metronome fast"  
 
-**L38** `4:43` And a stuck song is mostly just sound, often only a short piece. A word only works if it points to a meaning.  
+**L38** `4:41` And a stuck song is mostly just sound, often only a short piece. A word only works if it points to a meaning.  
 &nbsp;&nbsp;🔎 "music speaker close up" · "woman pointing at object" · "hand pointing at glass of milk"  
 
-**L39** `4:51` Same brain, same repetition. Slow repeats build a loop. Fast repeats wear out a link.  
+**L39** `4:50` Same brain, same repetition. Slow repeats build a loop. Fast repeats wear out a link.  
 &nbsp;&nbsp;🔎 "woman humming dishes smiling" · "man repeating word puzzled" · "kitchen morning light"  
 &nbsp;&nbsp;🟨 **DIAGRAM (recap): SLOW repeats → builds a LOOP (song) · FAST repeats → tires a LINK (word)**  
 
 
-### 6 · What people say helps (4:57)
+### 6 · What people say helps (4:56)
 
-**[RE-HOOK 4:57 – question (what helps? re-opens the L6 loop)]** · visual change: hard cut
-**L40** `4:57` So what helps when the loop won't stop? In a study we covered in a Short, chewing gum made a stuck song come back less often.  
+**[RE-HOOK 4:56 – question (what helps? re-opens the L6 loop)]** · visual change: hard cut
+**L40** `4:56` So what helps when the loop won't stop? In a study we covered in a Short, chewing gum made a stuck song come back less often.  
 &nbsp;&nbsp;🔎 "woman chewing gum" · "man chewing gum close up" · "pack of chewing gum on table"  
 &nbsp;&nbsp;🟨 **CARD: From our Short: gum → song comes back less often**  
 
-**L41** `5:07` In two online surveys, researchers sorted over a thousand reports of what people do when a song is stuck. A common one: play the whole song, to finish the small piece that keeps looping.  
+**L41** `5:06` In two online surveys, researchers sorted over a thousand reports of what people do when a song is stuck. A common one: play the whole song, to finish the small piece that keeps looping.  
 &nbsp;&nbsp;🔎 "person reading on laptop" · "woman pressing play on phone" · "man listening to song with headphones"  
 &nbsp;&nbsp;🟨 **STUDY CARD: 1,046 reports · 2 surveys (Williamson et al., 2014)**  
 
-**L42** `5:20` And the most popular and effective reactions people reported were seeking out the song, or distracting themselves with other music or words.  
+**L42** `5:19` And the most popular and effective reactions people reported were seeking out the song, or distracting themselves with other music or words.  
 &nbsp;&nbsp;🔎 "woman searching song on phone" · "man reading book on couch" · "friends talking at table"  
 &nbsp;&nbsp;🟨 **CARD: Most reported: find the song · or other music / words**  
 
-**L43** `5:29` That sounds backwards after everything we just saw. But remember, what loops is usually a short piece. And these are people's own reports, not a lab test.  
+**L43** `5:27` That sounds backwards after everything we just saw. But remember, what loops is usually a short piece. And these are people's own reports, not a lab test.  
 &nbsp;&nbsp;🔎 "woman raising eyebrows surprised" · "man smiling at phone" · "person shrugging smiling"  
 
 **[TRY TODAY]** · visual change: new card / hard cut
-**L44** `5:39` If you want to try what they reported: next time a song loops in your head, play it once, all the way to the end. Then notice whether the loop goes quiet.  
+**L44** `5:37` If you want to try what they reported: next time a song loops in your head, play it once, all the way to the end. Then notice whether the loop goes quiet.  
 &nbsp;&nbsp;🔎 "woman listening to song with eyes closed headphones" · "man taking off headphones relaxed" · "quiet kitchen woman smiling"  
 &nbsp;&nbsp;🟨 **TRY TODAY CARD: Song stuck? Play it once – to the end. Notice.**  
 
-**L45** `5:51` Your brain holds on to a song it never asked for. But it also lets go of things on purpose. That's this video, on the screen now.  
+**L45** `5:50` Your brain holds on to a song it never asked for. But it also lets go of things on purpose. That's this video, on the screen now.  
 &nbsp;&nbsp;🔎 "woman walking into kitchen forgetting" · "person standing in doorway" · "keys on table"  
 &nbsp;&nbsp;🟨 **END SCREEN: long 03 "Why Your Brain Forgets Things On Purpose" + Subscribe (last ~8 s)**  
 
@@ -267,10 +267,10 @@ Chapters
 0:00 Why your brain gets stuck on repeat
 0:32 Almost everyone gets them
 1:03 What makes a song sticky
-1:43 New songs, on repeat
-2:46 Why "milk" falls apart
-4:08 The answer
-4:57 What people say helps
+1:42 New songs, on repeat
+2:45 Why "milk" falls apart
+4:06 The answer
+4:56 What people say helps
 
 Sources
 - Liikkanen, L. A. (2012). Musical activities predispose to involuntary musical imagery. Psychology of Music, 40(2), 236–256. https://doi.org/10.1177/0305735611406578
