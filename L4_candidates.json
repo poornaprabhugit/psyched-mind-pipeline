@@ -1,0 +1,653 @@
+{
+ "id": "L4",
+ "lines": [
+  {
+   "n": 35,
+   "text": "Not quite. Something seems to stay behind.",
+   "candidates": [
+    {
+     "pixabay_id": 4722,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_small.jpg",
+     "page": "https://pixabay.com/videos/id-4722/",
+     "tags": "beach, feet, sand, walking, vacation, holidays, summer, foot, travel, sea, water, tropical, barefoot, relaxation, relax, ocean, people, nature, leisure, coast, person, coastline, lifestyle, outdoor, legs, walk, seaside, footprint, seashore, landscape, surf",
+     "duration": 12,
+     "query": "footprints in sand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 201386,
+     "url": "https://cdn.pixabay.com/video/2024/02/21/201386-915375342_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/21/201386-915375342_small.jpg",
+     "page": "https://pixabay.com/videos/id-201386/",
+     "tags": "footprint, sea, ocean, waves, beach, sunset, water, sky, travel, sunrise, seascape, landscape, sand, nature",
+     "duration": 11,
+     "query": "footprints in sand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213026,
+     "url": "https://cdn.pixabay.com/video/2024/05/22/213026_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/22/213026_small.jpg",
+     "page": "https://pixabay.com/videos/id-213026/",
+     "tags": "ocean, waves, rocks, sand, coast",
+     "duration": 25,
+     "query": "footprints in sand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10953,
+     "url": "https://cdn.pixabay.com/video/2017/07/25/10953-226983371_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/25/10953-226983371_small.jpg",
+     "page": "https://pixabay.com/videos/id-10953/",
+     "tags": "daisy, flower, one, close-up, garden, wildflowers",
+     "duration": 16,
+     "query": "mark on wall close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17285,
+     "url": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_small.jpg",
+     "page": "https://pixabay.com/videos/id-17285/",
+     "tags": "wheat, wheat field, nature, agriculture, field, summer, grain, cereals, cornfield, spike, plant, close up, staple food, wheat grains, yellow, wind, wind blowing through wheat",
+     "duration": 28,
+     "query": "mark on wall close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151629,
+     "url": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_small.jpg",
+     "page": "https://pixabay.com/videos/id-151629/",
+     "tags": "rain, raindrops, close-up, spring, heavy rain",
+     "duration": 30,
+     "query": "mark on wall close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3612,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_small.jpg",
+     "page": "https://pixabay.com/videos/id-3612/",
+     "tags": "glass maker, glass blower, melting, making, molten, hot, glow, warm, glowing, material, heat, work, glass, blower, worker, temperature, fire, flame, tube",
+     "duration": 13,
+     "query": "fingerprint on glass",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189290,
+     "url": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_small.jpg",
+     "page": "https://pixabay.com/videos/id-189290/",
+     "tags": "raindrop, drops, rain, window, window glass, wet, glass",
+     "duration": 27,
+     "query": "fingerprint on glass",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "At Johns Hopkins, people searched a screen for a red or a green shape, and one color usually paid five cents, the other just one cent.",
+   "candidates": [
+    {
+     "pixabay_id": 36503,
+     "url": "https://cdn.pixabay.com/video/2020/04/18/36503-427607440_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/18/36503-427607440_small.jpg",
+     "page": "https://pixabay.com/videos/id-36503/",
+     "tags": "computer, technology, digital, internet, scifi, display, code, programming, screen",
+     "duration": 16,
+     "query": "person looking at computer screen focused",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22355,
+     "url": "https://cdn.pixabay.com/video/2019/03/26/22355-326843270_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/26/22355-326843270_small.jpg",
+     "page": "https://pixabay.com/videos/id-22355/",
+     "tags": "notebook, mac, computer, macbook, laptop, screen, work, apple, internet, monitor, business, office, google, keyboard, open, pc, presentation",
+     "duration": 11,
+     "query": "person looking at computer screen focused",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37844,
+     "url": "https://cdn.pixabay.com/video/2020/05/02/37844-415200781_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/02/37844-415200781_small.jpg",
+     "page": "https://pixabay.com/videos/id-37844/",
+     "tags": "traffic light, city, green, yellow, red, traffic, traffic lights, crossing, signal, light, circuit, light signal, rules of the road, bicycle traffic light",
+     "duration": 6,
+     "query": "red and green lights",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 232169,
+     "url": "https://cdn.pixabay.com/video/2024/09/19/232169_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/19/232169_small.jpg",
+     "page": "https://pixabay.com/videos/id-232169/",
+     "tags": "traffic lights, red, yellow, green, lights, traffic, stop, attention",
+     "duration": 9,
+     "query": "red and green lights",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 94174,
+     "url": "https://cdn.pixabay.com/video/2021/11/01/94174-643067577_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/01/94174-643067577_small.jpg",
+     "page": "https://pixabay.com/videos/id-94174/",
+     "tags": "traffic lights, traffic, road, city, stop, red, green, driving",
+     "duration": 37,
+     "query": "red and green lights",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 372503,
+     "url": "https://cdn.pixabay.com/video/2026/08/25/372503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/25/372503_small.jpg",
+     "page": "https://pixabay.com/videos/id-372503/",
+     "tags": "bumblebee, sunflower, insect, nature, close up",
+     "duration": 18,
+     "query": "coins on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28860,
+     "url": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_small.jpg",
+     "page": "https://pixabay.com/videos/id-28860/",
+     "tags": "night, city, city lights, lights, blurry, blur, background, backdrop, colorful, traffic, cars, red, beautiful wallpaper, close up, macro, detail, outside, bokeh, circles, road, midnight, black, cinematic, dark",
+     "duration": 14,
+     "query": "coins on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37144,
+     "url": "https://cdn.pixabay.com/video/2020/04/25/37144-413256576_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/25/37144-413256576_small.jpg",
+     "page": "https://pixabay.com/videos/id-37144/",
+     "tags": "bee, oilseed rape, blossom, bloom, field, agriculture, honey, insect, spring, pollination, beekeeping, close up, honey bee, colorful, heaven, pollen, flora, season, yellow, summer, colour, wing, macro",
+     "duration": 24,
+     "query": "coins on table close up",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Then the money stopped. Now they searched for a different shape, and they were told to ignore the colors.",
+   "candidates": [
+    {
+     "pixabay_id": 62595,
+     "url": "https://cdn.pixabay.com/video/2021/01/21/62595-504654720_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/21/62595-504654720_small.jpg",
+     "page": "https://pixabay.com/videos/id-62595/",
+     "tags": "wolf, tongue, licking, predator, canine, zoo, outdoor, forest, wolves, pack, yellow eyes, staring, cautious",
+     "duration": 27,
+     "query": "woman staring at monitor",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62911,
+     "url": "https://cdn.pixabay.com/video/2021/01/25/62911-505080489_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/25/62911-505080489_small.jpg",
+     "page": "https://pixabay.com/videos/id-62911/",
+     "tags": "wolf, pet, carnivore, canine, predator, dog, staring, stare, wild, animal, wildlife, mammal, looking, scared, wilderness, hunter, fur, head, eyes, netherlands, forest",
+     "duration": 13,
+     "query": "woman staring at monitor",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26170,
+     "url": "https://cdn.pixabay.com/video/2019/08/20/26170-357512340_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/20/26170-357512340_small.jpg",
+     "page": "https://pixabay.com/videos/id-26170/",
+     "tags": "wolf, animal, wildlife, predator, wolves, nature, wild, canine, grey, hunter, atmosphere, atmospheric, carnivores, fur, mammal, staring",
+     "duration": 42,
+     "query": "woman staring at monitor",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 176207,
+     "url": "https://cdn.pixabay.com/video/2023/08/15/176207-855196216_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/15/176207-855196216_small.jpg",
+     "page": "https://pixabay.com/videos/id-176207/",
+     "tags": "bird, pelican, eye, beak, animal, close up",
+     "duration": 9,
+     "query": "eyes moving close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198,
+     "url": "https://cdn.pixabay.com/video/2015/08/10/198-135846853_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/198-135846853_small.jpg",
+     "page": "https://pixabay.com/videos/id-198/",
+     "tags": "escalators, moving stairs, moving stairway, moving staircase, shopping center, up, down, automatic, machine, transport",
+     "duration": 15,
+     "query": "eyes moving close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39992,
+     "url": "https://cdn.pixabay.com/video/2020/05/24/39992-424360916_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/24/39992-424360916_small.jpg",
+     "page": "https://pixabay.com/videos/id-39992/",
+     "tags": "lizard, close up, iguana, reptile, wildlife, reptiles, dandruff, scaly, eye",
+     "duration": 18,
+     "query": "eyes moving close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122229,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_small.jpg",
+     "page": "https://pixabay.com/videos/id-122229/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "man concentrating at computer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122230,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_small.jpg",
+     "page": "https://pixabay.com/videos/id-122230/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 11,
+     "query": "man concentrating at computer",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "But when the old five-cent color showed up, it still grabbed their attention and slowed them down. Only by a split second, but on average, every time.",
+   "candidates": [
+    {
+     "pixabay_id": 4915,
+     "url": "https://cdn.pixabay.com/video/2016/09/03/4915-181329605_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/03/4915-181329605_small.jpg",
+     "page": "https://pixabay.com/videos/id-4915/",
+     "tags": "cat, head, game, black, animal, eyes, pet, close-up",
+     "duration": 16,
+     "query": "eye close up looking sideways",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26168,
+     "url": "https://cdn.pixabay.com/video/2019/08/20/26168-357512333_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/20/26168-357512333_small.jpg",
+     "page": "https://pixabay.com/videos/id-26168/",
+     "tags": "wolf, canine, animal, wildlife, pet, predator, mammal, wolves, nature, wild, fur, lupus, carnivore, dog, beast, portrait, grey, outdoors, close up, yellow eyes",
+     "duration": 63,
+     "query": "eye close up looking sideways",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 165886,
+     "url": "https://cdn.pixabay.com/video/2023/06/05/165886-833532208_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/05/165886-833532208_small.jpg",
+     "page": "https://pixabay.com/videos/id-165886/",
+     "tags": "stork, white stork, beak, animal, portrait, close up, park, zoo, eye, plumage",
+     "duration": 13,
+     "query": "eye close up looking sideways",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 231754,
+     "url": "https://cdn.pixabay.com/video/2024/09/16/231754_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/16/231754_small.jpg",
+     "page": "https://pixabay.com/videos/id-231754/",
+     "tags": "ocean, sea, waves, beach, water, side, nature",
+     "duration": 14,
+     "query": "woman eyes glance to side",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 231752,
+     "url": "https://cdn.pixabay.com/video/2024/09/16/231752_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/16/231752_small.jpg",
+     "page": "https://pixabay.com/videos/id-231752/",
+     "tags": "ocean, sea, waves, beach, water, side, nature",
+     "duration": 5,
+     "query": "woman eyes glance to side",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 135138,
+     "url": "https://cdn.pixabay.com/video/2022/10/16/135138-761273464_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/16/135138-761273464_small.jpg",
+     "page": "https://pixabay.com/videos/id-135138/",
+     "tags": "horror, ghostly, fear, eyes, woman, anxious, dark",
+     "duration": 14,
+     "query": "woman eyes glance to side",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16459,
+     "url": "https://cdn.pixabay.com/video/2018/05/26/16459-272487477_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/26/16459-272487477_small.jpg",
+     "page": "https://pixabay.com/videos/id-16459/",
+     "tags": "poppy field, red poppy, flower, red flower, plant, nature, poppies, meadow flower, spring flower, wildflower, mood, summer flowers, red, flora",
+     "duration": 32,
+     "query": "red light flashing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2800,
+     "url": "https://cdn.pixabay.com/video/2016/04/14/2800-162896281_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/14/2800-162896281_small.jpg",
+     "page": "https://pixabay.com/videos/id-2800/",
+     "tags": "ant, nighttime, active, red ant, red, bite",
+     "duration": 18,
+     "query": "red light flashing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "In a follow-up, people came back days later, some up to three weeks later. The old money color still pulled.",
+   "candidates": [
+    {
+     "pixabay_id": 23879,
+     "url": "https://cdn.pixabay.com/video/2019/05/22/23879-337972820_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/05/22/23879-337972820_small.jpg",
+     "page": "https://pixabay.com/videos/id-23879/",
+     "tags": "holy week, holy, bible, god, jesus, christian, gospel, church, shepherd, christ",
+     "duration": 30,
+     "query": "calendar weeks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14306,
+     "url": "https://cdn.pixabay.com/video/2018/02/14/14306-256171738_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/14/14306-256171738_small.jpg",
+     "page": "https://pixabay.com/videos/id-14306/",
+     "tags": "pancake week, pancakes, girl, is eating",
+     "duration": 24,
+     "query": "calendar weeks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 59526,
+     "url": "https://cdn.pixabay.com/video/2020/12/17/59526-493557968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/17/59526-493557968_small.jpg",
+     "page": "https://pixabay.com/videos/id-59526/",
+     "tags": "ornament, santa claus, christmas, new year, celebration, traditional, religion, calendar, december, decor, decoration, candles, flame, oil lamp, tradition",
+     "duration": 35,
+     "query": "calendar weeks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131989,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_small.jpg",
+     "page": "https://pixabay.com/videos/id-131989/",
+     "tags": "to write, to study, work, desk, office, feel, men, task, issue, student, school",
+     "duration": 19,
+     "query": "person returning to office desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19454,
+     "url": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_small.jpg",
+     "page": "https://pixabay.com/videos/id-19454/",
+     "tags": "macbook, apple, macbook air, technology, mac, notebook, office, business, desk, computer, laptop",
+     "duration": 20,
+     "query": "person returning to office desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46688,
+     "url": "https://cdn.pixabay.com/video/2020/08/08/46688-448489485_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/08/46688-448489485_small.jpg",
+     "page": "https://pixabay.com/videos/id-46688/",
+     "tags": "mouse, blue, illuminated, scroll, computer, technology, light, office, hardware, desk, workplace",
+     "duration": 19,
+     "query": "person returning to office desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 191159,
+     "url": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_small.jpg",
+     "page": "https://pixabay.com/videos/id-191159/",
+     "tags": "gull, bird, snow, plumage, sitting, winter, wildlife",
+     "duration": 10,
+     "query": "man sitting down at computer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10839,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10839-226625003_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10839-226625003_small.jpg",
+     "page": "https://pixabay.com/videos/id-10839/",
+     "tags": "typing, keyboard, notebook, computer, technology, laptop, internet, communication, wireless, network, pc, office, device, digital, working, sitting, networking",
+     "duration": 16,
+     "query": "man sitting down at computer",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "No more money. No more reward. But the signal that once meant reward kept its pull.",
+   "candidates": [
+    {
+     "pixabay_id": 42057,
+     "url": "https://cdn.pixabay.com/video/2020/06/14/42057-431422943_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/14/42057-431422943_small.jpg",
+     "page": "https://pixabay.com/videos/id-42057/",
+     "tags": "abandoned, house, empty, building, old, mood, decay, architecture, ruin, lapsed, broken",
+     "duration": 26,
+     "query": "empty wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63749,
+     "url": "https://cdn.pixabay.com/video/2021/02/01/63749-507811827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/01/63749-507811827_small.jpg",
+     "page": "https://pixabay.com/videos/id-63749/",
+     "tags": "abandoned, building, ruins, old, decay, architecture, destruction, barricaded, empty",
+     "duration": 17,
+     "query": "empty wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63750,
+     "url": "https://cdn.pixabay.com/video/2021/02/01/63750-507811837_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/01/63750-507811837_small.jpg",
+     "page": "https://pixabay.com/videos/id-63750/",
+     "tags": "abandoned, building, old, decay, architecture, destruction, ruins, barricaded, empty",
+     "duration": 20,
+     "query": "empty wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 248417,
+     "url": "https://cdn.pixabay.com/video/2024/12/23/248417_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/23/248417_small.jpg",
+     "page": "https://pixabay.com/videos/id-248417/",
+     "tags": "cars, architecture, bosphorus, bosphorus bridge, evening rush, horizon, urban, urban landscape, cityscape, traffic, landmark, europe, link, engineering, continents, red lights, metropolis, cultural crossroads, shimmering lights, bridge at night, bridge lights, nightlife, night view, city lights",
+     "duration": 7,
+     "query": "red traffic light at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13441,
+     "url": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_small.jpg",
+     "page": "https://pixabay.com/videos/id-13441/",
+     "tags": "lights, houses, streets, sissach, sissacher flue, snow, snow landscape, night, time lapse, timelapse, daybreak, move, vehicles, night shot, light traces, landscape, wintry, winter landscape, outlook, new zealand, traffic, strassem traffic, blue hour",
+     "duration": 27,
+     "query": "red traffic light at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21116,
+     "url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_small.jpg",
+     "page": "https://pixabay.com/videos/id-21116/",
+     "tags": "seoul, street, night, neon, traffic, lights, road, cars, vehicles, people, movement, live wallpaper",
+     "duration": 7,
+     "query": "red traffic light at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1971,
+     "url": "https://cdn.pixabay.com/video/2016/01/24/1971-152947486_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/01/24/1971-152947486_small.jpg",
+     "page": "https://pixabay.com/videos/id-1971/",
+     "tags": "fireplace, fire, flames, warmth, warm, heat, glowing, burning, hearth, cosy, campfire, camping",
+     "duration": 10,
+     "query": "phone glowing on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129543,
+     "url": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_small.jpg",
+     "page": "https://pixabay.com/videos/id-129543/",
+     "tags": "cat, pet, house, home, sofa, cute, adorable, animal",
+     "duration": 15,
+     "query": "phone glowing on sofa",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Remember Tuesday: dopamine helps the brain learn which signals matter. This study didn't measure dopamine, but it shows a learned signal can keep its pull after the reward stops.",
+   "candidates": [
+    {
+     "pixabay_id": 118497,
+     "url": "https://cdn.pixabay.com/video/2022/05/28/118497-715426654_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/28/118497-715426654_small.jpg",
+     "page": "https://pixabay.com/videos/id-118497/",
+     "tags": "ethnographic museum, trees on the roof, meadow, grass, city, grass on the roof, curved square, hungary, budapest",
+     "duration": 15,
+     "query": "phone on armrest of sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172687,
+     "url": "https://cdn.pixabay.com/video/2023/07/21/172687-849651731_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/21/172687-849651731_small.jpg",
+     "page": "https://pixabay.com/videos/id-172687/",
+     "tags": "couple, massage, wellness, spa, bed, unwind, sport",
+     "duration": 14,
+     "query": "phone on nightstand next to bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 179765,
+     "url": "https://cdn.pixabay.com/video/2023/09/09/179765-862771679_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/09/179765-862771679_small.jpg",
+     "page": "https://pixabay.com/videos/id-179765/",
+     "tags": "bees, flower bed, mountain aster, insects, nature",
+     "duration": 9,
+     "query": "phone on nightstand next to bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 269445,
+     "url": "https://cdn.pixabay.com/video/2025/04/02/269445_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/02/269445_small.jpg",
+     "page": "https://pixabay.com/videos/id-269445/",
+     "tags": "watercourse, water, blossoms, on the water, bach, nature",
+     "duration": 33,
+     "query": "phone on armrest of sofa",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "text": "Now go back to the moment you pictured earlier. The place, the time, what you were doing. That was your signal.",
+   "candidates": [
+    {
+     "pixabay_id": 253475,
+     "url": "https://cdn.pixabay.com/video/2025/01/19/253475_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/19/253475_small.jpg",
+     "page": "https://pixabay.com/videos/id-253475/",
+     "tags": "sunrise, fog, mist, fog ceiling, nature, landscape, on the wisenberg",
+     "duration": 30,
+     "query": "woman sitting on couch looking at phone on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 67009,
+     "url": "https://cdn.pixabay.com/video/2021/03/05/67009-521230907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/05/67009-521230907_small.jpg",
+     "page": "https://pixabay.com/videos/id-67009/",
+     "tags": "swans, couple, on the water, animals, birds, fauna, plumage, white, beak",
+     "duration": 20,
+     "query": "woman sitting on couch looking at phone on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107425,
+     "url": "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_small.jpg",
+     "page": "https://pixabay.com/videos/id-107425/",
+     "tags": "business, office, laptop, communication, woman, computer, work, businesswoman, female, technology, young, worker, sitting, internet, caucasian, girl, working, workplace, typing, beautiful wallpaper, online, women, table, lady, background, wood",
+     "duration": 16,
+     "query": "woman sitting on couch looking at phone on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 90453,
+     "url": "https://cdn.pixabay.com/video/2021/10/01/90453-626004965_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/01/90453-626004965_small.jpg",
+     "page": "https://pixabay.com/videos/id-90453/",
+     "tags": "snowfall, lamp, snow, winter, night, cold, light",
+     "duration": 27,
+     "query": "living room at night lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11186,
+     "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_small.jpg",
+     "page": "https://pixabay.com/videos/id-11186/",
+     "tags": "lamp, kerosene, flashlight, fire, old, antiques",
+     "duration": 11,
+     "query": "living room at night lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200941,
+     "url": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_small.jpg",
+     "page": "https://pixabay.com/videos/id-200941/",
+     "tags": "lamp, torch, look for, night, darkness",
+     "duration": 28,
+     "query": "living room at night lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213748,
+     "url": "https://cdn.pixabay.com/video/2024/05/26/213748_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/26/213748_small.jpg",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "tags": "egg, food, protein, breakfast, healthy, kitchen",
+     "duration": 10,
+     "query": "kitchen counter with phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7243,
+     "url": "https://cdn.pixabay.com/video/2017/01/12/7243-199191000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/12/7243-199191000_small.jpg",
+     "page": "https://pixabay.com/videos/id-7243/",
+     "tags": "gauge, device, counter, timer, explosion, countdown, decometer, decca, wiring, triggering, timing, detonator, detonation, destruction, ebw, clock, analog, display, deadline, pointer",
+     "duration": 55,
+     "query": "kitchen counter with phone",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

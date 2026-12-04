@@ -1,0 +1,693 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 11,
+   "text": "Start with the phone itself.",
+   "candidates": [
+    {
+     "pixabay_id": 211636,
+     "url": "https://cdn.pixabay.com/video/2024/05/12/211636_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/12/211636_small.jpg",
+     "page": "https://pixabay.com/videos/id-211636/",
+     "tags": "woman, smartphone, communication, mobile, internet, technology, digital",
+     "duration": 10,
+     "query": "smartphone on wooden table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204526,
+     "url": "https://cdn.pixabay.com/video/2024/03/17/204526-924780709_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/17/204526-924780709_small.jpg",
+     "page": "https://pixabay.com/videos/id-204526/",
+     "tags": "smartphone, cellphone, text, message, woman, discuss, technology",
+     "duration": 9,
+     "query": "smartphone on wooden table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130720,
+     "url": "https://cdn.pixabay.com/video/2022/09/09/130720-748234348_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/09/130720-748234348_small.jpg",
+     "page": "https://pixabay.com/videos/id-130720/",
+     "tags": "girl, model, smartphone, technology, young, lifestyle, freedom",
+     "duration": 15,
+     "query": "smartphone on wooden table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13100,
+     "url": "https://cdn.pixabay.com/video/2017/11/28/13100-245530611_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/28/13100-245530611_small.jpg",
+     "page": "https://pixabay.com/videos/id-13100/",
+     "tags": "universe, jar, colourful, experiment, close-up, particles, oil, ink, water, abstract, galaxy, pouring",
+     "duration": 53,
+     "query": "phone lying on desk close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 199545,
+     "url": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_small.jpg",
+     "page": "https://pixabay.com/videos/id-199545/",
+     "tags": "beef, patty, hamburger, burger, grill, electric grill, meal, flesh, tasty, close up, food",
+     "duration": 7,
+     "query": "phone lying on desk close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 232538,
+     "url": "https://cdn.pixabay.com/video/2024/09/21/232538_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/21/232538_small.jpg",
+     "page": "https://pixabay.com/videos/id-232538/",
+     "tags": "keyboard, writing, digital, technology, desk, hardware, job, electronics, computing",
+     "duration": 12,
+     "query": "phone lying on desk close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131161,
+     "url": "https://cdn.pixabay.com/video/2022/09/13/131161-749706760_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/13/131161-749706760_small.jpg",
+     "page": "https://pixabay.com/videos/id-131161/",
+     "tags": "mobile, cellular, technology, communications, iphone, talk, friends, message, conversation, smartphone",
+     "duration": 24,
+     "query": "black smartphone on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 168343,
+     "url": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_small.jpg",
+     "page": "https://pixabay.com/videos/id-168343/",
+     "tags": "message, smartphone, mobile, lifestyle, technology, phone, communication, connection, gadget",
+     "duration": 11,
+     "query": "black smartphone on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Two researchers in London gave thirty-seven young adults small cameras to wear, and filmed about two hundred hours of their everyday life.",
+   "candidates": [
+    {
+     "pixabay_id": 1049,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_small.jpg",
+     "page": "https://pixabay.com/videos/id-1049/",
+     "tags": "relaxing, sitting, lake, shore, outdoors, beach, people, young, person, lifestyle, relaxation, relax, leisure",
+     "duration": 10,
+     "query": "young people using phones in cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "alone, person, man, people, guitar, sing, lonely, child, love, guy, happy, young, river, life, freedom, streets, night, light, sky, outdoor",
+     "duration": 24,
+     "query": "young people using phones in cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 156,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/156-135737598_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/156-135737598_small.jpg",
+     "page": "https://pixabay.com/videos/id-156/",
+     "tags": "internet cafe, library, workstations, computers, notebooks, students, learning, working, studying, people, university, blur",
+     "duration": 12,
+     "query": "young people using phones in cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202368,
+     "url": "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_small.jpg",
+     "page": "https://pixabay.com/videos/id-202368/",
+     "tags": "london eye, london, england, landmark, tourism, attraction, architecture, sky, river, thames, uk, sightseeing, famous, cityscape, urban, night",
+     "duration": 10,
+     "query": "students with smartphones London street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21470,
+     "url": "https://cdn.pixabay.com/video/2019/02/16/21470-318172498_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/16/21470-318172498_small.jpg",
+     "page": "https://pixabay.com/videos/id-21470/",
+     "tags": "street, architecture, greenwich chapel, painted hall, london, england",
+     "duration": 21,
+     "query": "students with smartphones London street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27023,
+     "url": "https://cdn.pixabay.com/video/2019/09/19/27023-361798579_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/19/27023-361798579_small.jpg",
+     "page": "https://pixabay.com/videos/id-27023/",
+     "tags": "london, building, people, walking, street, busy",
+     "duration": 61,
+     "query": "students with smartphones London street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3135,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3135-166335908_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3135-166335908_small.jpg",
+     "page": "https://pixabay.com/videos/id-3135/",
+     "tags": "smartphone, businessman, mobile, people, phone, technology, person, communication, business, internet, man, app, business phone, person on phone, cell, man on phone, texting, message, using, professional, on the phone, telephone, mobile phone, mobile app",
+     "duration": 24,
+     "query": "young man using phone on bus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38590,
+     "url": "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_small.jpg",
+     "page": "https://pixabay.com/videos/id-38590/",
+     "tags": "street, bus, village bus, stop, city, road, people, transportation, travel, car",
+     "duration": 49,
+     "query": "young man using phone on bus",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Then they looked at what started each of the more than eleven hundred times someone used their phone.",
+   "candidates": [
+    {
+     "pixabay_id": 41315,
+     "url": "https://cdn.pixabay.com/video/2020/06/07/41315-429396382_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/07/41315-429396382_small.jpg",
+     "page": "https://pixabay.com/videos/id-41315/",
+     "tags": "singapore, people, street, crowd, city, night",
+     "duration": 11,
+     "query": "crowd of people looking at their phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 127690,
+     "url": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_small.jpg",
+     "page": "https://pixabay.com/videos/id-127690/",
+     "tags": "road, street, crowd, people, urban, city",
+     "duration": 18,
+     "query": "crowd of people looking at their phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3614,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3614-172488336_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3614-172488336_small.jpg",
+     "page": "https://pixabay.com/videos/id-3614/",
+     "tags": "crowd, people, many, city, town, downtown, walking, pedestrians, consumers",
+     "duration": 15,
+     "query": "crowd of people looking at their phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7269,
+     "url": "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_small.jpg",
+     "page": "https://pixabay.com/videos/id-7269/",
+     "tags": "office, secretary, business, work, woman, businesswoman, people, job, professional, person, worker, desk, corporate, young, workplace, computer, female, manager, employee, girl, phone, technology, modern, busy, success, adult, occupation, reception, caucasian, boss, assistant, sitting",
+     "duration": 16,
+     "query": "office worker picks up phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4737,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_small.jpg",
+     "page": "https://pixabay.com/videos/id-4737/",
+     "tags": "paperwork, office, copier, worker, working, office job, printer, paper, print, photocopier, fax, scanner, secretary",
+     "duration": 14,
+     "query": "office worker picks up phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6389,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6389-191704465_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6389-191704465_small.jpg",
+     "page": "https://pixabay.com/videos/id-6389/",
+     "tags": "office, beautiful wallpaper, desk, work, bokeh, blur, background, people, workers, business, computer, table, room, technology, work space, start-up, corporate",
+     "duration": 13,
+     "query": "office worker picks up phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 345244,
+     "url": "https://cdn.pixabay.com/video/2026/04/08/345244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/08/345244_small.jpg",
+     "page": "https://pixabay.com/videos/id-345244/",
+     "tags": "kingfisher, bird, fauna, river, plugged, at the water's edge, colorful, beak, plumage",
+     "duration": 10,
+     "query": "woman checks phone at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12127,
+     "url": "https://cdn.pixabay.com/video/2017/09/20/12127-235051444_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/09/20/12127-235051444_small.jpg",
+     "page": "https://pixabay.com/videos/id-12127/",
+     "tags": "footage, dawn, city, sunrise, sun, beach, sky, river, nature, water, early morning, clouds, landscape, morning, at dawn",
+     "duration": 7,
+     "query": "woman checks phone at desk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Only eleven percent started with a notification. Eighty-nine percent started with the person. No buzz. No sound. Just a hand.",
+   "candidates": [
+    {
+     "pixabay_id": 37918,
+     "url": "https://cdn.pixabay.com/video/2020/05/02/37918-415925014_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/02/37918-415925014_small.jpg",
+     "page": "https://pixabay.com/videos/id-37918/",
+     "tags": "rest, house, home, quarantine, silent, mood, wake, apartment, nature, wake-up, morning",
+     "duration": 20,
+     "query": "hand picks up silent phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27462,
+     "url": "https://cdn.pixabay.com/video/2019/10/02/27462-363961173_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/02/27462-363961173_small.jpg",
+     "page": "https://pixabay.com/videos/id-27462/",
+     "tags": "mirabelle, mirabelle tree, yellow, orange, fruit, harvest, fall, garden, ripe, pick",
+     "duration": 11,
+     "query": "hand picks up silent phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62385,
+     "url": "https://cdn.pixabay.com/video/2021/01/19/62385-504238707_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/19/62385-504238707_small.jpg",
+     "page": "https://pixabay.com/videos/id-62385/",
+     "tags": "path, fog, mist, haze, forest, morning, early, hiking, walking, panning, 4k, calm, silent",
+     "duration": 23,
+     "query": "hand picks up silent phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4973,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_small.jpg",
+     "page": "https://pixabay.com/videos/id-4973/",
+     "tags": "jigsaw, board, construction, repair, square, pencil, to nag, saw, sawdust, cut off, close-up, carpenter, work",
+     "duration": 17,
+     "query": "woman picks up phone at work without notification",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130652,
+     "url": "https://cdn.pixabay.com/video/2022/09/08/130652-747868389_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/08/130652-747868389_small.jpg",
+     "page": "https://pixabay.com/videos/id-130652/",
+     "tags": "woman, smartphone, education, navigation, lifestyle, mobile, money safe, store, freelance, typing, management, electronic device, business, technology, online, marketing, work, success, fashion",
+     "duration": 16,
+     "query": "woman picks up phone at work without notification",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107635,
+     "url": "https://cdn.pixabay.com/video/2022/02/13/107635-678971100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/13/107635-678971100_small.jpg",
+     "page": "https://pixabay.com/videos/id-107635/",
+     "tags": "rain, man, enjoy, man in rain, love, man raises his arms, heavy rain",
+     "duration": 32,
+     "query": "man reaching for phone in kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 103361,
+     "url": "https://cdn.pixabay.com/video/2022/01/04/103361-662525710_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/01/04/103361-662525710_small.jpg",
+     "page": "https://pixabay.com/videos/id-103361/",
+     "tags": "winter, snow, trees, man, dog, walk, animal, snow landscape, winter landscape, pet, nature, covered in snow",
+     "duration": 12,
+     "query": "man reaching for phone in kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11657,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11657-231758747_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11657-231758747_small.jpg",
+     "page": "https://pixabay.com/videos/id-11657/",
+     "tags": "cooking, prawn, in, sauce, food, seafood, shrimp, meal, cuisine, dinner, fresh, restaurant, nutrition, healthy, dish, kitchen, herb, culinary, recipe, ingredient, menu, prepare, oil, tomato, collage, composition, chef",
+     "duration": 58,
+     "query": "man reaching for phone in kitchen",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "One person later said: I don't even remember picking it up.",
+   "candidates": [
+    {
+     "pixabay_id": 26537,
+     "url": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_small.jpg",
+     "page": "https://pixabay.com/videos/id-26537/",
+     "tags": "video, recording, cinema, camera, image, the media, technology, monitoring, production, notebook, monitor, internet, computer, screen, laptop, people, digital, keyboard, pc",
+     "duration": 18,
+     "query": "woman watching laptop screen surprised",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 187970,
+     "url": "https://cdn.pixabay.com/video/2023/11/05/187970-881517500_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/05/187970-881517500_small.jpg",
+     "page": "https://pixabay.com/videos/id-187970/",
+     "tags": "bird, blue tit, plumage, feeding place, bird watching, wildlife",
+     "duration": 22,
+     "query": "woman watching laptop screen surprised",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6395,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6395-191712337_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6395-191712337_small.jpg",
+     "page": "https://pixabay.com/videos/id-6395/",
+     "tags": "office, desk, computer, work, beautiful wallpaper, bokeh, blur, background, business, table, room, screen, technology, laptop, workplace, notebook, desktop",
+     "duration": 14,
+     "query": "woman watching laptop screen surprised",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "keyboard, laptop, computer, technology, work, typing, desk, student, workplace, working, work from home, home, office, internet, study, web, pc, notebook, keyboard typing, typing on keyboard, hands on laptop, hands on keyboard",
+     "duration": 18,
+     "query": "man watching video on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26533,
+     "url": "https://cdn.pixabay.com/video/2019/09/04/26533-357855242_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/04/26533-357855242_small.jpg",
+     "page": "https://pixabay.com/videos/id-26533/",
+     "tags": "video production, camera, macbook, computer, laptop, technology, apple, screen, event, equipments, professional, focus, photo, lens, image, man, transmission, live, recording",
+     "duration": 9,
+     "query": "man watching video on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 268230,
+     "url": "https://cdn.pixabay.com/video/2025/03/28/268230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/28/268230_small.jpg",
+     "page": "https://pixabay.com/videos/id-268230/",
+     "tags": "business, office, computer, man, laptop, company, corporate, meeting, work, marketing, team, technology, people, internet, planning, professional, working, project, web, startup, building, young, students, plan",
+     "duration": 12,
+     "query": "man watching video on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 397,
+     "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_small.jpg",
+     "page": "https://pixabay.com/videos/id-397/",
+     "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+     "duration": 7,
+     "query": "person looking at laptop thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129421,
+     "url": "https://cdn.pixabay.com/video/2022/08/28/129421-744370587_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/28/129421-744370587_small.jpg",
+     "page": "https://pixabay.com/videos/id-129421/",
+     "tags": "girl, heart, gesture, symbol, asian, cheerful, close-up, finger, hand, happiness, happy, human, korean, looking, love, person, positive, romantic, sign, people",
+     "duration": 9,
+     "query": "person looking at laptop thinking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "On Tuesday, the buzz was the signal. But most of the time, there is no buzz. Something else is the signal now.",
+   "candidates": [
+    {
+     "pixabay_id": 165772,
+     "url": "https://cdn.pixabay.com/video/2023/06/04/165772-833149608_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/04/165772-833149608_small.jpg",
+     "page": "https://pixabay.com/videos/id-165772/",
+     "tags": "flower, forget me not, spring, blossoms, blue, tender, nature, flora, bloom",
+     "duration": 15,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 162124,
+     "url": "https://cdn.pixabay.com/video/2023/05/08/162124-824931960_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/08/162124-824931960_small.jpg",
+     "page": "https://pixabay.com/videos/id-162124/",
+     "tags": "flower, forget me not, spring, blossoms, blue, tender, mother's day, nature, flora, bloom, slow motion",
+     "duration": 45,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148493,
+     "url": "https://cdn.pixabay.com/video/2023/01/29/148493-794343997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/29/148493-794343997_small.jpg",
+     "page": "https://pixabay.com/videos/id-148493/",
+     "tags": "cell phone, internet, technology",
+     "duration": 9,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8255,
+     "url": "https://cdn.pixabay.com/video/2017/03/08/8255-207598607_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/08/8255-207598607_small.jpg",
+     "page": "https://pixabay.com/videos/id-8255/",
+     "tags": "iphone, photo, photography, pictures, smartphone, app, touchscreen, device, electronics, record",
+     "duration": 15,
+     "query": "quiet smartphone screen off",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160968,
+     "url": "https://cdn.pixabay.com/video/2023/04/29/160968-822391306_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/29/160968-822391306_small.jpg",
+     "page": "https://pixabay.com/videos/id-160968/",
+     "tags": "flower, forget me not, blue, spring, flora, garden, bloom, blossoms, nature, wildflower, pointed flower, mother's day",
+     "duration": 16,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 168485,
+     "url": "https://cdn.pixabay.com/video/2023/06/23/168485-839220701_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/23/168485-839220701_small.jpg",
+     "page": "https://pixabay.com/videos/id-168485/",
+     "tags": "phone, artificial intelligence, chat gpt, technology, bot",
+     "duration": 19,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 214736,
+     "url": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/31/214736_small.jpg",
+     "page": "https://pixabay.com/videos/id-214736/",
+     "tags": "phone, mobile security, authentication, encryption, wireless, technology",
+     "duration": 11,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28376,
+     "url": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28376/",
+     "tags": "foosball table, football, game, sport, action, table football",
+     "duration": 29,
+     "query": "phone on table not ringing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Pause for a second. Think of the last time you picked up your phone today without a buzz. Where were you? What were you doing just before?",
+   "candidates": [
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eye shadows, eyelashes, makeup, woman, face, beauty, skin, women, appearance",
+     "duration": 6,
+     "query": "woman pausing thinking eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216597,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216597_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216597_small.jpg",
+     "page": "https://pixabay.com/videos/id-216597/",
+     "tags": "man, coffee, think, pause, relaxation",
+     "duration": 10,
+     "query": "woman pausing thinking eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44645,
+     "url": "https://cdn.pixabay.com/video/2020/07/14/44645-439940290_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/14/44645-439940290_small.jpg",
+     "page": "https://pixabay.com/videos/id-44645/",
+     "tags": "portrait, woman, wind, face, girl, human, hair, person, beautiful, young, beauty, people, eyes, natural, eye, adult",
+     "duration": 11,
+     "query": "woman pausing thinking eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213945,
+     "url": "https://cdn.pixabay.com/video/2024/05/27/213945_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/27/213945_small.jpg",
+     "page": "https://pixabay.com/videos/id-213945/",
+     "tags": "man, statue, sculpture, looking, gaze, gazing, binoculars, viewpoint, scene, sky",
+     "duration": 18,
+     "query": "man looking up thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20557,
+     "url": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_small.jpg",
+     "page": "https://pixabay.com/videos/id-20557/",
+     "tags": "man, nature, viewpoint, viewing, male, emotions, thinking, adventure, freedom, landscape, outdoor, lake, nature background, relaxing",
+     "duration": 19,
+     "query": "man looking up thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253997,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_small.jpg",
+     "page": "https://pixabay.com/videos/id-253997/",
+     "tags": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look",
+     "duration": 8,
+     "query": "man looking up thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3608,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_small.jpg",
+     "page": "https://pixabay.com/videos/id-3608/",
+     "tags": "reading, comics, subway, subway station, train, passenger, waiting, asian, man, male, standing, urban, terminal, commuter, transportation, public transport",
+     "duration": 9,
+     "query": "person standing still thinking in kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 205283,
+     "url": "https://cdn.pixabay.com/video/2024/03/23/205283-926665334_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/23/205283-926665334_small.jpg",
+     "page": "https://pixabay.com/videos/id-205283/",
+     "tags": "meerkat, standing, cute, mammal, curious, wildlife",
+     "duration": 14,
+     "query": "person standing still thinking in kitchen",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Hold on to that moment. We'll come back to it.",
+   "candidates": [
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, flowers, plants, field, garden, nature, gardening, petals, floral, flora, blossom, blooming, fresh, spring, park, outdoors",
+     "duration": 13,
+     "query": "woman nodding slightly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 243647,
+     "url": "https://cdn.pixabay.com/video/2024/11/27/243647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/27/243647_small.jpg",
+     "page": "https://pixabay.com/videos/id-243647/",
+     "tags": "couple, love, together, nature, lovers, relationship, men, woman, romantic, romance, kiss, wedding, sunset, happy",
+     "duration": 16,
+     "query": "woman nodding slightly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 275498,
+     "url": "https://cdn.pixabay.com/video/2025/04/29/275498_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/29/275498_small.jpg",
+     "page": "https://pixabay.com/videos/id-275498/",
+     "tags": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, lifestyle, urban, extreme, skateboarder, board",
+     "duration": 13,
+     "query": "woman nodding slightly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132653,
+     "url": "https://cdn.pixabay.com/video/2022/09/26/132653-754103324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/26/132653-754103324_small.jpg",
+     "page": "https://pixabay.com/videos/id-132653/",
+     "tags": "man, guy, young, fun, happy, joke, glasses, style, summer, smile, face",
+     "duration": 8,
+     "query": "man smiles thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39183,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_small.jpg",
+     "page": "https://pixabay.com/videos/id-39183/",
+     "tags": "cycling, man, bike, helmet, road, cyclist, safety, sports, fitness",
+     "duration": 6,
+     "query": "man smiles thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man smiles thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19600,
+     "url": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_small.jpg",
+     "page": "https://pixabay.com/videos/id-19600/",
+     "tags": "chess, chess board, strategy, play, board game, chess pieces, think, challenge, game board, chess game, king, springer, tower, runners, leadership, decisions, people, hands",
+     "duration": 6,
+     "query": "hand on chin thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4975,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_small.jpg",
+     "page": "https://pixabay.com/videos/id-4975/",
+     "tags": "power socket, electricity, fork, wire, turn on, switch off, button, extension, close-up, hands",
+     "duration": 13,
+     "query": "hand on chin thinking",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

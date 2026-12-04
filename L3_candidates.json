@@ -1,0 +1,693 @@
+{
+ "id": "L3",
+ "lines": [
+  {
+   "n": 27,
+   "text": "At MIT, Ann Graybiel's team recorded brain cells in rats learning a maze shaped like a T. A sound told them to turn left or right, and a bit of chocolate waited at the end.",
+   "candidates": [
+    {
+     "pixabay_id": 6281,
+     "url": "https://cdn.pixabay.com/video/2016/11/06/6281-190550987_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/06/6281-190550987_small.jpg",
+     "page": "https://pixabay.com/videos/id-6281/",
+     "tags": "rat, rodent, meal, feed, food, cute, clever, small, baby rat, husky rat, nose, cub, fur, close up, googly eyes, gray-white, button eyes, animal, attentive, ears, rats",
+     "duration": 26,
+     "query": "white lab rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139660,
+     "url": "https://cdn.pixabay.com/video/2022/11/19/139660-773418010_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/19/139660-773418010_small.jpg",
+     "page": "https://pixabay.com/videos/id-139660/",
+     "tags": "mouse, rat, rodent, mammal, food, animal",
+     "duration": 27,
+     "query": "white lab rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111179,
+     "url": "https://cdn.pixabay.com/video/2022/03/18/111179-689949805_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/18/111179-689949805_small.jpg",
+     "page": "https://pixabay.com/videos/id-111179/",
+     "tags": "clouds, sky, blue, white, nature, landscape",
+     "duration": 8,
+     "query": "white lab rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1288,
+     "url": "https://cdn.pixabay.com/video/2015/11/09/1288-145117189_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/09/1288-145117189_small.jpg",
+     "page": "https://pixabay.com/videos/id-1288/",
+     "tags": "rodent, rat, animal, mouse, mammal, fur, pest, tail, small, brown, nature, gray, young, mice, whisker, wildlife, control",
+     "duration": 21,
+     "query": "rat in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25082,
+     "url": "https://cdn.pixabay.com/video/2019/07/08/25082-347958071_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/08/25082-347958071_small.jpg",
+     "page": "https://pixabay.com/videos/id-25082/",
+     "tags": "clouds, zoom in, collage, journey, sky",
+     "duration": 64,
+     "query": "rat in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122873,
+     "url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_small.jpg",
+     "page": "https://pixabay.com/videos/id-122873/",
+     "tags": "raindrop, rainy day, plant in the rain, rainy",
+     "duration": 55,
+     "query": "rat in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 206294,
+     "url": "https://cdn.pixabay.com/video/2024/03/31/206294_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/31/206294_small.jpg",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "tags": "horses, animals, wildlife, running, ice, nature",
+     "duration": 15,
+     "query": "laboratory rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29982,
+     "url": "https://cdn.pixabay.com/video/2019/12/08/29982-378308905_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/08/29982-378308905_small.jpg",
+     "page": "https://pixabay.com/videos/id-29982/",
+     "tags": "beach, ocean, waves, kids, running, vacation, sea, water, sand, sky, nature, rock, mountain, new zealand, holiday, outdoors",
+     "duration": 15,
+     "query": "laboratory rat running",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "The cells were in the striatum, deep in the brain. It's one of the areas where Tuesday's rats lost their dopamine.",
+   "candidates": [
+    {
+     "pixabay_id": 267242,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267242_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267242_small.jpg",
+     "page": "https://pixabay.com/videos/id-267242/",
+     "tags": "modeling, model, fashion model, fashion",
+     "duration": 6,
+     "query": "brain model anatomy",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 266436,
+     "url": "https://cdn.pixabay.com/video/2025/03/21/266436_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/21/266436_small.jpg",
+     "page": "https://pixabay.com/videos/id-266436/",
+     "tags": "woman, dress, style, modeling, model, fashion model, fashion",
+     "duration": 14,
+     "query": "brain model anatomy",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 267241,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267241_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267241_small.jpg",
+     "page": "https://pixabay.com/videos/id-267241/",
+     "tags": "modeling, model, fashion model, fashion",
+     "duration": 5,
+     "query": "brain model anatomy",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61300,
+     "url": "https://cdn.pixabay.com/video/2021/01/06/61300-498228508_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/06/61300-498228508_small.jpg",
+     "page": "https://pixabay.com/videos/id-61300/",
+     "tags": "man, angry, stress, person, depression, anxiety, male, model, human, portrait, expression, adult, face, emotions",
+     "duration": 29,
+     "query": "human brain model rotating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 48255,
+     "url": "https://cdn.pixabay.com/video/2020/08/26/48255-453831896_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/26/48255-453831896_small.jpg",
+     "page": "https://pixabay.com/videos/id-48255/",
+     "tags": "girl, woman, female, model, human, flirt, love, hair, attractive, young, portrait, cute, white, lady",
+     "duration": 16,
+     "query": "human brain model rotating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61291,
+     "url": "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_small.jpg",
+     "page": "https://pixabay.com/videos/id-61291/",
+     "tags": "man, male, model, human, expression, adult, face, person, eyes, look, beard, mustache, portrait",
+     "duration": 15,
+     "query": "human brain model rotating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 266435,
+     "url": "https://cdn.pixabay.com/video/2025/03/21/266435_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/21/266435_small.jpg",
+     "page": "https://pixabay.com/videos/id-266435/",
+     "tags": "woman, dress, style, modeling, model, fashion model, fashion",
+     "duration": 7,
+     "query": "neuroscience lab brain model",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 266434,
+     "url": "https://cdn.pixabay.com/video/2025/03/21/266434_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/21/266434_small.jpg",
+     "page": "https://pixabay.com/videos/id-266434/",
+     "tags": "woman, dress, style, modeling, model, fashion model, fashion",
+     "duration": 7,
+     "query": "neuroscience lab brain model",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "As the rats learned the maze, the activity changed. It bunched up at the start of the run, and at the end.",
+   "candidates": [
+    {
+     "pixabay_id": 120450,
+     "url": "https://cdn.pixabay.com/video/2022/06/15/120450-720880556_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/15/120450-720880556_small.jpg",
+     "page": "https://pixabay.com/videos/id-120450/",
+     "tags": "people, running, sprinting, sport, event, race, running race, speed, daylight, happy, men, women, health, fitness, running motivation, marathon, workout, nike, trail, crossfit, fit, exercise, lifestyle, athlete",
+     "duration": 41,
+     "query": "rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29331,
+     "url": "https://cdn.pixabay.com/video/2019/11/21/29331-374868343_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/21/29331-374868343_small.jpg",
+     "page": "https://pixabay.com/videos/id-29331/",
+     "tags": "sports, run, running, man, morning, sea, beach",
+     "duration": 7,
+     "query": "rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 120679,
+     "url": "https://cdn.pixabay.com/video/2022/06/18/120679-721759754_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/18/120679-721759754_small.jpg",
+     "page": "https://pixabay.com/videos/id-120679/",
+     "tags": "people, running, sprinting, sport, event, race, running race, speed, daylight, happy, men, women, health, fitness, running motivation, marathon, workout, nike, trail, crossfit, fit, exercise, lifestyle, athlete",
+     "duration": 29,
+     "query": "rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 201770,
+     "url": "https://cdn.pixabay.com/video/2024/02/24/201770-916357976_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/24/201770-916357976_small.jpg",
+     "page": "https://pixabay.com/videos/id-201770/",
+     "tags": "river, creek, water, bubbles, running, fast, 4k",
+     "duration": 7,
+     "query": "mouse running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2296,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2296-157183606_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2296-157183606_small.jpg",
+     "page": "https://pixabay.com/videos/id-2296/",
+     "tags": "dog, running, walking the dog, park, animal, pet, fast, speed, sprint, rush",
+     "duration": 14,
+     "query": "mouse running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9005,
+     "url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_small.jpg",
+     "page": "https://pixabay.com/videos/id-9005/",
+     "tags": "tube, metro, subway, underground, transport, transportation, urban, city, train, public, travel, railway, station, railroad, tunnel, traffic, speed, fast, rail",
+     "duration": 17,
+     "query": "mouse running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212453,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212453_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212453_small.jpg",
+     "page": "https://pixabay.com/videos/id-212453/",
+     "tags": "flowers, tulips, petals, yellow, golden, close up, springtime, season, green, gold, blossom, grass, field, garden, beauty, summer, bloom, spring",
+     "duration": 20,
+     "query": "rat close up whiskers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130424,
+     "url": "https://cdn.pixabay.com/video/2022/09/06/130424-746934892_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/06/130424-746934892_small.jpg",
+     "page": "https://pixabay.com/videos/id-130424/",
+     "tags": "cat, feline, whiskers, tabby cat, ginger, animal, pet, mammal, close up, eye",
+     "duration": 8,
+     "query": "rat close up whiskers",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "The response to the turn in the middle got weaker. As if the brain had packed the whole run into one chunk. Go. Done.",
+   "candidates": [
+    {
+     "pixabay_id": 136086,
+     "url": "https://cdn.pixabay.com/video/2022/10/22/136086-764371397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/22/136086-764371397_small.jpg",
+     "page": "https://pixabay.com/videos/id-136086/",
+     "tags": "tap, water, switch off, close, water tap, flows, wet, h2o, metal, reflection, fluid",
+     "duration": 12,
+     "query": "light switch on off",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186560,
+     "url": "https://cdn.pixabay.com/video/2023/10/26/186560-878455812_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/26/186560-878455812_small.jpg",
+     "page": "https://pixabay.com/videos/id-186560/",
+     "tags": "cow, ruminant, pasture, morning light, trees, animals on the farm, dairy cows, alm, wildlife",
+     "duration": 23,
+     "query": "light switch on off",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14906,
+     "url": "https://cdn.pixabay.com/video/2018/03/09/14906-259623339_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/09/14906-259623339_small.jpg",
+     "page": "https://pixabay.com/videos/id-14906/",
+     "tags": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "duration": 8,
+     "query": "light switch on off",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14338,
+     "url": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_small.jpg",
+     "page": "https://pixabay.com/videos/id-14338/",
+     "tags": "oil, bubbles, water, experiment, abstract, yellow, macro, slow mo, opening, closing, titles, visuals, artistic, pattern, light, circle, creative, liquid, wet, aqua, colorful, color, colour, design, effect",
+     "duration": 60,
+     "query": "door opening and closing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 286029,
+     "url": "https://cdn.pixabay.com/video/2025/06/15/286029_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/15/286029_small.jpg",
+     "page": "https://pixabay.com/videos/id-286029/",
+     "tags": "netherlands, sailboat, canal, bridge, bascule bridge, kornwerderzand, navigation, sailing, water, waterway, transportation, infrastructure, maritime, seascape, aerial view, opening, closing, boat, vessel, sea, lock, harbor",
+     "duration": 47,
+     "query": "door opening and closing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20459,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_small.jpg",
+     "page": "https://pixabay.com/videos/id-20459/",
+     "tags": "door, lock, old",
+     "duration": 11,
+     "query": "door opening and closing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12697,
+     "url": "https://cdn.pixabay.com/video/2017/10/31/12697-241674141_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/10/31/12697-241674141_small.jpg",
+     "page": "https://pixabay.com/videos/id-12697/",
+     "tags": "kettlebell training, kettlebells, kettlebell clean and press, press, fitness, workout, fit, exercise",
+     "duration": 63,
+     "query": "start stop button press",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2497,
+     "url": "https://cdn.pixabay.com/video/2016/03/18/2497-159568819_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/03/18/2497-159568819_small.jpg",
+     "page": "https://pixabay.com/videos/id-2497/",
+     "tags": "to ski, departure, brake, dust cloud, piste, winter, snow, skier, edges, stop swing, dust, edge insert, skiing, winter sports, emergency braking, braking, stop, to stop, snow dust",
+     "duration": 13,
+     "query": "start stop button press",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "And that new pattern stayed the same for weeks.",
+   "candidates": [
+    {
+     "pixabay_id": 42696,
+     "url": "https://cdn.pixabay.com/video/2020/06/20/42696-432087106_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/20/42696-432087106_small.jpg",
+     "page": "https://pixabay.com/videos/id-42696/",
+     "tags": "alley, people, the park, human, walking, tourists, turning, nature, city, trees, crowd, urban, faces",
+     "duration": 9,
+     "query": "calendar pages turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3624,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3624-172488379_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3624-172488379_small.jpg",
+     "page": "https://pixabay.com/videos/id-3624/",
+     "tags": "playground, carousel, turning, childhood, fun, play, outdoors, youth, teenagers, together, teamwork",
+     "duration": 13,
+     "query": "calendar pages turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141519,
+     "url": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_small.jpg",
+     "page": "https://pixabay.com/videos/id-141519/",
+     "tags": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+     "duration": 15,
+     "query": "calendar pages turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22555,
+     "url": "https://cdn.pixabay.com/video/2019/04/03/22555-328624767_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/03/22555-328624767_small.jpg",
+     "page": "https://pixabay.com/videos/id-22555/",
+     "tags": "day, night, dark, time lapse, timelapse, dusk, star, mountain",
+     "duration": 17,
+     "query": "days passing timelapse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 95188,
+     "url": "https://cdn.pixabay.com/video/2021/11/09/95188-644716850_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/09/95188-644716850_small.jpg",
+     "page": "https://pixabay.com/videos/id-95188/",
+     "tags": "clouds, heaven, cloudscape, nature, passing clouds, cloud mood, timelapse",
+     "duration": 20,
+     "query": "days passing timelapse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 211302,
+     "url": "https://cdn.pixabay.com/video/2024/05/09/211302_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/09/211302_small.jpg",
+     "page": "https://pixabay.com/videos/id-211302/",
+     "tags": "clouds, forest, passing clouds, heaven, nature, rainy weather, rain, weather, landscape, timelapse",
+     "duration": 40,
+     "query": "days passing timelapse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12864,
+     "url": "https://cdn.pixabay.com/video/2017/11/09/12864-242215704_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/09/12864-242215704_small.jpg",
+     "page": "https://pixabay.com/videos/id-12864/",
+     "tags": "sunset, city, lighting, sea, timelapse, water, dubrovnik, europe, croatia, sun, colored clouds, clouds, hill, houses, artificial light, city lighting, port, port city, ships, sailing ship, skyscraper, coloured, multicoloured, dusk, the lights come on, quiet, silence, vacation, recreation, relaxation, smooth, island, mood, atmospheric, 4k, for film, 25fps, stabilized",
+     "duration": 10,
+     "query": "sunrise sunset timelapse city",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8206,
+     "url": "https://cdn.pixabay.com/video/2017/03/06/8206-207209296_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/06/8206-207209296_small.jpg",
+     "page": "https://pixabay.com/videos/id-8206/",
+     "tags": "sunset, timelapse, cloudy, sky, landscape, evening, nature, scenic, dawn, sundown, city, outdoors",
+     "duration": 43,
+     "query": "sunrise sunset timelapse city",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Now think of your phone. Pick up, unlock, scroll, put down. After hundreds of times, that may be one chunk too.",
+   "candidates": [
+    {
+     "pixabay_id": 154835,
+     "url": "https://cdn.pixabay.com/video/2023/03/15/154835-808562582_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/15/154835-808562582_small.jpg",
+     "page": "https://pixabay.com/videos/id-154835/",
+     "tags": "woman, beautiful wallpaper, phone, business, casual, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, young, asian, arm, background, confident, corporate, face, lady, person",
+     "duration": 12,
+     "query": "hand unlocks phone face id",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130213,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_small.jpg",
+     "page": "https://pixabay.com/videos/id-130213/",
+     "tags": "woman, young, walking, happy, lifestyle, smile, female, adult, girl, person, communication, technology, online, internet, chatting, phone, connection, home, smartphone, mobile, social media, chat, conversation",
+     "duration": 18,
+     "query": "person unlocks smartphone with fingerprint",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130212,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130212-748134203_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130212-748134203_small.jpg",
+     "page": "https://pixabay.com/videos/id-130212/",
+     "tags": "woman, young, walking, happy, lifestyle, smile, female, adult, girl, person, communication, technology, online, internet, chatting, phone, connection, home, smartphone, mobile, social media, chat, conversation",
+     "duration": 14,
+     "query": "person unlocks smartphone with fingerprint",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129292,
+     "url": "https://cdn.pixabay.com/video/2022/08/27/129292-743827396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/27/129292-743827396_small.jpg",
+     "page": "https://pixabay.com/videos/id-129292/",
+     "tags": "internet, technology virtual, person, smart, media, relax, home wireless, technology, social teen, modern surfing, device, user, social media, smartphone, lifestyle",
+     "duration": 10,
+     "query": "person unlocks smartphone with fingerprint",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 49171,
+     "url": "https://cdn.pixabay.com/video/2020/09/05/49171-459186490_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/05/49171-459186490_small.jpg",
+     "page": "https://pixabay.com/videos/id-49171/",
+     "tags": "fire, fire put, bonfire, camp fire, fire place, fire pit",
+     "duration": 13,
+     "query": "puts phone back in pocket",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11254,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_small.jpg",
+     "page": "https://pixabay.com/videos/id-11254/",
+     "tags": "bookshelf, book, library, education, knowledge, literature, shelf, textbook, bookstore, read, bookcase, studying, row, hand, male, man, setting, putting back",
+     "duration": 8,
+     "query": "puts phone back in pocket",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 221151,
+     "url": "https://cdn.pixabay.com/video/2024/07/14/221151_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/14/221151_small.jpg",
+     "page": "https://pixabay.com/videos/id-221151/",
+     "tags": "girl, road, back view, autumn, beautiful, nature",
+     "duration": 14,
+     "query": "puts phone back in pocket",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 136740,
+     "url": "https://cdn.pixabay.com/video/2022/10/27/136740-764817305_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/27/136740-764817305_small.jpg",
+     "page": "https://pixabay.com/videos/id-136740/",
+     "tags": "clock, pocket watch, clockwork, gears, mechanism, time, brass, metal, vintage, close up",
+     "duration": 14,
+     "query": "puts phone back in pocket",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "That's why the very beginning may matter most. Once the chunk starts, the rest just runs.",
+   "candidates": [
+    {
+     "pixabay_id": 283533,
+     "url": "https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/03/283533_small.jpg",
+     "page": "https://pixabay.com/videos/id-283533/",
+     "tags": "wave, breaking, sea, ocean, water, coast, slow motion, slowmo",
+     "duration": 40,
+     "query": "hand reaching for phone slow motion",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 145320,
+     "url": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_small.jpg",
+     "page": "https://pixabay.com/videos/id-145320/",
+     "tags": "tiger, predator, dangerous, carnivores, big cat, wildlife, slow motion",
+     "duration": 21,
+     "query": "hand reaching for phone slow motion",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 168572,
+     "url": "https://cdn.pixabay.com/video/2023/06/24/168572-839370257_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/24/168572-839370257_small.jpg",
+     "page": "https://pixabay.com/videos/id-168572/",
+     "tags": "snowball, flower, white, spherical, shrub, bush, nature, blossom, bloom, bloom, slow motion",
+     "duration": 50,
+     "query": "hand reaching for phone slow motion",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 115465,
+     "url": "https://cdn.pixabay.com/video/2022/04/29/115465-704747941_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/29/115465-704747941_small.jpg",
+     "page": "https://pixabay.com/videos/id-115465/",
+     "tags": "man, device, screen, smartphone, happy, work, watching, relax, chat, white, hold, looking, application, touch screen, wireless, social, finger, concept, media, fun, playing",
+     "duration": 16,
+     "query": "finger touches phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3501,
+     "url": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_small.jpg",
+     "page": "https://pixabay.com/videos/id-3501/",
+     "tags": "hand, jewellery, finger jewelry, hands, finger, silver jewelry, bracelet",
+     "duration": 64,
+     "query": "finger touches phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44648,
+     "url": "https://cdn.pixabay.com/video/2020/07/14/44648-439940295_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/14/44648-439940295_small.jpg",
+     "page": "https://pixabay.com/videos/id-44648/",
+     "tags": "woman, face, silence, silent, finger, model, pose, human, beautiful, girl, young, adult, person, expression, lips, contact, attractive, portrait, view, gossip",
+     "duration": 9,
+     "query": "finger touches phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 113004,
+     "url": "https://cdn.pixabay.com/video/2022/04/05/113004-696349232_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/05/113004-696349232_small.jpg",
+     "page": "https://pixabay.com/videos/id-113004/",
+     "tags": "blooms, tree blossoms, spring, branch, wind, blooming branch, nature, live wallpaper, slow motion",
+     "duration": 25,
+     "query": "hand reaching for phone slow motion",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 165065,
+     "url": "https://cdn.pixabay.com/video/2023/05/30/165065-831695780_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/30/165065-831695780_small.jpg",
+     "page": "https://pixabay.com/videos/id-165065/",
+     "tags": "flower, peony, bee, insect, pollinate, nectar, honey bee, nature, slow motion",
+     "duration": 40,
+     "query": "hand reaching for phone slow motion",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "So the habit doesn't need the reward. But what happened to the wanting, all that dopamine from Tuesday? Did it just disappear?",
+   "candidates": [
+    {
+     "pixabay_id": 46230,
+     "url": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_small.jpg",
+     "page": "https://pixabay.com/videos/id-46230/",
+     "tags": "cat, pet, window, waiting, looking, animal, white cat",
+     "duration": 7,
+     "query": "woman looking out window thinking at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3068,
+     "url": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_small.jpg",
+     "page": "https://pixabay.com/videos/id-3068/",
+     "tags": "smoke, ascending, haze, blue, step out",
+     "duration": 10,
+     "query": "woman looking out window thinking at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22761,
+     "url": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_small.jpg",
+     "page": "https://pixabay.com/videos/id-22761/",
+     "tags": "bud, leaf, sprout, rise up, time lapse, leaf bud, eye, set out, branch, spring awakening, drive out, summit bud",
+     "duration": 47,
+     "query": "woman looking out window thinking at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 387827,
+     "url": "https://cdn.pixabay.com/video/2026/11/08/387827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/08/387827_small.jpg",
+     "page": "https://pixabay.com/videos/id-387827/",
+     "tags": "man, sitting, lake, alone, person, male, thinking, mood, solitude, solitary, calm, outdoors, dawn",
+     "duration": 5,
+     "query": "man sitting alone thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123168,
+     "url": "https://cdn.pixabay.com/video/2022/07/05/123168-727221430_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/05/123168-727221430_small.jpg",
+     "page": "https://pixabay.com/videos/id-123168/",
+     "tags": "man, think, alone, emotion, lonely, quiet, to sit, nature, person",
+     "duration": 12,
+     "query": "man sitting alone thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "man sitting alone thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123441,
+     "url": "https://cdn.pixabay.com/video/2022/07/07/123441-727986669_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/07/123441-727986669_small.jpg",
+     "page": "https://pixabay.com/videos/id-123441/",
+     "tags": "cat, pet, home, house, comfort, fluffy, soft, sofa, living room, interior, couch, relax, relaxation, lazy, animal",
+     "duration": 32,
+     "query": "empty couch living room night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20267,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_small.jpg",
+     "page": "https://pixabay.com/videos/id-20267/",
+     "tags": "ruins, house, burnt, burned, building, living room, structure",
+     "duration": 18,
+     "query": "empty couch living room night",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

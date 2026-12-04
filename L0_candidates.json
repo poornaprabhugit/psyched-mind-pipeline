@@ -1,0 +1,865 @@
+{
+ "id": "L0",
+ "lines": [
+  {
+   "n": 1,
+   "text": "It's eleven at night. You're on the couch, scrolling.",
+   "candidates": [
+    {
+     "pixabay_id": 88686,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_small.jpg",
+     "page": "https://pixabay.com/videos/id-88686/",
+     "tags": "phone, scrolling phone, woman, picnic, hands, girl, summer, nature",
+     "duration": 5,
+     "query": "woman scrolling phone on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 94978,
+     "url": "https://cdn.pixabay.com/video/2021/11/07/94978-644694700_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/07/94978-644694700_small.jpg",
+     "page": "https://pixabay.com/videos/id-94978/",
+     "tags": "venice, night, calle, city, italy, closed, dark, street, buildings, homes, path, scrolling, movement, lights",
+     "duration": 10,
+     "query": "woman scrolling phone on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 283431,
+     "url": "https://cdn.pixabay.com/video/2025/06/03/283431_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/03/283431_small.jpg",
+     "page": "https://pixabay.com/videos/id-283431/",
+     "tags": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky way, reflection on the water surface, japan",
+     "duration": 8,
+     "query": "woman scrolling phone on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 179207,
+     "url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_small.jpg",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "tags": "cow, meadow, pasture, animals on the farm, lying, grass, group, beef, dairy cows, wildlife",
+     "duration": 14,
+     "query": "man lying on sofa using smartphone dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 142641,
+     "url": "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_small.jpg",
+     "page": "https://pixabay.com/videos/id-142641/",
+     "tags": "man, phone, smartphone, mobile",
+     "duration": 8,
+     "query": "man lying on sofa using smartphone dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3176,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_small.jpg",
+     "page": "https://pixabay.com/videos/id-3176/",
+     "tags": "smartphone, iphone, typing, writing, ios, app, mobile, device, modern, communication, internet, wireless, touchscreen, technology, digital, cellphone, gadget, telephone, using, equipment, hand, cellular, multimedia, smart phone, communicator, screen",
+     "duration": 11,
+     "query": "man lying on sofa using smartphone dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47743,
+     "url": "https://cdn.pixabay.com/video/2020/08/21/47743-452143732_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/21/47743-452143732_small.jpg",
+     "page": "https://pixabay.com/videos/id-47743/",
+     "tags": "phone, hands, screen touch, smart phone, message",
+     "duration": 7,
+     "query": "face lit by phone screen at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61706,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61706-500316063_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61706-500316063_small.jpg",
+     "page": "https://pixabay.com/videos/id-61706/",
+     "tags": "woman, television, watch, quarantine, home, human, girl, portrait, epidemic, disease, relax, covid-19, virus, health, corona, at home, comfortable, screen, night, winter, cold, flu, depression, stress",
+     "duration": 27,
+     "query": "face lit by phone screen at night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "You're not even enjoying it. Same videos, same posts. Your eyes feel tired.",
+   "candidates": [
+    {
+     "pixabay_id": 2294,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_small.jpg",
+     "page": "https://pixabay.com/videos/id-2294/",
+     "tags": "scrolling, touchscreen, mobile phone, smartphone, background, tablet, computer, using, internet, communication, screen, tablet pc, technology, beautiful wallpaper, bokeh, blur",
+     "duration": 14,
+     "query": "bored woman scrolling phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 735,
+     "url": "https://cdn.pixabay.com/video/2015/09/09/735-138808018_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/09/09/735-138808018_small.jpg",
+     "page": "https://pixabay.com/videos/id-735/",
+     "tags": "iphone, scrolling, technology, touchscreen, cellphone, digital, smartphone, communication, mobile, screen, device, display",
+     "duration": 14,
+     "query": "bored woman scrolling phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111280,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_small.jpg",
+     "page": "https://pixabay.com/videos/id-111280/",
+     "tags": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+     "duration": 12,
+     "query": "bored woman scrolling phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 233390,
+     "url": "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/26/233390_small.jpg",
+     "page": "https://pixabay.com/videos/id-233390/",
+     "tags": "woman, female, room, phone, candle, pose, modeling, bed, tired, relax, resting, night",
+     "duration": 13,
+     "query": "tired man rubbing eyes holding phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215751,
+     "url": "https://cdn.pixabay.com/video/2024/06/07/215751_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/07/215751_small.jpg",
+     "page": "https://pixabay.com/videos/id-215751/",
+     "tags": "man, office work, business, payroll, payroll management, working late night, computer, digital, tired",
+     "duration": 18,
+     "query": "tired man rubbing eyes holding phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 552,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_small.jpg",
+     "page": "https://pixabay.com/videos/id-552/",
+     "tags": "hands, support, marriage, love, romance, together, romantic, touch, fingers, husband, wife, man, woman, couple, gentle, holding hands, 124022428",
+     "duration": 4,
+     "query": "tired man rubbing eyes holding phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189018,
+     "url": "https://cdn.pixabay.com/video/2023/11/13/189018-884234917_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/13/189018-884234917_small.jpg",
+     "page": "https://pixabay.com/videos/id-189018/",
+     "tags": "lipstick, make up, bride, woman, fashion, wedding, close up, texture",
+     "duration": 14,
+     "query": "close up thumb scrolling smartphone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3172,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_small.jpg",
+     "page": "https://pixabay.com/videos/id-3172/",
+     "tags": "smartphone, scroll, emails, messages, app, mobile, device, modern, communication, internet, wireless, touchscreen, technology, digital, cellphone, gadget, telephone, using, equipment, hand, cellular, multimedia, smart phone, communicator, screen",
+     "duration": 11,
+     "query": "close up thumb scrolling smartphone screen",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "So you put the phone down. Good.",
+   "candidates": [
+    {
+     "pixabay_id": 3742,
+     "url": "https://cdn.pixabay.com/video/2016/07/08/3742-174173818_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/08/3742-174173818_small.jpg",
+     "page": "https://pixabay.com/videos/id-3742/",
+     "tags": "fire, calls, wood fire, hot, lena, burning, burn down, light, turn on, red, combustion",
+     "duration": 58,
+     "query": "woman puts phone down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 142300,
+     "url": "https://cdn.pixabay.com/video/2022/12/09/142300-779684895_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/09/142300-779684895_small.jpg",
+     "page": "https://pixabay.com/videos/id-142300/",
+     "tags": "bird, kingfisher, scalpel, down, reflection on the water surface, morning, japan",
+     "duration": 15,
+     "query": "woman puts phone down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11289,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_small.jpg",
+     "page": "https://pixabay.com/videos/id-11289/",
+     "tags": "jewelry, ring, trying, finger, put on, gold, gem, blue, sapphire, engagement, wedding, present, luxury, expensive, gift, gemstone, precious, shiny, stone, crystal, romance, rich, marriage",
+     "duration": 8,
+     "query": "woman puts phone down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 330898,
+     "url": "https://cdn.pixabay.com/video/2026/01/28/330898_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/28/330898_small.jpg",
+     "page": "https://pixabay.com/videos/id-330898/",
+     "tags": "winter, river, forest, landscape, nature, snow, the water, water, trees, rocks, calmed down, decor, flows, calm, wellness",
+     "duration": 16,
+     "query": "phone placed face down on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61292,
+     "url": "https://cdn.pixabay.com/video/2021/01/06/61292-498228530_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/06/61292-498228530_small.jpg",
+     "page": "https://pixabay.com/videos/id-61292/",
+     "tags": "man, breath, male, model, human, portrait, expression, adult, face, person, air, calm down, control",
+     "duration": 39,
+     "query": "phone placed face down on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 327359,
+     "url": "https://cdn.pixabay.com/video/2026/01/13/327359_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/13/327359_small.jpg",
+     "page": "https://pixabay.com/videos/id-327359/",
+     "tags": "bird, kingfisher, female, down down, wind wind, water surface, winter",
+     "duration": 30,
+     "query": "phone placed face down on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204421,
+     "url": "https://cdn.pixabay.com/video/2024/03/16/204421-924209373_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/16/204421-924209373_small.jpg",
+     "page": "https://pixabay.com/videos/id-204421/",
+     "tags": "man, call, smartphone, anger, to speak, yell, discuss, unhappy",
+     "duration": 22,
+     "query": "man sets smartphone aside",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 23803,
+     "url": "https://cdn.pixabay.com/video/2019/05/20/23803-337232416_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/05/20/23803-337232416_small.jpg",
+     "page": "https://pixabay.com/videos/id-23803/",
+     "tags": "vape, vaper, ecigarette, vaping, man, person, smoking, smartphone",
+     "duration": 6,
+     "query": "man sets smartphone aside",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Thirty seconds later, it's back in your hand. It didn't buzz. You didn't decide. Your hand just went.",
+   "candidates": [
+    {
+     "pixabay_id": 11606,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_small.jpg",
+     "page": "https://pixabay.com/videos/id-11606/",
+     "tags": "chopping, cutting, ingredients, mortar, garlic, prepare, grind, add, food, kitchen, cooking, adding, cook, making, fresh, table, healthy, preparing, homemade, chef, preparation, hand, organic, vegetarian, vegan",
+     "duration": 38,
+     "query": "hand picks up phone from table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4954,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_small.jpg",
+     "page": "https://pixabay.com/videos/id-4954/",
+     "tags": "mouse, computer, hand, ring, technology, female hands, the internet, table, keyboard",
+     "duration": 13,
+     "query": "hand picks up phone from table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73847,
+     "url": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.jpg",
+     "page": "https://pixabay.com/videos/id-73847/",
+     "tags": "sand, hand, beach, dessert, sea, live wallpaper",
+     "duration": 14,
+     "query": "hand picks up phone from table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 208770,
+     "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/20/208770_small.jpg",
+     "page": "https://pixabay.com/videos/id-208770/",
+     "tags": "woman, curly hair, phone, text, mobile, internet, technology",
+     "duration": 9,
+     "query": "woman reaching for phone on couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 83871,
+     "url": "https://cdn.pixabay.com/video/2021/08/04/83871-584870605_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/04/83871-584870605_small.jpg",
+     "page": "https://pixabay.com/videos/id-83871/",
+     "tags": "woman, phone, communication, joyful, model, happy, park, tourist, lifestyle",
+     "duration": 16,
+     "query": "woman reaching for phone on couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186195,
+     "url": "https://cdn.pixabay.com/video/2023/10/23/186195-877323695_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/23/186195-877323695_small.jpg",
+     "page": "https://pixabay.com/videos/id-186195/",
+     "tags": "cow, ruminant, pasture, meadow, nature, animals on the farm, dairy cows, group, landscape",
+     "duration": 15,
+     "query": "woman reaching for phone on couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9490,
+     "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_small.jpg",
+     "page": "https://pixabay.com/videos/id-9490/",
+     "tags": "mobile phone, message, boy, man, human, sms, young, happy, lifestyle, smartphone, technology, letter, the internet, dial, communication, watch, business, network, street, wireless, chat, reading",
+     "duration": 9,
+     "query": "man grabs smartphone without looking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42408,
+     "url": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_small.jpg",
+     "page": "https://pixabay.com/videos/id-42408/",
+     "tags": "mobile phone, man, chat, dating, partner search, smartphone, app, fun, mobile, bed, internet, young, attractive, dialogue, sms, instagram, facebook, twitter, hands, digital",
+     "duration": 23,
+     "query": "man grabs smartphone without looking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "So if the scrolling isn't even fun anymore, what is still pulling your hand?",
+   "candidates": [
+    {
+     "pixabay_id": 101795,
+     "url": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_small.jpg",
+     "page": "https://pixabay.com/videos/id-101795/",
+     "tags": "cigarette, tobacco, smoke, smoking, hand, addiction, burning, holding",
+     "duration": 9,
+     "query": "slow push in hand holding phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 101929,
+     "url": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_small.jpg",
+     "page": "https://pixabay.com/videos/id-101929/",
+     "tags": "cigarette, tobacco, hand, holding, lighter, fire, flame, lighting, smoke",
+     "duration": 15,
+     "query": "slow push in hand holding phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27803,
+     "url": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_small.jpg",
+     "page": "https://pixabay.com/videos/id-27803/",
+     "tags": "yellow, liquid, paint, space, motion paint, macro, abstract, slow, ink, ink in water, beautiful wallpaper, fluid, flow, water, arts, acrylic, watercolor, parallax, lines, forms, backdrop, background, colors, live wallpaper",
+     "duration": 24,
+     "query": "slow push in hand holding phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25030,
+     "url": "https://cdn.pixabay.com/video/2019/07/07/25030-347024116_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/07/25030-347024116_small.jpg",
+     "page": "https://pixabay.com/videos/id-25030/",
+     "tags": "girl, shouting, emotion, anger, woman, expression",
+     "duration": 35,
+     "query": "woman scrolling phone blank expression",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 83869,
+     "url": "https://cdn.pixabay.com/video/2021/08/04/83869-584870610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/04/83869-584870610_small.jpg",
+     "page": "https://pixabay.com/videos/id-83869/",
+     "tags": "woman, phone, communication, joyful, model, happy, park, tourist, lifestyle",
+     "duration": 27,
+     "query": "woman scrolling phone blank expression",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32385,
+     "url": "https://cdn.pixabay.com/video/2020/02/15/32385-392248825_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/15/32385-392248825_small.jpg",
+     "page": "https://pixabay.com/videos/id-32385/",
+     "tags": "woman, young, advance, beautiful, expression, style, cosmetology, close up, portrait, seamless, interesting, enchanting, exotic",
+     "duration": 33,
+     "query": "woman scrolling phone blank expression",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30470,
+     "url": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_small.jpg",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "tags": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "duration": 6,
+     "query": "hand reaching toward phone close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 240531,
+     "url": "https://cdn.pixabay.com/video/2024/11/09/240531_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_small.jpg",
+     "page": "https://pixabay.com/videos/id-240531/",
+     "tags": "bacon, pan, hot, belly bacon, meal, food, close up",
+     "duration": 7,
+     "query": "hand reaching toward phone close up",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "This week, we've been building up to that question.",
+   "candidates": [
+    {
+     "pixabay_id": 34855,
+     "url": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_small.jpg",
+     "page": "https://pixabay.com/videos/id-34855/",
+     "tags": "macro, clock, glitter, mechanism, time",
+     "duration": 8,
+     "query": "clock on wall night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37131,
+     "url": "https://cdn.pixabay.com/video/2020/04/25/37131-413256539_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/25/37131-413256539_small.jpg",
+     "page": "https://pixabay.com/videos/id-37131/",
+     "tags": "cat, calico cat, cat on stone wall, calico cat on stone wall, feline, pet, animal, complacent, complacent cat, stone wall, rock wall, domestic shorthair, domestic short hair, fur, furry, cute",
+     "duration": 25,
+     "query": "clock on wall night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7922,
+     "url": "https://cdn.pixabay.com/video/2017/02/23/7922-205529267_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/23/7922-205529267_small.jpg",
+     "page": "https://pixabay.com/videos/id-7922/",
+     "tags": "reflecting on the water, mirror lights, light on water, night, river, running",
+     "duration": 13,
+     "query": "clock on wall night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26790,
+     "url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_small.jpg",
+     "page": "https://pixabay.com/videos/id-26790/",
+     "tags": "grass, evening, gentle, wind, movement, nature, beauty, contrast, live wallpaper",
+     "duration": 8,
+     "query": "living room lamp evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20269,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_small.jpg",
+     "page": "https://pixabay.com/videos/id-20269/",
+     "tags": "ruins, house, burnt, burned, building, living room",
+     "duration": 13,
+     "query": "living room lamp evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 84973,
+     "url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_small.jpg",
+     "page": "https://pixabay.com/videos/id-84973/",
+     "tags": "people, sunset, stroll, moscow, glare, sky, culture park, evening, walk, park of culture, live wallpaper",
+     "duration": 10,
+     "query": "living room lamp evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212404,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212404_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212404_small.jpg",
+     "page": "https://pixabay.com/videos/id-212404/",
+     "tags": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+     "duration": 12,
+     "query": "city apartment window night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 159306,
+     "url": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_small.jpg",
+     "page": "https://pixabay.com/videos/id-159306/",
+     "tags": "moon, window, relax, night",
+     "duration": 7,
+     "query": "city apartment window night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "On Tuesday, we saw that dopamine is the pull. It's about wanting something, not enjoying it.",
+   "candidates": [
+    {
+     "pixabay_id": 8389,
+     "url": "https://cdn.pixabay.com/video/2017/03/15/8389-208562373_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/15/8389-208562373_small.jpg",
+     "page": "https://pixabay.com/videos/id-8389/",
+     "tags": "candle, macro, burn, tea light, wooden table",
+     "duration": 53,
+     "query": "phone notification lights up on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12040,
+     "url": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_small.jpg",
+     "page": "https://pixabay.com/videos/id-12040/",
+     "tags": "on the table lies a thick textbook, homework, textbook, tutorial, pen, notebook, write, writing, create, record, enter, student, hand",
+     "duration": 10,
+     "query": "phone notification lights up on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12866,
+     "url": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_small.jpg",
+     "page": "https://pixabay.com/videos/id-12866/",
+     "tags": "dubrovnik, sunset, sea, city, timelapse, time lapse, summer, croatia, europe, on the water, lighting, artificial light, port, landscape, bay, ocean, hill, islands, by the sea, quickly, clouds, colored clouds, orange clouds, darkness, dusk, fading light, outlook, boats, ships, skyscraper, house, cars, fast movement, dark, darken, mood, vacation, recreation, quiet, eve, late, relaxation, happiness, satisfaction, play of colors, idyllic, colored sky, heaven, golden light, afterglow, 4k, 25fps, for film",
+     "duration": 7,
+     "query": "phone notification lights up on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, home fitness, intense workout, woman training, high intensity, living room workout, fitness at home, active lifestyle, strength training, cardio routine, home gym, female athlete, health and fitness, energy boost, body workout, personal training, young woman, sweat session, full body workout, workout motivation, indoor training, daily exercise, strong woman",
+     "duration": 23,
+     "query": "woman looking at phone excited",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14869,
+     "url": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_small.jpg",
+     "page": "https://pixabay.com/videos/id-14869/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, outdoors, brown, looking, look, posing",
+     "duration": 19,
+     "query": "woman looking at phone excited",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15305,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_small.jpg",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, brown, looking, look, posing, adorable, portrait, tense, calm",
+     "duration": 15,
+     "query": "woman looking at phone excited",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3168,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3168-166338945_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3168-166338945_small.jpg",
+     "page": "https://pixabay.com/videos/id-3168/",
+     "tags": "smartphone, iphone, black and white, ios, app, mobile, device, modern, communication, internet, wireless, touchscreen, technology, digital, cellphone, gadget, telephone, using, equipment, hand, cellular, multimedia, smart phone, communicator, screen",
+     "duration": 14,
+     "query": "smartphone screen lighting up dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 197,
+     "url": "https://cdn.pixabay.com/video/2015/08/10/197-135846412_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/197-135846412_small.jpg",
+     "page": "https://pixabay.com/videos/id-197/",
+     "tags": "notebook, ultrabook, typing, writing, laptop, home office, office, electronic device, letters, program, mobile, hands, man, work, business, luxury, apple macbook, smartphone, iphone 6, display, screen, monitor",
+     "duration": 36,
+     "query": "smartphone screen lighting up dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "On Thursday, we saw that a habit is what's left when you no longer need the pull.",
+   "candidates": [
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, lovers, hands, love, street, walking",
+     "duration": 27,
+     "query": "woman walking after lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3166,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3166-166338935_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3166-166338935_small.jpg",
+     "page": "https://pixabay.com/videos/id-3166/",
+     "tags": "walking the dog, border-collie, dog, pet, animal, woman, canine, walk, walking dog",
+     "duration": 15,
+     "query": "woman walking after lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21782,
+     "url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_small.jpg",
+     "page": "https://pixabay.com/videos/id-21782/",
+     "tags": "walking, busy, people, pace, step, bike, way, street, legs, live wallpaper",
+     "duration": 44,
+     "query": "woman walking after lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8294,
+     "url": "https://cdn.pixabay.com/video/2017/03/10/8294-208046219_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/10/8294-208046219_small.jpg",
+     "page": "https://pixabay.com/videos/id-8294/",
+     "tags": "shoes, laces, tying, wrestling, sport, fitness, man, fighter, healthy, exercise, bodybuilder, muscular, training, workout, athlete, power, strong, person, boots, fit",
+     "duration": 29,
+     "query": "man tying shoes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8257,
+     "url": "https://cdn.pixabay.com/video/2017/03/08/8257-207598619_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/08/8257-207598619_small.jpg",
+     "page": "https://pixabay.com/videos/id-8257/",
+     "tags": "shoe laces, tying, shoes, footwear, lifestyle, people, foot, person, sneaker",
+     "duration": 13,
+     "query": "man tying shoes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11284,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11284-229221013_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11284-229221013_small.jpg",
+     "page": "https://pixabay.com/videos/id-11284/",
+     "tags": "shoes, tie, men, man, male, hands, shoelaces, bootlace, walk away, walk, step, go, going, suit, expensive, leather, boots",
+     "duration": 11,
+     "query": "man tying shoes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10809,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10809-226624946_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10809-226624946_small.jpg",
+     "page": "https://pixabay.com/videos/id-10809/",
+     "tags": "runner, shore, coast, coastline, jogging, run, sports, active, freedom, beach, healthy, lifestyle, person, training, sport, jogger, fitness, sea, exercise, workout, morning, athlete",
+     "duration": 12,
+     "query": "person brushing teeth morning routine",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 426,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/426-136184280_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/426-136184280_small.jpg",
+     "page": "https://pixabay.com/videos/id-426/",
+     "tags": "girl, walking, rain, umbrella, red, city, street, walk, pretty, happy, person, woman, everyday life, workaday life, daily routine, 106125721",
+     "duration": 9,
+     "query": "person brushing teeth morning routine",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Tonight, we put the two together.",
+   "candidates": [
+    {
+     "pixabay_id": 27539,
+     "url": "https://cdn.pixabay.com/video/2019/10/04/27539-364430966_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/04/27539-364430966_small.jpg",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "tags": "running, bridge, mountains, men running, running in morning, running in winters, running on old bridge, drone view running, running aerial view, men running in morning, monsoon running, men running in hills",
+     "duration": 8,
+     "query": "woman on sofa looking at phone in hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 267473,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267473_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267473_small.jpg",
+     "page": "https://pixabay.com/videos/id-267473/",
+     "tags": "snowdrop, flower, spring, nature, at the river, on the watercourse, blossoms, harbinger of spring, early bloomer, m\u00e4rzenbecher",
+     "duration": 39,
+     "query": "woman on sofa looking at phone in hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 119283,
+     "url": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_small.jpg",
+     "page": "https://pixabay.com/videos/id-119283/",
+     "tags": "turtle, wild, jungle, lake, look back, sunbathing, green, looking at me, watching, rotten tree, hungary",
+     "duration": 11,
+     "query": "woman on sofa looking at phone in hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44438,
+     "url": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_small.jpg",
+     "page": "https://pixabay.com/videos/id-44438/",
+     "tags": "emotions, men staring, human, person, facial expressions, head, adult, people, young man, brown man, expression, men, one, facial",
+     "duration": 12,
+     "query": "man staring at phone thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7686,
+     "url": "https://cdn.pixabay.com/video/2017/02/06/7686-202893456_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/06/7686-202893456_small.jpg",
+     "page": "https://pixabay.com/videos/id-7686/",
+     "tags": "man, sahara, desert, adventure, laughed at, storm dune, sand",
+     "duration": 35,
+     "query": "man staring at phone thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36702,
+     "url": "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_small.jpg",
+     "page": "https://pixabay.com/videos/id-36702/",
+     "tags": "handsome, man, male, emotional, heartbroken, in thought, feelings, thinking, attractive",
+     "duration": 8,
+     "query": "man staring at phone thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39125,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_small.jpg",
+     "page": "https://pixabay.com/videos/id-39125/",
+     "tags": "honeycomb, honey, hand, close-up, beeswax, macro",
+     "duration": 13,
+     "query": "phone in hand close up couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4948,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_small.jpg",
+     "page": "https://pixabay.com/videos/id-4948/",
+     "tags": "coffee, grains, black, pour, close-up, coffee beans, fried, dark",
+     "duration": 12,
+     "query": "phone in hand close up couch",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Four studies answer it. And the last one points to one small thing you can try tonight, the second your hand starts to move.",
+   "candidates": [
+    {
+     "pixabay_id": 56,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/56-135731406_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/56-135731406_small.jpg",
+     "page": "https://pixabay.com/videos/id-56/",
+     "tags": "soft drink, beverage, glass, refreshing, pouring, coca cola, coke, sparkling, fizzy, carbonated, overflow, spill, run over, well over, brim over, refreshment",
+     "duration": 22,
+     "query": "hand hovering over phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 158068,
+     "url": "https://cdn.pixabay.com/video/2023/04/09/158068-815950636_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/09/158068-815950636_small.jpg",
+     "page": "https://pixabay.com/videos/id-158068/",
+     "tags": "car, beach, ocean, palm trees, tropical, sand, fly over",
+     "duration": 18,
+     "query": "hand hovering over phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42717,
+     "url": "https://cdn.pixabay.com/video/2020/06/21/42717-432102940_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/21/42717-432102940_small.jpg",
+     "page": "https://pixabay.com/videos/id-42717/",
+     "tags": "river, flight, lake, flight over water, drone flight, water",
+     "duration": 26,
+     "query": "hand hovering over phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 88687,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88687-607824531_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88687-607824531_small.jpg",
+     "page": "https://pixabay.com/videos/id-88687/",
+     "tags": "phone, screen, picnic, fruits, summer, floating screen, mobile device, mobile",
+     "duration": 6,
+     "query": "finger about to touch phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 103,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/103-135735608_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/103-135735608_small.jpg",
+     "page": "https://pixabay.com/videos/id-103/",
+     "tags": "apple iphone 6, smartphone, scroll, touchscreen, touch, navigation, communication, read, phone, device, electronics, modern, communicate, display, reading, browsing",
+     "duration": 14,
+     "query": "finger about to touch phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 90,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/90-135735293_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/90-135735293_small.jpg",
+     "page": "https://pixabay.com/videos/id-90/",
+     "tags": "smartphone, scroll, touch, android, touchscreen, ios, iphone, mobile, navigation, phone, communication, electronics, device, communicate, email, app, program, software, development, modern",
+     "duration": 13,
+     "query": "finger about to touch phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 326739,
+     "url": "https://cdn.pixabay.com/video/2026/01/09/326739_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/09/326739_small.jpg",
+     "page": "https://pixabay.com/videos/id-326739/",
+     "tags": "japanese castle, castle, himeji castle, world cultural heritage, historic monuments, before sunrise, crescent moon, japan",
+     "duration": 27,
+     "query": "woman hand stops before picking up phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 336253,
+     "url": "https://cdn.pixabay.com/video/2026/02/23/336253_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/02/23/336253_small.jpg",
+     "page": "https://pixabay.com/videos/id-336253/",
+     "tags": "traffic, city, stop, road, car, bridge, river, urban",
+     "duration": 19,
+     "query": "woman hand stops before picking up phone",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
