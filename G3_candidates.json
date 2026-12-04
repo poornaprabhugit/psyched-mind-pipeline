@@ -1,0 +1,521 @@
+{
+ "id": "G3",
+ "lines": [
+  {
+   "n": 3,
+   "text": "So you put the phone down. Good.",
+   "candidates": [
+    {
+     "pixabay_id": 791450,
+     "url": "https://pixabay.com/get/g21c08ef260d1f632383323326b1ee58765bb666d03dd49bd13e69b874046ebb201949fcebd00661b41a69b748b9927369e3c5f37c371f58f293865e9a78d1cdd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g0643886fc33bd2e9edbaf99040c5c3087946cc71714eb9d5be0bfe684152bbef057d835103eb4df9eb40788b34daa1f7_640.jpg",
+     "page": "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/",
+     "tags": "iphone, flower wallpaper, iphone 6, iphone 6 plus, apple, white desk, desk, flowers, yellow flowers, spring, work, workspace, office, flower background, officespace, interior, home, home office, beautiful flowers, technology, mobile, nature, phone",
+     "duration": 0,
+     "query": "phone on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1869430,
+     "url": "https://pixabay.com/get/g4818a410f2026b54b875309287ae0027763c32e0fb58a476c41e7250ba240ea89dc3c941a216ef1c40827964497830251f6d8d39bd7711d8d639e6b38fbe960a_1280.jpg",
+     "thumb": "https://pixabay.com/get/geca9330c8de1e9a393b67b53ccbec8ba9debc04866470ee5053a9c04a598528974abf6f07fa3d4a66252a6f6b066ae1dcb036a6b7cde2f77eeb0a6ffa109fd49_640.jpg",
+     "page": "https://pixabay.com/photos/camera-phone-girl-hands-1869430/",
+     "tags": "camera, phone, girl, hands, taking photos, taking pictures, phone photography, iphone, screen, camera phone, focus, portrait, restaurant, sit, smartphone, woman, picture, photographer, photography, photograph, photo, camera, camera, phone, iphone, iphone, restaurant, restaurant, restaurant, restaurant, restaurant, smartphone, photographer, photo",
+     "duration": 0,
+     "query": "phone on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5717067,
+     "url": "https://pixabay.com/get/ga160c7c0b7f18894bf532dca15d515a895f06d6624e4696e8d537244770c1df2461bae0bbf0dd78d385bd35251c2b6444c54fdb9b48dcb81ac10e1de2d228a3f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3a1a5ccd73a3459b8f6c633416903669f7295ab481dac59bc0f1d8209a1a0c8aec4b283e3ee7f579b87c2d65ebf5a23075042ea8b079dab2323c0d3d7c1a55e2_640.jpg",
+     "page": "https://pixabay.com/photos/girl-smartphone-social-media-5717067/",
+     "tags": "girl, smartphone, social media, communication, cellphone, coffee, coffee cup, mobile phone, internet, digital, online, technology, social media, social media, social media, social media, social media, online",
+     "duration": 0,
+     "query": "phone on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1093641,
+     "url": "https://pixabay.com/get/gac2ef8674600fbf9764a5295d2a89ecb8aec587b0c4a89bccaa5840896064e1c3ef08a5ec9b91075f40097abbc782eaf23bf6bd6afe3bc8d992221421ea6afbc_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4f1a64f307c243aaa3810941f5eaf6e05cf0a5f90f00a3c829196d7a28b577e0f1fdcea908b77aeb1ab295c7a6ee175eb7e5f484ccfc72f75fe6f26d2036373b_640.jpg",
+     "page": "https://pixabay.com/photos/macbook-iphone-technology-apple-1093641/",
+     "tags": "macbook, iphone, technology, apple, mobile, smartphone, photography, idea, photo, screen, telephone, display, macbook, macbook, iphone, iphone, iphone, iphone, iphone, technology, apple, apple, photo",
+     "duration": 0,
+     "query": "smartphone on sofa",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1853337,
+     "url": "https://pixabay.com/get/g0927d5fde7eca72a9d675d2432552a2d4863c533e642914b81e7ca1e39b0612588ac2edc48b3a8e61ddcb4698e4f08c903e7b0cbc579f832abc866cc52f7595d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4b11acd96bf2a0eab45d22c6b0b13bdc482e9755cfe72c1a88a65d7292035bc04f9ce6de63b543d493eef3083f50a2bb3d608e8fb4a4db14ab615c1038f020c9_640.jpg",
+     "page": "https://pixabay.com/photos/apple-computer-girl-iphone-working-1853337/",
+     "tags": "apple, computer, girl, iphone, working, laptop, macbook air, woman, couch, sit, sitting, macbook, apple products, work from home, apple, apple, apple, apple, computer, iphone, iphone, iphone, iphone, iphone, laptop, laptop, laptop, couch, macbook, macbook",
+     "duration": 0,
+     "query": "smartphone on sofa",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8544672,
+     "url": "https://pixabay.com/get/ge0ff0e7457e9f2f53b8d97ad3395ad27fd91d2affb7be8f073cdd9aad47489ed13064c2f7c5e5f157d03e2df09726037c00f2acaebbd2e54be05c852aa708cf5_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf04dd211c26c371e42e6ca6002f785371909f76a716e89d6f8f1f913b895b8fa1866d19f4b7c52c190329259b27feb3be9d5c8c6eea7611b205bd35f7ca4811d_640.jpg",
+     "page": "https://pixabay.com/photos/sunset-phone-capture-view-scenery-8544672/",
+     "tags": "sunset, phone, capture, view, scenery, photography, netherlands, magical, nature, sea, nature, nature, nature, nature, nature",
+     "duration": 0,
+     "query": "smartphone on sofa",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7042835,
+     "url": "https://pixabay.com/get/ga56d62cb31f341f658c733e97f8c4b1958e5ba99d156dc31889f1afc922c8e8e2feb5a09520414abd226c758ea6d8d5d25e82910f8d8f2438eeebc834d51eee2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1e820566cbd0183883e2c922877e7e8c5a951757662f90042b106c464fa36928c506505610c34d45de4dd3e902a2253c9458380dd07325017dba4785aef51ea1_640.jpg",
+     "page": "https://pixabay.com/photos/mask-woman-smartphone-walk-7042835/",
+     "tags": "mask, woman, smartphone, walk, outdoors, urban, pandemic, covid",
+     "duration": 0,
+     "query": "phone face down",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2578540,
+     "url": "https://pixabay.com/get/g8fdd5685397983e4ea152c51765e97de2c867d932192f4949480329792744702044e190dbf0a8e7842d1810c80746458b189f352eb07ba43a04ae2c0bebfc7c2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g7296c4f0c5e2db83be815363a9d7bb5568717e7cbdaf29164d39ab7e4d9268270de80a4d8f4a70ce8538fec8c3ea05f55309f573708775f7b94e47604fbd743c_640.jpg",
+     "page": "https://pixabay.com/photos/girl-face-car-sms-smile-hair-long-2578540/",
+     "tags": "girl, car wallpapers, face, car, sms, smile, hair long",
+     "duration": 0,
+     "query": "phone face down",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "So why would a hand keep reaching for something that has stopped feeling good?",
+   "candidates": [
+    {
+     "pixabay_id": 2640743,
+     "url": "https://pixabay.com/get/gcb8f23d7fb944145ddee2d68af17ff54d460eee48c8838e100392f2686051180b3c0bcf480be9f4cc2ae42470415657ec4039e48acc12a2117063d2814cb4d9b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1936e6415e7e725c805749a6141fa5be26f002d0d63337746bf88041e2f092a4498cf033dd8c4ec0650214bb9e7c5d12704f9c2fb3f06d3b0b13aefe5ed6c140_640.jpg",
+     "page": "https://pixabay.com/photos/french-fries-potato-fast-food-chips-2640743/",
+     "tags": "french fries, potato, fast food, chips, chips, chips, chips, chips, chips",
+     "duration": 0,
+     "query": "potato chips",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3409076,
+     "url": "https://pixabay.com/get/g1301faadca1fe74f96beab61b9ddf313031caf5aa28aead67acfed4e2ab1b8847fe16ac677d1b24f96eb9d5924186158a308ab2ab971b9e80f5d3ac813ee2b51_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8d2c49e8578413961cf01d122ed112b748907001fcdcf57c59d9cfbf1f99cd738dcd7fe9a4bfc79c598903d1c8de6236b2a540e9fb00bd0d2cb79067846105bb_640.jpg",
+     "page": "https://pixabay.com/photos/fried-egg-egg-meatloaf-mustard-3409076/",
+     "tags": "fried egg, egg, meatloaf, mustard, ingredients, roasted potatoes, potatoes, having lunch, meal, homemade, food, enjoy the meal, yummy, tasty, fried eggs, egg yolk, hen's egg, hunger, hungry, fried egg, egg, egg, egg, egg, egg, food",
+     "duration": 0,
+     "query": "potato chips",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1842294,
+     "url": "https://pixabay.com/get/gb06e5e988414ba1f5c0eb0c7064f31dc34a22e17355a069d1949a89e70e925e3f0296878ed1dc49e2ad8e44f1cbd019abe1b95ef84eab86683a9d432326b8baa_1280.jpg",
+     "thumb": "https://pixabay.com/get/geb0f26cc311c8bdc5fc40aad12db259cde6a5262c206bef27c3bb23b52b31d59f9585eae7296bb458596d9cd2c5d233ecb2e516fb41a92144f893d270024a255_640.jpg",
+     "page": "https://pixabay.com/photos/bowl-french-fries-food-fries-1842294/",
+     "tags": "bowl, french fries, food, fries, potato fries, fast food, deep fried, fried food, eat, savory, food photography, french fries, french fries, french fries, food, food, fries, fries, fries, fries, fries, fast food, fast food",
+     "duration": 0,
+     "query": "potato chips",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 731053,
+     "url": "https://pixabay.com/get/g76e9ae1e5420c2c1cd827368c2834c2b2033fb285faa0136452795572968c1bc3d0756d27bddc2853c571e2d5f321553cd0ae2b8211929c86cb20d8fbf68de79_1280.jpg",
+     "thumb": "https://pixabay.com/get/g216fa3691de5c6f720765e3ca5025c597744543e5bf761a292b1e0976dec412caa12ae16ac780e0df75982195d77d84d_640.jpg",
+     "page": "https://pixabay.com/photos/popcorn-snack-salty-food-eat-731053/",
+     "tags": "popcorn, snack, salty, food, eat, tasty, white, corn, nutrition, salted, buttery, butter, healthy, breakfast cereal, fatty, brown food, brown healthy, brown eating, brown nutrition, brown breakfast, popcorn, popcorn, popcorn, popcorn, popcorn",
+     "duration": 0,
+     "query": "chips bowl",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1050813,
+     "url": "https://pixabay.com/get/gb671a63f9e7fa5eca92134ab758ecdc147119652d40bf84f67259ca5fbca041b84fee72d46eb800395acca435505edb65ce9d764e02974383774858735faf000_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga1905f3cc4660e0b96617dd43d09cfbe93bdb29d204486b0f85a3170440a683d31f18be7f810ca238c2a92d9a4e3e4fd23ffda6a7af64bc189f793270cfa0667_640.jpg",
+     "page": "https://pixabay.com/photos/food-dishes-restaurant-meal-menu-1050813/",
+     "tags": "food, dishes, restaurant, meal, menu, dinner, tasty, delicious, table, chinese, asian, chopsticks, eat, flat lay, food, restaurant, restaurant, restaurant, restaurant, restaurant, dinner, dinner, dinner",
+     "duration": 0,
+     "query": "chips bowl",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 843993,
+     "url": "https://pixabay.com/get/g7ddae8d58108c0e8ab6c39d43b6522cdd62db8c3aa71263ff6c4c1175e8ede8d35686798487cd1dc68a219ab68e5aa52f4ee9259075730507220bedf5ea46881_1280.jpg",
+     "thumb": "https://pixabay.com/get/g29849c384cd13d2d7476301293b044e0a3a87c8197e9fa8227100d8552fc736452ce8fbd2a467076a05c2a4b3dcbb890_640.jpg",
+     "page": "https://pixabay.com/photos/crisps-nibble-pringles-chipsets-843993/",
+     "tags": "crisps, nibble, pringles, chipsets, savory biscuits, potato chips, salty, crispy, hearty, snack, snack food, meal, key, glass, glass bowl, yellow, crunch, crisps, pringles, potato chips, potato chips, potato chips, potato chips, potato chips",
+     "duration": 0,
+     "query": "chips bowl",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1274894,
+     "url": "https://pixabay.com/get/gacf580811ecc224d6b6d8ec1976a40bc7327d5b39761c8a0d2a47e09368b012751cd845351eeacdff093d14c212d93e9e9fe97dd00410b35616e6f5ce0684f2e_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc1e9e18f8a36e86dce89695ca7e0c9ca1a8a30bb7dfd0867ceb8a852cf89bfac027c60a5d4cb0b6802872e1ef3f45eacb1a103dfeb3a8044314876088d4547f3_640.jpg",
+     "page": "https://pixabay.com/photos/ice-cream-dessert-food-snack-1274894/",
+     "tags": "ice cream, dessert, food, snack, ice cream cone, melting, hot, temptation, summer, nature, refreshment, refreshing, indulgence, sundae, tasty, delicious",
+     "duration": 0,
+     "query": "snack hand",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 279523,
+     "url": "https://pixabay.com/get/g65952b18b079c324bb3ccbb498987f8c894f28a0de368aec217a4a65d88289c4cfbfd6b175a8ebdbe379eccbf79a7df394ddd11647df6c429ad414da3ced79e5_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc92afecc87f77aaf0d5172a5639f40b4218c09bcc4fe8510c92e348138ac2b37a7c4ee32769bcdd66238fe3c2a4d8474_640.jpg",
+     "page": "https://pixabay.com/photos/cupcake-cake-sweets-sugar-carrot-279523/",
+     "tags": "cupcake, cake, sweets, sugar, carrot, creme, candy, dough, dessert, brown, pastry, cupcake, cupcake, cake, cake, cake, cake, cake",
+     "duration": 0,
+     "query": "snack hand",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "The response to the turn in the middle got weaker. As if the brain had packed the whole run into one chunk. Go. Done.",
+   "candidates": [
+    {
+     "pixabay_id": 1640351,
+     "url": "https://pixabay.com/get/g437d08bb65c0b25bca0170492dcb366caf1af2ae8f9abeeb0627865d273bf9068a2ab8dc8ededa477dc45a4cc16b3597cfe3cf17b6057b321152c3df2d96f44e_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge4c897dcc098ce8f7e209b7d9bbceb29a672c79e60649717d244013ab6e7afe61cf67b0449d872d838d3bf7c6ae10872793e71802ad521f0ecb684d18169fa17_640.jpg",
+     "page": "https://pixabay.com/photos/lightbulb-pear-electricity-energy-1640351/",
+     "tags": "lightbulb, pear, electricity, energy, light, electric light, lightbulb, lightbulb, energy, energy, energy, energy, energy, light, light, light",
+     "duration": 0,
+     "query": "light switch",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4931669,
+     "url": "https://pixabay.com/get/g6dea001572c219cc2122ccb86ef640abc19f1fde6a0ed0d23b1dfbd0991818da42fdcf69064aa2c4ba4ca757e55f93a140184682ca0eecf6c7e658e5275b7200_1280.jpg",
+     "thumb": "https://pixabay.com/get/g964dd2d27e6929d67e7f615e487a4a4cef4de9d1acb4d4e337139f33e3c56ac7beeed668a7e2748a0987e3f97cf8f0c0c9efef04a46ce132b4e29b85ca8f4b55_640.jpg",
+     "page": "https://pixabay.com/photos/switch-klinkel-bell-button-light-4931669/",
+     "tags": "switch, klinkel, bell button, light, light switch, stud, turn on, old, backlighting, switch off",
+     "duration": 0,
+     "query": "light switch",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5111525,
+     "url": "https://pixabay.com/get/g74a34b555193b9a6446dc6c0739bea70cda525fc5d493db24575df0344a92c9154c4ffe91116fc41d830d61bd8f9dfa44563e156903890c689d24034ae129c26_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga4a6b2e3e6a14d29552b43cb03ac616e1f43f7d6c6442b1a0e25f4003f3d6a544b80a8951eed52cb72a5caf03fe63b4d516bd3b3008acbec5e4893367e2c0d3d_640.jpg",
+     "page": "https://pixabay.com/photos/light-switch-young-red-electrics-5111525/",
+     "tags": "light switch, young, red, electrics, electrical engineering, light, switch off, turn on, light switch, light switch, light switch, light switch, light switch",
+     "duration": 0,
+     "query": "light switch",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 949109,
+     "url": "https://pixabay.com/get/g8aac9985954c3cf3c0749b7928ca829993af5791782e2070e970ba3b6dd39f5acec55e91c4193ff1f0c51b527ef1661868a94573a218bc3b6731a3fc8b9fe5a7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g30f8c45cd09503cddad307c457e1209340f63454e00bf056e0351723b2b2e0a80781f6fcef0689b01a88cad0450ca048_640.jpg",
+     "page": "https://pixabay.com/photos/switch-a-off-turn-on-switch-off-949109/",
+     "tags": "switch, a, off, turn on, switch off, save up, economy mode, power saving mode, standby, light, electricity, diode, switch, switch, switch off, standby, standby, standby, standby, standby",
+     "duration": 0,
+     "query": "on off switch",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3121391,
+     "url": "https://pixabay.com/get/ga1c4457e9a64e8d1f0bf22db773696f375b7923006ff0e6cc6f9d485c60d2ff5bfacdc6f86af798f0afcd2fc5f6c74c223926b37607448c169c02137ce1a00aa_1280.jpg",
+     "thumb": "https://pixabay.com/get/gde802c2a22ce5db7e8bae8374239201afe9eb2d0ceb6bf6551b4c21b58feea3f79cff771d1b7af981ac1ed5b61a03ef0861b4c97db0e6fd1ff0214a737eb8559_640.jpg",
+     "page": "https://pixabay.com/photos/button-connected-off-technology-3121391/",
+     "tags": "button, connected, off, technology",
+     "duration": 0,
+     "query": "on off switch",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2218124,
+     "url": "https://pixabay.com/get/g18f1b96bfc2674b3b453effd598333730708f03823af280b8c7e4109e4f4afe69527accc0e998d5d1e6575926a6e1be7b0e26e1e3694f7e39e8a5007a3e7b7c3_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9df52f97cf1b35c106ab3da06a1ed8ca0b20569c5a244316762cdbe7f3840298e53f0e963f25d4026435e1082a4fa48caa7539576fc6a0ccc94940d1bccda26b_640.jpg",
+     "page": "https://pixabay.com/photos/switch-off-black-turn-on-energy-2218124/",
+     "tags": "switch off, black, turn on, energy, quiet, symbols, power, on, off, switch off, switch off, switch off, switch off, switch off, black, turn on, turn on, power, power, power, power, off, off",
+     "duration": 0,
+     "query": "on off switch",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4203036,
+     "url": "https://pixabay.com/get/ge186d23d7d5e01ad561d34c21ebc3519619758c781479bb815119e9f4e60f2960f87b94d3b93e609e22ca8a201655350c7d135dfd6b5b104ede92dd70a772da8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6ef205d507d226206df6c6cef1679bb13815ae78e37d2ceb17c48e9b21cfffc6efc0ef77f7160488c40905dc7a7bfdcead123121c266a724234f1af239cc18da_640.jpg",
+     "page": "https://pixabay.com/photos/button-start-on-light-power-4203036/",
+     "tags": "button, start, on, light, power, finger, press, pulse, entrepreneur, startup, launch, get, started, touch, smart, home, easy, click, switch, access, gray home, gray light, gray power, gray entrepreneur, gray lights, entrepreneur, launch, launch, launch, launch, launch, easy, easy, click, click, click",
+     "duration": 0,
+     "query": "power button",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2078,
+     "url": "https://pixabay.com/get/ga89e7015276969343f2e286f812b173b4e1581414c4c2745d5def29b47bc15083697dd883d8343203304b13574c97a56_1280.jpg",
+     "thumb": "https://pixabay.com/get/g176d409e00f96d7ffee98e1732f2ee6af35e7835a11e8cd72156d73a350f741d933308b5135d53459f18c15f7a616187_640.jpg",
+     "page": "https://pixabay.com/photos/business-button-close-computer-2078/",
+     "tags": "business, button, close, computer, control, hardware, key, laptop, led, light, macro, notebook, off, office, portal, power, press, push, start, switch, technology, white, gray business, gray computer, gray office, gray technology, gray laptop, gray light, gray company, gray key, gray power, gray closed, gray lights, led, start, start, start, start, start, switch, switch, switch",
+     "duration": 0,
+     "query": "power button",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "And that new pattern stayed the same for weeks.",
+   "candidates": [
+    {
+     "pixabay_id": 10045176,
+     "url": "https://pixabay.com/get/gd3f4c1def224eb3fc6420cea1575e754c839668850b23c0fcb98b181eb2d7efa0a4974edfb970ef7af447529b19fe61e87241f4f2c54e3803d1fdc976409003f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g172718ecede8f7070741c3f8c8ab7ff636dd0732ac4f69d31e3de093ab3405e72e397e00f8f3aa24f09b9b4fad8538c7e23c73da5eb5699deb3b7f535837d378_640.jpg",
+     "page": "https://pixabay.com/photos/calendar-meeting-planning-10045176/",
+     "tags": "calendar, meeting, planning, scheduling, time management, tasks, agenda, schedule, time planning, to organize, daily plan",
+     "duration": 0,
+     "query": "calendar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2568755,
+     "url": "https://pixabay.com/get/gbcd3eb2588e6a834ab6c065ac6e4075bb70af40f9b8c9fe2b6a9a79cacae0d2f937f6cb38b014c5fe2e837c349790734304980d9c26ed950a7344cdd9d130b19_1280.jpg",
+     "thumb": "https://pixabay.com/get/g468b55a11c0cddaf59b304def62bf38265a7c44e5cef7df152bc11218bfbe86ddc19ec043832e935d6936ed84054a36470e350061d808245c4ceff1e3620e08c_640.jpg",
+     "page": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
+     "tags": "apple, computer, browser, business, office, work, desk, table, chairs, interior, display, green, business, office, office, office, office, office, work, desk, desk, desk, desk, table, table, table, table",
+     "duration": 0,
+     "query": "calendar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 791939,
+     "url": "https://pixabay.com/get/g053379378fa316ec3444119376c76c55af3fe62c21a1e312332c2ed4f655e23ee6b3e2180b24562d001d98cf9cbab84fedc93a2eac03e306813260697317dee9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1640445a4593c9a813f2f0f8119aa78e66b7cf5286d4c17e81088a2121b383345dbbf688d30127061f4e61754e21a6de_640.jpg",
+     "page": "https://pixabay.com/photos/new-year-background-organizer-791939/",
+     "tags": "new year background, organizer, calendar, schedule, appointments, diary, notes, planner, still life, notebook, notepad, desk, open",
+     "duration": 0,
+     "query": "calendar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2428560,
+     "url": "https://pixabay.com/get/g7ff7d8ae15a1aef5f305f548edd78169ecbde0a6c33088d93f035f33bc1b3ef57cd5723146993c98c697c279f676837d6c8150932b89b7f12c3d18ef0b350ad8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g0594683ce58107c6bf3c608ea21d565370a5a1c0359532db45aa19638155ca6368041240af24c58fe5b6427cdb5a252d8b5b02712ed3a9cdf38b449c8c575a78_640.jpg",
+     "page": "https://pixabay.com/photos/calendar-pay-number-year-date-2428560/",
+     "tags": "calendar, pay, number, year, date, june, week, plan, meeting, monthly, calendar, calendar, calendar, calendar, calendar",
+     "duration": 0,
+     "query": "calendar page",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 660670,
+     "url": "https://pixabay.com/get/ge2fee62f55676f1a1925c09bd6aa84e135eb27f9bce80058fe650edd45b6536b80b440a982b7af0f43d37d20414a2ff171437a33ade33d0c7c8e6430586513cf_1280.jpg",
+     "thumb": "https://pixabay.com/get/gedb3f97372bdcbea4884c1689dd819203e4a34c1aae666766a319d80cfac961ea5789b75375b87c75aefe5578cbb4234_640.jpg",
+     "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/",
+     "tags": "calendar, date, time, month, week, planning, paper, planner, page, day, number, daily, monthly, year, calendar, calendar, calendar, calendar, calendar",
+     "duration": 0,
+     "query": "calendar page",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 614149,
+     "url": "https://pixabay.com/get/g0de2999a80f9a1e9a7166546119446de8d853014c83546d35dc2fa861aa841d9ef7dcff4af625340243eac871f05df4564268bcc5d354da26c55e0fdba6e2f99_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbf5de34f2dfe40584c50072584d68b0a75028836339c265fa91539eb83efb27029bc996885fc32a79000b4b45ea4a3d6_640.jpg",
+     "page": "https://pixabay.com/photos/diary-journal-pen-notebook-january-614149/",
+     "tags": "diary, journal, pen, notebook, january, desk, office, page, note, writing, workplace, cup, date, calendar, meeting, appointment, plan, reminder, schedule, organizer, diary, calendar, calendar, calendar, appointment, schedule, schedule, schedule, schedule, schedule",
+     "duration": 0,
+     "query": "calendar page",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 606761,
+     "url": "https://pixabay.com/get/gbc3f1403cdd84c6eadae7f67020de7eeedeef4b1f423182d9b6962c99316a685e43171f266a077207ee6f800cb93240fe34fdeb08a34f273d6b459f2402d5ffc_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga46bb24238184c8a6ac30983940593813cf757f77db01f55a01026a8248e4024447972a2bb96166f88213eec815d4a71_640.jpg",
+     "page": "https://pixabay.com/photos/apple-imac-ipad-workplace-606761/",
+     "tags": "apple, imac, ipad, workplace, freelancer, computer, business, technology, workspace, apple products, desk, desktop, computer, computer, computer, computer, computer",
+     "duration": 0,
+     "query": "planner calendar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4884740,
+     "url": "https://pixabay.com/get/gd4a35b89e134b58c9cf2dd8310b82ab2d864482cf55e7ce1843de83eb20b30e52423fe068b1b70553acd24c6bb4bbc95d013be3fd62faa6382e8077fb6294406_1280.jpg",
+     "thumb": "https://pixabay.com/get/g50f8d7b0fd3e6f7a69595c2da2271c45cd2139a8624358d870bdaef2a49f9ddf2dd0d09ee925247910a9ae1aa9f356473826ee2c88af170943cf7265a81c063e_640.jpg",
+     "page": "https://pixabay.com/photos/planner-march-calendar-schedule-4884740/",
+     "tags": "planner, hd wallpaper, wallpaper 4k, march, flower wallpaper, cool backgrounds, full hd wallpaper, calendar, windows wallpaper, free wallpaper, nature, schedule, organizer, laptop wallpaper, date, month, depth of field, mac wallpaper, flowers, pen, free background, desk, agenda, day, beautiful wallpaper, entrepreneur, event, wallpaper hd, flower background, beautiful flowers, 4k wallpaper 1920x1080, desktop backgrounds, blog, 4k wallpaper, background",
+     "duration": 0,
+     "query": "planner calendar",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "No more money. No more reward. But the signal that once meant reward kept its pull.",
+   "candidates": [
+    {
+     "pixabay_id": 3548021,
+     "url": "https://pixabay.com/get/g103f0545000d0cfcbafcdb2028b81528cd27fd4293918f1cfed5c97bf27fe0ea201a76625181c5c8dfbfddc508b994cc48c6ec55d8bc7a6d88a921c00f9a1f28_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb1b9010b7accca4010d70809971e9908ffb9145a3790ff05160ea5cb2f82117374bddfbffd500707be350cb0815c77a77f0d0a5794e93ec428f154170903a503_640.jpg",
+     "page": "https://pixabay.com/photos/wallet-empty-poverty-bankrupt-3548021/",
+     "tags": "wallet, empty, poverty, bankrupt, finance, money, to pay, costs, pocket, lack of money, save, wallet, wallet, wallet, wallet, wallet, poverty, poverty, poverty, poverty, bankrupt, money, money, money, money",
+     "duration": 0,
+     "query": "empty wallet",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4865814,
+     "url": "https://pixabay.com/get/g7bcf6a616e30f6d988d3c8a2dc06425f08cbf22ad46c129677a856963046f71ce0b5e26a7cd18446fc20cd3c527a1fa2196e3210f0bec64fe4f2d1b3a9cc4c35_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb5ded7b324c0d32fb187ac026a160ebae55b7cca1e983eb12bbaa3bba93f1cfd57461104085353cdf7e8e29f5cf2c78552abd7e2dcff80ff6c5097481a44eb96_640.jpg",
+     "page": "https://pixabay.com/photos/no-money-jeans-money-wallet-4865814/",
+     "tags": "no money, jeans, money, wallet, poverty, pay, empty, pockets, savings, no money, no money, no money, no money, no money",
+     "duration": 0,
+     "query": "empty wallet",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1302270,
+     "url": "https://pixabay.com/get/g8950f9a1a2fe9f1c3d02d278b1bb6e6fadd23f0381be6ce72113f2c28b51a03835d7de77fb33c61a1a86f842daa0a45cf4631820926d6f4c14269d84eb86e7a1_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4854bf41f0b1d13f28413de938de159e974bb02330996eabcbb4e5d464f52609385a76686b5eca146a7697cd28cc572dd650b02116d354a9644d70d2fbefd6d8_640.jpg",
+     "page": "https://pixabay.com/photos/jeans-pocket-business-card-trousers-1302270/",
+     "tags": "jeans, pocket, business card, trousers, note, nature, stitched, blue, rivet, notepad, close up, paper, white, rectangle, leaf",
+     "duration": 0,
+     "query": "empty wallet",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10115390,
+     "url": "https://pixabay.com/get/g7d1eaf218bbb48c75e7e4ec33496a65d07df591f1b1b9e3c4bb61478c3570135dbbbc3e9f7ba12f199c28f260cd1373cd02f690b3821fc818d35eb0e2223f296_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbbc4cd8705f3bbaa53f6fb7fe691e20dd70a89160237e0c329ee89052fe8673d769fe1180bfe1ce414d483d9dcf1507ca6aa8784f0ebbaadea4009eebd68a56c_640.jpg",
+     "page": "https://pixabay.com/photos/vietnamese-girl-asian-woman-oil-lamp-10115390/",
+     "tags": "vietnamese girl, asian woman, oil lamp, river, blue, nature, water",
+     "duration": 0,
+     "query": "red light night",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1953253,
+     "url": "https://pixabay.com/get/gdb995461e08d4182ab4e6fb77557b9d04f2197ad541a2df75fa05b71345449b4936f32127ee7ffc9eca38f6546350653730a17e5402dfccf896b07e313c38f6a_1280.jpg",
+     "thumb": "https://pixabay.com/get/g0a0b366260af790555a51cf1b9b14a5bf49e0b83d591b9e6d401267ad16c635fe29e14ba7a9eefe0a52c7696175d3ac7bbfb8da834daf7dd6ea467b168386e8b_640.jpg",
+     "page": "https://pixabay.com/photos/new-years-eve-fireworks-city-sky-1953253/",
+     "tags": "new year's eve, fireworks, city, nature, sky, beacon, light, crackers, fireworks display, night sky, fireworks show, pyrotechnics, celebration, colorful, party, night",
+     "duration": 0,
+     "query": "red light night",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4927258,
+     "url": "https://pixabay.com/get/ge3ed4a720537562ac6ebf71a5e209e54e18ce0600daae3f8f023722f7be7b060884170f9eb936be1281c637bce31e1eafa5f02388b2b2c7dcb0aea352647a10d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g234fda8141c663626352bab2b99417b9f7150cc97d32f3b3221df5b2ae9159ba6664a88bb7455dc3c2ec9a374d534610e26e839d7c7ae2ec200bddb047ce8f53_640.jpg",
+     "page": "https://pixabay.com/photos/ornaments-trees-lights-balls-4927258/",
+     "tags": "ornaments, trees, 4k wallpaper, lights, balls, celebration, 4k wallpaper 1920x1080, christmas, december, mac wallpaper, desktop backgrounds, windows wallpaper, hd wallpaper, wallpaper 4k, beautiful wallpaper, cool backgrounds, magic, free wallpaper, laptop wallpaper, wallpaper hd, nature, joy, decoration, full hd wallpaper, new year, gold, winter, sparkle, wallpaper, free background, background, happychristmas",
+     "duration": 0,
+     "query": "red light night",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2776955,
+     "url": "https://pixabay.com/get/ga1ae99e4f4fbdfb6f67a2de1038743d3736c6a92646dbd46819e0753107c0d0bf668896de9a934c760e3e13264959e03b8eef44cf1c64c4d537615528f53d7c7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g0458eacf892683e19549fa0f4c3f7d6a3f5508a72786af1693eddcf9340d9217c8eb1546d8067d5218856afa423b4b0dcba2d2961ea7a391f76a5f94cb0ede76_640.jpg",
+     "page": "https://pixabay.com/photos/moon-space-night-astronomy-sky-2776955/",
+     "tags": "moon, space, night, astronomy, sky, star, planet, cosmos, dark, galaxy, light, blue, cosmic, science, orbit, universe, earth, shine, nature, way, milky, clouds, outer, sparkle, astrology, nebula, world, full, astro, dust, horizon, atmosphere, lunar, black, solar, geography, couples, loving, tree, glow, glowing, fantasy, environment, exploration, galactic, sphere, globe, ocean, global, travel, continent, weather, technology, country, climate, daily, forecast, meteorology, overcast, outdoor, people, digital device, adult, person, communication, browsing, mobile phone, woman, man, texting, hand, holding, lifestyle, holding hands, love, couple holding hands, young, together, female, happy, relationship, togetherness, wife, husband, blue sky, girl, romantic, romance, family, girlfriend, lovers, boyfriend, happiness, affectionate, fun, affection, joy, smile, summer, portrait, embracing, black love, black sky, black technology, black happy, black earth, black travel, black phone, black tree, black sea, black light, black moon, black science, black clouds, black fantasy, black mobile, black summer, black community, night sky, black stars, black ocean, black smile, black portrait, black galaxy, black night, black digital, black communication, black universe, black dark, black globe, black global, black smartphone, black telephone, black happiness, black planet, black fun, black together, black lights",
+     "duration": 0,
+     "query": "phone glowing dark",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2013929,
+     "url": "https://pixabay.com/get/gde0725607285b879e62d4f35c39c96000b2aca29f2c23d413087668bf468f498e880068c45068c8ff8ecea155ad08f078093e86e1a49e0a9b5486b703f6ef518_1280.jpg",
+     "thumb": "https://pixabay.com/get/g20e582cd7ae1309a4fca65c3f4cf90275a23b462163617d76ae191df2005dc0fbc1c0e5241f9c7d759de284799c0a55cee88dd732aa1730724a54d870f73ce0d_640.jpg",
+     "page": "https://pixabay.com/photos/male-night-darkness-light-2013929/",
+     "tags": "male, night, darkness, light, telephone, smartphone, social media, facebook, instagram, twitter, loneliness, addiction, face, room, iphone, mobile phone, cell, electronics, electronic equipment, black, bed, shadow, instagram, instagram, twitter, addiction, addiction, addiction, addiction, addiction",
+     "duration": 0,
+     "query": "phone glowing dark",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "text": "And if you missed Tuesday's video on what dopamine really does, it's on the screen now. It's the pull behind everything you saw tonight.",
+   "candidates": [
+    {
+     "pixabay_id": 6571362,
+     "url": "https://pixabay.com/get/g7ec306764b920db635e75489e72dc0b76fd57e0b96cf452c75af89f380231a46feeb82e6f41825c0ca655667073d92b363b01efa93bdab6c935a73a5922c5d0c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc58b11ba3c321038b29a655ef7f91b95376628538fa6ae2c8ed132c11d2c1a42f8be786267607b054ab961547d4374d2c6b5a145be4e40fa5c009a630e6dee68_640.jpg",
+     "page": "https://pixabay.com/photos/bedside-table-lamp-bedroom-bed-6571362/",
+     "tags": "bedside table, lamp, bedroom, bed, light, bedtime, sleep, bedside table, bedtime, bedtime, bedtime, bedtime, bedtime",
+     "duration": 0,
+     "query": "phone dark room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6283760,
+     "url": "https://pixabay.com/get/gf6f3fc5184b383021ef9a1ce5ffe02fda0c8ec9f3766d7cba6757fff64471e45eb3e3dc04f376f943bb3eedeecb23078f6e882c58f6661e468f84bec2e5f92c5_1280.jpg",
+     "thumb": "https://pixabay.com/get/g40f124df2961d4f62ab6f7653c716ebe158c17f77abf3730c0c9f03000d99c386a1555c09f245f10dae3e11ef25969b80e528e28defdf06ec73ebfda8764a84c_640.jpg",
+     "page": "https://pixabay.com/photos/stock-market-chart-dow-s-p-500-6283760/",
+     "tags": "stock, market, chart, dow, s p 500, nasdaq, nyse, cboe, bitcoin, investment, retail, trader, profit, financial, wealth, financial analysis, stock market, cellphone, analysis, trading, computer, trader, trader, trader, trader, trader",
+     "duration": 0,
+     "query": "phone dark room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8057248,
+     "url": "https://pixabay.com/get/gea143a0808167724d7ad4f2d8f6126a98d825cde9b22dc983c8a01f170cd973e9facdd99a9f71db724d263e58f9d637890cba60467a5ea9f242550827cf58421_1280.jpg",
+     "thumb": "https://pixabay.com/get/g645da3065946f81af0d9c9ac8cc708fa9eaeb2a3178cd5629b3cbc36ba9a9c4758ce0926b477d79ac11ec5a6f8e0e1064f2ea88a4d84390fb23b8e04012c2422_640.jpg",
+     "page": "https://pixabay.com/photos/smartphone-screen-room-wall-sunset-8057248/",
+     "tags": "smartphone, screen, room, wall, sunset, aesthetic, nature, home",
+     "duration": 0,
+     "query": "phone dark room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4602489,
+     "url": "https://pixabay.com/get/gcba7df6cb563f5390d79340b54e6b122180d5c577e4bf515abab44bc19c280083217fad5a60dd1a6f0a051a300392c8b394399a77c90277c567adbcecd54c8ab_1280.jpg",
+     "thumb": "https://pixabay.com/get/gaba4e11fb9714a17c64c28d886af685ae0dbf42b3fe64a464a91b70f0fb49e1a72d7610de8a3ccf911089a1da8cf1ecd4cb93928a0c533d46f7f8c38143a6bbf_640.jpg",
+     "page": "https://pixabay.com/photos/cellular-phone-camera-4602489/",
+     "tags": "cellular, phone, camera, nature, street photography, smartphone, mobile, technology, screen, electronics, hand, photography, rain",
+     "duration": 0,
+     "query": "smartphone night",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9826329,
+     "url": "https://pixabay.com/get/gad8761c784f9582b5c7398f4448aa88af14908675a34f27df65ec4c2b9661a12932140e0b5a0a1991a3cffd9be64e5bba0ea53dd9006c4ff50175ea416fe0102_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge9c2679ce7d9c925d25c2bcdb065f7e14427e6e9aba8cd86f3aa1713f070d3514e3a8e05f479cc06d5095e344c826597a61b2ca014b8cb47773165b0165dd8e6_640.jpg",
+     "page": "https://pixabay.com/photos/tokyo-japan-city-urban-subway-9826329/",
+     "tags": "tokyo, japan, city, urban, subway, train, travel, transport, cinematic",
+     "duration": 0,
+     "query": "smartphone night",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 407108,
+     "url": "https://pixabay.com/get/gcf0cb183093ff09406653b2be6ab0add4c7bf9b48883864306aa6ffcdb99414bef2f9d2a33f294c77201a60962d0960754bcd8728606ce6f4a30d6a131f30118_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3d49291126ef8379821891cc798ba79ee4bc7013f5a9eb051e34da4e463101bd4943720e27448d256b16994e03fc9aff_640.jpg",
+     "page": "https://pixabay.com/photos/smartphone-hands-screen-407108/",
+     "tags": "smartphone, hands, screen, phone screen, lcd screen, phone photography, taking pictures, audience, photography, filming, camera, fans, concert, mobile, people, crowd, smartphone, smartphone, audience, audience, photography, photography, filming, filming, camera, camera, camera, camera, camera, fans, concert, concert, concert, mobile, mobile, mobile, crowd, crowd",
+     "duration": 0,
+     "query": "smartphone night",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1836071,
+     "url": "https://pixabay.com/get/g866ead272a4b1f4704c10f2b318156611f38d147635a3031b615ab957c1e35798048ef93dac2df79232283ff3208101fad7189a7184b95832d3cad7fee9d5167_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9d72b28c9c3129f9c45ff12a526a53d738dbbd060eae0e064a269c7d1ab1093bcdff23d9a05dd22491c8eb41e01282ed8fa218de2d3cc5aab334c5d21a22ca5f_640.jpg",
+     "page": "https://pixabay.com/photos/iphone-concert-lights-stage-lights-1836071/",
+     "tags": "iphone, concert, lights, stage lights, record, video, recording, video recording, capture, apple product, hands, audience, event, live event, live performance, dark, party, smartphone, crowd, video, video, video, video, video",
+     "duration": 0,
+     "query": "phone screen light",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1845233,
+     "url": "https://pixabay.com/get/ga8c3af1337efabd0a98cc811e2c915b482a5ef0dc530bba63341cd422bbcc24aa7b36fa07ebde75e4a0aca5b7c2428373edaacffb5c3386e890f5448be6de373_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6864f2a04ae73571dcdfba292be206d2ce0a52694d9a64fed335b0e015f124b0ea6e022adf69ae9e431dff68ff5e0b6ed37d5bdc3df19d888a92c6a680afe67b_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-concert-record-video-1845233/",
+     "tags": "mobile phone, concert, record, video, recording, video recording, stage, festival, lights, party, people, smartphone, stage lights, audience, crowd, video, video, video, video, video",
+     "duration": 0,
+     "query": "phone screen light",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}
