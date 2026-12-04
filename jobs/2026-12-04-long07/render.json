@@ -1,0 +1,483 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "Why your hand still reaches",
+   "chapter": "Why your hand still reaches",
+   "lines": [
+    {
+     "text": "It's eleven at night. You're on the couch, scrolling.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4"
+     ]
+    },
+    {
+     "text": "You're not even enjoying it. Same videos, same posts. Your eyes feel tired.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4",
+      "https://cdn.pixabay.com/video/2015/09/09/735-138808018_large.mp4"
+     ]
+    },
+    {
+     "text": "So you put the phone down. Good.",
+     "clips": [
+      "https://pixabay.com/get/g21c08ef260d1f632383323326b1ee58765bb666d03dd49bd13e69b874046ebb201949fcebd00661b41a69b748b9927369e3c5f37c371f58f293865e9a78d1cdd_1280.jpg"
+     ]
+    },
+    {
+     "text": "Thirty seconds later, it's back in your hand. It didn't buzz. You didn't decide. Your hand just went.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4"
+     ]
+    },
+    {
+     "text": "So if the scrolling isn't even fun anymore, what is still pulling your hand?",
+     "clips": [
+      "repo:assets/2026-12-04-long/c05_question.mp4",
+      "https://cdn.pixabay.com/video/2015/08/08/90-135735293_large.mp4"
+     ]
+    },
+    {
+     "text": "This week, we've been building up to that question.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/10/03/133446-757025511_large.mp4",
+      "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_large.mp4"
+     ]
+    },
+    {
+     "text": "On Tuesday, we saw that dopamine is the pull. It's about wanting something, not enjoying it.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c07_tuesday.mp4"
+     ]
+    },
+    {
+     "text": "On Thursday, we saw that a habit is what's left when you no longer need the pull.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/03/08/8257-207598619_large.mp4",
+      "repo:assets/2026-12-04-long/c08_thursday.mp4"
+     ]
+    },
+    {
+     "text": "Tonight, we put the two together.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/08/04/83871-584870605_large.mp4"
+     ]
+    },
+    {
+     "text": "Four studies answer it. And the last one points to one small thing you can try tonight, the second your hand starts to move.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c10_four.mp4",
+      "https://cdn.pixabay.com/video/2015/08/08/103-135735608_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "No buzz",
+   "chapter": "No buzz",
+   "lines": [
+    {
+     "text": "Start with the phone itself.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/13/131161-749706760_large.mp4",
+      "https://cdn.pixabay.com/video/2024/03/17/204526-924780709_large.mp4"
+     ]
+    },
+    {
+     "text": "Two researchers in London gave thirty-seven young adults small cameras to wear, and filmed about two hundred hours of their everyday life.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_large.mp4",
+      "repo:assets/2026-12-04-long/c12_cameras.mp4"
+     ]
+    },
+    {
+     "text": "Then they looked at what started each of the more than eleven hundred times someone used their phone.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/08/130652-747868389_large.mp4",
+      "https://cdn.pixabay.com/video/2024/05/12/211636_large.mp4"
+     ]
+    },
+    {
+     "text": "Only eleven percent started with a notification. Eighty-nine percent started with the person. No buzz. No sound. Just a hand.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_large.mp4",
+      "repo:assets/2026-12-04-long/d14_dots.mp4"
+     ]
+    },
+    {
+     "text": "One person later said: I don't even remember picking it up.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c15_quote.mp4"
+     ]
+    },
+    {
+     "text": "On Tuesday, the buzz was the signal. But most of the time, there is no buzz. Something else is the signal now.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2023/01/29/148493-794343997_large.mp4"
+     ]
+    },
+    {
+     "text": "Pause for a second. Think of the last time you picked up your phone today without a buzz. Where were you? What were you doing just before?",
+     "clips": [
+      "repo:assets/2026-12-04-long/c17_pause.mp4",
+      "https://cdn.pixabay.com/video/2020/07/14/44645-439940290_large.mp4"
+     ]
+    },
+    {
+     "text": "Hold on to that moment. We'll come back to it.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/06/13/216597_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "No buzz"
+  },
+  {
+   "id": "L2",
+   "subject": "Full, but still pressing",
+   "chapter": "Full, but still pressing",
+   "lines": [
+    {
+     "text": "So why would a hand keep reaching for something that has stopped feeling good?",
+     "clips": [
+      "https://pixabay.com/get/g7ddae8d58108c0e8ab6c39d43b6522cdd62db8c3aa71263ff6c4c1175e8ede8d35686798487cd1dc68a219ab68e5aa52f4ee9259075730507220bedf5ea46881_1280.jpg"
+     ]
+    },
+    {
+     "text": "A team in California had thirty-two adults press keys on a computer to win chocolate candies or corn chips, some for one day, some for three days.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_large.mp4",
+      "repo:assets/2026-12-04-long/c20_snacks.mp4"
+     ]
+    },
+    {
+     "text": "Then they ate one of the snacks until they didn't enjoy it anymore, and went back to the keys.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/07/07/25033-347024123_large.mp4",
+      "https://cdn.pixabay.com/video/2017/03/08/8247-207598562_large.mp4"
+     ]
+    },
+    {
+     "text": "After one day, people pressed less for the snack they were tired of. That makes sense. They didn't want it anymore.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/11/07/12794-241717749_large.mp4",
+      "repo:assets/2026-12-04-long/d22_day1.mp4"
+     ]
+    },
+    {
+     "text": "But after three days, people pressed just as much for the snack they were tired of as for the one they still wanted.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/12/11/1656-148614494_medium.mp4",
+      "repo:assets/2026-12-04-long/d23_day3.mp4"
+     ]
+    },
+    {
+     "text": "Their hands weren't checking anymore. The reward had stopped mattering.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/12/11/1655-148614492_medium.mp4",
+      "https://cdn.pixabay.com/video/2019/06/18/24527-343454446_large.mp4"
+     ]
+    },
+    {
+     "text": "That may be your eleven p.m. scroll. You've done it so many times that the action no longer checks whether it's fun.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/08/130650-747868382_large.mp4",
+      "https://cdn.pixabay.com/video/2015/10/19/1110-142930245_medium.mp4"
+     ]
+    },
+    {
+     "text": "But if the reward isn't in control anymore, then what is? To find out, scientists looked inside the brain.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2025/03/04/262464_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "Full, but still pressing"
+  },
+  {
+   "id": "L3",
+   "subject": "Start and stop",
+   "chapter": "Start and stop",
+   "lines": [
+    {
+     "text": "At MIT, Ann Graybiel's team recorded brain cells in rats learning a maze shaped like a T. A sound told them to turn left or right, and a bit of chocolate waited at the end.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/11/06/6281-190550987_large.mp4",
+      "repo:assets/2026-12-04-long/d27_tmaze.mp4"
+     ]
+    },
+    {
+     "text": "The cells were in the striatum, deep in the brain. It's one of the areas where Tuesday's rats lost their dopamine.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c28_striatum.mp4"
+     ]
+    },
+    {
+     "text": "As the rats learned the maze, the activity changed. It bunched up at the start of the run, and at the end.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/11/19/139660-773418010_large.mp4",
+      "repo:assets/2026-12-04-long/d29_bars.mp4"
+     ]
+    },
+    {
+     "text": "The response to the turn in the middle got weaker. As if the brain had packed the whole run into one chunk. Go. Done.",
+     "clips": [
+      "https://pixabay.com/get/g74a34b555193b9a6446dc6c0739bea70cda525fc5d493db24575df0344a92c9154c4ffe91116fc41d830d61bd8f9dfa44563e156903890c689d24034ae129c26_1280.jpg"
+     ]
+    },
+    {
+     "text": "And that new pattern stayed the same for weeks.",
+     "clips": [
+      "https://pixabay.com/get/ge2fee62f55676f1a1925c09bd6aa84e135eb27f9bce80058fe650edd45b6536b80b440a982b7af0f43d37d20414a2ff171437a33ade33d0c7c8e6430586513cf_1280.jpg"
+     ]
+    },
+    {
+     "text": "Now think of your phone. Pick up, unlock, scroll, put down. After hundreds of times, that may be one chunk too.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/04/130213-748134209_large.mp4",
+      "repo:assets/2026-12-04-long/c32_chunk.mp4"
+     ]
+    },
+    {
+     "text": "That's why the very beginning may matter most. Once the chunk starts, the rest just runs.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/04/29/115465-704747941_large.mp4",
+      "https://cdn.pixabay.com/video/2020/07/16/44859-440261065_large.mp4"
+     ]
+    },
+    {
+     "text": "So the habit doesn't need the reward. But what happened to the wanting, all that dopamine from Tuesday? Did it just disappear?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2026/11/08/387827_large.mp4",
+      "https://cdn.pixabay.com/video/2022/07/05/123168-727221430_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "Start and stop"
+  },
+  {
+   "id": "L4",
+   "subject": "The color that still pulls",
+   "chapter": "The color that still pulls",
+   "lines": [
+    {
+     "text": "Not quite. Something seems to stay behind.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/02/21/201386-915375342_large.mp4"
+     ]
+    },
+    {
+     "text": "At Johns Hopkins, people searched a screen for a red or a green shape, and one color usually paid five cents, the other just one cent.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2025/07/23/293083_large.mp4",
+      "repo:assets/2026-12-04-long/c36_colors.mp4"
+     ]
+    },
+    {
+     "text": "Then the money stopped. Now they searched for a different shape, and they were told to ignore the colors.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_large.mp4",
+      "https://cdn.pixabay.com/video/2024/06/07/215751_large.mp4"
+     ]
+    },
+    {
+     "text": "But when the old five-cent color showed up, it still grabbed their attention and slowed them down. Only by a split second, but on average, every time.",
+     "clips": [
+      "repo:assets/2026-12-04-long/d38_search.mp4"
+     ]
+    },
+    {
+     "text": "In a follow-up, people came back days later, some up to three weeks later. The old money color still pulled.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/09/26/233387_large.mp4",
+      "repo:assets/2026-12-04-long/c39_weeks.mp4"
+     ]
+    },
+    {
+     "text": "No more money. No more reward. But the signal that once meant reward kept its pull.",
+     "clips": [
+      "https://pixabay.com/get/g103f0545000d0cfcbafcdb2028b81528cd27fd4293918f1cfed5c97bf27fe0ea201a76625181c5c8dfbfddc508b994cc48c6ec55d8bc7a6d88a921c00f9a1f28_1280.jpg"
+     ]
+    },
+    {
+     "text": "Remember Tuesday: dopamine helps the brain learn which signals matter. This study didn't measure dopamine, but it shows a learned signal can keep its pull after the reward stops.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/05/12/3135-166335908_large.mp4"
+     ]
+    },
+    {
+     "text": "Now go back to the moment you pictured earlier. The place, the time, what you were doing. That was your signal.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c42_signal.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "The color that still pulls"
+  },
+  {
+   "id": "L5",
+   "subject": "The answer",
+   "chapter": "The answer",
+   "lines": [
+    {
+     "text": "So, back to our question. If the scrolling isn't even fun anymore, what is still pulling your hand?",
+     "clips": [
+      "repo:assets/2026-12-04-long/c43_question.mp4",
+      "https://cdn.pixabay.com/video/2021/02/08/64594-510542191_large.mp4"
+     ]
+    },
+    {
+     "text": "At first, it really was the reward. That's the wanting, the dopamine pull from Tuesday.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2023/10/26/186535-878842331_large.mp4"
+     ]
+    },
+    {
+     "text": "But after hundreds of repeats, the control moved. The situation starts the action. The brain runs it as one chunk. It stops checking whether the reward is still good. And the old signals keep catching your eye.",
+     "clips": [
+      "repo:assets/2026-12-04-long/d45_recap.mp4"
+     ]
+    },
+    {
+     "text": "Dopamine helps a habit get started. The habit keeps it going, even after the fun is gone.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c46_both.mp4"
+     ]
+    },
+    {
+     "text": "So waiting until it stops being fun may not stop it. It already isn't fun.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/08/130647-747868369_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "The answer"
+  },
+  {
+   "id": "L6",
+   "subject": "One thing to try tonight",
+   "chapter": "One thing to try tonight",
+   "lines": [
+    {
+     "text": "So what helps in that first second? Researchers at Duke followed students for one to two weeks as they tried to control habits they didn't want.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2025/08/08/296169_large.mp4",
+      "repo:assets/2026-12-04-long/c48_diary.mp4"
+     ]
+    },
+    {
+     "text": "For strong habits, people did best when they watched for the moment and thought: don't do it. That went better than avoiding the situation, and much better than doing nothing.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c49_dont.mp4"
+     ]
+    },
+    {
+     "text": "If you want to try what they found, tonight: pick one small habit you'd like less of. When you feel it start, your hand moving, your thumb on the screen, think the words: don't do it. Then notice what happens.",
+     "clips": [
+      "repo:assets/2026-12-04-long/c50_try.mp4"
+     ]
+    },
+    {
+     "text": "And if you missed Tuesday's video on what dopamine really does, it's on the screen now. It's the pull behind everything you saw tonight.",
+     "clips": [
+      "https://pixabay.com/get/g7ec306764b920db635e75489e72dc0b76fd57e0b96cf452c75af89f380231a46feeb82e6f41825c0ca655667073d92b363b01efa93bdab6c935a73a5922c5d0c_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "One thing to try tonight"
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "long": {
+  "id": "long07",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6"
+  ]
+ },
+ "note": "long 07 Sat 5 Dec, first real-look stock long (approved 4 Dec)"
+}
