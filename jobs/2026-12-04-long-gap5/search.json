@@ -1,0 +1,29 @@
+{
+ "videos": [
+  {
+   "id": "G5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 2,
+     "text": "You're not even enjoying it. Same videos, same posts. Your eyes feel tired.",
+     "queries": [
+      "bored woman phone",
+      "tired woman phone night",
+      "bored man smartphone"
+     ]
+    },
+    {
+     "n": 102,
+     "text": "You're not even enjoying it. Same videos, same posts. Your eyes feel tired. (photos)",
+     "queries": [
+      "bored woman phone",
+      "tired eyes phone",
+      "yawning phone"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
