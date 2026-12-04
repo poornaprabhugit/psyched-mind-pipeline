@@ -8,7 +8,7 @@ _Written Fri 4 Dec 2026 evening (user wanted scripts Friday to render overnight)
 - **ACT (7):** hook card + line 1 ask the viewer to DO something right now, in under ~3 s, safe and doable sitting or on a phone; the rest of the Short pays it off. Evidence: our only two Shorts over 1,000 views opened this way (say a word for 15 s – 1,377; chew gum – 1,173), and they are the only two with stayed-to-watch above 25% (50.6% / 54.5%) (scoreboard, lessons 29 Nov).
 - **CUR (7):** current format – a choice/contrast hook card (≤ 8 words, numbers where the study has them) + result-first line 1.
 - **Same in both arms:** real-look Pixabay stock only (playbook, 3 Dec 22:05), ~15–22 s / ~45–55 words, voice en-US-ChristopherNeural, full loop ending (last line flows into line 1), end card "Like & subscribe for a new brain fact every day" on all 14, no share line, Related video = the long video named per Short. Each Short has its own study, hook and build (no shared template sentences).
-- **Balance:** ACT on Mon/Wed/Fri/Sun 12:00 + Tue/Thu/Sat 16:00; CUR on the other seven slots (same split as the 28 Nov batch). Related long per arm: ACT 4× long 05, 2× long 07, 1× long 06 · CUR 3× long 05, 2× long 06, 2× long 07.
+- **Balance:** ACT on Mon/Wed/Fri/Sun 12:00 + Tue/Thu/Sat 16:00; CUR on the other seven slots (same split as the 28 Nov batch). Related long per arm: ACT 5× long 05, 2× long 07 · CUR 2× long 05, 3× long 06, 2× long 07.
 - **Judge (~20 Dec, day 7 of the last Short):** stayed-to-watch % (Studio, ask the user), avg % viewed, day-7 views, likes + subs per 1,000 views, per arm. All < 1,000 views = leading signal only.
 
 **Not used (reserved or already used):** everything in memory/facts.md (incl. Neal 2011 popcorn, Lally 2010, Heitmayer 2021, Tricomi 2009, Quinn 2010), Kivetz 2006 / Hull 1932 (Tue long), earworm + semantic-satiation studies (Sat long), Adriaanse 2011, Galla & Duckworth 2015, Hofmann 2012, de Ridder 2012, Wegner 1987 (Thu long candidates), any Wansink study.
@@ -19,20 +19,22 @@ _Written Fri 4 Dec 2026 evening (user wanted scripts Friday to render overnight)
 |---|---|---|---|---|---|---|
 | Mon 7 Dec | 12:00 | **S01** | Phone pickups: guess vs real | **ACT** | long 07 | high |
 | Mon 7 Dec | 16:00 | **S02** | Paid gym month → habit stays | CUR | long 06 | medium |
-| Tue 8 Dec | 12:00 | **S03** | Brain "want" signal predicts buying | CUR | long 05 | medium |
+| Tue 8 Dec | 12:00 | **S03** | Variety: 1 filling vs 4 | CUR | long 05 | medium |
 | Tue 8 Dec | 16:00 | **S04** | A week without chocolate | **ACT** | long 05 | medium |
 | Wed 9 Dec | 12:00 | **S05** | Busy mind picks cake | **ACT** | long 05 | high |
 | Wed 9 Dec | 16:00 | **S06** | 4 weeks off Facebook | CUR | long 06 | medium |
 | Thu 10 Dec | 12:00 | **S07** | Promised prize, less drawing | CUR | long 05 | medium |
 | Thu 10 Dec | 16:00 | **S08** | Phone on the dinner table | **ACT** | long 07 | medium |
-| Fri 11 Dec | 12:00 | **S09** | Habits tied to places (moving) | **ACT** | long 06 | low |
+| Fri 11 Dec | 12:00 | **S09** | Hungry → want more (non-food) | **ACT** | long 05 | high |
 | Fri 11 Dec | 16:00 | **S10** | Email 3 times a day | CUR | long 07 | medium |
-| Sat 12 Dec | 12:00 | **S11** | Sure $2 vs coin flip | CUR | long 05 | medium |
+| Sat 12 Dec | 12:00 | **S11** | Spoon vs tongs at the salad bar | CUR | long 06 | medium |
 | Sat 12 Dec | 16:00 | **S12** | Talking about yourself = reward | **ACT** | long 05 | medium |
 | Sun 13 Dec | 12:00 | **S13** | A kiss now or in 3 days | **ACT** | long 05 | medium |
-| Sun 13 Dec | 16:00 | **S14** | Likes attract likes | CUR | long 07 | low |
+| Sun 13 Dec | 16:00 | **S14** | Grayscale phone week | CUR | long 07 | medium |
 
-**Predictions** (bands: low < 50 / medium 50–200 / high > 200 day-1 views; to memory/predictions.csv). Both "high" calls are ACT Shorts whose action is a real self-test (like our two 1,000+ Shorts); the two "low" calls are split across arms. Recent day-1s are weak (14–105 this week), and our hit rate is near chance, so these keep score, not guide choices.
+**Predictions** (bands: low < 50 / medium 50–200 / high > 200 day-1 views; to memory/predictions.csv). All three "high" calls are ACT Shorts whose action is a real self-test (like our two 1,000+ Shorts); no "low" calls after the 4 Dec swap. Recent day-1s are weak (14–105 this week), and our hit rate is near chance, so these keep score, not guide choices.
+
+**Swap after review (4 Dec, late):** S03, S09, S11 and S14 replaced with Shorts that fit our high-day-1 pattern (an everyday moment the viewer has felt, or a simple number contrast; the ACT one is a do-it-now self-check). Out: Knutson 2007 (brain scan, shopping), Wood 2005 (moving habits), Shen 2015 (coin-flip reward), Sherman 2016 (likes, teens). In: Rolls 1981 (variety), Xu 2015 (hunger), Rozin 2011 (tongs), Hagerty 2026 (grayscale). Slots and arms unchanged.
 
 **Writing process:** all 14 drafted, then rewritten once (sharper hook: ACT lines cut to one doable action; CUR cards given the study's own numbers; middles cut to one setup line + the result). Word counts are VO words without the ↻.
 
@@ -86,27 +88,28 @@ Full video: How Long It Really Takes to Build a Habit (Not 21 Days).
 **Prediction:** medium – clear $ card and a doubling, but the gym is a less universal moment than the phone.
 
 ## S03 · Tue 8 Dec 12:00 · CUR · Related: long 05 · predicted medium
-**Title:** Does your brain want it before you see the price? 🛒
-**Hook card:** You like it vs you buy it
-**Script (55 words):**
-A reward area in your brain may help predict what you buy. People shopped with twenty dollars in a brain scanner. Product, price, then: buy or not? Products they rated higher made a reward area in the brain more active. That helped predict buying. It showed up before they saw the price. In other words: ↻
+**Title:** Why do you eat more when there's more variety? 🥪
+**Hook card:** 1 sandwich filling vs 4: who ate more?
+**Script (50 words):**
+You eat more when your plate has more variety. People were given sandwiches for lunch. Some lunches had just one filling. Others had four different fillings. With four, people ate about a third more. Same bread. Same lunch. Just more kinds. Each new taste kept them going. Here's the thing: ↻
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | A reward area in your brain may help predict what you buy. | woman looking at product in store · man picking item from shelf |
-| 2 | People shopped with twenty dollars in a brain scanner. | MRI scanner hospital · twenty dollar bill hand |
-| 3 | Product, price, then: buy or not? | woman holding product reading label · price tag in shop close up · shopper hesitating at shelf |
-| 4 | Products they rated higher made a reward area in the brain more active. | woman smiling at item in shop · man excited looking at shoes in store |
-| 5 | That helped predict buying. | customer paying at checkout · card payment terminal |
-| 6 | It showed up before they saw the price. In other words: | shopper reaching for product · online shopping add to cart laptop |
+| 1 | You eat more when your plate has more variety. | buffet plate with different foods · person filling plate at buffet · thali plate many dishes |
+| 2 | People were given sandwiches for lunch. | plate of sandwiches on table · people eating sandwiches at lunch |
+| 3 | Some lunches had just one filling. | cheese sandwich close up · making a simple sandwich |
+| 4 | Others had four different fillings. | assorted sandwiches platter · sandwiches with different fillings |
+| 5 | With four, people ate about a third more. | hand taking another sandwich · man eating sandwich hungrily |
+| 6 | Same bread. Same lunch. Just more kinds. | sliced bread on cutting board · sandwich platter on table |
+| 7 | Each new taste kept them going. Here's the thing: | person reaching for different food at buffet · woman tasting snack |
 
-**First clip:** a shopper looking at/picking up a product in a store; no animated brains (real-look rule).
-**Description:** 26 adults received $20 to spend while lying in a brain scanner. Each trial showed a product, then its price, then a buy/no-buy choice. Liking the product went with more activity in the nucleus accumbens (a reward area), and that activity helped predict purchases beyond what people reported.
-Source: Knutson, Rick, Wimmer, Prelec & Loewenstein (2007), "Neural Predictors of Purchases", Neuron 53(1): 147–156 – https://doi.org/10.1016/j.neuron.2006.11.010 · https://pmc.ncbi.nlm.nih.gov/articles/PMC1876732 (26 adults analyzed, ages 18–26; product 4 s → price 4 s → choice 4 s; one trial per session paid out for real).
+**First clip:** a hand filling a plate at a buffet with many different foods (literal "more variety"; works for US/India/UK – buffet, thali, party table).
+**Description:** 36 people ate about a third more at a lunch with sandwiches in four different fillings than when only one filling was offered. Three yogurts with clearly different flavors also raised intake. This is sensory-specific satiety: the food you've been eating grows less appealing, a new one doesn't. Research finding, not diet advice.
+Source: Rolls, Rowe, Rolls, Kingston, Megson & Gunary (1981), "Variety in a meal enhances food intake in man", Physiology & Behavior 26(2): 215–221 – https://doi.org/10.1016/0031-9384(81)90014-7 · abstract https://pure.psu.edu/en/publications/variety-in-a-meal-enhances-food-intake-in-man/ (sandwiches n=36, p<0.001; yogurts hazelnut/blackcurrant/orange n=24, p<0.01; flavors differing only slightly – strawberry, raspberry, cherry – no increase).
 Full video: What Dopamine Really Does (It's Not Pleasure).
-**Pinned comment:** What's sitting in your online cart right now? One word 👇
-**Prediction:** medium – shopping is universal, but no viewer action and the result has no number.
-_Note: the same paper's insula/price finding is the "pain of paying" idea already used (long 01, Nov extra) – deliberately left out; this Short is only about wanting._
+**Pinned comment:** Buffet or one favorite dish? One word 👇
+**Prediction:** medium – a simple "1 vs 4" contrast with a clear "a third more", in a moment everyone has had (buffet, party, thali); no viewer action.
+_"Each new taste kept them going" is the paper's sensory-specific-satiety point in plain words; the description names it._
 
 ## S04 · Tue 8 Dec 16:00 · ACT · Related: long 05 · predicted medium
 **Title:** Why do you enjoy chocolate more after a break? 🍫
@@ -228,27 +231,29 @@ Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
 **Pinned comment:** Where's your phone during dinner? Table, pocket or bag?
 **Prediction:** medium – a 1-second action on the device in hand; the result is small ("a little less"), which may cap it.
 
-## S09 · Fri 11 Dec 12:00 · ACT · Related: long 06 · predicted low
-**Title:** Why do your habits change when you move? 📦
-**Hook card:** Name the spot where you watch TV.
-**Script (53 words):**
-Name the spot where you usually watch TV at night. Researchers followed students moving to a new university. Students with a strong TV habit kept it when they watched in a similar place. When the place changed, the habit had less pull. They did what they intended instead. The habit lived there. Now: ↻
+## S09 · Fri 11 Dec 12:00 · ACT · Related: long 05 · predicted high
+**Title:** Why do you want to buy more when you're hungry? 🛍️
+**Hook card:** Hand on your stomach. Hungry right now?
+**Script (55 words):**
+Put a hand on your stomach. Hungry right now? Hunger can make you want things you can't even eat. In one test, people could take free binder clips. Hungry people took about seventy percent more. They didn't like the clips more. They just wanted more. In a store, hungrier shoppers spent more, too. Check again: ↻
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | Name the spot where you usually watch TV at night. | person on couch watching tv at night · living room tv evening · hand holding tv remote |
-| 2 | Researchers followed students moving to a new university. | student carrying moving boxes · young woman unpacking boxes dorm |
-| 3 | Students with a strong TV habit kept it when they watched in a similar place. | young man watching tv on sofa · student lying on couch watching tv |
-| 4 | When the place changed, the habit had less pull. | empty new apartment · young woman looking around new room |
-| 5 | They did what they intended instead. | student studying at desk · young man going for a run |
-| 6 | The habit lived there. Now: | empty couch in front of tv · tv remote on sofa |
+| 1 | Put a hand on your stomach. Hungry right now? | woman hand on stomach hungry · man touching belly hungry · hungry person at desk |
+| 2 | Hunger can make you want things you can't even eat. | woman browsing clothes in store · man looking at shop window |
+| 3 | In one test, people could take free binder clips. | paper clips on desk · office supplies on table · hand picking up clips |
+| 4 | Hungry people took about seventy percent more. | hand grabbing handful of clips · pile of office clips |
+| 5 | They didn't like the clips more. | person shrugging at desk · man looking at small object indifferent |
+| 6 | They just wanted more. | hand reaching into bowl · shopper filling basket |
+| 7 | In a store, hungrier shoppers spent more, too. | shopping bags at checkout · woman paying at store counter · shopper carrying bags in mall |
+| 8 | Check again: | woman hand on stomach · man checking watch before lunch |
 
-**First clip:** a person on a couch watching TV at night, remote in hand (literal).
-**Description:** 115 students transferring to a new university were surveyed a month before and about four weeks after the move. For strong TV-watching habits, behavior barely followed intentions when the viewing location stayed similar; when the location changed, intentions guided behavior instead. Exercise and newspaper reading showed the same pattern.
-Source: Wood, Tam & Guerrero Witt (2005), "Changing Circumstances, Disrupting Habits", Journal of Personality and Social Psychology 88(6): 918–933 – https://doi.org/10.1037/0022-3514.88.6.918 · author PDF https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Wood.Tam_.GuerreroWitt.2005_Changing_circumstances_disrupting_habits.pdf (TV: intention→behavior slope B = 0.05 same location vs 0.30 changed; exercise B = 0.16 vs 0.51; quasi-experimental).
-Full video: How Long It Really Takes to Build a Habit (Not 21 Days).
-**Pinned comment:** Do you watch TV in the same spot every night? Yes or no?
-**Prediction:** low – the result has no number and the payoff ("had less pull") is abstract; it tests whether the action opening lifts a hard topic.
+**First clip:** a person with a hand on their stomach looking hungry (literal action the viewer copies).
+**Description:** Hunger made people want more of things they can't eat. When hunger was manipulated in the lab, hungry participants took 3.93 binder clips on average vs 2.31 for satiated participants (~70% more) – but didn't like the clips more. In a department store (75 shoppers), hungrier shoppers bought more nonfood items and spent more (correlational).
+Source: Xu, Schwarz & Wyer (2015), "Hunger promotes acquisition of nonfood objects", PNAS 112(9): 2688–2692 – https://doi.org/10.1073/pnas.1417712112 · https://pmc.ncbi.nlm.nih.gov/articles/PMC4352797 (Study 4: 3.93 vs 2.31 clips, P<0.02; liking 2.76 vs 2.41, n.s.; Study 5 department store, n=75; meta-analysis of studies 2–5: acquisition g=0.53, liking n.s.).
+Full video: What Dopamine Really Does (It's Not Pleasure).
+**Pinned comment:** Do you shop online when you're hungry? Yes or no?
+**Prediction:** high – a do-it-now body check like "chew gum" / "say a word", a moment everyone has had (shopping hungry), and a clear "seventy percent more".
 
 ## S10 · Fri 11 Dec 16:00 · CUR · Related: long 07 · predicted medium
 **Title:** Would checking email less make you less stressed? 📧
@@ -272,27 +277,28 @@ Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
 **Pinned comment:** How many times did you check email today? Just the number 👇
 **Prediction:** medium – a daily work moment with a clean contrast; email skews older/office, less strong for Indian students.
 
-## S11 · Sat 12 Dec 12:00 · CUR · Related: long 05 · predicted medium
-**Title:** Why do you try harder for a maybe-reward? 🎲
-**Hook card:** Sure $2, or flip for $1 or $2?
-**Script (54 words):**
-You may try harder for a maybe-reward than a sure one. People could earn a sure two dollars, or a coin flip: one dollar or two. The sure two is the better deal. Still, the coin-flip group put in more effort. Only while focused on the chase. Not knowing made it exciting. That's why ↻
+## S11 · Sat 12 Dec 12:00 · CUR · Related: long 06 · predicted medium
+**Title:** Why do you take less food with tongs than a spoon? 🥗
+**Hook card:** Spoon vs tongs: who took less?
+**Script (55 words):**
+You take less from a salad bar when the spoon becomes tongs. Researchers changed tiny things at a cafeteria salad bar for weeks. Tongs instead of a spoon: about sixteen percent less taken. Food placed about ten inches farther back: about thirteen percent less. Same food. Same price. Just a bit more effort. Bottom line: ↻
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | You may try harder for a maybe-reward than a sure one. | man flipping coin · coin toss slow hand · woman trying hard at task |
-| 2 | People could earn a sure two dollars, or a coin flip: one dollar or two. | dollar bills on table · coin spinning on table · hand holding coin |
-| 3 | The sure two is the better deal. | hand holding two dollar bills · counting money hands |
-| 4 | Still, the coin-flip group put in more effort. | woman concentrating on task · man working hard focused |
-| 5 | Only while focused on the chase. | runner running toward finish · person racing against time |
-| 6 | Not knowing made it exciting. That's why | excited young man waiting · coin landing on hand |
+| 1 | You take less from a salad bar when the spoon becomes tongs. | serving salad with tongs · hand using tongs at buffet · serving spoon in salad bowl |
+| 2 | Researchers changed tiny things at a cafeteria salad bar for weeks. | salad bar cafeteria · self service buffet counter |
+| 3 | Tongs instead of a spoon: about sixteen percent less taken. | tongs picking up tomatoes · kitchen tongs close up |
+| 4 | Food placed about ten inches farther back: about thirteen percent less. | reaching across buffet counter · bowls of vegetables in a row |
+| 5 | Same food. Same price. Just a bit more effort. | person serving food onto plate · salad on plate |
+| 6 | Bottom line: | hand picking up tongs · serving utensils on counter |
 
-**First clip:** a hand flipping a coin (literal "maybe-reward"; the card carries the $ contrast).
-**Description:** In four studies with real rewards, people put in more effort, time and money to earn an uncertain reward (a 50–50 chance at $2 or $1) than a certain $2 – even though the certain reward is worth more. The effect appeared only when people focused on the pursuit, not the outcome; the uncertainty made the pursuit more exciting.
-Source: Shen, Fishbach & Hsee (2015), "The Motivating-Uncertainty Effect: Uncertainty Increases Resource Investment in the Process of Reward Pursuit", Journal of Consumer Research 41(5): 1301–1315 – https://doi.org/10.1086/679418 (claims checked on the official abstract; task details and percentages not used).
-Full video: What Dopamine Really Does (It's Not Pleasure).
-**Pinned comment:** Sure $2 or the coin flip – which would you pick? One word 👇
-**Prediction:** medium – a $ choice card like our money winners, but the "effort" result is less concrete than a %.
+**First clip:** a hand serving salad with tongs at a buffet/salad bar (literal).
+**Description:** At a pay-by-weight cafeteria salad bar, small changes in effort cut how much people took: serving with tongs instead of a spoon reduced intake by 16.5%; placing a food about 10 inches farther away (middle row vs edge) reduced it by 13.4% (8.9% in a six-month repeat). A second serving point made no difference. Research finding, not diet advice.
+Source: Rozin, Scott, Dingley, Urbanek, Jiang & Kaltenbach (2011), "Nudge to nobesity I: Minor changes in accessibility decrease food intake", Judgment and Decision Making 6(4): 323–332 – https://doi.org/10.1017/S1930297500001935 · https://dlab.sauder.ubc.ca/sjdm/journal/11/11213/jdm11213.html (Hospital-system cafeteria, ~157 purchases/day; Study 4 tongs vs spoon 11 weeks; Study 1 proximity two months; grams per person per day).
+Full video: How Long It Really Takes to Build a Habit (Not 21 Days).
+**Pinned comment:** At a buffet, do you go back for seconds? Yes or no?
+**Prediction:** medium – a simple "spoon vs tongs" contrast with clear %s, but salad bars are less everyday in India.
+_"Same price" = pay-by-ounce bar, so price per ounce didn't change._
 
 ## S12 · Sat 12 Dec 16:00 · ACT · Related: long 05 · predicted medium
 **Title:** Why does talking about yourself feel so good? 🗣️
@@ -340,25 +346,26 @@ Full video: What Dopamine Really Does (It's Not Pleasure).
 **Pinned comment:** Something good now, or the same thing in 3 days? Now or later?
 **Prediction:** medium – playful pick-action; "pay more to wait" is surprising, but no hard number.
 
-## S14 · Sun 13 Dec 16:00 · CUR · Related: long 07 · predicted low
-**Title:** Do you like posts more when they already have likes? ❤️
-**Hook card:** Same photo: few likes vs many likes
-**Script (55 words):**
-A photo with lots of likes may get more of yours. Teens scrolled a photo feed inside a brain scanner. The researchers secretly set the like counts. Photos with many likes got liked more. When their own photos showed many likes, a brain reward area was more active. The number led the tap. Put simply: ↻
+## S14 · Sun 13 Dec 16:00 · CUR · Related: long 07 · predicted medium
+**Title:** Would a gray phone screen make you use it less? ⚫
+**Hook card:** Color screen vs gray screen: 28 minutes
+**Script (51 words):**
+A black-and-white phone screen may cut almost half an hour a day. Medical students spent one week with color and one week in grayscale. In color, about five hours forty-five a day. In gray, about five hours twenty. Same phone. Same apps. Just less color to pull them in. In short: ↻
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | A photo with lots of likes may get more of yours. | thumb tapping like on phone · scrolling social media feed on phone |
-| 2 | Teens scrolled a photo feed inside a brain scanner. | teenager scrolling phone · MRI scanner |
-| 3 | The researchers secretly set the like counts. | scientist at computer · person typing on laptop close up |
-| 4 | Photos with many likes got liked more. | finger double tapping phone screen · teen girl liking photos on phone |
-| 5 | When their own photos showed many likes, a brain reward area was more active. | teenager smiling at phone · teen boy happy looking at phone |
-| 6 | The number led the tap. Put simply: | close up of thumb on phone screen · phone screen scrolling |
+| 1 | A black-and-white phone screen may cut almost half an hour a day. | black and white phone screen · person scrolling phone close up · smartphone settings screen |
+| 2 | Medical students spent one week with color and one week in grayscale. | medical student studying with phone · student in scrubs using phone |
+| 3 | In color, about five hours forty-five a day. | colorful phone screen apps · woman scrolling colorful social feed |
+| 4 | In gray, about five hours twenty. | phone screen in grayscale · man scrolling phone monochrome |
+| 5 | Same phone. Same apps. | hands holding smartphone · phone on desk |
+| 6 | Just less color to pull them in. In short: | putting phone down on table · person looks up from phone |
 
-**First clip:** a thumb tapping/scrolling a photo feed on a phone (no app logos).
-**Description:** 32 teenagers (13–18) viewed an Instagram-style feed in an MRI scanner; the researchers assigned the like counts. Teens were more likely to like photos shown with many likes than few, and the nucleus accumbens (a reward area) responded more when their own photos appeared with many likes.
-Source: Sherman, Payton, Hernandez, Greenfield & Dapretto (2016), "The Power of the Like in Adolescence: Effects of Peer Influence on Neural and Behavioral Responses to Social Media", Psychological Science 27(7): 1027–1035 – https://doi.org/10.1177/0956797616645673 · https://escholarship.org/content/qt7307z67z/qt7307z67z.pdf (148 photos incl. 40 of their own; no % per condition in the paper → none in the VO).
+**First clip:** a phone screen in black and white / grayscale (literal); if Pixabay lacks it, a scrolling close-up graded to grayscale in render (fallback, flag in review).
+**Description:** 61 first-year medical students (51 completed) used their phones in color for one week and in grayscale for another (order alternated). Mean daily screen time was 347 minutes in color vs 319 in grayscale – about 28 minutes less per day. Small study, assignment by enrollment order (not fully randomized).
+Source: Hagerty, Saretha, Phung, Le, Vargas, Khan & Wright (2026), Frontiers in Digital Health – https://doi.org/10.3389/fdgth.2026.1816095 · https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1816095/full (crossover, no washout; pooled 318.87 vs 347.29 min/day, p=0.024).
 Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
-**Pinned comment:** Do you check who liked your post? Yes or no?
-**Prediction:** low – teen-only sample and no number; line 1 stays general because the study was on teens.
-_Line 1 says "yours" but not "you are…": the study was on 13–18-year-olds, so the VO names teens from line 2 on and never claims adults were tested._
+**Pinned comment:** Would you try gray mode for a week? Yes or no?
+**Prediction:** medium – the phone moment + a concrete "28 minutes" card fit our winners, but the effect is modest (~8%).
+_"pull them in" is the study's rationale (less visual reward), not a measured cause; "may" in line 1 keeps it hedged._
+
