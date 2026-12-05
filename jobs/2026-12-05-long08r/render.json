@@ -51,8 +51,7 @@
     {
      "text": "Three studies answer it: coffee cards and a music website, rats with tiny sensors in their brains, and people looking at their own progress. And the last one points to one small thing you can try today, on any goal you're working on.",
      "clips": [
-      "repo:assets/2026-12-05-long08/c08_three.mp4",
-      "https://cdn.pixabay.com/video/2016/08/31/4854-180863259_large.mp4"
+      "repo:assets/2026-12-05-long08/c08_three.mp4"
      ]
     }
    ],
@@ -183,7 +182,6 @@
     {
      "text": "So the pull grows as a reward gets closer, and drops right after. But is that just something people decide? Or is something in the brain actually rising?",
      "clips": [
-      "https://cdn.pixabay.com/video/2024/01/20/197485-905015019_large.mp4",
       "https://cdn.pixabay.com/video/2021/05/16/74254-551669383_large.mp4"
      ]
     }
@@ -418,5 +416,6 @@
    "L5",
    "L6"
   ]
- }
+ },
+ "note": "long 08 v2: final-review round 1 fixes"
 }
