@@ -293,7 +293,8 @@ async def run_many(client, items, qs):
     """items: list of (row_dict, state). Returns rows with Jev answers flattened in."""
     async def one(row, state):
         ans, model = await client.ask(state, qs)
-        RAW.append({"row": row, "state": state, "answers": ans, "model": model})
+        RAW.append({"row": row, "state": state.get("this_short", state) if isinstance(state, dict) and "past_shorts" in state else state,
+                    "answers": ans, "model": model})
         for k, a in ans.items():
             row[f"jev_{k}"] = a["noul"] if a["noul"] is not None else (a["choice"] if a["choice"] is not None else a["score"])
             if a.get("confidence") is not None: row[f"jev_{k}_conf"] = a["confidence"]
@@ -440,6 +441,112 @@ def spearman(xs, ys):
     den = (sum((x - ma) ** 2 for x in a) * sum((y - mb) ** 2 for y in b)) ** 0.5
     return round(num / den, 2) if den else None
 
+# ---------------------------------------------------------------- context test (leave-one-out)
+def ctx_questions(Q):
+    Noul, Choice, Score = Q
+    return {
+        "ctx_band": Choice(
+            instructions=("Compare this_short with past_shorts and their real day-1 views. "
+                          "Which group will this_short most likely land in?"),
+            criteria={"flop": "Like the past flops: under 50 day-1 views.",
+                      "typical": "Like the typical ones: 50 to 200 day-1 views.",
+                      "breakout": "Like the past breakouts: over 200 day-1 views."}),
+        "like_breakouts": Noul(instructions="this_short is more similar to the past breakouts than to the past flops."),
+        "similarity": Score(
+            instructions="How closely does this_short match what the past breakouts have in common?",
+            criteria=["Not at all.", "A little.", "Somewhat.", "Closely.", "Very closely."]),
+    }
+
+def label(v):
+    return "flop" if v < 50 else ("typical" if v <= 200 else "breakout")
+
+def short_card(v, day1=None):
+    c = {"title": v.get("subject", ""), "on_screen_hook": v.get("hook_text", ""), "script": v.get("script", "")}
+    if day1 is not None:
+        c["day1_views"] = day1; c["result"] = label(day1)
+    return c
+
+def reference_set(jobs):
+    refs = []
+    for p in predictions_rows():
+        yid = (p.get("youtube_id") or "").strip()
+        d1 = first_int(p.get("day1_views"))
+        if not re.fullmatch(r"[\w-]{11}", yid) or d1 is None:
+            continue
+        rec = short_record(jobs, p["batch"], p["id"]) or md_short(p["batch"], p["id"])
+        if rec:
+            refs.append({"key": f"{p['batch']}/{p['id']}", "batch": p["batch"], "id": p["id"], "title": rec[1].get("subject", ""),
+                         "our_band": (p.get("predicted") or "").strip(), "day1": d1, "card": short_card(rec[1], d1),
+                         "plain": short_card(rec[1])})
+    return refs
+
+def ctx_state(refs, this_card, exclude_key=None):
+    past = [r["card"] for r in refs if r["key"] != exclude_key]
+    past.sort(key=lambda c: -c["day1_views"])
+    return {"channel": CHANNEL_CONTEXT, "how_to_read": ("past_shorts are this channel's earlier Shorts with their real "
+            "day-1 views (breakout > 200, typical 50-200, flop < 50). Judge this_short against them."),
+            "past_shorts": past, "this_short": this_card}
+
+async def part_backtest_ctx(client, Q, jobs):
+    refs = reference_set(jobs)
+    items = [({"batch": r["batch"], "id": r["id"], "title": r["title"], "our_band": r["our_band"],
+               "day1_views": r["day1"], "actual_band": band(r["day1"]), "n_examples": len(refs) - 1},
+              ctx_state(refs, r["plain"], exclude_key=r["key"])) for r in refs]
+    rows = await run_many(client, items, ctx_questions(Q))
+    for r in rows:  # map to low/medium/high for comparison with our bands
+        r["jev_ctx_band_lmh"] = {"flop": "low", "typical": "medium", "breakout": "high"}.get(r.get("jev_ctx_band"), "")
+    return rows
+
+async def part_forward_ctx(client, Q, jobs):
+    refs = reference_set(jobs)
+    items = []
+    for i in range(1, 15):
+        vid = f"s{i:02d}"
+        rec = short_record(jobs, FORWARD_BATCH, vid)
+        if rec:
+            items.append(({"batch": FORWARD_BATCH, "id": vid, "title": rec[1].get("subject", ""), "n_examples": len(refs),
+                           "locked_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")},
+                          ctx_state(refs, short_card(rec[1]))))
+    rows = await run_many(client, items, ctx_questions(Q))
+    for r in rows:
+        r["jev_ctx_band_lmh"] = {"flop": "low", "typical": "medium", "breakout": "high"}.get(r.get("jev_ctx_band"), "")
+    return rows
+
+def auc(pos, neg):
+    if not pos or not neg: return None
+    s = sum((p > n) + 0.5 * (p == n) for p in pos for n in neg)
+    return round(s / (len(pos) * len(neg)), 2)
+
+def summarize_ctx(res, base_rows):
+    L = []
+    bt = res.get("backtest_ctx") or []
+    if bt:
+        hit = lambda k: sum(r.get(k) == r["actual_band"] for r in bt)
+        ours = [r for r in bt if r["our_band"] in ("low", "medium", "high")]
+        pos = [r for r in bt if r["actual_band"] == "high"]; neg = [r for r in bt if r["actual_band"] == "low"]
+        L += ["## Context test – leave-one-out backtest (Jev sees all other Shorts with their real day-1 views)",
+              f"- Shorts: {len(bt)} (breakouts {len(pos)}, typical {sum(r['actual_band']=='medium' for r in bt)}, flops {len(neg)})",
+              f"- Band hit rate: Jev with context {hit('jev_ctx_band_lmh')}/{len(bt)} · ours {sum(r['our_band']==r['actual_band'] for r in ours)}/{len(ours)} (chance ≈ 1/3)",
+              f"- Jev band calls: " + ", ".join(f"{k} {sum(r.get('jev_ctx_band')==k for r in bt)}" for k in ("flop", "typical", "breakout")),
+              f"- 'breakout' calls that were breakouts: {sum(r.get('jev_ctx_band')=='breakout' and r['actual_band']=='high' for r in bt)}/{sum(r.get('jev_ctx_band')=='breakout' for r in bt)}",
+              f"- Spearman(P like breakouts, day-1 views) = {spearman([r.get('jev_like_breakouts') for r in bt], [r['day1_views'] for r in bt])}"
+              f" · Spearman(similarity, day-1) = {spearman([r.get('jev_similarity') for r in bt], [r['day1_views'] for r in bt])}",
+              f"- AUC breakouts vs flops (0.5 = coin flip, 1 = perfect): P like breakouts {auc([r['jev_like_breakouts'] for r in pos], [r['jev_like_breakouts'] for r in neg])}"
+              f" · similarity {auc([r['jev_similarity'] for r in pos], [r['jev_similarity'] for r in neg])}"]
+        if base_rows:
+            b = {(r['batch'], r['id']): r for r in base_rows}
+            bp = [float(b[(r['batch'], r['id'])]['jev_beats_median']) for r in pos if (r['batch'], r['id']) in b]
+            bn = [float(b[(r['batch'], r['id'])]['jev_beats_median']) for r in neg if (r['batch'], r['id']) in b]
+            L.append(f"- Same AUC for tonight's no-context run (P > 50 views): {auc(bp, bn)}")
+        L.append("")
+    fw = res.get("forward_ctx") or []
+    if fw:
+        L += ["## Context test – forward 7–13 Dec (locked before release)", "| id | title | Jev band | P like breakouts | similarity |", "|---|---|---|---|---|"]
+        for r in sorted(fw, key=lambda r: -(r.get("jev_like_breakouts") or 0)):
+            L.append(f"| {r['id']} | {r['title']} | {r.get('jev_ctx_band')} | {round(r.get('jev_like_breakouts') or 0, 2)} | {round(r.get('jev_similarity') or 0, 2)} |")
+        L.append("")
+    return "\n".join(L)
+
 def summarize(res):
     L = [f"# Jev review – {TODAY}", "", "Generated by scripts/jev_review.py. Numbers computed in code; Jev only answered typed questions.", ""]
     bt = res.get("backtest") or []
@@ -506,13 +613,21 @@ async def main():
         elif part == "longs": res[part] = await part_longs(client, Q, jobs, outs)
         elif part == "titles": res[part] = await part_titles(client, Q, jobs)
         elif part == "clips": res[part] = await part_clips(client, Q, jobs)
+        elif part == "backtest_ctx": res[part] = await part_backtest_ctx(client, Q, jobs)
+        elif part == "forward_ctx": res[part] = await part_forward_ctx(client, Q, jobs)
         write_csv(f"{part}.csv", res.get(part))
         print(f"{part}: {len(res.get(part) or [])} rows in {time.time() - t:.0f}s")
-    with open(os.path.join(OUT, "raw.jsonl"), "w", encoding="utf-8") as f:
+    tag = a.parts.replace(",", "+")
+    with open(os.path.join(OUT, f"raw-{tag}.jsonl"), "w", encoding="utf-8") as f:
         for r in RAW: f.write(json.dumps(r, ensure_ascii=False, default=str) + "\n")
-    with open(os.path.join(OUT, "summary.md"), "w", encoding="utf-8") as f:
-        f.write(summarize(res))
-    print(open(os.path.join(OUT, "summary.md"), encoding="utf-8").read())
+    base = []
+    bp = os.path.join(OUT, "backtest.csv")
+    if "backtest_ctx" in res and os.path.exists(bp):
+        base = list(csv.DictReader(open(bp, encoding="utf-8")))
+    text = summarize(res) + "\n" + summarize_ctx(res, base)
+    with open(os.path.join(OUT, f"summary-{tag}.md"), "w", encoding="utf-8") as f:
+        f.write(text)
+    print(text)
 
 if __name__ == "__main__":
     asyncio.run(main())
