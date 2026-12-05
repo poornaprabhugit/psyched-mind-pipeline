@@ -1,0 +1,340 @@
+{
+ "videos": [
+  {
+   "id": "s01",
+   "subject": "How many times do you really check your phone? 📱",
+   "script": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:",
+   "hook_text": "Guess: how often did you check your phone?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/09/130720-748234348_large.mp4",
+    "https://cdn.pixabay.com/video/2015/09/09/735-138808018_large.mp4",
+    "https://pixabay.com/get/gaada8e707db8c0980c7b85a21e8bd286bd6555279e9882877432204cabfea4d9de9c8c4ddf513925e80dddac9e5e6431f4973e3ab560784e3eb1b698db496379_1280.jpg",
+    "https://cdn.pixabay.com/video/2019/05/20/23803-337232416_large.mp4",
+    "https://pixabay.com/get/g41d772d8d1586f97a029a90e48fc4730679ed2c2778f30a28749f8448657bf57530cb082853af0bc113f7eb63b0fb99a5d889b2c6215822c442e48608eb798c4_1280.jpg",
+    "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+    "https://pixabay.com/get/g689bda761c7d944dd7261702e6f44c2c73fca0a18f85fc15006e1e2eb335bdcae482254d730f08768929d0cef4e7b2a56678102225ada2ab6998065191f63436_1280.jpg",
+    "https://pixabay.com/get/g84be83be0ae1137c99db2269f25fb0252809eeff82e6460a175e58752bc2546689eefa6d8725b87cfb6b9fc1a08ab9ad038719bffbc0d43b4080383abc87acc6_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s02",
+   "subject": "Can getting paid to work out make you keep going? 🏋️",
+   "script": "If you rarely work out, one paid month can leave a habit behind. Students were offered a hundred dollars to visit the gym eight times in four weeks. Then the money stopped. Their gym visits stayed about double what they were before. Almost all of it came from people who hardly went before. Which means",
+   "hook_text": "Paid $100 for 8 gym visits. Then?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2022/10/16/135162-761273567_large.mp4",
+    "https://cdn.pixabay.com/video/2021/11/13/95818-649760880_medium.mp4",
+    "https://cdn.pixabay.com/video/2020/09/23/50623-460909292_large.mp4",
+    "https://cdn.pixabay.com/video/2022/10/16/135160-761273559_medium.mp4",
+    "https://cdn.pixabay.com/video/2022/10/16/135157-761273549_medium.mp4",
+    "https://pixabay.com/get/g5e1bd762b38a69951568016edcb0f1f9ffb90dd8dca4a3dbd4d235a616bf6756a758caed218f41921bf4dfd0624236a11e4bfef1162f188bef73225f086adf65_1280.jpg",
+    "https://cdn.pixabay.com/video/2017/03/10/8294-208046219_large.mp4",
+    "https://cdn.pixabay.com/video/2019/09/20/27087-361827438_large.mp4",
+    "https://cdn.pixabay.com/video/2023/01/27/148196-793717922_medium.mp4",
+    "https://pixabay.com/get/g0225046a9076274fa1529fa11e23d23f64fd5bbafa1f0aed769ac52e9634792534775a6b7d2fdce46689f9a29745663f75c8c49b1723e336e9b42b43591afb8e_1280.jpg",
+    "https://cdn.pixabay.com/video/2025/07/23/293079_large.mp4"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s03",
+   "subject": "Why do you eat more when there's more variety? 🥪",
+   "script": "You eat more when your plate has more variety. People were given sandwiches for lunch. Some lunches had just one filling. Others had four different fillings. With four, people ate about a third more. Same bread. Same lunch. Just more kinds. Each new taste kept them going. Here's the thing:",
+   "hook_text": "1 sandwich filling vs 4: who ate more?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/02/09/149935-797511795_large.mp4",
+    "https://cdn.pixabay.com/video/2015/10/16/1015-142621218_large.mp4",
+    "https://cdn.pixabay.com/video/2021/07/26/82787-580050833_large.mp4",
+    "https://cdn.pixabay.com/video/2021/07/26/82786-580050836_large.mp4",
+    "https://pixabay.com/get/g2321f8ad42cbb1bb43b40399c2bb7244e0d3902e739ee91c6e1c29102f1979cb9c28900b6a16bc32a4f72c08463411bbb7c22b48a37e92d97f6dda2d9e8dd2a9_1280.jpg",
+    "https://pixabay.com/get/g5dfcc20bb433d1f0e52937dfb636f1033db7028445551392f21e85226035d49d00de10e6ddaa7917562000dac87f74b85ede5d85de6572fb0680e0c9ed97c098_1280.jpg",
+    "https://cdn.pixabay.com/video/2024/04/25/209418_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/15/207992_large.mp4",
+    "https://pixabay.com/get/gea1870d367cd6f27412e09dfd4db31edcfb55944fdd80be9da31c480acfe99d76ee79df4c16820c7d0c05dd7b3f84b56522e92f79876eb6aa8e77522f9ba63b0_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s04",
+   "subject": "Why do you enjoy chocolate more after a break? 🍫",
+   "script": "Picture your favorite chocolate. Now imagine a week without it. Students split into three groups for a week. One gave up chocolate. One got two pounds of it. One got no rules. Then everyone ate a piece. The ones who gave it up enjoyed it most, and felt better. The two-pound group? No better. So:",
+   "hook_text": "Picture your favorite chocolate. Now skip it.",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://pixabay.com/get/g097503d8718ba07a364ac627d82b74f015728becbce8bb7883e6038af873b72d0618b4ad75f3a3cdde8bc47208cbb0f54279be1f25b4940b2a298b6813ca8a60_1280.jpg",
+    "https://cdn.pixabay.com/video/2023/04/15/159028-818026299_large.mp4",
+    "https://pixabay.com/get/g09c973cf1a00e7a192133eedc106e7b1f7988e19ea33447eb51464e2350077596c2696cf62e2bbdbf61bb8a460bcda9e3a1ec2f8ab63c31546d06cbcfbc767c9_1280.jpg",
+    "https://pixabay.com/get/g593ecfe4ca32a0c5be49020b0b236c73008f38062dee85a4b108c8a405a8d4080383e45150a3d76824a6288b72f437046277dbb9d6bb5bf18537be2ec9510635_1280.jpg",
+    "https://pixabay.com/get/ge4bb5aa4a990cbda50a25214194fbd1eacfc03e2186845bbd7fadca72d739275b09b8ca9a088e852236f0391751183a577d8ca940c22d9d7a5e34e68418c3b44_1280.jpg",
+    "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.mp4",
+    "https://pixabay.com/get/gd9aaa11d716c6d9cf38130cf596896cce5b82bc77251bb8659fd439cf88a474539e8a9686b5a9674b2697778af3c501fc43a7dfe46253a6d07cb6265bb490efc_1280.jpg",
+    "https://pixabay.com/get/g52f52429e9cf5c4209dd34b98b5e532b04f1f3c7b8712932f0f428cf87798b35a406c4e1c96e3d584c54492018a59ffa98d47074fef5167c4e56bfc62af9014d_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s05",
+   "subject": "Why do you grab cake when your mind is busy? 🍰",
+   "script": "Hold this number in your head: four-eight-two, nine-one-seven-three. Now choose: chocolate cake or fruit salad? Students had to remember a number, then pick a snack on the way. With a two-digit number, forty-one percent took the cake. With seven digits, sixty-three percent. A busier mind went with the craving. Still got it?",
+   "hook_text": "Remember this: 482 9173",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2022/07/15/124251-730508536_large.mp4",
+    "https://pixabay.com/get/g97a2dc318eb6f39c941746559fa18de3245b739b806220cddf06438f912b32a14b45f2dfdf3c964c7de61fda553e582ab4c3addda820f7580c2f75c3cab18432_1280.jpg",
+    "https://cdn.pixabay.com/video/2015/10/16/1019-142621240_large.mp4",
+    "https://cdn.pixabay.com/video/2020/03/14/33711-398277535_large.mp4",
+    "https://cdn.pixabay.com/video/2026/08/10/369787_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.mp4",
+    "https://pixabay.com/get/g945bd8e98cc967979b47ce83a2f1f98e43bcc94a4332bb236cb5fb71208ccefd2329910d98c9f115162319731bac924174eded143e0e04178345100226410736_1280.jpg",
+    "https://pixabay.com/get/gb6a159b9fb62d125c44b943b9d91223e34f9848ea125f1614f6d750ded0b4ba7c71742c51ebd5a868a91a4e2a28a70aa3dc453428b663089baf759880a20d657_1280.jpg",
+    "https://pixabay.com/get/g1658617a8d425ac576cef137c2bac7b1f25429a5e1c1795de0cf26ce325eaa30e76e859c0c1a5fa44032d495c1645fed57743e9114bd3a5f06b114095e66bacb_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s06",
+   "subject": "What happens when you quit Facebook for 4 weeks? 📵",
+   "script": "People who took four weeks off Facebook used it less after coming back. Hundreds of US adults were paid to switch it off. That freed about an hour a day. On average, they felt a bit happier. When the four weeks ended, they could go straight back. They used it about a fifth less. Because",
+   "hook_text": "$102 to quit Facebook for 4 weeks",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://pixabay.com/get/gc8ac9c5fe42ee611d6342c52dd819147dc3aedaa04794a1506e9051df2254910597b1453a992013aa6bb6fe83cfe6abc40b92cb1eb828ecaa33bc551c9e125e0_1280.jpg",
+    "https://pixabay.com/get/g0d87102e678de1eae7bd37ea4d4916bedde52762e122f317ede34210797fb27b18ec775e0936a9a86d8496daea47d049e29b52f0fbe657666ebcab2a3c05db96_1280.jpg",
+    "https://cdn.pixabay.com/video/2020/05/22/39836-424360861_medium.mp4",
+    "https://pixabay.com/get/g88f1e1e627f39bb4b82985623aaaa746f9ad8956effb141a47e48d4a631a1e31785cb6d50bef31b14b6998e3eb87385705f217e1f8c6ea5634c314bd5c259b57_1280.jpg",
+    "https://pixabay.com/get/ga0a3b82bf91d7c236717fa84d8b3d92fa47b34c96ea0ebbf2fc31a25cc86e907c5e8c73c58010636a8ca4ef7eccce586f559fbcaa8fb01cad5efba5266f68dc1_1280.jpg",
+    "https://pixabay.com/get/ga8cdc7226d3959929d7b65f24fe52a4545329dd48d8c9274630efcbd7eef3451e8c535e76f477c4367fd463754872393db0ad520ee8d34bee0dce3cd0a2dc3b8_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s07",
+   "subject": "Can a prize make your kid like drawing less? 🎨",
+   "script": "Promise your kid a prize for drawing, and they may draw less later. Preschoolers who loved drawing were split. Some were promised a \"Good Player\" award. Some got it as a surprise. Some got nothing. A week or two later, the promised-prize kids drew about half as much. The surprise award did no harm. Remember:",
+   "hook_text": "Promised prize vs no prize: who drew more?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2021/08/24/86242-591841114_large.mp4",
+    "https://cdn.pixabay.com/video/2023/10/14/185023-874465595_large.mp4",
+    "https://cdn.pixabay.com/video/2024/06/06/215471_large.mp4",
+    "https://pixabay.com/get/g1889e3823bca4a5edd5a1ba87c86127a3463877049f9368c451a81f7cfe898d3d11518a6b0da66e8737eee2e92c14b35779787eb8ee925def494df5da1bdb4d3_1280.jpg",
+    "https://pixabay.com/get/g139eba400369cad4a35819ba0e87fd00ed7132a835449a1e1f6bb1de8f7101974cd0cc6779260a43b15495bba4bce72c282e139f86b81471a7a7de9c81a556b2_1280.jpg",
+    "https://cdn.pixabay.com/video/2020/09/08/49395-459436810_large.mp4",
+    "https://pixabay.com/get/g9826b8144ec871d4eb172a818eb2af7bf2da38f02069ee6c417a8a32b0d492f332b3fd4b91869e492f01c1ecac4835866b528b66b61d57aebc16e48821387024_1280.jpg",
+    "https://pixabay.com/get/g8f04061a73e61f39b032fd844c5e978a04768bb1fb31122badc17d00dbd68ce179e5082115a9f809326a7abf051123377e0e0c990f15a178539ee03fa8c0fc07_1280.jpg",
+    "https://pixabay.com/get/g0d527391db7940cad55004449ef4148a2af678a201aa8f334f1e7fde99becadfd2b993f1fb069f866ce90bc06f013e7f21ec02b7f185487821d60a068d9f4dad_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s08",
+   "subject": "Does a phone on the table make your dinner less fun? 🍽️",
+   "script": "Look at the phone in your hand. At dinner, is it on the table? Over three hundred people ate out with friends or family. Half kept their phones on the table. Half put them away. With phones out, people felt more distracted, and enjoyed the meal a little less. Quick check:",
+   "hook_text": "Your phone at dinner: on the table?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2026/11/05/387303_large.mp4",
+    "https://pixabay.com/get/g57f350af31dfa4f21c1c7036884462a4a3e57bab4dfbfa4f979b6525ba76a774108e2653070a528a6e39869a29cbb24ca98843c9b6240ccd0de4951baa70ce2c_1280.jpg",
+    "https://pixabay.com/get/g58e178f6887a5ed8a42b3367db6aac177929dc4519c0c5b547f21d2bcf60154e274b5bf4d6bb833f8853d7055f3af276c5d0b6ece081af00e38ff59baaadfd0c_1280.jpg",
+    "https://pixabay.com/get/g2e354204a3afec57c4f7c6a69d27877f70a4c46b2d34a9e7c01ba7abac2785b03ed5027329d98106534fe5a2ca887f2d300b10a48645aa8a0172c8fa12812dde_1280.jpg",
+    "https://pixabay.com/get/g0b782c8bdb14d996c7d9327f3a7144cfce649ecba6365b1c1d3373e866d86ea4b36407148c38a2e3f6edb4536a0435bd980e997d9939aef1dba1aa80f624895c_1280.jpg",
+    "https://pixabay.com/get/gb94140bb5f217e51f082343cbf1b5ca8708b579f7c69626945b4291030a1dcbf8e59525d23c73de68ad4271f1956e0b953f350af72aafef65fb2cdf1350fe29b_1280.jpg",
+    "https://pixabay.com/get/ge6116f12d851789aa0ec44f99dbf036b3c683e7ac1455b22cc205360426152773dc680ea014f03a720a4c1abfd743923b1a35e966f8b336d04bd4586334f65cd_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s09",
+   "subject": "Why do you want to buy more when you're hungry? 🛍️",
+   "script": "Put a hand on your stomach. Hungry right now? Hunger can make you want things you can't even eat. In one test, people could take free binder clips. Hungry people took about seventy percent more. They didn't like the clips more. They just wanted more. In a store, hungrier shoppers spent more, too. Check again:",
+   "hook_text": "Hand on your stomach. Hungry right now?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://pixabay.com/get/g91804d20e704c98f6b0c1fe07dc65b8a95ecd14c2ab9a65a5677691a1eea8b1841dd137a0e57e16dd2be9eade55055ab4c3bcd9f9f3261e25a1f82c7351d23af_1280.jpg",
+    "https://cdn.pixabay.com/video/2024/04/29/209896_large.mp4",
+    "https://pixabay.com/get/g20cd676d56e74f586b3181809363b82fcefbe6ed528d4ec7803f6e429c12b784b10cc8ca52731c2fbfb2d08cc7f9bb8996d0b974346ee98a097c8b0580792d78_1280.jpg",
+    "https://pixabay.com/get/g7cc98b9b8e3e294d4c139ead73596972ea4231830489ac1c516923f740b586ad042d923466d8877abac1e43151f5d5ac_1280.jpg",
+    "https://pixabay.com/get/g321cf150026a34e9e61f7bbe650bae21be0c59805d1042af5cb4314a59e859a12efd1f469a950d51a1eaf277b86101ce_1280.jpg",
+    "https://pixabay.com/get/g9e00c3b3de31037d8ebb07d6d83aaf4f6c148ef410c3a3c094b257ed4da3c3ba82a96382ef2f477755efab3955ae951099c9867091e1305769d0c0f2bf784ac7_1280.jpg",
+    "https://pixabay.com/get/gb5cc0d3cb53599ba55d7c3e54f38c18124701b256f76c31cbaee3a3de4b72d1a00a0b2462654863d3659076a8f621078ea875b0268edd487f74c5b1e2b8007b1_1280.jpg",
+    "https://cdn.pixabay.com/video/2015/10/16/1016-142621222_large.mp4",
+    "https://pixabay.com/get/g82ff3a5daf0db117a7e286b45908ffc157a52d1b4e4ac205106ede12cfcb5c0a46f3f33e789ca1d8f8f067888a073ebdf51e40a004521b8200f421b472abe62a_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s10",
+   "subject": "Would checking email less make you less stressed? 📧",
+   "script": "Checking email just three times a day can lower your daily stress. A hundred and twenty-four adults tried two different weeks. One week: email only three times a day. The other: as often as they liked. In the three-times week, their daily stress was lower. Same job. Same inbox. Fewer checks. The takeaway:",
+   "hook_text": "Email 3 times a day vs anytime",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2015/08/10/197-135846412_large.mp4",
+    "https://cdn.pixabay.com/video/2015/08/08/156-135737598_large.mp4",
+    "https://cdn.pixabay.com/video/2022/10/31/137250-766326162_large.mp4",
+    "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_large.mp4",
+    "https://pixabay.com/get/g93ce02f2153f721c72fb067287c878ebb63e4cf11c7688fb279776f3b07ea060668349f66fe3b46e22b8381884abdcc5e0165decbd4fa071041b73056a17ff5c_1280.jpg",
+    "https://cdn.pixabay.com/video/2020/01/19/31392-386603663_medium.mp4",
+    "https://cdn.pixabay.com/video/2015/08/08/96-135735433_large.mp4",
+    "https://pixabay.com/get/g5746f03c2c961dbdf6b19e48b19c8ce4bb7c4264879843e76d1e072371d983a2e89008e73c7edcfdbe2ef199b724718ec160de5efe65707689a7874ac3501242_1280.jpg",
+    "https://cdn.pixabay.com/video/2022/10/31/137253-766326177_large.mp4"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s11",
+   "subject": "Why do you take less food with tongs than a spoon? 🥗",
+   "script": "You take less from a salad bar when the spoon becomes tongs. Researchers changed tiny things at a cafeteria salad bar for weeks. Tongs instead of a spoon: about sixteen percent less taken. Food placed about ten inches farther back: about thirteen percent less. Same food. Same price. Just a bit more effort. Bottom line:",
+   "hook_text": "Spoon vs tongs: who took less?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://pixabay.com/get/g6ffcfa5eb54e9a4b4a5116fc1a0f8a20b3e21dfa72aa08d2b695d7047e65223452828bbcb93f0b92bfe77f4303162014c640a15061659418f0c20d58292dd853_1280.jpg",
+    "https://pixabay.com/get/g9b02abafd39f7a678e50e37553e16aa3871a24486d2f1dcbaa963f051e456788e215444156744853209c772abf214e2905983791047925b182f6a6db7ff98835_1280.jpg",
+    "https://cdn.pixabay.com/video/2017/06/17/10031-222013931_large.mp4",
+    "https://pixabay.com/get/g973c58f1aa928c34db8ac96d8512b420648cd078a44524842278531d2911bfa86770ed38c47b2a7673d858f7806c5548c9c4316e0be372480c1c11b0727bb451_1280.jpg",
+    "https://pixabay.com/get/g4935e692f945ee62e638aab8cfb336ef3bfd4cec94cb337bd6565ae350b84503262bb6c0a0764d0cd8f39a4e66af51553a1dc9f61e4878c7a6608124be2de298_1280.jpg",
+    "https://pixabay.com/get/g7c9eacf499d0bc3e89789843b5e34b2aeb8479041c635352045747bc208fe76527ec5642ebdd317846d9a48ae297627945808999c8f2497522226834f11300f6_1280.jpg",
+    "https://pixabay.com/get/gc43b415f5d714ce43e2e45aee084f1148bd2ac2886bfb278ac909573eb76307ac1d27256de078aebb639fc4985263d5c787ddeae61de60af370fd63195d3b03c_1280.jpg",
+    "https://pixabay.com/get/g2f1d51d99badec32b497eb7ef11ac1336f80f623dc55fc9809d1e15e8ee5908d4f0fe22762d291cc2370a85f74b5966cf34150470b4cc87218b7dec712887558_1280.jpg",
+    "https://pixabay.com/get/g315c8ec26093586392ed2a1a2b85cb53365c4bada7bd9f3fde5ce5aff7ada0d02f5facef1c236db87bfb8e6cb437f66359508e02aa2bea63491807e5af49d8f6_1280.jpg",
+    "https://pixabay.com/get/g02f300dffdd7f3f4ca2ffd59f935ef1d98e434a4c8c93989c6082b66f32aadaa715600216b0bc4b15558b86f146586482a9db9b3305b1fb771cd3db58a4afcd2_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s12",
+   "subject": "Why does talking about yourself feel so good? 🗣️",
+   "script": "Say one thing you love, out loud. Felt good? In brain scans, sharing their own opinions lit up reward areas. In another test, they could earn a bit more by answering about someone else. Many took less money to talk about themselves. On average, they gave up about seventeen percent. Go on:",
+   "hook_text": "Say one thing you love. Out loud.",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://pixabay.com/get/gdcaeded4d978361c43ae71b024bcd44c8eaede87b9559079f152f98eef9f2e2e294380f85659cd5370877fd2e3bbb4346a0ad0e6a7b78adb5f147bdbe97b47de_1280.jpg",
+    "https://pixabay.com/get/g0a6d41b26d018dbb68581068196a5c09a340487cf25e931229be391f766f8c889f540321dbd49d76f0f6eaad5f009ed573f2b94b6d9b6c8231a10450fc432103_1280.jpg",
+    "https://pixabay.com/get/g32734f2ecd05f5536297303cee3db6b298954644321cdc17f70f6de834216f685ee71164f45df99bcfcc68c7f8e4785e2eb473f55966f10dc1003419027e7198_1280.jpg",
+    "https://pixabay.com/get/gaa5e08112bbe9d4fd0fa90a403087d6336f33d2874d745f265786e475d1a7e4e1ae47dd5f6e0c6e425ff8b635d78fec0a43ce6746aaf23195aa8b03cfd6acfe7_1280.jpg",
+    "https://cdn.pixabay.com/video/2019/10/10/27710-365891006_large.mp4",
+    "https://pixabay.com/get/gd403728afc9c7720a1f183d1c698b1374aa8684d6ce70c5a6034ae40d5996734edb8ac3a7f02b16a7b24493d70fbc6aba0f5eb8ecfde145b0f908b783db94c9b_1280.jpg",
+    "https://pixabay.com/get/ge87f97a88508dd62e70590e4029647ff629677d20fa45ec4c1c62b7a97075c8a4363be30a739b40dc67ff2cca99fbfab252955dc6b9e05c172372b1ad652136a_1280.jpg",
+    "https://cdn.pixabay.com/video/2022/12/27/144490-784867257_large.mp4",
+    "https://cdn.pixabay.com/video/2020/11/25/57315-484331186_medium.mp4",
+    "https://pixabay.com/get/g4292e385f6eddbf6d57b608b059312743ad2f0a2ca51e92ea1b2554a5b6bf909815ba529cf669e3b94f6cea35f8cc5acce54fadce5513be948e89e13737251b6_1280.jpg"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s13",
+   "subject": "Would you rather get a kiss now or in 3 days? 💋",
+   "script": "Pick: a kiss from any movie star. Now, or in three days? Students said what they'd pay for good and bad things, now or later. Usually, sooner feels better. But for the kiss, they'd pay more to get it in three days than right now. The waiting was part of the treat. Your turn:",
+   "hook_text": "Movie star kiss: now, or in 3 days?",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2025/07/01/288893_large.mp4",
+    "https://pixabay.com/get/gbdcc1dad2c44f0096d9609211af576c003d0627a4d6031a3b08a621aff7ca61787a098748c280917b743a45ad1752c864d5e505930f965d7ef5cb83c5cc94553_1280.jpg",
+    "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_medium.mp4",
+    "https://cdn.pixabay.com/video/2022/11/20/139802-773444492_medium.mp4",
+    "https://pixabay.com/get/gd340a914a099acfd57abe900159ff59d450ea62677788a0f371d8329afec23a8a74b7a116e918eb4c97c80c5a2465b577557fafacff4c5a313c9837d9a0913e1_1280.jpg",
+    "https://pixabay.com/get/gae84999b6970386d8a7f3c1635b938665180bb6821d78985a4fd8dd9ea3313fcaac161d9281c1d4909f6b12f1e70b686bfa85a092f107d0e191f577efda32183_1280.jpg",
+    "https://pixabay.com/get/gac3689b301fe4cf9721ff818bb0126c96b4241073aafb3b24e419d59b506879100446d3ec992af08c4a2fe1f35d0ebb4cef1b2af2df23b3e56a755630bde0ed6_1280.jpg",
+    "https://pixabay.com/get/g806fbf962aa6e5d9eebcd79d4cb9600c1f2166717b36cb011146e280af7c30ae1f2c30f188e2d618d7ca8f5baffb7cf60ca37394c4d361a1468dcbb7320ccdc7_1280.jpg",
+    "https://cdn.pixabay.com/video/2023/08/22/177254-857376654_large.mp4"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "s14",
+   "subject": "Would a gray phone screen make you use it less? ⚫",
+   "script": "A black-and-white phone screen may cut almost half an hour a day. Medical students spent one week with color and one week in grayscale. In color, about five hours forty-five a day. In gray, about five hours twenty. Same phone. Same apps. Just less color to pull them in. In short:",
+   "hook_text": "Color screen vs gray screen: 28 minutes",
+   "cta_text": "Full video: tap the link below",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+    "https://pixabay.com/get/gc5493c28aba3a773333d88fe35b5e7cbc8cd6d21e598258d8b6f60597a8247d916812e3e54e212578df23350c32db4d34da316056f1779de9482f8da8e34a730_1280.jpg",
+    "https://cdn.pixabay.com/video/2016/10/18/6015-187893769_large.mp4",
+    "https://cdn.pixabay.com/video/2022/11/28/140809-776043767_large.mp4",
+    "https://cdn.pixabay.com/video/2023/06/30/169446-841382825_large.mp4",
+    "https://cdn.pixabay.com/video/2026/04/23/348444_medium.mp4",
+    "https://pixabay.com/get/g22a1eff08bac30348903a460930ec5cce090b17169b1c8cefda7a56d92b4f6f9114dcd7a324ff3de4a64c00cbe08fc72c391d12fb3ed6b072ec8a924f3743617_1280.jpg",
+    "https://pixabay.com/get/g4c77b73b565e260d82e99e70e1b20a5c1c6228960ab7a941f358fe6a58061e1d65ec61faf9d5dd0b6e697b5467d032ad800045222b8eb6c4280cae223761ae9c_1280.jpg",
+    "https://cdn.pixabay.com/video/2023/03/15/154830-808562567_large.mp4"
+   ],
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  }
+ ],
+ "tighten": true,
+ "clean_variant": true
+}
