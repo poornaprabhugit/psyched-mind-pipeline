@@ -308,8 +308,9 @@ def pixabay_frame(url):
             else:  # no thumbnail: grab a frame from the small video file
                 src = v.get("tiny", {}).get("url") or v.get("small", {}).get("url")
                 ffmpeg("-ss", "1", "-i", src, "-frames:v", "1", raw)
-            ffmpeg("-i", raw, "-vf", "scale='if(lt(iw,ih),max(iw,400),-2)':'if(lt(iw,ih),-2,max(ih,400))',scale='min(iw,1280)':-2",
-                   "-q:v", "3", out)
+            # fixed canvas Jev accepts (each side 256–1568 px): fit inside 960x540, pad the rest
+            ffmpeg("-i", raw, "-vf", "scale=960:540:force_original_aspect_ratio=decrease,pad=960:540:(ow-iw)/2:(oh-ih)/2,setsar=1",
+                   "-frames:v", "1", "-q:v", "3", out)
     except Exception as e:
         print("pixabay frame", pid, e, file=sys.stderr); out = None
     time.sleep(0.7)
