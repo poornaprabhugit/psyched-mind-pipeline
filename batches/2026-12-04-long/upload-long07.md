@@ -1,15 +1,16 @@
 # Upload sheet – long 07 · Sat 5 Dec 2026, 18:00 Amsterdam
 
 **File:** long07_why_you_still_scroll.mp4 (5:14, 1920×1080, −14.1 LUFS) – sent in the chat; also on branch `results/2026-12-04-long07-render` (long07.mp4).
-**Thumbnails (Test & compare):** long07_thumb_A.jpg ("11 PM. AGAIN.") · long07_thumb_B.jpg ("89% NO BUZZ").
+**Thumbnails (Test & compare):** long07_thumb_A.jpg ("11 PM. AGAIN.") · long07_thumb_B.jpg ("89% DIDN'T EVEN BUZZ" – was "89% NO BUZZ", unclear on its own; 4 words). Both checked at phone-feed size with the new title.
 **Review:** final independent review round 1 = FIX (bored opening clips, logo clock, AI-look lake clip, mock-looking phone, cards restarting mid-line, static switch). All fixed in v3 (render commit 54b5653); checked by frame grid.
 
 ## Studio fields
-- **Title:** Why You Still Scroll When It's Not Fun (Dopamine vs Habit)
+- **Title (packaging recheck 5 Dec):** Why You Can't Stop Scrolling (Dopamine vs Habit)
+  - Was "Why You Still Scroll When It's Not Fun (Dopamine vs Habit)". Changed because search is our only real non-feed source (392 views, 2nd after the Shorts feed), "why can't I stop scrolling" is a phrase people type (scout queries 2 Dec), and the 4 Dec strategist brief proposed exactly this search-phrase-first frame. The video answers it directly (the open question at 0:20). The "not fun" idea moves to thumbnail A and the first description line.
 - **Test & compare:** thumbnail A vs B (same title).
 - **Description:**
 
-Why do you keep scrolling when it isn't even fun anymore? This week we saw that dopamine is the pull of wanting (Tuesday) and that a habit is what's left when you no longer need the pull (Thursday). Tonight we put the two together with four studies: a camera study of real phone use (89% of phone uses started without a notification), people who kept pressing for a snack they were full of, rats whose brains bundled a learned run into one chunk, and colors that kept grabbing people's attention after the money stopped. At the end: one small thing a habit study found that helps catch the moment.
+Why can't you stop scrolling, even when it isn't fun anymore? Dopamine vs habit, explained with real studies. This week we saw that dopamine is the pull of wanting (Tuesday) and that a habit is what's left when you no longer need the pull (Thursday). Tonight we put the two together with four studies: a camera study of real phone use (89% of phone uses started without a notification), people who kept pressing for a snack they were full of, rats whose brains bundled a learned run into one chunk, and colors that kept grabbing people's attention after the money stopped. At the end: one small thing a habit study found that helps catch the moment.
 
 Chapters
 0:00 Why your hand still reaches

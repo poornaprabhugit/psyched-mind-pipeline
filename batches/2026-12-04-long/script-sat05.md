@@ -8,6 +8,8 @@
 
 ## 1 · Packaging (written first – the script delivers exactly this)
 
+**PACKAGING RECHECK (5 Dec, before upload):** final title = **"Why You Can't Stop Scrolling (Dopamine vs Habit)"** (search phrase first, per the 4 Dec strategist brief); thumbnail B text = "89% DIDN'T EVEN BUZZ". See upload-long07.md.
+
 **Promise:** you'll learn why your hand still reaches for something (the phone, the scroll) that has stopped feeling good – and one small thing the research found that helps catch it.
 
 **Title options** (search words: *dopamine*, *habit(s)* – research/2026-11-28-google-trends-topics.md: habits 320 / dopamine 100 in the US; dopamine strong in India)
