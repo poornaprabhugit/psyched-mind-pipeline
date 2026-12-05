@@ -234,3 +234,8 @@ Evidence: Shorts-feed viewers average 7 s on ~30 s Shorts; only 8 of 34 views we
 - **5 Dec (user asked to recheck long 07 packaging):** title → "Why You Can't Stop Scrolling (Dopamine vs Habit)" (search phrase first; strategist brief 4 Dec rec 2); thumb B → "89% DIDN'T EVEN BUZZ". Measure at day 7: impressions, search-traffic views, CTR (Test & compare can't pick a winner below ~1,000 impressions).
 - **5 Dec ~10:10 (user): "Scripts are good, create shorts"** → scripts for 7–13 Dec APPROVED (14 Shorts + long 08/09/10). Shorts clip search started (jobs/2026-12-05/search.json); long 08 (Tue 8) next, then 09, 10.
 - **5 Dec ~10:25 (user): "And also tue and thu long"** → long 08 (Tue 8) + long 09 (Thu 10) production started (clip searches jobs/2026-12-05-long08, -long09).
+
+## Research 6 Dec 2026 – subscribers + Shorts length (Doc: https://claude.ai/artifact/Hrt8nJTc32agzS1TN9NMEn)
+- Length: psychology Shorts channels (45 ch, 6,423 Shorts, within-channel) – <20 s 0.57× · 20–30 s 0.76× · 30–45 s 0.89× · 45–60 s 1.01× · 60–180 s 1.10× own median; broader set (16 ch) flat. Ours all 16–24 s → no own evidence. Proposal: length 7 vs 7 test (option B 14–20 Dec), user decides.
+- Subscribers: 12 from 10,070 views; Shorts 0.9 subs/1,000 views; breakouts 0 subs; long 04–07 0 subs; long 06 avg viewed 4.2%.
+- Jev pre-check proposal: batches/2026-12-06-proposals/jev-prereview-diff.md.
