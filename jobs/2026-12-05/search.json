@@ -1,0 +1,879 @@
+{
+ "videos": [
+  {
+   "id": "s01",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Guess how many times you've checked your phone today.",
+     "queries": [
+      "woman checking phone at table",
+      "man glancing at smartphone at desk",
+      "hand picking up phone from nightstand"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Researchers logged every time young adults used their phones.",
+     "queries": [
+      "young man unlocking smartphone",
+      "student scrolling phone on bench",
+      "woman typing on phone close up"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Then they asked them to guess.",
+     "queries": [
+      "young woman thinking looking up",
+      "man pondering with hand on chin"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "The guess: about thirty-seven times a day.",
+     "queries": [
+      "phone screen lighting up on table",
+      "person checking phone in morning"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "The real number: about eighty-five.",
+     "queries": [
+      "many people using phones on street",
+      "commuters looking at phones train"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "More than double.",
+     "queries": [
+      "person checking phone repeatedly",
+      "woman looking at phone again in cafe"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "And more than half of those checks lasted under thirty seconds.",
+     "queries": [
+      "quick glance at phone then put down",
+      "man checks phone and puts it in pocket",
+      "woman glances at smartwatch phone"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "So, one more time:",
+     "queries": [
+      "phone lying face down on desk",
+      "hand reaching toward phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [
+    {
+     "n": 1,
+     "text": "If you rarely work out, one paid month can leave a habit behind.",
+     "queries": [
+      "man walking into gym",
+      "woman entering fitness center with bag"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Students were offered a hundred dollars…",
+     "queries": [
+      "hand counting dollar bills",
+      "young man receiving cash"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "…to visit the gym eight times in four weeks.",
+     "queries": [
+      "student working out on treadmill",
+      "young woman lifting dumbbells gym",
+      "calendar marking days"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Then the money stopped.",
+     "queries": [
+      "empty wallet hands",
+      "closing wallet"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Their gym visits stayed about double what they were before.",
+     "queries": [
+      "man tying running shoes gym",
+      "woman on exercise bike",
+      "people training gym"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Almost all of it came from people who hardly went before.",
+     "queries": [
+      "beginner at gym looking around",
+      "young man first workout"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Which means",
+     "queries": [
+      "gym door opening",
+      "person walking in with water bottle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [
+    {
+     "n": 1,
+     "text": "You eat more when your plate has more variety.",
+     "queries": [
+      "buffet plate with different foods",
+      "person filling plate at buffet",
+      "thali plate many dishes"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "People were given sandwiches for lunch.",
+     "queries": [
+      "plate of sandwiches on table",
+      "people eating sandwiches at lunch"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Some lunches had just one filling.",
+     "queries": [
+      "cheese sandwich close up",
+      "making a simple sandwich"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Others had four different fillings.",
+     "queries": [
+      "assorted sandwiches platter",
+      "sandwiches with different fillings"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "With four, people ate about a third more.",
+     "queries": [
+      "hand taking another sandwich",
+      "man eating sandwich hungrily"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Same bread. Same lunch. Just more kinds.",
+     "queries": [
+      "sliced bread on cutting board",
+      "sandwich platter on table"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Each new taste kept them going. Here's the thing:",
+     "queries": [
+      "person reaching for different food at buffet",
+      "woman tasting snack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Picture your favorite chocolate.",
+     "queries": [
+      "chocolate bar close up",
+      "woman holding chocolate bar",
+      "breaking chocolate bar"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Now imagine a week without it.",
+     "queries": [
+      "woman pushing away chocolate",
+      "closing kitchen cupboard"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Students split into three groups for a week.",
+     "queries": [
+      "university students talking campus",
+      "group of students sitting"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "One gave up chocolate.",
+     "queries": [
+      "woman says no to dessert",
+      "hand refusing sweets"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "One got two pounds of it.",
+     "queries": [
+      "pile of chocolate bars",
+      "box full of chocolates"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "One got no rules.",
+     "queries": [
+      "student eating snack at desk",
+      "young man walking with snack"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Then everyone ate a piece.",
+     "queries": [
+      "woman eating piece of chocolate",
+      "man tasting chocolate"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "The ones who gave it up enjoyed it most, and felt better.",
+     "queries": [
+      "woman enjoying chocolate eyes closed",
+      "smiling woman eating sweet"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "The two-pound group? No better. So:",
+     "queries": [
+      "man eating chocolate bored",
+      "chocolate wrappers on table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Hold this number in your head: four-eight-two, nine-one-seven-three.",
+     "queries": [
+      "woman concentrating eyes closed",
+      "man counting on fingers",
+      "student memorizing whispering"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Now choose: chocolate cake or fruit salad?",
+     "queries": [
+      "chocolate cake slice",
+      "fruit salad bowl",
+      "dessert table choice"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Students had to remember a number, then pick a snack on the way.",
+     "queries": [
+      "student walking down hallway",
+      "young woman walking thinking"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "With a two-digit number, forty-one percent took the cake.",
+     "queries": [
+      "hand taking piece of cake",
+      "fruit bowl on table"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "With seven digits, sixty-three percent.",
+     "queries": [
+      "woman grabbing chocolate cake",
+      "man eating cake fork"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "A busier mind went with the craving.",
+     "queries": [
+      "stressed office worker eating snack",
+      "busy woman eating dessert at desk"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Still got it?",
+     "queries": [
+      "woman thinking looking up",
+      "man trying to remember"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [
+    {
+     "n": 1,
+     "text": "People who took four weeks off Facebook used it less after coming back.",
+     "queries": [
+      "man putting phone down on table",
+      "woman turning off phone"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Hundreds of US adults were paid to switch it off.",
+     "queries": [
+      "person deleting app on phone",
+      "thumb pressing settings on smartphone"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "That freed about an hour a day.",
+     "queries": [
+      "woman reading book on couch",
+      "man cooking dinner at home",
+      "friends walking in park"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "On average, they felt a bit happier.",
+     "queries": [
+      "woman smiling looking out window",
+      "relaxed man drinking coffee"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "When the four weeks ended, they could go straight back.",
+     "queries": [
+      "phone screen turning on",
+      "hand picking up phone"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "They used it about a fifth less.",
+     "queries": [
+      "man glancing at phone then putting away",
+      "woman scrolling briefly"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Because",
+     "queries": [
+      "phone lying on table untouched"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Promise your kid a prize for drawing, and they may draw less later.",
+     "queries": [
+      "child drawing with crayons",
+      "kid coloring at table"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Preschoolers who loved drawing were split.",
+     "queries": [
+      "preschool children drawing classroom",
+      "kids with markers at table"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Some were promised a \"Good Player\" award.",
+     "queries": [
+      "parent showing child a gift",
+      "adult handing child certificate"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Some got it as a surprise.",
+     "queries": [
+      "child surprised receiving gift",
+      "happy kid opening present"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Some got nothing.",
+     "queries": [
+      "child drawing alone quietly"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "A week or two later, the promised-prize kids drew about half as much.",
+     "queries": [
+      "child playing with toys ignoring crayons",
+      "kid walking away from table"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "The surprise award did no harm.",
+     "queries": [
+      "girl drawing happily",
+      "boy coloring smiling"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "Remember:",
+     "queries": [
+      "crayons on table",
+      "child picking up crayon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Look at the phone in your hand.",
+     "queries": [
+      "hand holding smartphone close up",
+      "person holding phone looking at screen"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Over three hundred people ate out with friends or family.",
+     "queries": [
+      "friends eating at restaurant",
+      "family dinner at restaurant",
+      "group of friends at cafe table"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Half kept their phones on the table.",
+     "queries": [
+      "friends at dinner looking at phones",
+      "phone face up next to food"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Half put them away.",
+     "queries": [
+      "putting phone in bag at table",
+      "friends talking and laughing at dinner"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "With phones out, people felt more distracted…",
+     "queries": [
+      "woman checking phone during dinner",
+      "man distracted by phone at table"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "…and enjoyed the meal a little less.",
+     "queries": [
+      "bored friends at dinner table",
+      "woman looking away during conversation"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Quick check:",
+     "queries": [
+      "hand reaching for phone on table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Put a hand on your stomach. Hungry right now?",
+     "queries": [
+      "woman hand on stomach hungry",
+      "man touching belly hungry",
+      "hungry person at desk"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Hunger can make you want things you can't even eat.",
+     "queries": [
+      "woman browsing clothes in store",
+      "man looking at shop window"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "In one test, people could take free binder clips.",
+     "queries": [
+      "paper clips on desk",
+      "office supplies on table",
+      "hand picking up clips"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Hungry people took about seventy percent more.",
+     "queries": [
+      "hand grabbing handful of clips",
+      "pile of office clips"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "They didn't like the clips more.",
+     "queries": [
+      "person shrugging at desk",
+      "man looking at small object indifferent"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "They just wanted more.",
+     "queries": [
+      "hand reaching into bowl",
+      "shopper filling basket"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "In a store, hungrier shoppers spent more, too.",
+     "queries": [
+      "shopping bags at checkout",
+      "woman paying at store counter",
+      "shopper carrying bags in mall"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "Check again:",
+     "queries": [
+      "woman hand on stomach",
+      "man checking watch before lunch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Checking email just three times a day can lower your daily stress.",
+     "queries": [
+      "man checking email on laptop",
+      "woman reading email on phone at work"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "A hundred and twenty-four adults tried two different weeks.",
+     "queries": [
+      "office workers at desks",
+      "people working on laptops"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "One week: email only three times a day.",
+     "queries": [
+      "closing laptop lid",
+      "woman working focused without phone"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "The other: as often as they liked.",
+     "queries": [
+      "man constantly checking phone at desk",
+      "refreshing inbox on laptop"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "In the three-times week, their daily stress was lower.",
+     "queries": [
+      "relaxed woman at desk smiling",
+      "calm man working at home"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Same job. Same inbox. Fewer checks. The takeaway:",
+     "queries": [
+      "laptop inbox screen",
+      "coffee next to laptop on desk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [
+    {
+     "n": 1,
+     "text": "You take less from a salad bar when the spoon becomes tongs.",
+     "queries": [
+      "serving salad with tongs",
+      "hand using tongs at buffet",
+      "serving spoon in salad bowl"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Researchers changed tiny things at a cafeteria salad bar for weeks.",
+     "queries": [
+      "salad bar cafeteria",
+      "self service buffet counter"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Tongs instead of a spoon: about sixteen percent less taken.",
+     "queries": [
+      "tongs picking up tomatoes",
+      "kitchen tongs close up"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Food placed about ten inches farther back: about thirteen percent less.",
+     "queries": [
+      "reaching across buffet counter",
+      "bowls of vegetables in a row"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Same food. Same price. Just a bit more effort.",
+     "queries": [
+      "person serving food onto plate",
+      "salad on plate"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Bottom line:",
+     "queries": [
+      "hand picking up tongs",
+      "serving utensils on counter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Say one thing you love, out loud.",
+     "queries": [
+      "young woman talking to camera smiling",
+      "man speaking excitedly"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Felt good?",
+     "queries": [
+      "woman smiling after talking",
+      "happy man laughing"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "In brain scans, sharing their own opinions lit up reward areas.",
+     "queries": [
+      "MRI scanner room",
+      "woman talking about herself to friend"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "In another test, they could earn a bit more by answering about someone else.",
+     "queries": [
+      "coins on table",
+      "hand stacking coins"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Many took less money to talk about themselves.",
+     "queries": [
+      "friends talking at cafe one person talking",
+      "woman telling story to friends"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "On average, they gave up about seventeen percent.",
+     "queries": [
+      "coins pushed away hand",
+      "small pile of coins"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Go on:",
+     "queries": [
+      "woman talking on video call",
+      "man talking on phone smiling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Pick: a kiss from any movie star.",
+     "queries": [
+      "woman daydreaming smiling",
+      "young man dreamy looking out window"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Now, or in three days?",
+     "queries": [
+      "calendar page turning",
+      "woman looking at calendar"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Students said what they'd pay for good and bad things, now or later.",
+     "queries": [
+      "students filling out survey",
+      "young woman writing on paper"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Usually, sooner feels better.",
+     "queries": [
+      "impatient man checking watch",
+      "woman tapping fingers waiting"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "But for the kiss, they'd pay more to get it in three days than right now.",
+     "queries": [
+      "woman excited looking at phone message",
+      "smiling woman crossing calendar days"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "The waiting was part of the treat. Your turn:",
+     "queries": [
+      "woman waiting happily by window",
+      "couple smiling looking at each other"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "lines": [
+    {
+     "n": 1,
+     "text": "A black-and-white phone screen may cut almost half an hour a day.",
+     "queries": [
+      "black and white phone screen",
+      "person scrolling phone close up",
+      "smartphone settings screen"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Medical students spent one week with color and one week in grayscale.",
+     "queries": [
+      "medical student studying with phone",
+      "student in scrubs using phone"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "In color, about five hours forty-five a day.",
+     "queries": [
+      "colorful phone screen apps",
+      "woman scrolling colorful social feed"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "In gray, about five hours twenty.",
+     "queries": [
+      "phone screen in grayscale",
+      "man scrolling phone monochrome"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Same phone. Same apps.",
+     "queries": [
+      "hands holding smartphone",
+      "phone on desk"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Just less color to pull them in. In short:",
+     "queries": [
+      "putting phone down on table",
+      "person looks up from phone"
+     ]
+    }
+   ]
+  }
+ ]
+}
