@@ -1,0 +1,435 @@
+{
+ "id": "L2",
+ "lines": [
+  {
+   "n": 19,
+   "text": "Right after the free coffee, people slowed down again. At the start of a new card, the gaps between coffees were about three days. At the end of the old card, they had been about two.",
+   "candidates": [
+    {
+     "pixabay_id": 27111,
+     "url": "https://cdn.pixabay.com/video/2019/09/21/27111-361827499_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/21/27111-361827499_small.jpg",
+     "page": "https://pixabay.com/videos/id-27111/",
+     "tags": "morning mist, fog, nature, morning hour, south-tirol, italy, hill, mountains, time lapse, timelapse",
+     "duration": 41,
+     "query": "empty cafe chairs morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173522,
+     "url": "https://cdn.pixabay.com/video/2023/07/27/173522-849651812_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/27/173522-849651812_small.jpg",
+     "page": "https://pixabay.com/videos/id-173522/",
+     "tags": "mount fuji, morning, clouds, japan, landscape",
+     "duration": 10,
+     "query": "empty cafe chairs morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40167,
+     "url": "https://cdn.pixabay.com/video/2020/05/25/40167-424912126_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/25/40167-424912126_small.jpg",
+     "page": "https://pixabay.com/videos/id-40167/",
+     "tags": "coffee, falling coffee beans, the smell of, aroma, morning, caffeine, cafe, brown, light, shadow",
+     "duration": 50,
+     "query": "empty cafe chairs morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149452,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_small.jpg",
+     "page": "https://pixabay.com/videos/id-149452/",
+     "tags": "man, walking, hiking, lonely, nature, landscape, green, daylight",
+     "duration": 48,
+     "query": "man walking past cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212477,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212477_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212477_small.jpg",
+     "page": "https://pixabay.com/videos/id-212477/",
+     "tags": "man, walking, trees, forest, alone, nature, netherlands, landscape",
+     "duration": 15,
+     "query": "man walking past cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245583,
+     "url": "https://cdn.pixabay.com/video/2024/12/08/245583_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/08/245583_small.jpg",
+     "page": "https://pixabay.com/videos/id-245583/",
+     "tags": "man, kefalonia, greece, island, walking, alone, landscape",
+     "duration": 22,
+     "query": "man walking past cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42696,
+     "url": "https://cdn.pixabay.com/video/2020/06/20/42696-432087106_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/20/42696-432087106_small.jpg",
+     "page": "https://pixabay.com/videos/id-42696/",
+     "tags": "alley, people, the park, human, walking, tourists, turning, nature, city, trees, crowd, urban, faces",
+     "duration": 9,
+     "query": "calendar pages turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3624,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3624-172488379_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3624-172488379_small.jpg",
+     "page": "https://pixabay.com/videos/id-3624/",
+     "tags": "playground, carousel, turning, childhood, fun, play, outdoors, youth, teenagers, together, teamwork",
+     "duration": 13,
+     "query": "calendar pages turning",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "The music site showed the same thing. After the first gift card, people rated fewer songs.",
+   "candidates": [
+    {
+     "pixabay_id": 122495,
+     "url": "https://cdn.pixabay.com/video/2022/06/29/122495-725812858_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/29/122495-725812858_small.jpg",
+     "page": "https://pixabay.com/videos/id-122495/",
+     "tags": "laptop, computer, internet, to work, hotel, holiday, summer, sunny, pool, resort, alcohol, cocktail, drink, coolness, spaciousness, nature, to swim, relaxing, beautiful wallpaper, relaxation, background, close, tourism, trip, coast",
+     "duration": 40,
+     "query": "woman closes laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32385,
+     "url": "https://cdn.pixabay.com/video/2020/02/15/32385-392248825_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/15/32385-392248825_small.jpg",
+     "page": "https://pixabay.com/videos/id-32385/",
+     "tags": "woman, young, advance, beautiful, expression, style, cosmetology, close up, portrait, seamless, interesting, enchanting, exotic",
+     "duration": 33,
+     "query": "woman closes laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 273927,
+     "url": "https://cdn.pixabay.com/video/2025/04/23/273927_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/23/273927_small.jpg",
+     "page": "https://pixabay.com/videos/id-273927/",
+     "tags": "reading, education, laptop, technology, work, office, keyboard",
+     "duration": 18,
+     "query": "woman closes laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 147248,
+     "url": "https://cdn.pixabay.com/video/2023/01/20/147248-791334029_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/20/147248-791334029_small.jpg",
+     "page": "https://pixabay.com/videos/id-147248/",
+     "tags": "wolf, predator, lying, dangerous, furry, wildlife",
+     "duration": 21,
+     "query": "headphones lying on desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 188439,
+     "url": "https://cdn.pixabay.com/video/2023/11/08/188439-882706242_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/08/188439-882706242_small.jpg",
+     "page": "https://pixabay.com/videos/id-188439/",
+     "tags": "cheetah, predator, dangerous, carnivores, meadow, lying, group, wildlife",
+     "duration": 21,
+     "query": "headphones lying on desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 223595,
+     "url": "https://cdn.pixabay.com/video/2024/07/28/223595_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/28/223595_small.jpg",
+     "page": "https://pixabay.com/videos/id-223595/",
+     "tags": "wolf, cub, predator, lying, dangerous, forest, carnivore, wildlife",
+     "duration": 22,
+     "query": "headphones lying on desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253423,
+     "url": "https://cdn.pixabay.com/video/2025/01/19/253423_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/19/253423_small.jpg",
+     "page": "https://pixabay.com/videos/id-253423/",
+     "tags": "tree, sunlight, sunshine, namibia, africa, branches, leaves",
+     "duration": 10,
+     "query": "man leaves desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 265271,
+     "url": "https://cdn.pixabay.com/video/2025/03/16/265271_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/16/265271_small.jpg",
+     "page": "https://pixabay.com/videos/id-265271/",
+     "tags": "wildlife, srilanka, endemic, nature, animal, lizard, plant, forest, trees, wilderness, green, leaves",
+     "duration": 15,
+     "query": "man leaves desk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Pause for a second. Think of something you rushed to finish. A course, a project, a game. What happened the day after you finished it?",
+   "candidates": [
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eye shadows, eyelashes, makeup, woman, face, beauty, skin, women, appearance",
+     "duration": 6,
+     "query": "woman pausing thinking eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 79390,
+     "url": "https://cdn.pixabay.com/video/2021/06/28/79390-569653292_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/28/79390-569653292_small.jpg",
+     "page": "https://pixabay.com/videos/id-79390/",
+     "tags": "woman, model, face, hair, wind, pose, fashion, beauty, skin, eyes, young, emotional, melancholy, think, adult, portrait",
+     "duration": 12,
+     "query": "woman pausing thinking eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22761,
+     "url": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_small.jpg",
+     "page": "https://pixabay.com/videos/id-22761/",
+     "tags": "bud, leaf, sprout, rise up, time lapse, leaf bud, eye, set out, branch, spring awakening, drive out, summit bud",
+     "duration": 47,
+     "query": "woman pausing thinking eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36702,
+     "url": "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_small.jpg",
+     "page": "https://pixabay.com/videos/id-36702/",
+     "tags": "handsome, man, male, emotional, heartbroken, in thought, feelings, thinking, attractive",
+     "duration": 8,
+     "query": "man looking up thinking at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213945,
+     "url": "https://cdn.pixabay.com/video/2024/05/27/213945_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/27/213945_small.jpg",
+     "page": "https://pixabay.com/videos/id-213945/",
+     "tags": "man, statue, sculpture, looking, gaze, gazing, binoculars, viewpoint, scene, sky",
+     "duration": 18,
+     "query": "man looking up thinking at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20557,
+     "url": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_small.jpg",
+     "page": "https://pixabay.com/videos/id-20557/",
+     "tags": "man, nature, viewpoint, viewing, male, emotions, thinking, adventure, freedom, landscape, outdoor, lake, nature background, relaxing",
+     "duration": 19,
+     "query": "man looking up thinking at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39892,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_small.jpg",
+     "page": "https://pixabay.com/videos/id-39892/",
+     "tags": "office, laptop, business, computer, notebook, work, the internet, table, technology, company, launch, student, team, corporate, plan",
+     "duration": 15,
+     "query": "student closing notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4731,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_small.jpg",
+     "page": "https://pixabay.com/videos/id-4731/",
+     "tags": "laptop, computer, keyboard, typing, opening, lid, technology, business, internet, work, keypad, pc, button, online, notebook, modern, office, education, screen, communication, hand, student, information, learning, digital, portable",
+     "duration": 12,
+     "query": "student closing notebook",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "For many of us, the pull is just gone. Back to stamp one. Hold on to that, we'll come back to it.",
+   "candidates": [
+    {
+     "pixabay_id": 91343,
+     "url": "https://cdn.pixabay.com/video/2021/10/08/91343-628462919_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/08/91343-628462919_small.jpg",
+     "page": "https://pixabay.com/videos/id-91343/",
+     "tags": "puma, predator, dangerous, big cat, animal, lying, tree, wildlife",
+     "duration": 18,
+     "query": "person lying on couch bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 91538,
+     "url": "https://cdn.pixabay.com/video/2021/10/10/91538-630895619_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/10/91538-630895619_small.jpg",
+     "page": "https://pixabay.com/videos/id-91538/",
+     "tags": "wolf, predator, dangerous, wildlife, animal, lying, weary",
+     "duration": 14,
+     "query": "person lying on couch bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 89031,
+     "url": "https://cdn.pixabay.com/video/2021/09/19/89031-610952476_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/19/89031-610952476_small.jpg",
+     "page": "https://pixabay.com/videos/id-89031/",
+     "tags": "bear, brown bear, animal, big, powerful, lying, rock, wildlife, zoo",
+     "duration": 14,
+     "query": "person lying on couch bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28376,
+     "url": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28376/",
+     "tags": "foosball table, football, game, sport, action, table football",
+     "duration": 29,
+     "query": "unfinished puzzle on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172667,
+     "url": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_small.jpg",
+     "page": "https://pixabay.com/videos/id-172667/",
+     "tags": "breakfast, family, happiness, joy, mother, father, kids, garden, table",
+     "duration": 23,
+     "query": "unfinished puzzle on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149935,
+     "url": "https://cdn.pixabay.com/video/2023/02/09/149935-797511795_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/09/149935-797511795_small.jpg",
+     "page": "https://pixabay.com/videos/id-149935/",
+     "tags": "table, meal, dishes, food, cuisine",
+     "duration": 5,
+     "query": "unfinished puzzle on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3068,
+     "url": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_small.jpg",
+     "page": "https://pixabay.com/videos/id-3068/",
+     "tags": "smoke, ascending, haze, blue, step out",
+     "duration": 10,
+     "query": "woman staring out of window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62595,
+     "url": "https://cdn.pixabay.com/video/2021/01/21/62595-504654720_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/21/62595-504654720_small.jpg",
+     "page": "https://pixabay.com/videos/id-62595/",
+     "tags": "wolf, tongue, licking, predator, canine, zoo, outdoor, forest, wolves, pack, yellow eyes, staring, cautious",
+     "duration": 27,
+     "query": "woman staring out of window",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "So the pull grows as a reward gets closer, and drops right after. But is that just something people decide? Or is something in the brain actually rising?",
+   "candidates": [
+    {
+     "pixabay_id": 81241,
+     "url": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_small.jpg",
+     "page": "https://pixabay.com/videos/id-81241/",
+     "tags": "quality, test, control, industry, plant, lab, production, technician, technology, worker, factory, laboratory, analysis, equipment, research, agriculture, gmo, person, medical, scientist",
+     "duration": 9,
+     "query": "scientist in lab coat at microscope",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 275891,
+     "url": "https://cdn.pixabay.com/video/2025/04/30/275891_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/30/275891_small.jpg",
+     "page": "https://pixabay.com/videos/id-275891/",
+     "tags": "ship at sunset, ship, sea, ocean, dusk, seascape, sky, port, sailing, ships, breaking sunset in water",
+     "duration": 11,
+     "query": "scientist in lab coat at microscope",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 370882,
+     "url": "https://cdn.pixabay.com/video/2026/08/16/370882_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/16/370882_small.jpg",
+     "page": "https://pixabay.com/videos/id-370882/",
+     "tags": "imperial coat, butterfly, butterflies, insect, flapping its wings, wing, nature",
+     "duration": 34,
+     "query": "scientist in lab coat at microscope",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68978,
+     "url": "https://cdn.pixabay.com/video/2021/03/25/68978-529861058_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/25/68978-529861058_small.jpg",
+     "page": "https://pixabay.com/videos/id-68978/",
+     "tags": "tunnel, lights, neon, abstract, advertisement, big data, binary, blurred motion, cloud computing, code, communication, computer, data center, design, flowing",
+     "duration": 10,
+     "query": "researcher looking at data on computer in lab",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41263,
+     "url": "https://cdn.pixabay.com/video/2020/06/06/41263-429379223_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/06/41263-429379223_small.jpg",
+     "page": "https://pixabay.com/videos/id-41263/",
+     "tags": "coding, screen, hacker, data, network, communication, laptop, software, hacking, youth hacks, code, html, basic, css, vpn, programmer, developer, technology, computer, app, android, ios, chaos computer club, privacy policy",
+     "duration": 63,
+     "query": "researcher looking at data on computer in lab",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14900,
+     "url": "https://cdn.pixabay.com/video/2018/03/09/14900-259623335_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/09/14900-259623335_small.jpg",
+     "page": "https://pixabay.com/videos/id-14900/",
+     "tags": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "duration": 24,
+     "query": "researcher looking at data on computer in lab",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 103967,
+     "url": "https://cdn.pixabay.com/video/2022/01/10/103967-664525610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/01/10/103967-664525610_small.jpg",
+     "page": "https://pixabay.com/videos/id-103967/",
+     "tags": "lizard, reptile, animal, nature, bangkok, tree, monitor, park",
+     "duration": 62,
+     "query": "lab with monitors",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 223892,
+     "url": "https://cdn.pixabay.com/video/2024/07/30/223892_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/30/223892_small.jpg",
+     "page": "https://pixabay.com/videos/id-223892/",
+     "tags": "computer, monitor, keyboard, mouse, table, chair, columns, lighting, design, interior, technology, organization, ergonomics, modern, workplace",
+     "duration": 5,
+     "query": "lab with monitors",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

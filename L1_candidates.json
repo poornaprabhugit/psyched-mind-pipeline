@@ -1,0 +1,865 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 9,
+   "text": "Start with an old idea.",
+   "candidates": [
+    {
+     "pixabay_id": 11253,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11253-229053638_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11253-229053638_small.jpg",
+     "page": "https://pixabay.com/videos/id-11253/",
+     "tags": "book, shelf, inserting, library, literature, education, bookshelf, study, knowledge, read, bookcase, hand, male, placing, setting",
+     "duration": 7,
+     "query": "old books on library shelf",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11254,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_small.jpg",
+     "page": "https://pixabay.com/videos/id-11254/",
+     "tags": "bookshelf, book, library, education, knowledge, literature, shelf, textbook, bookstore, read, bookcase, studying, row, hand, male, man, setting, putting back",
+     "duration": 8,
+     "query": "old books on library shelf",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140587,
+     "url": "https://cdn.pixabay.com/video/2022/11/26/140587-775389277_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/26/140587-775389277_small.jpg",
+     "page": "https://pixabay.com/videos/id-140587/",
+     "tags": "books, book store, library, reading, knowledge, education, learning, berkley",
+     "duration": 30,
+     "query": "old books on library shelf",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57307,
+     "url": "https://cdn.pixabay.com/video/2020/11/25/57307-484331149_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/25/57307-484331149_small.jpg",
+     "page": "https://pixabay.com/videos/id-57307/",
+     "tags": "vinyl, lp, turntable, analog, retro, sound, record, music, audio, album, classic, old, media, vintage, stereo, gramophone, technology, soundtrack",
+     "duration": 30,
+     "query": "old black and white photo album pages",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16011,
+     "url": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_small.jpg",
+     "page": "https://pixabay.com/videos/id-16011/",
+     "tags": "clouds, moutains, fog, colombia, black and white",
+     "duration": 18,
+     "query": "old black and white photo album pages",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21285,
+     "url": "https://cdn.pixabay.com/video/2019/02/11/21285-316701418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/11/21285-316701418_small.jpg",
+     "page": "https://pixabay.com/videos/id-21285/",
+     "tags": "landscape, clouds, darling, black and white, armenia",
+     "duration": 15,
+     "query": "old black and white photo album pages",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111280,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_small.jpg",
+     "page": "https://pixabay.com/videos/id-111280/",
+     "tags": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+     "duration": 12,
+     "query": "dusty book opened",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 185092,
+     "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_small.jpg",
+     "page": "https://pixabay.com/videos/id-185092/",
+     "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+     "duration": 19,
+     "query": "dusty book opened",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Almost a hundred years ago, a psychologist wrote that animals move faster and faster as they get closer to a goal. He called it the goal gradient.",
+   "candidates": [
+    {
+     "pixabay_id": 206294,
+     "url": "https://cdn.pixabay.com/video/2024/03/31/206294_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/31/206294_small.jpg",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "tags": "horses, animals, wildlife, running, ice, nature",
+     "duration": 15,
+     "query": "dog running toward owner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8251,
+     "url": "https://cdn.pixabay.com/video/2017/03/08/8251-207598589_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/08/8251-207598589_small.jpg",
+     "page": "https://pixabay.com/videos/id-8251/",
+     "tags": "dog, running, walking the dog, man, boy, park, pet, canine, animal",
+     "duration": 15,
+     "query": "dog running toward owner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2296,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2296-157183606_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2296-157183606_small.jpg",
+     "page": "https://pixabay.com/videos/id-2296/",
+     "tags": "dog, running, walking the dog, park, animal, pet, fast, speed, sprint, rush",
+     "duration": 14,
+     "query": "dog running toward owner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 79087,
+     "url": "https://cdn.pixabay.com/video/2021/06/26/79087-568265389_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/26/79087-568265389_small.jpg",
+     "page": "https://pixabay.com/videos/id-79087/",
+     "tags": "horses, galloping, countryside, animal, mountain, wild horse, dust, freedom, mammal, meadow, run, stallion, usa, west, western, amish, montana, mustang, aerial",
+     "duration": 9,
+     "query": "horse galloping toward camera",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6574,
+     "url": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_small.jpg",
+     "page": "https://pixabay.com/videos/id-6574/",
+     "tags": "horse, animals, head, eyes, equine",
+     "duration": 19,
+     "query": "horse galloping toward camera",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7357,
+     "url": "https://cdn.pixabay.com/video/2017/01/15/7357-199627536_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/15/7357-199627536_small.jpg",
+     "page": "https://pixabay.com/videos/id-7357/",
+     "tags": "horse, rider, beach, sand, stuntman, sea, race, horses, gallop, man, adventurer",
+     "duration": 8,
+     "query": "horse galloping toward camera",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 5631,
+     "url": "https://cdn.pixabay.com/video/2016/09/22/5631-183849543_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/22/5631-183849543_small.jpg",
+     "page": "https://pixabay.com/videos/id-5631/",
+     "tags": "dog, drinking, pet, food, thirsty, animal, indoor",
+     "duration": 12,
+     "query": "dog running to food bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3625,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_small.jpg",
+     "page": "https://pixabay.com/videos/id-3625/",
+     "tags": "running sushi, sushi, japanese food, food, fish, asian, meal, restaurant, rice, seafood, cuisine, sashimi, traditional, salmon, dish, dinner, rolls, gourmet, diet, wasabi, culture, ginger, culinary, healthy, eat, tradition, sauce, shrimp, tuna, raw",
+     "duration": 17,
+     "query": "dog running to food bowl",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Many years later, a team of marketing researchers checked the idea on people. With a coffee card.",
+   "candidates": [
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "keyboard, laptop, computer, technology, work, typing, desk, student, workplace, working, work from home, home, office, internet, study, web, pc, notebook, keyboard typing, typing on keyboard, hands on laptop, hands on keyboard",
+     "duration": 18,
+     "query": "researchers looking at spreadsheet on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 267473,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267473_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267473_small.jpg",
+     "page": "https://pixabay.com/videos/id-267473/",
+     "tags": "snowdrop, flower, spring, nature, at the river, on the watercourse, blossoms, harbinger of spring, early bloomer, m\u00e4rzenbecher",
+     "duration": 39,
+     "query": "researchers looking at spreadsheet on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 349087,
+     "url": "https://cdn.pixabay.com/video/2026/04/26/349087_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/26/349087_small.jpg",
+     "page": "https://pixabay.com/videos/id-349087/",
+     "tags": "file, folder, document, cabinet, archive, spreadsheet, paper, law, libra, justice, weigh, judge, paragraph, balance",
+     "duration": 17,
+     "query": "researchers looking at spreadsheet on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 87593,
+     "url": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_small.jpg",
+     "page": "https://pixabay.com/videos/id-87593/",
+     "tags": "work, office, people, working, discussing, meeting",
+     "duration": 32,
+     "query": "people in meeting room with charts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3132,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_small.jpg",
+     "page": "https://pixabay.com/videos/id-3132/",
+     "tags": "work space, meeting, startup, notebook, laptops, teamwork, office, corporate, communication, people, computer, internet, businessman, professional, group, coworking, network, brainstorming, conference, discussion, table, seminar",
+     "duration": 33,
+     "query": "people in meeting room with charts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1191,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_small.jpg",
+     "page": "https://pixabay.com/videos/id-1191/",
+     "tags": "conference room, furniture, modern, equipment, conference, business, chair, table, interior, boardroom, workplace, board, contemporary, elegant, meetings, place, room, empty, 133411649",
+     "duration": 17,
+     "query": "people in meeting room with charts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 91261,
+     "url": "https://cdn.pixabay.com/video/2021/10/07/91261-629546510_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/07/91261-629546510_small.jpg",
+     "page": "https://pixabay.com/videos/id-91261/",
+     "tags": "coffee, hot, drink, foam, fresh coffee, fresher, coffee shop, cofe, caffeine, cup, sugar, jump start, yummy, good morning, brewed, sugary, macro",
+     "duration": 9,
+     "query": "coffee shop counter morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126805,
+     "url": "https://cdn.pixabay.com/video/2022/08/05/126805-737028146_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/05/126805-737028146_small.jpg",
+     "page": "https://pixabay.com/videos/id-126805/",
+     "tags": "coffee, coffee beans, coffee shop, coffee table, coffee break, coffee maker, coffee making, smoke, macro",
+     "duration": 16,
+     "query": "coffee shop counter morning",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "At a caf\u00e9 on a university campus, members got a free coffee after ten stamps. The researchers studied 949 finished cards, about ten thousand coffees.",
+   "candidates": [
+    {
+     "pixabay_id": 90933,
+     "url": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_small.jpg",
+     "page": "https://pixabay.com/videos/id-90933/",
+     "tags": "hanover, campus, leibniz university hannover, guelph castle, historical, architecture, campus welfengarten, building",
+     "duration": 23,
+     "query": "students in campus cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 378586,
+     "url": "https://cdn.pixabay.com/video/2026/09/24/378586_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/24/378586_small.jpg",
+     "page": "https://pixabay.com/videos/id-378586/",
+     "tags": "drone, aerial, mcewan hall, bristo square, city, edinburgh, uk, student, university, campus, cityscape, 4k drone, panning shot, academic building, college, campus life, architecture, castle, edinburgh old town, sky, 4k drone view, wide landscape, dome, blue dome, tourism",
+     "duration": 10,
+     "query": "students in campus cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40166,
+     "url": "https://cdn.pixabay.com/video/2020/05/25/40166-424912123_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/25/40166-424912123_small.jpg",
+     "page": "https://pixabay.com/videos/id-40166/",
+     "tags": "coffee, coffee beans, aroma, caffeine, seeds, cafe, minimalism, fresh, brown, in the morning, taste",
+     "duration": 10,
+     "query": "students in campus cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15483,
+     "url": "https://cdn.pixabay.com/video/2018/04/08/15483-264671695_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/04/08/15483-264671695_small.jpg",
+     "page": "https://pixabay.com/videos/id-15483/",
+     "tags": "coffee, espresso, coffee beans, beans, cup, datailaufnahme, portafilter, coffee ground, ground coffee, ground, porcelain, drink, composing, aroma, make coffee, coffee machine, italian coffee, caffeine, making coffee, metallic espresso, preparation, barista",
+     "duration": 28,
+     "query": "barista making coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126804,
+     "url": "https://cdn.pixabay.com/video/2022/08/05/126804-737028143_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/05/126804-737028143_small.jpg",
+     "page": "https://pixabay.com/videos/id-126804/",
+     "tags": "coffee, coffee beans, coffee shop, coffee table, coffee break, coffee maker, coffee making, smoke, macro of coffee",
+     "duration": 16,
+     "query": "barista making coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126803,
+     "url": "https://cdn.pixabay.com/video/2022/08/05/126803-737028141_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/05/126803-737028141_small.jpg",
+     "page": "https://pixabay.com/videos/id-126803/",
+     "tags": "coffee, coffee beans, coffee shop, coffee table, coffee break, coffee maker, coffee making, smoke, macro of coffee",
+     "duration": 14,
+     "query": "barista making coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 251,
+     "url": "https://cdn.pixabay.com/video/2015/08/10/251-135872129_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/251-135872129_small.jpg",
+     "page": "https://pixabay.com/videos/id-251/",
+     "tags": "espresso, coffee, coffee machine, beverage, hot beverage, fresh, tasty, drink, cafe, restaurant, food, italian, italy, cup, plastic cup",
+     "duration": 67,
+     "query": "line of coffee cups on counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 238826,
+     "url": "https://cdn.pixabay.com/video/2024/10/29/238826_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/29/238826_small.jpg",
+     "page": "https://pixabay.com/videos/id-238826/",
+     "tags": "coffee, cup, breakfast, food, healthy, fruits, restaurant, drink, bread, fruit",
+     "duration": 9,
+     "query": "line of coffee cups on counter",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "As the cards filled up, people came back sooner. By the last stamps, the time between coffees was about twenty percent shorter than at the start.",
+   "candidates": [
+    {
+     "pixabay_id": 84973,
+     "url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_small.jpg",
+     "page": "https://pixabay.com/videos/id-84973/",
+     "tags": "people, sunset, stroll, moscow, glare, sky, culture park, evening, walk, park of culture, live wallpaper",
+     "duration": 10,
+     "query": "customer walks into cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32443,
+     "url": "https://cdn.pixabay.com/video/2020/02/16/32443-392248971_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/16/32443-392248971_small.jpg",
+     "page": "https://pixabay.com/videos/id-32443/",
+     "tags": "cpu, cpu socket, putting a cpu into a socket, hand, technology",
+     "duration": 10,
+     "query": "customer walks into cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4722,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_small.jpg",
+     "page": "https://pixabay.com/videos/id-4722/",
+     "tags": "beach, feet, sand, walking, vacation, holidays, summer, foot, travel, sea, water, tropical, barefoot, relaxation, relax, ocean, people, nature, leisure, coast, person, coastline, lifestyle, outdoor, legs, walk, seaside, footprint, seashore, landscape, surf",
+     "duration": 12,
+     "query": "customer walks into cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180,
+     "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_small.jpg",
+     "page": "https://pixabay.com/videos/id-180/",
+     "tags": "conversation, talk, dialogue, coffee, colleagues, discussion, discuss",
+     "duration": 6,
+     "query": "woman paying for coffee at counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80134,
+     "url": "https://cdn.pixabay.com/video/2021/07/04/80134-572367417_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/04/80134-572367417_small.jpg",
+     "page": "https://pixabay.com/videos/id-80134/",
+     "tags": "coffee, coffee beans, caffeine, drink, espresso, coffee break",
+     "duration": 10,
+     "query": "woman paying for coffee at counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 209419,
+     "url": "https://cdn.pixabay.com/video/2024/04/25/209419_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/25/209419_small.jpg",
+     "page": "https://pixabay.com/videos/id-209419/",
+     "tags": "caffeine, coffee, brew, cappuccino, drink, coffee funnel",
+     "duration": 20,
+     "query": "woman paying for coffee at counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216597,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216597_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216597_small.jpg",
+     "page": "https://pixabay.com/videos/id-216597/",
+     "tags": "man, coffee, think, pause, relaxation",
+     "duration": 10,
+     "query": "man picks up takeaway coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216598,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216598_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216598_small.jpg",
+     "page": "https://pixabay.com/videos/id-216598/",
+     "tags": "man, coffee, pause, relaxation",
+     "duration": 17,
+     "query": "man picks up takeaway coffee",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Same coffee. Same price. But the closer the free one got, the faster people came back.",
+   "candidates": [
+    {
+     "pixabay_id": 78640,
+     "url": "https://cdn.pixabay.com/video/2021/06/23/78640-566794186_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/23/78640-566794186_small.jpg",
+     "page": "https://pixabay.com/videos/id-78640/",
+     "tags": "laptop, coffee, work, computer, office, write, keyboard, internet, technology, table, wood, home, cup, tea, beverage, caffeine, design",
+     "duration": 16,
+     "query": "two identical coffee cups on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38057,
+     "url": "https://cdn.pixabay.com/video/2020/05/04/38057-415354768_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/04/38057-415354768_small.jpg",
+     "page": "https://pixabay.com/videos/id-38057/",
+     "tags": "coffee, laptop, work, house, school, office, computer, technology, table, keyboard, cafe, cup, caffeine, drink, morning, espresso, cappuccino, wake, food, good morning, restaurant, nutrition",
+     "duration": 34,
+     "query": "two identical coffee cups on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25922,
+     "url": "https://cdn.pixabay.com/video/2019/08/10/25922-353764102_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/10/25922-353764102_small.jpg",
+     "page": "https://pixabay.com/videos/id-25922/",
+     "tags": "cigarette, smoke, book, coffee, table",
+     "duration": 13,
+     "query": "two identical coffee cups on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257182,
+     "url": "https://cdn.pixabay.com/video/2025/02/08/257182_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/08/257182_small.jpg",
+     "page": "https://pixabay.com/videos/id-257182/",
+     "tags": "moon, clouds, at noon, sky",
+     "duration": 12,
+     "query": "hand stamping card at cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 108365,
+     "url": "https://cdn.pixabay.com/video/2022/02/20/108365-680178192_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/20/108365-680178192_small.jpg",
+     "page": "https://pixabay.com/videos/id-108365/",
+     "tags": "aquarium, fishes, water, freshwater, multicoloured, beautiful, at home",
+     "duration": 18,
+     "query": "hand stamping card at cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 69435,
+     "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_small.jpg",
+     "page": "https://pixabay.com/videos/id-69435/",
+     "tags": "cup, coffee, caffeine, drink, cafe, espresso, morning, mug, cappuccino",
+     "duration": 10,
+     "query": "hand stamping card at cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47246,
+     "url": "https://cdn.pixabay.com/video/2020/08/15/47246-451099630_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/15/47246-451099630_small.jpg",
+     "page": "https://pixabay.com/videos/id-47246/",
+     "tags": "coffee, hot water, pot, caffeine, kitchen, brown, aroma, beverage, barista, drink, food",
+     "duration": 17,
+     "query": "barista smiling handing coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15484,
+     "url": "https://cdn.pixabay.com/video/2018/04/08/15484-264671701_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/04/08/15484-264671701_small.jpg",
+     "page": "https://pixabay.com/videos/id-15484/",
+     "tags": "coffee, powder, coffee powder, instant coffee, powder coffee, quick coffee, nature, macro, medium, healthy, maintenance coffee, food, aroma, roasted, coffee shop, enjoyment, brown, health, roasting, may improve the, barista, prepare, preparation, coffee beans, drink, hot drink, coffee roasting, aromatic, roast, nourishment, luxury items, espresso, caffeine, roasting coffee, coffee enjoyment, yummy, close up, beverages, beans, break",
+     "duration": 14,
+     "query": "barista smiling handing coffee",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "That may be you on stamp eight.",
+   "candidates": [
+    {
+     "pixabay_id": 119283,
+     "url": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_small.jpg",
+     "page": "https://pixabay.com/videos/id-119283/",
+     "tags": "turtle, wild, jungle, lake, look back, sunbathing, green, looking at me, watching, rotten tree, hungary",
+     "duration": 11,
+     "query": "woman smiles looking at card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 397,
+     "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_small.jpg",
+     "page": "https://pixabay.com/videos/id-397/",
+     "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+     "duration": 7,
+     "query": "woman smiles looking at card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6096,
+     "url": "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_small.jpg",
+     "page": "https://pixabay.com/videos/id-6096/",
+     "tags": "park, old people, people, old, senior, elderly, happy, woman, retired, smiling, man, together, outdoors, grandmother, happy old people, looking, aged, lifestyle, pensioner, grandpa",
+     "duration": 29,
+     "query": "woman smiles looking at card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, lovers, hands, love, street, walking",
+     "duration": 27,
+     "query": "man walking fast on street with coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21782,
+     "url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_small.jpg",
+     "page": "https://pixabay.com/videos/id-21782/",
+     "tags": "walking, busy, people, pace, step, bike, way, street, legs, live wallpaper",
+     "duration": 44,
+     "query": "man walking fast on street with coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173333,
+     "url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_small.jpg",
+     "page": "https://pixabay.com/videos/id-173333/",
+     "tags": "street, crosswalk, people, walking, crossing street, city",
+     "duration": 19,
+     "query": "man walking fast on street with coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1049,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_small.jpg",
+     "page": "https://pixabay.com/videos/id-1049/",
+     "tags": "relaxing, sitting, lake, shore, outdoors, beach, people, young, person, lifestyle, relaxation, relax, leisure",
+     "duration": 10,
+     "query": "person entering cafe door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20459,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_small.jpg",
+     "page": "https://pixabay.com/videos/id-20459/",
+     "tags": "door, lock, old",
+     "duration": 11,
+     "query": "person entering cafe door",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "And it wasn't just coffee. The same paper looked at a music website, where people rated songs to earn a twenty-five dollar gift card after fifty-one songs.",
+   "candidates": [
+    {
+     "pixabay_id": 2294,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_small.jpg",
+     "page": "https://pixabay.com/videos/id-2294/",
+     "tags": "scrolling, touchscreen, mobile phone, smartphone, background, tablet, computer, using, internet, communication, screen, tablet pc, technology, beautiful wallpaper, bokeh, blur",
+     "duration": 14,
+     "query": "woman with headphones using laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 273921,
+     "url": "https://cdn.pixabay.com/video/2025/04/23/273921_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/23/273921_small.jpg",
+     "page": "https://pixabay.com/videos/id-273921/",
+     "tags": "education, laptop, technology, work, office, keyboard",
+     "duration": 8,
+     "query": "woman with headphones using laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47141,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47141-450995596_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47141-450995596_small.jpg",
+     "page": "https://pixabay.com/videos/id-47141/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, laptop, work, house, office, internet, research, technology",
+     "duration": 36,
+     "query": "woman with headphones using laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1651,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_small.jpg",
+     "page": "https://pixabay.com/videos/id-1651/",
+     "tags": "guitarist, music, playing, guitar player, room, studio, musician, life performance, guitar, musical, instrument, play, electric, person, man, young, acoustic, entertainment, musical instrument, player, acoustic guitar, rock music",
+     "duration": 15,
+     "query": "man listening to music on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 145761,
+     "url": "https://cdn.pixabay.com/video/2023/01/08/145761-787427592_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/08/145761-787427592_small.jpg",
+     "page": "https://pixabay.com/videos/id-145761/",
+     "tags": "man, radiohead, boombox, breakdancer, music",
+     "duration": 5,
+     "query": "man listening to music on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 268230,
+     "url": "https://cdn.pixabay.com/video/2025/03/28/268230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/28/268230_small.jpg",
+     "page": "https://pixabay.com/videos/id-268230/",
+     "tags": "business, office, computer, man, laptop, company, corporate, meeting, work, marketing, team, technology, people, internet, planning, professional, working, project, web, startup, building, young, students, plan",
+     "duration": 12,
+     "query": "man listening to music on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2967,
+     "url": "https://cdn.pixabay.com/video/2016/05/02/2967-165052541_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/02/2967-165052541_small.jpg",
+     "page": "https://pixabay.com/videos/id-2967/",
+     "tags": "iphone, computer, mouse click, computing, online, communication, hand, device, mouse, click, internet, computer mouse, technology, business, office, work, job, finger, net, connection, information, tech, pushing, button, pointer, scroll, input, pc, web, white, electronic, keyboard, equipment, data, working",
+     "duration": 16,
+     "query": "finger clicking mouse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68367,
+     "url": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_small.jpg",
+     "page": "https://pixabay.com/videos/id-68367/",
+     "tags": "flowers, finger, petals, cherry flower, sakura, spring, bloom, nature, blossom, leaves, cherry, flora, season, blossoming, wind",
+     "duration": 7,
+     "query": "finger clicking mouse",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "As members got closer to the gift card, they visited the site more often and rated more songs each visit.",
+   "candidates": [
+    {
+     "pixabay_id": 180776,
+     "url": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_small.jpg",
+     "page": "https://pixabay.com/videos/id-180776/",
+     "tags": "keyboard, typing, writing, pc, mouse, gamer, gaming, gaming pc",
+     "duration": 13,
+     "query": "fast typing on laptop keyboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10825,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10825-226624980_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10825-226624980_small.jpg",
+     "page": "https://pixabay.com/videos/id-10825/",
+     "tags": "typing, keyboard, notebook, computer, technology, laptop, internet, slow, communication",
+     "duration": 15,
+     "query": "fast typing on laptop keyboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10839,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10839-226625003_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10839-226625003_small.jpg",
+     "page": "https://pixabay.com/videos/id-10839/",
+     "tags": "typing, keyboard, notebook, computer, technology, laptop, internet, communication, wireless, network, pc, office, device, digital, working, sitting, networking",
+     "duration": 16,
+     "query": "fast typing on laptop keyboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42854,
+     "url": "https://cdn.pixabay.com/video/2020/06/22/42854-433896396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/22/42854-433896396_small.jpg",
+     "page": "https://pixabay.com/videos/id-42854/",
+     "tags": "racism, conflict, people, argument, aggressive, aggression, angry, emotion, emotional, expression, face, facial, fight, gesture, mad, male, man, race, stress, together, white man, young",
+     "duration": 20,
+     "query": "young man nodding to music with headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44438,
+     "url": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_small.jpg",
+     "page": "https://pixabay.com/videos/id-44438/",
+     "tags": "emotions, men staring, human, person, facial expressions, head, adult, people, young man, brown man, expression, men, one, facial",
+     "duration": 12,
+     "query": "young man nodding to music with headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10091,
+     "url": "https://cdn.pixabay.com/video/2017/06/19/10091-222371338_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/19/10091-222371338_small.jpg",
+     "page": "https://pixabay.com/videos/id-10091/",
+     "tags": "young man, boy, man, to swim, rubber ring, sea, wave, spray, vacation",
+     "duration": 9,
+     "query": "young man nodding to music with headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 232538,
+     "url": "https://cdn.pixabay.com/video/2024/09/21/232538_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/21/232538_small.jpg",
+     "page": "https://pixabay.com/videos/id-232538/",
+     "tags": "keyboard, writing, digital, technology, desk, hardware, job, electronics, computing",
+     "duration": 12,
+     "query": "woman at desk with headphones clicking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7269,
+     "url": "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_small.jpg",
+     "page": "https://pixabay.com/videos/id-7269/",
+     "tags": "office, secretary, business, work, woman, businesswoman, people, job, professional, person, worker, desk, corporate, young, workplace, computer, female, manager, employee, girl, phone, technology, modern, busy, success, adult, occupation, reception, caucasian, boss, assistant, sitting",
+     "duration": 16,
+     "query": "woman at desk with headphones clicking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Then they got the reward. And something changed.",
+   "candidates": [
+    {
+     "pixabay_id": 122504,
+     "url": "https://cdn.pixabay.com/video/2022/06/29/122504-725502903_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/29/122504-725502903_small.jpg",
+     "page": "https://pixabay.com/videos/id-122504/",
+     "tags": "coffee, morning, caffeine, barista, bar, to prepare, fresh, healthy, diet, glass, cappuccino, cup, espresso, cafe, kitchen",
+     "duration": 18,
+     "query": "barista hands free coffee to customer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 153456,
+     "url": "https://cdn.pixabay.com/video/2023/03/06/153456-805688480_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/06/153456-805688480_small.jpg",
+     "page": "https://pixabay.com/videos/id-153456/",
+     "tags": "coffee, coffee beans, coffee grains, roasted",
+     "duration": 17,
+     "query": "barista hands free coffee to customer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 78736,
+     "url": "https://cdn.pixabay.com/video/2021/06/24/78736-567321521_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/24/78736-567321521_small.jpg",
+     "page": "https://pixabay.com/videos/id-78736/",
+     "tags": "woman, coffee, beverage, young, cup, tea, model, pose, drink, calm, hair, wind, face, make-up, portrait",
+     "duration": 44,
+     "query": "woman receives coffee cup smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149938,
+     "url": "https://cdn.pixabay.com/video/2023/02/09/149938-797491652_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/09/149938-797491652_small.jpg",
+     "page": "https://pixabay.com/videos/id-149938/",
+     "tags": "tea, coffee, drink, cup, books, teacup, food, oil, kitchen",
+     "duration": 5,
+     "query": "woman receives coffee cup smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4882,
+     "url": "https://cdn.pixabay.com/video/2016/09/02/4882-181170856_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/02/4882-181170856_small.jpg",
+     "page": "https://pixabay.com/videos/id-4882/",
+     "tags": "coffee, cup, tea, hot, pour, drink, porcelain, espresso, brown, breakfast",
+     "duration": 9,
+     "query": "woman receives coffee cup smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39125,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_small.jpg",
+     "page": "https://pixabay.com/videos/id-39125/",
+     "tags": "honeycomb, honey, hand, close-up, beeswax, macro",
+     "duration": 13,
+     "query": "hands holding coffee cup close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 101795,
+     "url": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_small.jpg",
+     "page": "https://pixabay.com/videos/id-101795/",
+     "tags": "cigarette, tobacco, smoke, smoking, hand, addiction, burning, holding",
+     "duration": 9,
+     "query": "hands holding coffee cup close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82042,
+     "url": "https://cdn.pixabay.com/video/2021/07/19/82042-577017487_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/19/82042-577017487_small.jpg",
+     "page": "https://pixabay.com/videos/id-82042/",
+     "tags": "coffee, drink, caffeine, cup, cappuccino, espresso, beverage",
+     "duration": 28,
+     "query": "woman receives coffee cup smiling",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

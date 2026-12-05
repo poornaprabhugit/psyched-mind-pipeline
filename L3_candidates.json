@@ -1,0 +1,693 @@
+{
+ "id": "L3",
+ "lines": [
+  {
+   "n": 24,
+   "text": "To find out, a team at MIT put tiny sensors in the brains of nine rats, sensors that measure dopamine as it changes. The rats ran a maze shaped like a T to reach a few drops of chocolate milk at the end.",
+   "candidates": [
+    {
+     "pixabay_id": 1288,
+     "url": "https://cdn.pixabay.com/video/2015/11/09/1288-145117189_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/09/1288-145117189_small.jpg",
+     "page": "https://pixabay.com/videos/id-1288/",
+     "tags": "rodent, rat, animal, mouse, mammal, fur, pest, tail, small, brown, nature, gray, young, mice, whisker, wildlife, control",
+     "duration": 21,
+     "query": "white lab rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204803,
+     "url": "https://cdn.pixabay.com/video/2024/03/20/204803-925552205_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/20/204803-925552205_small.jpg",
+     "page": "https://pixabay.com/videos/id-204803/",
+     "tags": "flowers, bouquet, bridal bouquet, white, wedding, floral",
+     "duration": 14,
+     "query": "white lab rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 333819,
+     "url": "https://cdn.pixabay.com/video/2026/02/10/333819_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/02/10/333819_small.jpg",
+     "page": "https://pixabay.com/videos/id-333819/",
+     "tags": "netherlands, drenthe, snow, cold, winter, white, freezing, nature",
+     "duration": 21,
+     "query": "white lab rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25082,
+     "url": "https://cdn.pixabay.com/video/2019/07/08/25082-347958071_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/08/25082-347958071_small.jpg",
+     "page": "https://pixabay.com/videos/id-25082/",
+     "tags": "clouds, zoom in, collage, journey, sky",
+     "duration": 64,
+     "query": "rat in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122873,
+     "url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_small.jpg",
+     "page": "https://pixabay.com/videos/id-122873/",
+     "tags": "raindrop, rainy day, plant in the rain, rainy",
+     "duration": 55,
+     "query": "rat in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 191443,
+     "url": "https://cdn.pixabay.com/video/2023/11/30/191443-890121806_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/30/191443-890121806_small.jpg",
+     "page": "https://pixabay.com/videos/id-191443/",
+     "tags": "trees, snow, winter, covered in snow, winter landscape, nature",
+     "duration": 15,
+     "query": "rat in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172811,
+     "url": "https://cdn.pixabay.com/video/2023/07/22/172811-847869846_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/22/172811-847869846_small.jpg",
+     "page": "https://pixabay.com/videos/id-172811/",
+     "tags": "milk, drink, glass, healthy",
+     "duration": 44,
+     "query": "glass of chocolate milk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3612,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_small.jpg",
+     "page": "https://pixabay.com/videos/id-3612/",
+     "tags": "glass maker, glass blower, melting, making, molten, hot, glow, warm, glowing, material, heat, work, glass, blower, worker, temperature, fire, flame, tube",
+     "duration": 13,
+     "query": "glass of chocolate milk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "It's the same lab as the maze rats in Saturday's video.",
+   "candidates": [
+    {
+     "pixabay_id": 29982,
+     "url": "https://cdn.pixabay.com/video/2019/12/08/29982-378308905_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/08/29982-378308905_small.jpg",
+     "page": "https://pixabay.com/videos/id-29982/",
+     "tags": "beach, ocean, waves, kids, running, vacation, sea, water, sand, sky, nature, rock, mountain, new zealand, holiday, outdoors",
+     "duration": 15,
+     "query": "laboratory rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 120450,
+     "url": "https://cdn.pixabay.com/video/2022/06/15/120450-720880556_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/15/120450-720880556_small.jpg",
+     "page": "https://pixabay.com/videos/id-120450/",
+     "tags": "people, running, sprinting, sport, event, race, running race, speed, daylight, happy, men, women, health, fitness, running motivation, marathon, workout, nike, trail, crossfit, fit, exercise, lifestyle, athlete",
+     "duration": 41,
+     "query": "laboratory rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 197485,
+     "url": "https://cdn.pixabay.com/video/2024/01/20/197485-905015019_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/01/20/197485-905015019_small.jpg",
+     "page": "https://pixabay.com/videos/id-197485/",
+     "tags": "woman, sample, laboratory, quality, scientific, science, chemistry, liquid, green",
+     "duration": 9,
+     "query": "laboratory rat running",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151629,
+     "url": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_small.jpg",
+     "page": "https://pixabay.com/videos/id-151629/",
+     "tags": "rain, raindrops, close-up, spring, heavy rain",
+     "duration": 30,
+     "query": "rat close up whiskers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17285,
+     "url": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_small.jpg",
+     "page": "https://pixabay.com/videos/id-17285/",
+     "tags": "wheat, wheat field, nature, agriculture, field, summer, grain, cereals, cornfield, spike, plant, close up, staple food, wheat grains, yellow, wind, wind blowing through wheat",
+     "duration": 28,
+     "query": "rat close up whiskers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 372503,
+     "url": "https://cdn.pixabay.com/video/2026/08/25/372503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/25/372503_small.jpg",
+     "page": "https://pixabay.com/videos/id-372503/",
+     "tags": "bumblebee, sunflower, insect, nature, close up",
+     "duration": 18,
+     "query": "rat close up whiskers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32597,
+     "url": "https://cdn.pixabay.com/video/2020/02/19/32597-393989929_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/19/32597-393989929_small.jpg",
+     "page": "https://pixabay.com/videos/id-32597/",
+     "tags": "isolated, mouse, rat, sweet, green background",
+     "duration": 30,
+     "query": "lab rat sniffing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 74254,
+     "url": "https://cdn.pixabay.com/video/2021/05/16/74254-551669383_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/16/74254-551669383_small.jpg",
+     "page": "https://pixabay.com/videos/id-74254/",
+     "tags": "microscope, research, doctor, lab, science, vaccine, medicines, medic, university",
+     "duration": 11,
+     "query": "lab rat sniffing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "You might expect one quick burst of dopamine at the start, or at the chocolate.",
+   "candidates": [
+    {
+     "pixabay_id": 205468,
+     "url": "https://cdn.pixabay.com/video/2024/03/24/205468-926967226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/24/205468-926967226_small.jpg",
+     "page": "https://pixabay.com/videos/id-205468/",
+     "tags": "photographer, picture, photography, camera, flash",
+     "duration": 9,
+     "query": "camera flash burst",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184133,
+     "url": "https://cdn.pixabay.com/video/2023/10/08/184133-872701402_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/08/184133-872701402_small.jpg",
+     "page": "https://pixabay.com/videos/id-184133/",
+     "tags": "camera, lens, photography, film, photographer, flash, vintage, retro, concept, art",
+     "duration": 6,
+     "query": "camera flash burst",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184132,
+     "url": "https://cdn.pixabay.com/video/2023/10/08/184132-872701396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/08/184132-872701396_small.jpg",
+     "page": "https://pixabay.com/videos/id-184132/",
+     "tags": "camera, lens, photography, film, photographer, flash, vintage, retro, concept, art",
+     "duration": 5,
+     "query": "camera flash burst",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4975,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_small.jpg",
+     "page": "https://pixabay.com/videos/id-4975/",
+     "tags": "power socket, electricity, fork, wire, turn on, switch off, button, extension, close-up, hands",
+     "duration": 13,
+     "query": "light switch turned on",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12866,
+     "url": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_small.jpg",
+     "page": "https://pixabay.com/videos/id-12866/",
+     "tags": "dubrovnik, sunset, sea, city, timelapse, time lapse, summer, croatia, europe, on the water, lighting, artificial light, port, landscape, bay, ocean, hill, islands, by the sea, quickly, clouds, colored clouds, orange clouds, darkness, dusk, fading light, outlook, boats, ships, skyscraper, house, cars, fast movement, dark, darken, mood, vacation, recreation, quiet, eve, late, relaxation, happiness, satisfaction, play of colors, idyllic, colored sky, heaven, golden light, afterglow, 4k, 25fps, for film",
+     "duration": 7,
+     "query": "light switch turned on",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186560,
+     "url": "https://cdn.pixabay.com/video/2023/10/26/186560-878455812_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/26/186560-878455812_small.jpg",
+     "page": "https://pixabay.com/videos/id-186560/",
+     "tags": "cow, ruminant, pasture, morning light, trees, animals on the farm, dairy cows, alm, wildlife",
+     "duration": 23,
+     "query": "light switch turned on",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 236711,
+     "url": "https://cdn.pixabay.com/video/2024/10/17/236711_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/17/236711_small.jpg",
+     "page": "https://pixabay.com/videos/id-236711/",
+     "tags": "fire, sparks, forest, night, dark, heat, glare, flame, camp, beautiful wallpaper, mountain, trip, holiday, spark, wood, coal, nature, background",
+     "duration": 32,
+     "query": "spark close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8625,
+     "url": "https://cdn.pixabay.com/video/2017/04/10/8625-212638612_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/04/10/8625-212638612_small.jpg",
+     "page": "https://pixabay.com/videos/id-8625/",
+     "tags": "embers, glow, fire, heat, campfire, hot, money, heat wave, fireplace, wood fire, spark, chimney",
+     "duration": 22,
+     "query": "spark close up",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "Instead, in most recordings, dopamine rose slowly, the whole way down the maze, and was highest when the rats reached the goal.",
+   "candidates": [
+    {
+     "pixabay_id": 30618,
+     "url": "https://cdn.pixabay.com/video/2019/12/28/30618-383980412_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/28/30618-383980412_small.jpg",
+     "page": "https://pixabay.com/videos/id-30618/",
+     "tags": "wild river, waterfall, in the rock, rock, reef, abisko, sweden, national park, scenic, cove, country, water, river, flow, wild, running",
+     "duration": 32,
+     "query": "rat running in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29331,
+     "url": "https://cdn.pixabay.com/video/2019/11/21/29331-374868343_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/21/29331-374868343_small.jpg",
+     "page": "https://pixabay.com/videos/id-29331/",
+     "tags": "sports, run, running, man, morning, sea, beach",
+     "duration": 7,
+     "query": "rat running in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 120679,
+     "url": "https://cdn.pixabay.com/video/2022/06/18/120679-721759754_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/18/120679-721759754_small.jpg",
+     "page": "https://pixabay.com/videos/id-120679/",
+     "tags": "people, running, sprinting, sport, event, race, running race, speed, daylight, happy, men, women, health, fitness, running motivation, marathon, workout, nike, trail, crossfit, fit, exercise, lifestyle, athlete",
+     "duration": 29,
+     "query": "rat running in maze",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 201770,
+     "url": "https://cdn.pixabay.com/video/2024/02/24/201770-916357976_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/24/201770-916357976_small.jpg",
+     "page": "https://pixabay.com/videos/id-201770/",
+     "tags": "river, creek, water, bubbles, running, fast, 4k",
+     "duration": 7,
+     "query": "mouse running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9005,
+     "url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_small.jpg",
+     "page": "https://pixabay.com/videos/id-9005/",
+     "tags": "tube, metro, subway, underground, transport, transportation, urban, city, train, public, travel, railway, station, railroad, tunnel, traffic, speed, fast, rail",
+     "duration": 17,
+     "query": "mouse running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139658,
+     "url": "https://cdn.pixabay.com/video/2022/11/19/139658-773417997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/19/139658-773417997_small.jpg",
+     "page": "https://pixabay.com/videos/id-139658/",
+     "tags": "mouse, rodent, mammal, animal, food",
+     "duration": 32,
+     "query": "mouse running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1192,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_small.jpg",
+     "page": "https://pixabay.com/videos/id-1192/",
+     "tags": "restaurant, buffet, cuisine, dinner, lunch, food, dining, meal, delicious, restaurant food, fresh, service, banquet, dish, catering, tasty, gourmet, decorative, luxury, prepared, gourmet food, appetizer, 133411649",
+     "duration": 17,
+     "query": "rat reaches food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 275052,
+     "url": "https://cdn.pixabay.com/video/2025/04/27/275052_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/27/275052_small.jpg",
+     "page": "https://pixabay.com/videos/id-275052/",
+     "tags": "strawberry, sugar, macro, wooden board, cute, yummy, food, meal, nourishment, healthy, vitamins, tasty",
+     "duration": 9,
+     "query": "rat reaches food",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "And it wasn't about time. Fast runs and slow runs peaked at about the same level. The signal followed how close the rat was.",
+   "candidates": [
+    {
+     "pixabay_id": 28860,
+     "url": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_small.jpg",
+     "page": "https://pixabay.com/videos/id-28860/",
+     "tags": "night, city, city lights, lights, blurry, blur, background, backdrop, colorful, traffic, cars, red, close up, macro, detail, outside, bokeh, circles, road, midnight, beautiful wallpaper, black, cinematic, dark",
+     "duration": 14,
+     "query": "stopwatch close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39116,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39116-420985147_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39116-420985147_small.jpg",
+     "page": "https://pixabay.com/videos/id-39116/",
+     "tags": "bee, honey, insect, beehive, nature, hive, close-up, honey bee, beeswax, macro, summer, flying, slowly, garden, world bee day, bee keeper, honeycomb, bee video, bee farming",
+     "duration": 12,
+     "query": "stopwatch close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37144,
+     "url": "https://cdn.pixabay.com/video/2020/04/25/37144-413256576_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/25/37144-413256576_small.jpg",
+     "page": "https://pixabay.com/videos/id-37144/",
+     "tags": "bee, oilseed rape, blossom, bloom, field, agriculture, honey, insect, spring, pollination, beekeeping, close up, honey bee, colorful, heaven, pollen, flora, season, yellow, summer, colour, wing, macro",
+     "duration": 24,
+     "query": "stopwatch close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3012,
+     "url": "https://cdn.pixabay.com/video/2016/05/04/3012-165457856_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/04/3012-165457856_small.jpg",
+     "page": "https://pixabay.com/videos/id-3012/",
+     "tags": "snail, mollusc, nature, animals, brown, shell, wildlife, exoskeleton, hardshell, life, macro, arthropod, moving, rock, small, movement, slow, slowly, yellow",
+     "duration": 23,
+     "query": "rat walking slowly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39120,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39120-421020144_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39120-421020144_small.jpg",
+     "page": "https://pixabay.com/videos/id-39120/",
+     "tags": "bee, beehive, insect, honey, nature, hive, close-up, honey bee, beeswax, macro, summer, animal world, flying, slowly, epic, animal, garden, honeycomb, dangerous, wild, world bee day, bee video, bee keeping",
+     "duration": 16,
+     "query": "rat walking slowly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 329674,
+     "url": "https://cdn.pixabay.com/video/2026/01/23/329674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/23/329674_small.jpg",
+     "page": "https://pixabay.com/videos/id-329674/",
+     "tags": "snow, winter, nature, river, wharf, dock, girl, walking, snowy, cold, landscape",
+     "duration": 10,
+     "query": "rat walking slowly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 167888,
+     "url": "https://cdn.pixabay.com/video/2023/06/19/167888-837765453_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/19/167888-837765453_small.jpg",
+     "page": "https://pixabay.com/videos/id-167888/",
+     "tags": "couple, young, happy, running, smoke, sea, sunset",
+     "duration": 9,
+     "query": "rat running fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216019,
+     "url": "https://cdn.pixabay.com/video/2024/06/09/216019_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/09/216019_small.jpg",
+     "page": "https://pixabay.com/videos/id-216019/",
+     "tags": "canicross, dogs, run, sport, outdoors, female, running, animals, husky, canines, fur, nature",
+     "duration": 10,
+     "query": "rat running fast",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "In a longer maze, the rise simply stretched out over the longer distance. And the size of the reward mattered too.",
+   "candidates": [
+    {
+     "pixabay_id": 7795,
+     "url": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_small.jpg",
+     "page": "https://pixabay.com/videos/id-7795/",
+     "tags": "spider, arachnid, insect, octapod, animal, walking spider, wood trunk",
+     "duration": 11,
+     "query": "long corridor walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6962,
+     "url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_small.jpg",
+     "page": "https://pixabay.com/videos/id-6962/",
+     "tags": "stars, long exposure, starry sky, heaven, evening sky, landscape, mountains, evening atmosphere, universe, nature, alps, switzerland, gurnigel, gantric, timelaps, earth day",
+     "duration": 6,
+     "query": "long corridor walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1383,
+     "url": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_small.jpg",
+     "page": "https://pixabay.com/videos/id-1383/",
+     "tags": "airport, slide, slider, passengers, plane, gate, waiting, sitting, glass, reflection, walking, people, route, journey, trip, vacation, i waiting area",
+     "duration": 7,
+     "query": "long corridor walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14037,
+     "url": "https://cdn.pixabay.com/video/2018/01/31/14037-254146876_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/01/31/14037-254146876_small.jpg",
+     "page": "https://pixabay.com/videos/id-14037/",
+     "tags": "subway, seoul, tunnel, travel, drive, time-lapse, timelapse",
+     "duration": 29,
+     "query": "rat in tunnel",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172941,
+     "url": "https://cdn.pixabay.com/video/2023/07/23/172941-848188013_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/23/172941-848188013_small.jpg",
+     "page": "https://pixabay.com/videos/id-172941/",
+     "tags": "cars, traffic, tunnel, city, underground",
+     "duration": 6,
+     "query": "rat in tunnel",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19806,
+     "url": "https://cdn.pixabay.com/video/2018/12/07/19806-305283568_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/07/19806-305283568_small.jpg",
+     "page": "https://pixabay.com/videos/id-19806/",
+     "tags": "bridge, longbridge, sea, submarine tunnel, tunnel, aqua-line, sunset",
+     "duration": 6,
+     "query": "rat in tunnel",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16166,
+     "url": "https://cdn.pixabay.com/video/2018/05/12/16166-269541539_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/12/16166-269541539_small.jpg",
+     "page": "https://pixabay.com/videos/id-16166/",
+     "tags": "fishes, small, aquarium, small fish, sea creatures, underwater, hover, weightlessness",
+     "duration": 8,
+     "query": "small and large glass of milk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8201,
+     "url": "https://cdn.pixabay.com/video/2017/03/06/8201-207209267_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/06/8201-207209267_small.jpg",
+     "page": "https://pixabay.com/videos/id-8201/",
+     "tags": "blue tit, bird, garden bird, milk bottles, glass bottles, nature, yellow, wild, wildlife, blue, garden, white, small, feather, songbird, colorful, winter, environment, outdoor, europe, cute, one",
+     "duration": 9,
+     "query": "small and large glass of milk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "So the rat's brain wasn't asking, how long have I been running? It was closer to, how close am I?",
+   "candidates": [
+    {
+     "pixabay_id": 129421,
+     "url": "https://cdn.pixabay.com/video/2022/08/28/129421-744370587_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/28/129421-744370587_small.jpg",
+     "page": "https://pixabay.com/videos/id-129421/",
+     "tags": "girl, heart, gesture, symbol, asian, cheerful, close-up, finger, hand, happiness, happy, human, korean, looking, love, person, positive, romantic, sign, people",
+     "duration": 9,
+     "query": "rat looking ahead close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 278421,
+     "url": "https://cdn.pixabay.com/video/2025/05/12/278421_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/12/278421_small.jpg",
+     "page": "https://pixabay.com/videos/id-278421/",
+     "tags": "eagle, bird, peak, animal, pen, close up",
+     "duration": 15,
+     "query": "rat looking ahead close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15304,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_small.jpg",
+     "page": "https://pixabay.com/videos/id-15304/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, brown, looking, look, posing, adorable, portrait, cleaned up, licking, tense, calm",
+     "duration": 16,
+     "query": "rat looking ahead close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13236,
+     "url": "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_small.jpg",
+     "page": "https://pixabay.com/videos/id-13236/",
+     "tags": "christmas party, gifts, christmas time, christmas, xmas, ribbon, santa claus",
+     "duration": 15,
+     "query": "finish line ribbon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 96962,
+     "url": "https://cdn.pixabay.com/video/2021/11/13/96962-649760943_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/13/96962-649760943_small.jpg",
+     "page": "https://pixabay.com/videos/id-96962/",
+     "tags": "ink, smoke, liquid, watercolor, water, floating, light, wave, ribbon, fog, texture",
+     "duration": 8,
+     "query": "finish line ribbon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132848,
+     "url": "https://cdn.pixabay.com/video/2022/09/28/132848-754950610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/28/132848-754950610_small.jpg",
+     "page": "https://pixabay.com/videos/id-132848/",
+     "tags": "rope, balance, walker, risk, tightrope, walk, high, courage, danger, line, challenge, slack line, extreme",
+     "duration": 20,
+     "query": "finish line ribbon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34972,
+     "url": "https://cdn.pixabay.com/video/2020/04/04/34972-407130582_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/04/34972-407130582_small.jpg",
+     "page": "https://pixabay.com/videos/id-34972/",
+     "tags": "run, jogging, running, exercise, fitness, sport, health, motivation, athlete, healthy, runner, person, training, street, city, man, tree, spring",
+     "duration": 10,
+     "query": "person running toward finish line",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45711,
+     "url": "https://cdn.pixabay.com/video/2020/07/27/45711-446485467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/27/45711-446485467_small.jpg",
+     "page": "https://pixabay.com/videos/id-45711/",
+     "tags": "run, field, man, person, run away, wind",
+     "duration": 9,
+     "query": "person running toward finish line",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "This study measured dopamine in rats, not in people. No one measured the coffee drinkers' brains. But your brain may do something similar near stamp nine.",
+   "candidates": [
+    {
+     "pixabay_id": 3166,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3166-166338935_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3166-166338935_small.jpg",
+     "page": "https://pixabay.com/videos/id-3166/",
+     "tags": "walking the dog, border-collie, dog, pet, animal, woman, canine, walk, walking dog",
+     "duration": 15,
+     "query": "woman walking into cafe smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21557,
+     "url": "https://cdn.pixabay.com/video/2019/02/21/21557-321866799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/21/21557-321866799_small.jpg",
+     "page": "https://pixabay.com/videos/id-21557/",
+     "tags": "snow, woman, person, steps, wind turbines, coat, walking",
+     "duration": 6,
+     "query": "woman walking into cafe smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189214,
+     "url": "https://cdn.pixabay.com/video/2023/11/15/189214-884987415_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/15/189214-884987415_small.jpg",
+     "page": "https://pixabay.com/videos/id-189214/",
+     "tags": "sea, beach, woman, walking, ice, winter, iceland, nature",
+     "duration": 40,
+     "query": "woman walking into cafe smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 101929,
+     "url": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_small.jpg",
+     "page": "https://pixabay.com/videos/id-101929/",
+     "tags": "cigarette, tobacco, hand, holding, lighter, fire, flame, lighting, smoke",
+     "duration": 15,
+     "query": "hand holding stamp card close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39122,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39122-420997248_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39122-420997248_small.jpg",
+     "page": "https://pixabay.com/videos/id-39122/",
+     "tags": "bee, hand, insect, nature, close-up, honey bee, macro, summer, flying, dangerous, wild",
+     "duration": 11,
+     "query": "hand holding stamp card close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11230,
+     "url": "https://cdn.pixabay.com/video/2017/08/08/11230-228904636_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/08/11230-228904636_small.jpg",
+     "page": "https://pixabay.com/videos/id-11230/",
+     "tags": "onion, cut, hands, knife, cook, prepare, food, kitchen, close-up",
+     "duration": 14,
+     "query": "hand holding stamp card close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13937,
+     "url": "https://cdn.pixabay.com/video/2018/01/25/13937-252799112_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/01/25/13937-252799112_small.jpg",
+     "page": "https://pixabay.com/videos/id-13937/",
+     "tags": "date of birth, birthday party, birthday card, congratulations, greeting card, love greeting, love, emotions, fixed",
+     "duration": 11,
+     "query": "barista stamping card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200139,
+     "url": "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_small.jpg",
+     "page": "https://pixabay.com/videos/id-200139/",
+     "tags": "dinner, decoration, chairs, candles, arrangement, anniversary, autumn, banquet, boho, bouquet, candlelight, card, catering, celebration, ceremony, decor, dining, elegance, elegant, event",
+     "duration": 6,
+     "query": "barista stamping card",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
