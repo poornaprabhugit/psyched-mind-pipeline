@@ -1,133 +1,19 @@
-Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-rules: 84 rows in 3s
-structure: 28 rows in 1s
-pixabay frame 233390 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 9490 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 34855 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 8257 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 83871 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 131161 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 202368 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 130652 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 168343 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 148493 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 216597 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 3188 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 25033 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 12794 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 1656 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 1655 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 130650 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 262464 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 6281 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 139660 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 130213 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 115465 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 123168 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 201386 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 293083 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 107425 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 233387 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 3135 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 186535 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 130647 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 296169 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 51326 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 8667 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 111280 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 79087 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 15483 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 15484 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 10839 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 78736 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 32999 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 74254 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 1288 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 139658 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 368790 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 212474 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 26386 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 10874 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 120450 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 139362 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 119140 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 61702 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 19258 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 131989 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 184538 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 140805 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 90933 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 17715 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 35266 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 155023 [Errno 2] No such file or directory: 'ffmpeg'
-pixabay frame 389742 [Errno 2] No such file or directory: 'ffmpeg'
-clips: 0 rows in 58s
-frame failed 2026-11-14/s06 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-14/s07 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-14-c/n07 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p01 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p02 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p03 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p04 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p05 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p06 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p07 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p08 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p09 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p10 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p11 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p12 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p13 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-21/p14 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-28/q03 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-28/q05 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-28/q07 [Errno 2] No such file or directory: 'ffmpeg'
-frame failed 2026-11-28/q10 [Errno 2] No such file or directory: 'ffmpeg'
-openings: 0 rows in 11s
-# Jev capability tests – 2026-12-05
-
-Generated by scripts/jev_tests.py. Every number below is computed in code from Jev's typed answers.
-
-## 2 · Script rules – 14 real scripts, clean vs one planted break each
-
-| rule | caught (P>0.5 on planted) | false alarms (P>0.5 on clean) | AUC planted vs clean | flagged on other planted rules |
-|---|---|---|---|---|
-| currency | 14/14 | 0/14 | 1.0 | 1/56 |
-| british_spelling | 14/14 | 1/14 | 1.0 | 4/56 |
-| overclaim | 14/14 | 0/14 | 1.0 | 0/56 |
-| advice | 14/14 | 1/14 | 1.0 | 4/56 |
-| fear_shock | 14/14 | 0/14 | 1.0 | 0/56 |
-
-Clean scripts Jev flags (check by hand): s04 british_spelling, s10 advice
-
-## 3 · Long-video structure – originals vs planted defects (7 scripts)
-
-| defect | checklist answer that should drop | original (mean) | with defect (mean) | dropped in |
-|---|---|---|---|---|
-| opening_cut | opening_situation | 0.96 | 0.55 | 7/7 |
-| opening_cut | opening_promise | 0.76 | 0.65 | 4/7 |
-| ending_cut | try_today | 0.78 | 0.36 | 7/7 |
-| ending_cut | title_delivered | 0.92 | 0.69 | 7/7 |
-| middle_shuffled | one_story | 0.86 | 0.8 | 7/7 |
-| middle_shuffled | clarity | 3.33 | 2.55 | 7/7 |
-| middle_shuffled | open_loops | 0.96 | 0.95 | 3/7 |
-
-## 4 · Clip vs line – a frame of each picked clip, real line vs another line from the same video
-
-Pairs: 0 real, 0 mismatched
-
-| Jev answer | mean real | mean mismatched | AUC real vs mismatched |
-|---|---|---|---|
-| shows_line | None | None | None |
-| fits_line | None | None | None |
-| fit_score | None | None | None |
-
-Weakest real pairs (check by eye):
-
-## 1 · Openings (first frame + hook card as an image) vs Studio stayed-to-watch
-
+model jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=541ce65e7c564d60949e3e6b3b989cb6
+model jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=b8ed54e043194218881f4a0a02940cc7
+model jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=47aef334a19d4025afabe537a6968bf1
+model jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=de36b408d9e946619c091b256bfb04c7
+model jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=8d4217728c4546b496fa62271dd208d2
+model jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=81241430b13d426f815abecbdad0bd0a
+model ~typesafe/jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=6186ae902fd347eeb14e8c3c69f3b7ae
+model ~typesafe/jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=da0335ca05f245369132eb06b2d7dec0
+model ~typesafe/jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=8111df2342f542909f14d2e15a05762d
+model ~typesafe/jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=6b1737e20b2742b69c5c8fc5ce6e179d
+model ~typesafe/jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=47132432db3e4b538c3022ca5fda1a9c
+model ~typesafe/jev-latest failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=015af492285a4ebeb4bf60bbf5928987
+model typesafe/jev-1.13 failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=7b83d70246e546ab83ae8d27633686fa
+model typesafe/jev-1.13 failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=c52acd63f3594a909bc7d097c82c9191
+model typesafe/jev-1.13 failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=ef18f1451f4d4aaaa0fb010f7d60d7fa
+model typesafe/jev-1.13 failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=5bbafc93094a4ebb8c7bf2273b571297
+model typesafe/jev-1.13 failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=d01d14c41f4e42bab174b36820703a09
+model jev-1.13 failed: TypeSafeBadRequestError POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=b4578f5c0b5a4f12ac76afdd31dd2d2e
+Jev not reachable with any model id: POST https://openrouter.ai/api/v1/systemone: 400 invalid content-type: multipart/form-data; boundary=b4578f5c0b5a4f12ac76afdd31dd2d2e
