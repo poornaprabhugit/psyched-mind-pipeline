@@ -1,0 +1,451 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "It's ten thirty at night. You told yourself: one episode, then bed.",
+     "queries": [
+      "woman watching tv on couch at night",
+      "man on sofa with remote in dark living room",
+      "face lit by tv light at night"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "The episode ends. And the next one is about to start on its own.",
+     "queries": [
+      "tv screen glowing in dark room",
+      "woman looking at tv screen at night",
+      "couple on sofa watching tv dark"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "You hold the remote. You tell yourself: not this time. Be strong.",
+     "queries": [
+      "hand gripping tv remote close up",
+      "woman frowning holding remote",
+      "man sitting tense on sofa at night"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Then it's one in the morning.",
+     "queries": [
+      "alarm clock at night close up",
+      "clock on nightstand dark bedroom",
+      "man asleep on couch tv on"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "So what actually breaks a habit like this, if fighting harder doesn't?",
+     "queries": [
+      "tired woman rubbing face on sofa",
+      "man sighing on couch at night",
+      "remote control on sofa cushion in dark room"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Here's something strange. Research found that people with good self-control seem to fight temptation less, not more.",
+     "queries": [
+      "calm woman reading book in bed",
+      "man relaxing on sofa evening",
+      "woman turning off lamp going to sleep"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "So it may not be willpower. Then what are they doing instead?",
+     "queries": [
+      "woman looking at remote thinking",
+      "man putting remote down on table",
+      "woman sitting on couch at night thinking"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "Four studies answer it. And the last one points to one small plan you can try tonight, where changing one word may matter.",
+     "queries": [
+      "hand writing on sticky note",
+      "pen writing in notebook close up",
+      "woman writing note at kitchen table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 9,
+     "text": "First: how often do we even feel tempted?",
+     "queries": [
+      "woman looking at cake in cafe window",
+      "man looking into open fridge",
+      "person yawning at desk"
+     ]
+    },
+    {
+     "n": 10,
+     "text": "In Germany, two hundred and five adults carried a small handheld device for a week. Seven times a day, it beeped and asked: do you want something right now?",
+     "queries": [
+      "person checking small handheld device",
+      "woman looking at phone on street",
+      "man reading message at bus stop"
+     ]
+    },
+    {
+     "n": 11,
+     "text": "In about half of the beeps, people were feeling a desire right then. Most often to eat, then to sleep, to drink, or to watch something.",
+     "queries": [
+      "woman eating sandwich at desk",
+      "man yawning on train",
+      "person drinking water from bottle"
+     ]
+    },
+    {
+     "n": 12,
+     "text": "Almost half of those desires clashed with something else they wanted. That's a temptation.",
+     "queries": [
+      "student looking up from books at window",
+      "woman torn between laptop and sofa",
+      "man at desk looking at phone instead of work"
+     ]
+    },
+    {
+     "n": 13,
+     "text": "Here's the strange part. People who scored high on self-control said they resisted their desires less often, not more.",
+     "queries": [
+      "relaxed woman walking in park",
+      "man smiling calmly at desk",
+      "woman closing laptop and leaving"
+     ]
+    },
+    {
+     "n": 14,
+     "text": "Their desires were a bit weaker, and clashed less with their other goals.",
+     "queries": [
+      "woman calmly passing a bakery",
+      "man walking past shop window",
+      "person ignoring phone on table"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "This study tracked daily life, so it can't show cause. But the researchers suggest that people with good self-control may avoid temptations, rather than resist them.",
+     "queries": [
+      "woman leaving room and closing door",
+      "man putting cookies in cupboard",
+      "person turning off tv and walking away"
+     ]
+    },
+    {
+     "n": 16,
+     "text": "Now think of your couch. You may be fighting the same fight every night. They may not be having the fight at all.",
+     "queries": [
+      "woman alone on couch at night with remote",
+      "man staring at tv late at night",
+      "empty living room at night tv on"
+     ]
+    },
+    {
+     "n": 17,
+     "text": "But how do you skip a fight you walk into every night? Another team found a clue in people's everyday routines.",
+     "queries": [
+      "man putting on running shoes at door",
+      "woman making bed in morning",
+      "student opening books at desk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Across six studies with over two thousand people, they asked about self-control and about daily habits.",
+     "queries": [
+      "teenagers filling out survey in classroom",
+      "adult filling in questionnaire on laptop",
+      "students writing in classroom"
+     ]
+    },
+    {
+     "n": 19,
+     "text": "People with more self-control had stronger good habits. Exercise, sleep, healthy snacks, studying, even meditation.",
+     "queries": [
+      "woman jogging in morning",
+      "student studying at desk",
+      "person meditating sitting on floor"
+     ]
+    },
+    {
+     "n": 20,
+     "text": "And they reported needing less effort to push temptations away while doing those things.",
+     "queries": [
+      "woman calmly closing laptop to study",
+      "man putting phone in drawer",
+      "student focused writing notes"
+     ]
+    },
+    {
+     "n": 21,
+     "text": "When the researchers looked at grades, goals and staying in college, part of the link with self-control ran through those habits.",
+     "queries": [
+      "student receiving graded paper",
+      "college students walking on campus",
+      "woman checking item off to do list"
+     ]
+    },
+    {
+     "n": 22,
+     "text": "These were mostly surveys. So again: linked, not shown to cause it.",
+     "queries": [
+      "stack of paper questionnaires",
+      "hand ticking boxes on form",
+      "person reading survey results"
+     ]
+    },
+    {
+     "n": 23,
+     "text": "But it fits the first study. The people who look strong may lean on good habits. When the good habit runs first, the bad one may get less room.",
+     "queries": [
+      "woman brushing teeth at night",
+      "man setting book on pillow",
+      "person turning off living room lights"
+     ]
+    },
+    {
+     "n": 24,
+     "text": "Pause for a second. Think of one evening habit you'd like to break. When you plan ahead for it, what do you tell yourself? Is it: don't?",
+     "queries": [
+      "woman pausing eyes closed thinking",
+      "man looking up thinking on sofa",
+      "person sitting still in dim room"
+     ]
+    },
+    {
+     "n": 25,
+     "text": "Hold on to that word. The next study shows what \"don't\" can do inside your head.",
+     "queries": [
+      "woman nodding slowly",
+      "hand on chin thinking",
+      "man touching forehead thinking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 26,
+     "text": "In a classic study, students sat alone for five minutes and said every thought out loud. One rule: don't think of a white bear, and if you do, ring a bell.",
+     "queries": [
+      "student sitting alone talking in empty room",
+      "polar bear walking in snow",
+      "hand ringing small desk bell"
+     ]
+    },
+    {
+     "n": 27,
+     "text": "They rang it about once a minute.",
+     "queries": [
+      "hand hits service bell",
+      "close up desk bell ringing",
+      "finger pressing bell on counter"
+     ]
+    },
+    {
+     "n": 28,
+     "text": "Then they were told: now you may think of the bear. And it came back even more, more than for people who had been allowed to think of it from the start.",
+     "queries": [
+      "polar bear close up",
+      "student laughing while talking alone",
+      "woman covering face smiling"
+     ]
+    },
+    {
+     "n": 29,
+     "text": "But in a second study, one group got a small change. Each time the bear came up, they thought of something else: a red car.",
+     "queries": [
+      "red car driving on road",
+      "red vintage car parked on street",
+      "red car close up"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "Later, the bear came back far less: about twenty-one times, instead of thirty-four.",
+     "queries": [
+      "red car driving away",
+      "snowy landscape empty",
+      "woman relaxed smiling"
+     ]
+    },
+    {
+     "n": 31,
+     "text": "That study was about thoughts, not habits. But it may sound familiar. \"Don't watch another episode\" may keep the episode on your mind.",
+     "queries": [
+      "woman staring at tv remote on table",
+      "tv screen paused in dark room",
+      "man looking at tv from bed"
+     ]
+    },
+    {
+     "n": 32,
+     "text": "So does the same thing happen with habits, not just thoughts?",
+     "queries": [
+      "hand reaching into snack bowl",
+      "woman opening kitchen cupboard at night",
+      "man reaching for remote"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Another team tested it with people's snacking habits. Some made a plan like: if this happens, then I will not eat my usual snack, while others planned something to do instead, or just had the goal.",
+     "queries": [
+      "woman writing plan in notebook",
+      "person writing on paper at table",
+      "bowl of chips on table"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "That \"then not\" plan is your \"not this time\" from the couch, written down.",
+     "queries": [
+      "hand holding tv remote on couch",
+      "woman thinking with pen in hand",
+      "note with handwritten words on table"
+     ]
+    },
+    {
+     "n": 35,
+     "text": "The \"then not\" plans backfired. Compared with the other groups, they showed an ironic rebound, in their thoughts and in what they did. Most of all for strong habits.",
+     "queries": [
+      "hand reaching for chips again",
+      "woman eating snack on sofa",
+      "man taking cookie from jar"
+     ]
+    },
+    {
+     "n": 36,
+     "text": "It's the white bear again. \"Not the snack\" may keep the snack in mind.",
+     "queries": [
+      "polar bear walking",
+      "bag of chips on table close up",
+      "woman staring at snack"
+     ]
+    },
+    {
+     "n": 37,
+     "text": "Last week we saw that if-then plans can help people reach their goals.",
+     "queries": [
+      "sticky note on fridge",
+      "hand crossing out word on paper",
+      "notebook with handwritten plan"
+     ]
+    },
+    {
+     "n": 38,
+     "text": "This is different from last Saturday's video. There, people who caught the moment as it happened and thought \"don't do it\" did best. Here, it's a plan made ahead, with only a \"not\" in it, and nothing to do instead.",
+     "queries": [
+      "woman writing at desk in evening",
+      "calendar and notebook on desk",
+      "hand putting pen down"
+     ]
+    },
+    {
+     "n": 39,
+     "text": "Now go back to the plan you noticed earlier. If it was only a \"don't\", that may be your white bear, ringing its bell.",
+     "queries": [
+      "woman on couch looking at remote",
+      "hand hesitating over remote",
+      "service bell on table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 40,
+     "text": "So, back to our question. What actually breaks a habit like this, if fighting harder doesn't?",
+     "queries": [
+      "woman on couch at night with remote",
+      "living room lamp evening",
+      "man sitting on sofa thinking"
+     ]
+    },
+    {
+     "n": 41,
+     "text": "From these studies: they seem to have fewer fights. Their good habits seem to run first, so the bad ones may get less space.",
+     "queries": [
+      "woman turning off tv and standing up",
+      "person walking to bedroom at night",
+      "man plugging in phone charger at night"
+     ]
+    },
+    {
+     "n": 42,
+     "text": "And when you plan ahead, a plan with only \"don't\" in it may keep the urge close. Giving it somewhere else to go, a red car instead of a white bear, may work better.",
+     "queries": [
+      "red car on street",
+      "woman standing up from sofa",
+      "hand switching off lamp"
+     ]
+    },
+    {
+     "n": 43,
+     "text": "Not \"then I won't\". \"Then I will\".",
+     "queries": [
+      "hand writing on yellow sticky note",
+      "pen writing close up",
+      "sticky note on mirror"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 44,
+     "text": "If you want to try what they found, tonight: pick that one evening habit and write one sentence. If the next episode starts, then I will stand up and brush my teeth. A \"then I will\", not a \"then I won't\".",
+     "queries": [
+      "woman writing sticky note on table",
+      "woman standing up from couch at night",
+      "man brushing teeth in bathroom mirror"
+     ]
+    },
+    {
+     "n": 45,
+     "text": "And if you missed last Saturday's video on why you keep scrolling even when it's not fun, it's on the screen now.",
+     "queries": [
+      "woman scrolling phone on couch at night",
+      "face lit by phone in dark",
+      "city lights at night"
+     ]
+    }
+   ]
+  }
+ ]
+}
