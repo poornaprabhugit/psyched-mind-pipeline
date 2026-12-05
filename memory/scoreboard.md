@@ -239,3 +239,5 @@ Evidence: Shorts-feed viewers average 7 s on ~30 s Shorts; only 8 of 34 views we
 - Length: psychology Shorts channels (45 ch, 6,423 Shorts, within-channel) – <20 s 0.57× · 20–30 s 0.76× · 30–45 s 0.89× · 45–60 s 1.01× · 60–180 s 1.10× own median; broader set (16 ch) flat. Ours all 16–24 s → no own evidence. Proposal: length 7 vs 7 test (option B 14–20 Dec), user decides.
 - Subscribers: 12 from 10,070 views; Shorts 0.9 subs/1,000 views; breakouts 0 subs; long 04–07 0 subs; long 06 avg viewed 4.2%.
 - Jev pre-check proposal: batches/2026-12-06-proposals/jev-prereview-diff.md.
+
+- **6 Dec 2026 decisions (user):** Jev pre-check approved (playbook 6 Dec); Shorts test 14–20 Dec = LENGTH, LEN20 vs LEN40 (playbook 6 Dec).

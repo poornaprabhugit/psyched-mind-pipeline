@@ -28,7 +28,8 @@ def shorts_from_md(path):
         m = re.match(r"## ([A-Z]\d\d)\b(.*)", blk)
         if not m: continue
         head = m.group(2)
-        arm = next((a for a in re.split(r"\s*·\s*", head) if re.fullmatch(r"[A-Z]{2,6}(-\d+S?)?", a.strip())), "")
+        arms = [a.strip() for a in re.split(r"\s*·\s*", head) if re.fullmatch(r"[A-Z]{2,6}\d{0,2}", a.strip())]
+        arm = " ".join(arms)  # e.g. "LEN40 ACT"
         title = (re.search(r"\*\*Title:\*\*\s*(.+)", blk) or [None, ""])[1].strip()
         sm = re.search(r"\*\*Script[^*]*:\*\*\s*\n?(.+?)(?:\n\n|\n\*\*|\n\|)", blk, re.S)
         if sm: out.append((m.group(1), title, arm.strip(), sm.group(1).strip()))
@@ -45,7 +46,7 @@ def long_scripts(batch_dir):
         out.append((os.path.basename(path), tm.group(1).strip() if tm else "", text, rehooks))
     return out
 
-LENGTH_TARGETS = {"SHORT": (45, 60), "LONG": (90, 110)}  # words; ~20 s vs ~35–40 s at the channel's voice rate
+LENGTH_TARGETS = {"LEN20": (45, 60), "LEN40": (95, 110)}  # words; ~20 s vs ~35–40 s (55 words ≈ 20 s at our voice rate)
 
 async def check_batch(batch_dir):
     client = J.JevClient(); Q = J.sdk_questions(False); Noul = Q[0]
@@ -84,7 +85,7 @@ async def check_batch(batch_dir):
     for r in rule_rows:
         if r["kind"] == "short":
             arm = r.get("arm", "").upper()
-            tgt = next((v for k, v in LENGTH_TARGETS.items() if k in arm), None)
+            tgt = next((v for k, v in LENGTH_TARGETS.items() if k in arm.replace(" ", "")), None)
             mark = "" if not tgt or tgt[0] <= r["words"] <= tgt[1] else f" ⚠ target {tgt[0]}–{tgt[1]}"
             L.append(f"| {r['item']} | {r.get('arm', '')} | {r['words']}{mark} |")
     L += ["", f"Summary: {flags} rule flags, {sflags} structure flags."]
