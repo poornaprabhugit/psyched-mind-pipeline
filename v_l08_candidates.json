@@ -1,0 +1,865 @@
+{
+ "id": "v_l08",
+ "lines": [
+  {
+   "n": 2,
+   "text": "l08 L2",
+   "candidates": [
+    {
+     "pixabay_id": 31361,
+     "url": "https://cdn.pixabay.com/video/2020/01/17/31361-385863239_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/17/31361-385863239_small.jpg",
+     "page": "https://pixabay.com/videos/id-31361/",
+     "tags": "italy, genoa, city, travel, tourism, explore, architecture, sea, water, beach, colorful, scenic, sun, holidays, summer, trip, color, town, restaurant, vacation, wallet, tourist, table, holiday, business",
+     "duration": 15,
+     "query": "wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207982,
+     "url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/14/207982_small.jpg",
+     "page": "https://pixabay.com/videos/id-207982/",
+     "tags": "book, paper, old, pages, antique, vintage, wood, retro, bible, literature, leather, object, civilization",
+     "duration": 7,
+     "query": "leather wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7650,
+     "url": "https://cdn.pixabay.com/video/2017/02/03/7650-202459217_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/03/7650-202459217_small.jpg",
+     "page": "https://pixabay.com/videos/id-7650/",
+     "tags": "stop motion, attract, take off, jacket, clothing, leather jacket, single images, clothes, humor, fun, man, leather",
+     "duration": 13,
+     "query": "leather wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11284,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11284-229221013_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11284-229221013_small.jpg",
+     "page": "https://pixabay.com/videos/id-11284/",
+     "tags": "shoes, tie, men, man, male, hands, shoelaces, bootlace, walk away, walk, step, go, going, suit, expensive, leather, boots",
+     "duration": 11,
+     "query": "leather wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8625,
+     "url": "https://cdn.pixabay.com/video/2017/04/10/8625-212638612_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/04/10/8625-212638612_small.jpg",
+     "page": "https://pixabay.com/videos/id-8625/",
+     "tags": "embers, glow, fire, heat, campfire, hot, money, heat wave, fireplace, wood fire, spark, chimney",
+     "duration": 22,
+     "query": "man wallet money",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3816,
+     "url": "https://cdn.pixabay.com/video/2016/07/15/3816-175213480_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/15/3816-175213480_small.jpg",
+     "page": "https://pixabay.com/videos/id-3816/",
+     "tags": "money laundering, banknotes, washing money, cling, smilies, euro, money, currency",
+     "duration": 63,
+     "query": "man wallet money",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148596,
+     "url": "https://cdn.pixabay.com/video/2023/01/30/148596-794221551_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/30/148596-794221551_small.jpg",
+     "page": "https://pixabay.com/videos/id-148596/",
+     "tags": "investment, money, wealth, writing, chart, profit, grow",
+     "duration": 21,
+     "query": "man wallet money",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 108010,
+     "url": "https://cdn.pixabay.com/video/2022/02/17/108010-678971331_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/17/108010-678971331_small.jpg",
+     "page": "https://pixabay.com/videos/id-108010/",
+     "tags": "leather, machine, fabric",
+     "duration": 7,
+     "query": "leather wallet",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "l08 L3",
+   "candidates": [
+    {
+     "pixabay_id": 15211,
+     "url": "https://cdn.pixabay.com/video/2018/03/26/15211-262150448_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/26/15211-262150448_small.jpg",
+     "page": "https://pixabay.com/videos/id-15211/",
+     "tags": "crocus, blossom, bloom, bloom, to flourish, yellow, yellow flower, rubber stamp, time lapse, timelapse",
+     "duration": 22,
+     "query": "rubber stamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27541,
+     "url": "https://cdn.pixabay.com/video/2019/10/04/27541-364430960_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/04/27541-364430960_small.jpg",
+     "page": "https://pixabay.com/videos/id-27541/",
+     "tags": "road, blue, rubber, forest",
+     "duration": 13,
+     "query": "rubber stamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11283,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11283-229221012_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11283-229221012_small.jpg",
+     "page": "https://pixabay.com/videos/id-11283/",
+     "tags": "family, picture, drawing, children, kid, child, sketch, boots, rubber, yellow, together, man, hand, male, father, mother, daughter, son, weather, rain",
+     "duration": 12,
+     "query": "rubber stamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13937,
+     "url": "https://cdn.pixabay.com/video/2018/01/25/13937-252799112_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/01/25/13937-252799112_small.jpg",
+     "page": "https://pixabay.com/videos/id-13937/",
+     "tags": "date of birth, birthday party, birthday card, congratulations, greeting card, love greeting, love, emotions, fixed",
+     "duration": 11,
+     "query": "loyalty card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200139,
+     "url": "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_small.jpg",
+     "page": "https://pixabay.com/videos/id-200139/",
+     "tags": "dinner, decoration, chairs, candles, arrangement, anniversary, autumn, banquet, boho, bouquet, candlelight, card, catering, celebration, ceremony, decor, dining, elegance, elegant, event",
+     "duration": 6,
+     "query": "loyalty card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 234045,
+     "url": "https://cdn.pixabay.com/video/2024/09/30/234045_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/30/234045_small.jpg",
+     "page": "https://pixabay.com/videos/id-234045/",
+     "tags": "animal, feline, loyalty, ears, tail, cat, nature, kitten, cute, eyes, green, sensitive, mammal, muzzle, house, floor tile, carpet, territory, friendly, emotion, waiting, contemplate, confident, tamed, domesticated",
+     "duration": 9,
+     "query": "loyalty card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 233024,
+     "url": "https://cdn.pixabay.com/video/2024/09/24/233024_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/24/233024_small.jpg",
+     "page": "https://pixabay.com/videos/id-233024/",
+     "tags": "pie, fruit pie, dessert, coffee, cup",
+     "duration": 12,
+     "query": "coffee cup counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4947,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4947-181538471_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4947-181538471_small.jpg",
+     "page": "https://pixabay.com/videos/id-4947/",
+     "tags": "coffee, grains, steam, cup, smoke, morning, breakfast, espresso, fried, drink, a cup of coffee, whole bean coffee",
+     "duration": 11,
+     "query": "coffee cup counter",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "l08 L4",
+   "candidates": [
+    {
+     "pixabay_id": 61705,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_small.jpg",
+     "page": "https://pixabay.com/videos/id-61705/",
+     "tags": "woman, nutella, model, pose, quarantine, food, sweet, weight, calories, diet, obesity, tv, television, watch, stress, coronavirus, relax, portrait",
+     "duration": 24,
+     "query": "woman watching tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61698,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61698-500316053_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61698-500316053_small.jpg",
+     "page": "https://pixabay.com/videos/id-61698/",
+     "tags": "woman, nutella, model, pose, quarantine, food, sweet, weight, calories, diet, obesity, tv, television, watch, stress, coronavirus, relax, portrait",
+     "duration": 11,
+     "query": "woman watching tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61701,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_small.jpg",
+     "page": "https://pixabay.com/videos/id-61701/",
+     "tags": "woman, nutella, model, pose, quarantine, food, sweet, weight, calories, diet, obesity, tv, television, watch, stress, coronavirus, relax, portrait",
+     "duration": 10,
+     "query": "woman watching tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212404,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212404_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212404_small.jpg",
+     "page": "https://pixabay.com/videos/id-212404/",
+     "tags": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+     "duration": 12,
+     "query": "couch tv night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202877,
+     "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_small.jpg",
+     "page": "https://pixabay.com/videos/id-202877/",
+     "tags": "mount fuji, snow, clouds, night",
+     "duration": 12,
+     "query": "couch tv night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257593,
+     "url": "https://cdn.pixabay.com/video/2025/02/10/257593_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/10/257593_small.jpg",
+     "page": "https://pixabay.com/videos/id-257593/",
+     "tags": "campfire, flames, night, fire, camp, burn, burning, wood, outdoors, bonfire, wind, sparks, orange, night time, dark, consume, firewood",
+     "duration": 14,
+     "query": "couch tv night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 364184,
+     "url": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/15/364184_small.jpg",
+     "page": "https://pixabay.com/videos/id-364184/",
+     "tags": "dirt road, mountain path, steep slope, terraced hills, farming, highlands, remote, rural, adventure, landscape, ha giang, vietnam, drone, aerial, 4k",
+     "duration": 8,
+     "query": "tv remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 110618,
+     "url": "https://cdn.pixabay.com/video/2022/03/13/110618-689925321_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/13/110618-689925321_small.jpg",
+     "page": "https://pixabay.com/videos/id-110618/",
+     "tags": "waterfall, cliff, stream, flight, drone, remote, fly, 4k, technology",
+     "duration": 11,
+     "query": "tv remote",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "l08 L11",
+   "candidates": [
+    {
+     "pixabay_id": 87593,
+     "url": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_small.jpg",
+     "page": "https://pixabay.com/videos/id-87593/",
+     "tags": "work, office, people, working, discussing, meeting",
+     "duration": 32,
+     "query": "office meeting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3132,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_small.jpg",
+     "page": "https://pixabay.com/videos/id-3132/",
+     "tags": "work space, meeting, startup, notebook, laptops, teamwork, office, corporate, communication, people, computer, internet, businessman, professional, group, coworking, network, brainstorming, conference, discussion, table, seminar",
+     "duration": 33,
+     "query": "office meeting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 710,
+     "url": "https://cdn.pixabay.com/video/2015/09/07/710-138550857_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/09/07/710-138550857_small.jpg",
+     "page": "https://pixabay.com/videos/id-710/",
+     "tags": "board, write, man, memo, memory, chalk, meeting, meet, office, business, team",
+     "duration": 23,
+     "query": "office meeting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 185092,
+     "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_small.jpg",
+     "page": "https://pixabay.com/videos/id-185092/",
+     "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+     "duration": 19,
+     "query": "people reading documents",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39888,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_small.jpg",
+     "page": "https://pixabay.com/videos/id-39888/",
+     "tags": "book, shop, people, reading, tutorials, writer, education, read",
+     "duration": 10,
+     "query": "people reading documents",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3608,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_small.jpg",
+     "page": "https://pixabay.com/videos/id-3608/",
+     "tags": "reading, comics, subway, subway station, train, passenger, waiting, asian, man, male, standing, urban, terminal, commuter, transportation, public transport",
+     "duration": 9,
+     "query": "people reading documents",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39892,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_small.jpg",
+     "page": "https://pixabay.com/videos/id-39892/",
+     "tags": "office, laptop, business, computer, notebook, work, the internet, table, technology, company, launch, student, team, corporate, plan",
+     "duration": 15,
+     "query": "team working laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137263,
+     "url": "https://cdn.pixabay.com/video/2022/10/31/137263-766326223_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/31/137263-766326223_small.jpg",
+     "page": "https://pixabay.com/videos/id-137263/",
+     "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+     "duration": 7,
+     "query": "team working laptop",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "l08 L15",
+   "candidates": [
+    {
+     "pixabay_id": 118532,
+     "url": "https://cdn.pixabay.com/video/2022/05/29/118532-715426719_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/29/118532-715426719_small.jpg",
+     "page": "https://pixabay.com/videos/id-118532/",
+     "tags": "ants, insects, ants nest, entrance, bugs, wildlife, wild, animals, fauna",
+     "duration": 10,
+     "query": "cafe entrance",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47245,
+     "url": "https://cdn.pixabay.com/video/2020/08/15/47245-451163949_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/15/47245-451163949_small.jpg",
+     "page": "https://pixabay.com/videos/id-47245/",
+     "tags": "coffee, pot, caffeine, aroma, cafe, beverage, barista, drink",
+     "duration": 42,
+     "query": "cafe entrance",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 69435,
+     "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_small.jpg",
+     "page": "https://pixabay.com/videos/id-69435/",
+     "tags": "cup, coffee, caffeine, drink, cafe, espresso, morning, mug, cappuccino",
+     "duration": 10,
+     "query": "cafe entrance",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45358,
+     "url": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_small.jpg",
+     "page": "https://pixabay.com/videos/id-45358/",
+     "tags": "coffee, beans, caffeine, coffee shop, coffee beans, food, aroma, pleasure, roasted, fragrance, luxury goods, slow motion, coffee enjoyment, drink, live wallpaper",
+     "duration": 17,
+     "query": "woman coffee shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46989,
+     "url": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_small.jpg",
+     "page": "https://pixabay.com/videos/id-46989/",
+     "tags": "coffee, hot drink, coffee pot, enjoyment, drink, coffee enjoyment, caffeine, motivation, coffee break, espresso, machine, coffee machine",
+     "duration": 35,
+     "query": "woman coffee shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 209424,
+     "url": "https://cdn.pixabay.com/video/2024/04/25/209424_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/25/209424_small.jpg",
+     "page": "https://pixabay.com/videos/id-209424/",
+     "tags": "coffee, cappuccino, caffeine, coffee funnel, processing, brew",
+     "duration": 36,
+     "query": "woman coffee shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4948,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_small.jpg",
+     "page": "https://pixabay.com/videos/id-4948/",
+     "tags": "coffee, grains, black, pour, close-up, coffee beans, fried, dark",
+     "duration": 12,
+     "query": "coffee to go",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 327388,
+     "url": "https://cdn.pixabay.com/video/2026/01/13/327388_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/13/327388_small.jpg",
+     "page": "https://pixabay.com/videos/id-327388/",
+     "tags": "snow scene, mountain village, heavy snowfall area, traditional house, gassho-zukuri, world cultural heritage, shirakawa-go, japan",
+     "duration": 19,
+     "query": "coffee to go",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "l08 L20",
+   "candidates": [
+    {
+     "pixabay_id": 122495,
+     "url": "https://cdn.pixabay.com/video/2022/06/29/122495-725812858_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/29/122495-725812858_small.jpg",
+     "page": "https://pixabay.com/videos/id-122495/",
+     "tags": "laptop, computer, internet, to work, hotel, holiday, summer, sunny, pool, resort, alcohol, cocktail, drink, coolness, spaciousness, nature, to swim, relaxing, beautiful wallpaper, relaxation, background, close, tourism, trip, coast",
+     "duration": 40,
+     "query": "closing laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 224252,
+     "url": "https://cdn.pixabay.com/video/2024/08/01/224252_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/01/224252_small.jpg",
+     "page": "https://pixabay.com/videos/id-224252/",
+     "tags": "keyboard, button, computer, concept, internet, key, sign, symbol, business, close, office, pc, press, blue, push, technology, handwritten, message, design, text, device",
+     "duration": 7,
+     "query": "closing laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 48303,
+     "url": "https://cdn.pixabay.com/video/2020/08/26/48303-453832018_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/26/48303-453832018_small.jpg",
+     "page": "https://pixabay.com/videos/id-48303/",
+     "tags": "motherboard, computer, close-up, macro, technology, hardware, electronics, circuits, digital",
+     "duration": 13,
+     "query": "closing laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28376,
+     "url": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28376/",
+     "tags": "foosball table, football, game, sport, action, table football",
+     "duration": 29,
+     "query": "headphones table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172667,
+     "url": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_small.jpg",
+     "page": "https://pixabay.com/videos/id-172667/",
+     "tags": "breakfast, family, happiness, joy, mother, father, kids, garden, table",
+     "duration": 23,
+     "query": "headphones table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25922,
+     "url": "https://cdn.pixabay.com/video/2019/08/10/25922-353764102_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/10/25922-353764102_small.jpg",
+     "page": "https://pixabay.com/videos/id-25922/",
+     "tags": "cigarette, smoke, book, coffee, table",
+     "duration": 13,
+     "query": "headphones table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47141,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47141-450995596_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47141-450995596_small.jpg",
+     "page": "https://pixabay.com/videos/id-47141/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, laptop, work, house, office, internet, research, technology",
+     "duration": 36,
+     "query": "woman laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47140,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47140-450995612_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47140-450995612_small.jpg",
+     "page": "https://pixabay.com/videos/id-47140/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, laptop, work, house, office, internet, research",
+     "duration": 34,
+     "query": "woman laptop",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "l08 L22",
+   "candidates": [
+    {
+     "pixabay_id": 47139,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_small.jpg",
+     "page": "https://pixabay.com/videos/id-47139/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress",
+     "duration": 18,
+     "query": "bored woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47159,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_small.jpg",
+     "page": "https://pixabay.com/videos/id-47159/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress, sleep, insomnia, night",
+     "duration": 22,
+     "query": "bored woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44641,
+     "url": "https://cdn.pixabay.com/video/2020/07/14/44641-439940283_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/14/44641-439940283_small.jpg",
+     "page": "https://pixabay.com/videos/id-44641/",
+     "tags": "woman, coronavirus, mask, quarantine, will be bored, depression, stress, home, virus, health, epidemic, infection, protection, covid, flu, disease, portrait, beautiful, isolation, girl, covid-19, hygiene, model, pose",
+     "duration": 16,
+     "query": "bored woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39183,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_small.jpg",
+     "page": "https://pixabay.com/videos/id-39183/",
+     "tags": "cycling, man, bike, helmet, road, cyclist, safety, sports, fitness",
+     "duration": 6,
+     "query": "man couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123441,
+     "url": "https://cdn.pixabay.com/video/2022/07/07/123441-727986669_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/07/123441-727986669_small.jpg",
+     "page": "https://pixabay.com/videos/id-123441/",
+     "tags": "cat, pet, home, house, comfort, fluffy, soft, sofa, living room, interior, couch, relax, relaxation, lazy, animal",
+     "duration": 32,
+     "query": "man couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32999,
+     "url": "https://cdn.pixabay.com/video/2020/02/28/32999-394514054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/28/32999-394514054_small.jpg",
+     "page": "https://pixabay.com/videos/id-32999/",
+     "tags": "train, looking out of the window, relax, relaxed, railway, rails, rail traffic, travel, transport, nostalgic, historically, drive, asia, malaysia, enjoy, landscape",
+     "duration": 10,
+     "query": "looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46230,
+     "url": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_small.jpg",
+     "page": "https://pixabay.com/videos/id-46230/",
+     "tags": "cat, pet, animal, window, waiting, looking, white cat",
+     "duration": 7,
+     "query": "looking out window",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "l08 L31",
+   "candidates": [
+    {
+     "pixabay_id": 209419,
+     "url": "https://cdn.pixabay.com/video/2024/04/25/209419_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/25/209419_small.jpg",
+     "page": "https://pixabay.com/videos/id-209419/",
+     "tags": "caffeine, coffee, brew, cappuccino, drink, coffee funnel",
+     "duration": 20,
+     "query": "drinking coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80134,
+     "url": "https://cdn.pixabay.com/video/2021/07/04/80134-572367417_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/04/80134-572367417_small.jpg",
+     "page": "https://pixabay.com/videos/id-80134/",
+     "tags": "coffee, coffee beans, caffeine, drink, espresso, coffee break",
+     "duration": 10,
+     "query": "drinking coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 209420,
+     "url": "https://cdn.pixabay.com/video/2024/04/25/209420_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/25/209420_small.jpg",
+     "page": "https://pixabay.com/videos/id-209420/",
+     "tags": "coffee, brew, caffeine, cappuccino, drink, coffee funnel",
+     "duration": 25,
+     "query": "drinking coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13534,
+     "url": "https://cdn.pixabay.com/video/2017/12/25/13534-249095967_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/25/13534-249095967_small.jpg",
+     "page": "https://pixabay.com/videos/id-13534/",
+     "tags": "shopping, restaurant, cafe, shop, coffee, food, drink, store, retro, espresso, bar, barista, decoration, people, table, design, christmas, light, lights",
+     "duration": 17,
+     "query": "coffee shop people",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13533,
+     "url": "https://cdn.pixabay.com/video/2017/12/25/13533-249095963_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/25/13533-249095963_small.jpg",
+     "page": "https://pixabay.com/videos/id-13533/",
+     "tags": "shopping, restaurant, cafe, shop, coffee, food, drink, store, retro, espresso, bar, barista, decoration, people, table, design, christmas, light, lights",
+     "duration": 16,
+     "query": "coffee shop people",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109288,
+     "url": "https://cdn.pixabay.com/video/2022/03/01/109288-684053708_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/01/109288-684053708_small.jpg",
+     "page": "https://pixabay.com/videos/id-109288/",
+     "tags": "fireplace, coffee shop, warmth, time out, relaxation, quiet, fire, coffee, conversation, entertainment, few, people, love, romance",
+     "duration": 12,
+     "query": "coffee shop people",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 272239,
+     "url": "https://cdn.pixabay.com/video/2025/04/16/272239_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/16/272239_small.jpg",
+     "page": "https://pixabay.com/videos/id-272239/",
+     "tags": "woman, sadness, sad, coffee, cup, drink, man",
+     "duration": 35,
+     "query": "woman coffee cup",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 368790,
+     "url": "https://cdn.pixabay.com/video/2026/08/05/368790_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/05/368790_small.jpg",
+     "page": "https://pixabay.com/videos/id-368790/",
+     "tags": "girl, woman, coffee, drink, caffeine, morning, cafe, restaurant, tasty, calm, table, hair, portrait, face, beautiful, attractive, youth, human, person, hot, cup, beauty, hand",
+     "duration": 47,
+     "query": "woman coffee cup",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "l08 L41",
+   "candidates": [
+    {
+     "pixabay_id": 377601,
+     "url": "https://cdn.pixabay.com/video/2026/09/19/377601_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/19/377601_small.jpg",
+     "page": "https://pixabay.com/videos/id-377601/",
+     "tags": "women, vietnam, feminism, friends, nature, computer, business, office, laptop, work, working, writing, man, study, technology, desk, typing, coffee, meeting",
+     "duration": 20,
+     "query": "tired man desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31806,
+     "url": "https://cdn.pixabay.com/video/2020/01/31/31806-388997519_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/31/31806-388997519_small.jpg",
+     "page": "https://pixabay.com/videos/id-31806/",
+     "tags": "keyboard, computer, laptop, desk, light, blue, lighting, gaming, workplace",
+     "duration": 12,
+     "query": "tired man desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133318,
+     "url": "https://cdn.pixabay.com/video/2022/10/03/133318-756469373_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/03/133318-756469373_small.jpg",
+     "page": "https://pixabay.com/videos/id-133318/",
+     "tags": "teacup, green tea, drink, beverage, desk, computer",
+     "duration": 16,
+     "query": "tired man desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9372,
+     "url": "https://cdn.pixabay.com/video/2017/05/28/9372-219285215_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/05/28/9372-219285215_small.jpg",
+     "page": "https://pixabay.com/videos/id-9372/",
+     "tags": "cup, wineglass, empty glass, stand, table, pour, kvass, beer, tea, coffee, vase, jug, female hand, brush, wallpaper, background, bouquet, flowers, food beverage, drink, kitchen, canteen, delicious, scent, bar, beautiful, sheet, light, plant",
+     "duration": 16,
+     "query": "empty coffee cup",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 251,
+     "url": "https://cdn.pixabay.com/video/2015/08/10/251-135872129_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/251-135872129_small.jpg",
+     "page": "https://pixabay.com/videos/id-251/",
+     "tags": "espresso, coffee, coffee machine, beverage, hot beverage, fresh, tasty, drink, cafe, restaurant, food, italian, italy, cup, plastic cup",
+     "duration": 67,
+     "query": "empty coffee cup",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 238823,
+     "url": "https://cdn.pixabay.com/video/2024/10/29/238823_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/29/238823_small.jpg",
+     "page": "https://pixabay.com/videos/id-238823/",
+     "tags": "coffee, bread, fruit, breakfast, food, healthy, cup, table, delicious, biscuits",
+     "duration": 17,
+     "query": "empty coffee cup",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 258355,
+     "url": "https://cdn.pixabay.com/video/2025/02/15/258355_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/15/258355_small.jpg",
+     "page": "https://pixabay.com/videos/id-258355/",
+     "tags": "key, keyboard, black, button, character, close up, communication, computer, finger, human, get into, portable, lyrics, number, pc, press, symbol, technology, text, type, user, delete, eliminate",
+     "duration": 34,
+     "query": "closed laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 258349,
+     "url": "https://cdn.pixabay.com/video/2025/02/15/258349_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/15/258349_small.jpg",
+     "page": "https://pixabay.com/videos/id-258349/",
+     "tags": "key, keyboard, black, button, character, close up, communication, computer, finger, human, get into, portable, lyrics, number, pc, press, symbol, technology, text, type, user, arrow, right, brightness",
+     "duration": 30,
+     "query": "closed laptop",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "l08 L25",
+   "candidates": [
+    {
+     "pixabay_id": 111179,
+     "url": "https://cdn.pixabay.com/video/2022/03/18/111179-689949805_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/18/111179-689949805_small.jpg",
+     "page": "https://pixabay.com/videos/id-111179/",
+     "tags": "clouds, sky, blue, white, nature, landscape",
+     "duration": 8,
+     "query": "white rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16011,
+     "url": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_small.jpg",
+     "page": "https://pixabay.com/videos/id-16011/",
+     "tags": "clouds, moutains, fog, colombia, black and white",
+     "duration": 18,
+     "query": "white rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21285,
+     "url": "https://cdn.pixabay.com/video/2019/02/11/21285-316701418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/11/21285-316701418_small.jpg",
+     "page": "https://pixabay.com/videos/id-21285/",
+     "tags": "landscape, clouds, darling, black and white, armenia",
+     "duration": 15,
+     "query": "white rat",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180776,
+     "url": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_small.jpg",
+     "page": "https://pixabay.com/videos/id-180776/",
+     "tags": "keyboard, typing, writing, pc, mouse, gamer, gaming, gaming pc",
+     "duration": 13,
+     "query": "laboratory mouse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2967,
+     "url": "https://cdn.pixabay.com/video/2016/05/02/2967-165052541_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/02/2967-165052541_small.jpg",
+     "page": "https://pixabay.com/videos/id-2967/",
+     "tags": "iphone, computer, mouse click, computing, online, communication, hand, device, mouse, click, internet, computer mouse, technology, business, office, work, job, finger, net, connection, information, tech, pushing, button, pointer, scroll, input, pc, web, white, electronic, keyboard, equipment, data, working",
+     "duration": 16,
+     "query": "laboratory mouse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 76395,
+     "url": "https://cdn.pixabay.com/video/2021/06/03/76395-559159183_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/03/76395-559159183_small.jpg",
+     "page": "https://pixabay.com/videos/id-76395/",
+     "tags": "laboratory, test, tube, chemistry, hospital, research, medical, health, analysis, chemical, treatment, liquid, diagnosis, medicine",
+     "duration": 13,
+     "query": "laboratory mouse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32117,
+     "url": "https://cdn.pixabay.com/video/2020/02/08/32117-390688028_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/08/32117-390688028_small.jpg",
+     "page": "https://pixabay.com/videos/id-32117/",
+     "tags": "hamster, hamster russian, mascot",
+     "duration": 19,
+     "query": "hamster",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 136965,
+     "url": "https://cdn.pixabay.com/video/2022/10/29/136965-765457954_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/29/136965-765457954_small.jpg",
+     "page": "https://pixabay.com/videos/id-136965/",
+     "tags": "mouse, hamster, pet, vegetable",
+     "duration": 18,
+     "query": "hamster",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
