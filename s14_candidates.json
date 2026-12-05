@@ -1,0 +1,381 @@
+{
+ "id": "s14",
+ "lines": [
+  {
+   "n": 1,
+   "text": "A black-and-white phone screen may cut almost half an hour a day.",
+   "candidates": [
+    {
+     "pixabay_id": 16011,
+     "url": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_small.jpg",
+     "page": "https://pixabay.com/videos/id-16011/",
+     "tags": "clouds, moutains, fog, colombia, black and white",
+     "duration": 18,
+     "query": "black and white phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21285,
+     "url": "https://cdn.pixabay.com/video/2019/02/11/21285-316701418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/11/21285-316701418_small.jpg",
+     "page": "https://pixabay.com/videos/id-21285/",
+     "tags": "landscape, clouds, darling, black and white, armenia",
+     "duration": 15,
+     "query": "black and white phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7951,
+     "url": "https://cdn.pixabay.com/video/2017/02/26/7951-205810607_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/26/7951-205810607_small.jpg",
+     "page": "https://pixabay.com/videos/id-7951/",
+     "tags": "snow, melt, water, cold, ice cream, nature, black, white, frost, spring",
+     "duration": 63,
+     "query": "black and white phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 261107,
+     "url": "https://cdn.pixabay.com/video/2025/02/26/261107_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/26/261107_small.jpg",
+     "page": "https://pixabay.com/videos/id-261107/",
+     "tags": "fly, personal hygiene, animal, insect, close up, nature",
+     "duration": 40,
+     "query": "person scrolling phone close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13186,
+     "url": "https://cdn.pixabay.com/video/2017/12/03/13186-246454298_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/03/13186-246454298_small.jpg",
+     "page": "https://pixabay.com/videos/id-13186/",
+     "tags": "modern photography, people, black and white",
+     "duration": 59,
+     "query": "black and white phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 254497,
+     "url": "https://cdn.pixabay.com/video/2025/01/24/254497_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/24/254497_small.jpg",
+     "page": "https://pixabay.com/videos/id-254497/",
+     "tags": "clouds, trees, sunbeams, black-and-white, landscape",
+     "duration": 10,
+     "query": "black and white phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25240,
+     "url": "https://cdn.pixabay.com/video/2019/07/14/25240-349020680_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/14/25240-349020680_small.jpg",
+     "page": "https://pixabay.com/videos/id-25240/",
+     "tags": "landscape, cloud, black and white, sky",
+     "duration": 15,
+     "query": "black and white phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215093,
+     "url": "https://cdn.pixabay.com/video/2024/06/03/215093_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/03/215093_small.jpg",
+     "page": "https://pixabay.com/videos/id-215093/",
+     "tags": "woman, model, dance, alley, sea, ocean, black and white, monochrome",
+     "duration": 17,
+     "query": "black and white phone screen",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Medical students spent one week with color and one week in grayscale.",
+   "candidates": [
+    {
+     "pixabay_id": 35453,
+     "url": "https://cdn.pixabay.com/video/2020/04/08/35453-407130965_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/08/35453-407130965_small.jpg",
+     "page": "https://pixabay.com/videos/id-35453/",
+     "tags": "education, school, library, books, student, children, study, knowledge, book, research, reading, learning, science, studying, read, ink, design, brush",
+     "duration": 18,
+     "query": "medical student studying with phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140806,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_small.jpg",
+     "page": "https://pixabay.com/videos/id-140806/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "medical student studying with phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140805,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140805-776043754_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140805-776043754_small.jpg",
+     "page": "https://pixabay.com/videos/id-140805/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 19,
+     "query": "medical student studying with phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140809,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140809-776043767_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140809-776043767_small.jpg",
+     "page": "https://pixabay.com/videos/id-140809/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 10,
+     "query": "medical student studying with phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 285881,
+     "url": "https://cdn.pixabay.com/video/2025/06/14/285881_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/14/285881_small.jpg",
+     "page": "https://pixabay.com/videos/id-285881/",
+     "tags": "itch, scratch, tree, nature, animal, forest, grass, bushes, scrub",
+     "duration": 7,
+     "query": "student in scrubs using phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6015,
+     "url": "https://cdn.pixabay.com/video/2016/10/18/6015-187893769_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/10/18/6015-187893769_small.jpg",
+     "page": "https://pixabay.com/videos/id-6015/",
+     "tags": "dummy, preparation, students, cardiologist, tests, medical equipment, medical labor personnel, medical education, medical research, health care, doctor, hospital, doctors, nurse, surgical instruments, mannequin, fictitious, cardiologists, cardiology, cardiological, hearts, cardiogram, ecg, cardiograph, graduate school, assistant, doctors office, medic, treatment, therapy, training apparatus",
+     "duration": 31,
+     "query": "medical student studying with phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35449,
+     "url": "https://cdn.pixabay.com/video/2020/04/08/35449-407130915_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/08/35449-407130915_small.jpg",
+     "page": "https://pixabay.com/videos/id-35449/",
+     "tags": "education, school, kid, study, library, books, literature, student, children, research, write, science, play, math, teacher, class",
+     "duration": 14,
+     "query": "medical student studying with phone",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "In color, about five hours forty-five a day.",
+   "candidates": [
+    {
+     "pixabay_id": 169446,
+     "url": "https://cdn.pixabay.com/video/2023/06/30/169446-841382825_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/30/169446-841382825_small.jpg",
+     "page": "https://pixabay.com/videos/id-169446/",
+     "tags": "smartphone, keyboard, typing, message, messenger, communication, mobile phone, cellphone, phone, hand, finger, online, social media, internet, app, screen",
+     "duration": 16,
+     "query": "colorful phone screen apps",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14840,
+     "url": "https://cdn.pixabay.com/video/2018/03/06/14840-258992148_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/06/14840-258992148_small.jpg",
+     "page": "https://pixabay.com/videos/id-14840/",
+     "tags": "red, flower, summer, color, colorful",
+     "duration": 5,
+     "query": "colorful phone screen apps",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2797,
+     "url": "https://cdn.pixabay.com/video/2016/04/14/2797-162896263_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/14/2797-162896263_small.jpg",
+     "page": "https://pixabay.com/videos/id-2797/",
+     "tags": "bullfinch, male, bird, nature, red, finch, spring, avian, colorful, plumage, beak, springtime, perched, birdwatching, outdoors, perching, feeding, tree, bark",
+     "duration": 14,
+     "query": "woman scrolling colorful social feed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2542,
+     "url": "https://cdn.pixabay.com/video/2016/03/21/2542-159935542_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/03/21/2542-159935542_small.jpg",
+     "page": "https://pixabay.com/videos/id-2542/",
+     "tags": "starling, feeding, garden birds, uk, bird, nature, wildlife, black, beak, wild, feed, garden, colorful, feeder, fly",
+     "duration": 18,
+     "query": "woman scrolling colorful social feed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 102404,
+     "url": "https://cdn.pixabay.com/video/2021/12/25/102404-660253795_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/25/102404-660253795_small.jpg",
+     "page": "https://pixabay.com/videos/id-102404/",
+     "tags": "butterfly, flower, insect, beautiful, monarch butterfly, feed, feeding",
+     "duration": 15,
+     "query": "woman scrolling colorful social feed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 102405,
+     "url": "https://cdn.pixabay.com/video/2021/12/25/102405-660253796_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/25/102405-660253796_small.jpg",
+     "page": "https://pixabay.com/videos/id-102405/",
+     "tags": "butterfly, flower, wings, insect, beautiful, feed, feeding, monarch butterfly",
+     "duration": 20,
+     "query": "woman scrolling colorful social feed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 174004,
+     "url": "https://cdn.pixabay.com/video/2023/07/31/174004-850361301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/31/174004-850361301_small.jpg",
+     "page": "https://pixabay.com/videos/id-174004/",
+     "tags": "woman, selfie, social networking, post, website management, communication, network, online, internet, asian",
+     "duration": 18,
+     "query": "woman scrolling colorful social feed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4352,
+     "url": "https://cdn.pixabay.com/video/2016/08/10/4352-178434910_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/10/4352-178434910_small.jpg",
+     "page": "https://pixabay.com/videos/id-4352/",
+     "tags": "roulades, cook, wrap, beef, food, beef roulades, bacon, meat rolls, regional cuisine, enjoy the meal, operation, kitchen, red, prepare, feed, hearty, tradition, yummy, flesh, meal",
+     "duration": 11,
+     "query": "woman scrolling colorful social feed",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "In gray, about five hours twenty.",
+   "candidates": [
+    {
+     "pixabay_id": 214736,
+     "url": "https://cdn.pixabay.com/video/2024/05/31/214736_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/31/214736_small.jpg",
+     "page": "https://pixabay.com/videos/id-214736/",
+     "tags": "phone, mobile security, authentication, encryption, wireless, technology",
+     "duration": 11,
+     "query": "phone screen in grayscale",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Same phone. Same apps.",
+   "candidates": [
+    {
+     "pixabay_id": 11288,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11288-229221020_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11288-229221020_small.jpg",
+     "page": "https://pixabay.com/videos/id-11288/",
+     "tags": "iphone, cellphone, for cgi, markers, smartphone, mobile, screen, app, business, device, technology, communication, electronic, modern, man, hand, holding",
+     "duration": 6,
+     "query": "hands holding smartphone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 348444,
+     "url": "https://cdn.pixabay.com/video/2026/04/23/348444_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/23/348444_small.jpg",
+     "page": "https://pixabay.com/videos/id-348444/",
+     "tags": "text, business, technology, communication, message, phone, internet, mobile, people, smartphone, person, white, texting, caucasian, design, holding, typing, lifestyle, man, information, computer, smart, hand, adult",
+     "duration": 25,
+     "query": "hands holding smartphone",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Just less color to pull them in. In short:",
+   "candidates": [
+    {
+     "pixabay_id": 258819,
+     "url": "https://cdn.pixabay.com/video/2025/02/17/258819_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/17/258819_small.jpg",
+     "page": "https://pixabay.com/videos/id-258819/",
+     "tags": "bird, pigeon, turtledove, stopped, branch, down, natural",
+     "duration": 15,
+     "query": "putting phone down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 90290,
+     "url": "https://cdn.pixabay.com/video/2021/09/30/90290-619556498_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/30/90290-619556498_small.jpg",
+     "page": "https://pixabay.com/videos/id-90290/",
+     "tags": "panda, red panda, animal, cute, furry, leaf, wolf down, hunger",
+     "duration": 18,
+     "query": "putting phone down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73710,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73710-549547408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73710-549547408_small.jpg",
+     "page": "https://pixabay.com/videos/id-73710/",
+     "tags": "woman, model, look, face, eyes, head, adult, pose, portrait, make-up, human, girl, person, shadow",
+     "duration": 26,
+     "query": "person looks up from phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73714,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73714-549547415_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73714-549547415_small.jpg",
+     "page": "https://pixabay.com/videos/id-73714/",
+     "tags": "woman, model, look, face, eyes, head, adult, pose, portrait, make-up, human, girl, person, shadow",
+     "duration": 26,
+     "query": "person looks up from phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61291,
+     "url": "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_small.jpg",
+     "page": "https://pixabay.com/videos/id-61291/",
+     "tags": "man, male, model, human, expression, adult, face, person, eyes, look, beard, mustache, portrait",
+     "duration": 15,
+     "query": "person looks up from phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 78731,
+     "url": "https://cdn.pixabay.com/video/2021/06/24/78731-567321503_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/24/78731-567321503_small.jpg",
+     "page": "https://pixabay.com/videos/id-78731/",
+     "tags": "woman, face, young, look, adult, beauty, person, head, eyes, pose, model, hair, human, emotions, fashion, style, portrait",
+     "duration": 60,
+     "query": "person looks up from phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 78730,
+     "url": "https://cdn.pixabay.com/video/2021/06/24/78730-567321509_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/24/78730-567321509_small.jpg",
+     "page": "https://pixabay.com/videos/id-78730/",
+     "tags": "woman, face, young, look, adult, beauty, person, head, eyes, pose, model, hair, human, emotions, fashion, style, portrait",
+     "duration": 39,
+     "query": "person looks up from phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2879,
+     "url": "https://cdn.pixabay.com/video/2016/04/23/2879-163914755_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/23/2879-163914755_small.jpg",
+     "page": "https://pixabay.com/videos/id-2879/",
+     "tags": "cat, pet, feline, mascot, animal, cat face, tabby, look, feline look",
+     "duration": 11,
+     "query": "person looks up from phone",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

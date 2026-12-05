@@ -1,0 +1,663 @@
+{
+ "id": "s07",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Promise your kid a prize for drawing, and they may draw less later.",
+   "candidates": [
+    {
+     "pixabay_id": 86242,
+     "url": "https://cdn.pixabay.com/video/2021/08/24/86242-591841114_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/24/86242-591841114_small.jpg",
+     "page": "https://pixabay.com/videos/id-86242/",
+     "tags": "child, drawing, kid, pencil",
+     "duration": 15,
+     "query": "child drawing with crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62524,
+     "url": "https://cdn.pixabay.com/video/2021/01/20/62524-504239033_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/20/62524-504239033_small.jpg",
+     "page": "https://pixabay.com/videos/id-62524/",
+     "tags": "pencil, drawing, girl, figure, cute, childhood, creativity, child",
+     "duration": 20,
+     "query": "child drawing with crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11283,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11283-229221012_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11283-229221012_small.jpg",
+     "page": "https://pixabay.com/videos/id-11283/",
+     "tags": "family, picture, drawing, children, kid, child, sketch, boots, rubber, yellow, together, man, hand, male, father, mother, daughter, son, weather, rain",
+     "duration": 12,
+     "query": "child drawing with crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 237643,
+     "url": "https://cdn.pixabay.com/video/2024/10/22/237643_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/22/237643_small.jpg",
+     "page": "https://pixabay.com/videos/id-237643/",
+     "tags": "trees, father, parent, girl, child, care, love, autumn, fall, baby, park, leaves, family, outdoors, nature",
+     "duration": 8,
+     "query": "child drawing with crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 114513,
+     "url": "https://cdn.pixabay.com/video/2022/04/19/114513-701051397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/19/114513-701051397_small.jpg",
+     "page": "https://pixabay.com/videos/id-114513/",
+     "tags": "fauna, bird, at, colorful, colombia",
+     "duration": 23,
+     "query": "kid coloring at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 147704,
+     "url": "https://cdn.pixabay.com/video/2023/01/23/147704-792078376_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/23/147704-792078376_small.jpg",
+     "page": "https://pixabay.com/videos/id-147704/",
+     "tags": "soccer ball, ball, kid, sports",
+     "duration": 6,
+     "query": "kid coloring at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212511,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212511_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212511_small.jpg",
+     "page": "https://pixabay.com/videos/id-212511/",
+     "tags": "child, kid, family, father, mother, people",
+     "duration": 6,
+     "query": "kid coloring at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212512,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212512_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212512_small.jpg",
+     "page": "https://pixabay.com/videos/id-212512/",
+     "tags": "child, kid, family, father, mother, people",
+     "duration": 6,
+     "query": "kid coloring at table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Preschoolers who loved drawing were split.",
+   "candidates": [
+    {
+     "pixabay_id": 215471,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215471_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215471_small.jpg",
+     "page": "https://pixabay.com/videos/id-215471/",
+     "tags": "students, classroom, education, school, learning, children, books",
+     "duration": 9,
+     "query": "preschool children drawing classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 185023,
+     "url": "https://cdn.pixabay.com/video/2023/10/14/185023-874465595_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/14/185023-874465595_small.jpg",
+     "page": "https://pixabay.com/videos/id-185023/",
+     "tags": "teacher, toddlers, preschool, measurement units, comparisons",
+     "duration": 16,
+     "query": "preschool children drawing classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215475,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215475_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215475_small.jpg",
+     "page": "https://pixabay.com/videos/id-215475/",
+     "tags": "students, class, classroom, education, school, study, knowledge, learn",
+     "duration": 10,
+     "query": "preschool children drawing classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215470,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215470_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215470_small.jpg",
+     "page": "https://pixabay.com/videos/id-215470/",
+     "tags": "teacher, students, classroom, teach, school, study, education, knowledge",
+     "duration": 11,
+     "query": "preschool children drawing classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 108694,
+     "url": "https://cdn.pixabay.com/video/2022/02/23/108694-681705382_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/23/108694-681705382_small.jpg",
+     "page": "https://pixabay.com/videos/id-108694/",
+     "tags": "flower, snowdrop, bach, early bloomer, flowers at the creek, water, spring",
+     "duration": 21,
+     "query": "kids with markers at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34474,
+     "url": "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_small.jpg",
+     "page": "https://pixabay.com/videos/id-34474/",
+     "tags": "stay at home, reading, bed, book, isolation, quarantine, covid-19, social distancing",
+     "duration": 20,
+     "query": "kids with markers at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 960,
+     "url": "https://cdn.pixabay.com/video/2015/10/12/960-142611994_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/12/960-142611994_small.jpg",
+     "page": "https://pixabay.com/videos/id-960/",
+     "tags": "painting, drawing, colors, design, brush, artist painting, artistic, decoration, watercolor, creative, summer, hand drawing, picture, hearts, love, romantic, 104695749",
+     "duration": 21,
+     "query": "preschool children drawing classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2300,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2300-157183624_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2300-157183624_small.jpg",
+     "page": "https://pixabay.com/videos/id-2300/",
+     "tags": "swinging, playground, kids, swing, childhood, fun, park, happiness, play, child, little, summer, activity, outdoors, happy, cheerful, kids playground, playing, preschooler, children, people, joy, young, boy",
+     "duration": 14,
+     "query": "preschool children drawing classroom",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Some were promised a \"Good Player\" award.",
+   "candidates": [
+    {
+     "pixabay_id": 247208,
+     "url": "https://cdn.pixabay.com/video/2024/12/17/247208_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/17/247208_small.jpg",
+     "page": "https://pixabay.com/videos/id-247208/",
+     "tags": "christmas, beautiful wallpaper, background, decor, winter, advent, ornaments, lights, star, nature, red, bokeh, season, gifts",
+     "duration": 7,
+     "query": "parent showing child a gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11543,
+     "url": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_small.jpg",
+     "page": "https://pixabay.com/videos/id-11543/",
+     "tags": "music box, carousel, music, sound, melody, peace, trust, happiness, baby, lullaby, child, small, innocent, night, sleep, present, music gift, hypnotize, peaceful, short video, love, breath, babies, horse, horses, toy, toy horse, music toy",
+     "duration": 64,
+     "query": "parent showing child a gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13948,
+     "url": "https://cdn.pixabay.com/video/2018/01/27/13948-253035808_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/01/27/13948-253035808_small.jpg",
+     "page": "https://pixabay.com/videos/id-13948/",
+     "tags": "birthday, carnival, celebration, colorful, confetti, creative, happy, holiday, a loop, loops, overlay, paper, a party, alpha channel, style, anniversary, valentine, love, valentine's day, the 14th of february, heart, a heart",
+     "duration": 5,
+     "query": "parent showing child a gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13950,
+     "url": "https://cdn.pixabay.com/video/2018/01/27/13950-253035807_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/01/27/13950-253035807_small.jpg",
+     "page": "https://pixabay.com/videos/id-13950/",
+     "tags": "background, beautiful, celebration, greetings, a heart, a loop, love, romance, brilliant, sunray, valentine, valentines, beautiful wallpaper, valentine's day, wedding",
+     "duration": 10,
+     "query": "parent showing child a gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 170134,
+     "url": "https://cdn.pixabay.com/video/2023/07/05/170134-842720330_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/05/170134-842720330_small.jpg",
+     "page": "https://pixabay.com/videos/id-170134/",
+     "tags": "baby, child, new born, infant, nap, rest",
+     "duration": 10,
+     "query": "adult handing child certificate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 303275,
+     "url": "https://cdn.pixabay.com/video/2025/09/11/303275_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/11/303275_small.jpg",
+     "page": "https://pixabay.com/videos/id-303275/",
+     "tags": "insect, mantis, child, natural",
+     "duration": 25,
+     "query": "adult handing child certificate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46881,
+     "url": "https://cdn.pixabay.com/video/2020/08/11/46881-449588602_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/11/46881-449588602_small.jpg",
+     "page": "https://pixabay.com/videos/id-46881/",
+     "tags": "boy, run, water, child",
+     "duration": 8,
+     "query": "adult handing child certificate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36722,
+     "url": "https://cdn.pixabay.com/video/2020/04/21/36722-412873602_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/21/36722-412873602_small.jpg",
+     "page": "https://pixabay.com/videos/id-36722/",
+     "tags": "child, playground, swing, play, girl",
+     "duration": 12,
+     "query": "adult handing child certificate",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Some got it as a surprise.",
+   "candidates": [
+    {
+     "pixabay_id": 37799,
+     "url": "https://cdn.pixabay.com/video/2020/05/01/37799-415200696_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/01/37799-415200696_small.jpg",
+     "page": "https://pixabay.com/videos/id-37799/",
+     "tags": "woman, person, emotions, red, sweater, girl, young, beauty, model, beautiful, look forward, surprised, beautiful wallpaper, background, black",
+     "duration": 21,
+     "query": "child surprised receiving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 134791,
+     "url": "https://cdn.pixabay.com/video/2022/10/14/134791-760686019_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/14/134791-760686019_small.jpg",
+     "page": "https://pixabay.com/videos/id-134791/",
+     "tags": "child, aeroplane, flight, game, fly, wings, nature",
+     "duration": 8,
+     "query": "child surprised receiving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36721,
+     "url": "https://cdn.pixabay.com/video/2020/04/21/36721-412873588_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/21/36721-412873588_small.jpg",
+     "page": "https://pixabay.com/videos/id-36721/",
+     "tags": "girl, bubbles, person, child",
+     "duration": 16,
+     "query": "child surprised receiving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148537,
+     "url": "https://cdn.pixabay.com/video/2023/01/30/148537-794355619_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/30/148537-794355619_small.jpg",
+     "page": "https://pixabay.com/videos/id-148537/",
+     "tags": "father, child, baby, eat, food, family",
+     "duration": 10,
+     "query": "child surprised receiving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44223,
+     "url": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_small.jpg",
+     "page": "https://pixabay.com/videos/id-44223/",
+     "tags": "happy, child, childhood, portrait, fun, happiness, kid, cute, cheerful, joy, face, young, little, smiling, smile, caucasian, boy",
+     "duration": 11,
+     "query": "happy kid opening present",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 85339,
+     "url": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/16/85339-590730585_small.jpg",
+     "page": "https://pixabay.com/videos/id-85339/",
+     "tags": "kid, bike, ride, fountain, park, fun, play, childhood, smile, happiness, people",
+     "duration": 15,
+     "query": "happy kid opening present",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41095,
+     "url": "https://cdn.pixabay.com/video/2020/06/04/41095-427876161_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/04/41095-427876161_small.jpg",
+     "page": "https://pixabay.com/videos/id-41095/",
+     "tags": "beach, play, sea, child, fun, water, joy, childhood, boy, happiness, sand, ocean, playing, summer, happy, girl, nature, baby, young, people, kid, holiday, toys, aerial",
+     "duration": 19,
+     "query": "happy kid opening present",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44224,
+     "url": "https://cdn.pixabay.com/video/2020/07/08/44224-438212573_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/08/44224-438212573_small.jpg",
+     "page": "https://pixabay.com/videos/id-44224/",
+     "tags": "child, tablet, kid, internet, young, technology, ipad, education, little, home, happy, playing, learning, caucasian, play, device, touchscreen, watching",
+     "duration": 14,
+     "query": "happy kid opening present",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Some got nothing.",
+   "candidates": [
+    {
+     "pixabay_id": 223363,
+     "url": "https://cdn.pixabay.com/video/2024/07/26/223363_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/26/223363_small.jpg",
+     "page": "https://pixabay.com/videos/id-223363/",
+     "tags": "woman, beach, relaxation, water, travel, alone, holiday, outdoors, nature",
+     "duration": 11,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180819,
+     "url": "https://cdn.pixabay.com/video/2023/09/16/180819-865216782_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/16/180819-865216782_small.jpg",
+     "page": "https://pixabay.com/videos/id-180819/",
+     "tags": "bear, black bear, alone, forest, nature",
+     "duration": 14,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 210786,
+     "url": "https://cdn.pixabay.com/video/2024/05/05/210786_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/05/210786_small.jpg",
+     "page": "https://pixabay.com/videos/id-210786/",
+     "tags": "trees, evening, clouds, sunset, sky, nature, man, walking, alone, landscape",
+     "duration": 20,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160975,
+     "url": "https://cdn.pixabay.com/video/2023/04/29/160975-824281872_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/29/160975-824281872_small.jpg",
+     "page": "https://pixabay.com/videos/id-160975/",
+     "tags": "man, walking, alone, hiking, morning, fog, haze, nature, netherlands, drenthe",
+     "duration": 27,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 223578,
+     "url": "https://cdn.pixabay.com/video/2024/07/28/223578_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/28/223578_small.jpg",
+     "page": "https://pixabay.com/videos/id-223578/",
+     "tags": "man, walking, fog, morning, scenic, sunrise, hiking, alone, drenthe, netherlands, landscape",
+     "duration": 28,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10890,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10890-226635380_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10890-226635380_small.jpg",
+     "page": "https://pixabay.com/videos/id-10890/",
+     "tags": "beach, sand, waves, rocks, nature, alone, calm, ocean, summer, sea, water",
+     "duration": 38,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160973,
+     "url": "https://cdn.pixabay.com/video/2023/04/29/160973-824281871_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/29/160973-824281871_small.jpg",
+     "page": "https://pixabay.com/videos/id-160973/",
+     "tags": "man, walking, alone, hiking, morning, fog, haze, nature, netherlands, drenthe",
+     "duration": 15,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160972,
+     "url": "https://cdn.pixabay.com/video/2023/04/29/160972-824281870_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/29/160972-824281870_small.jpg",
+     "page": "https://pixabay.com/videos/id-160972/",
+     "tags": "man, walking, alone, hiking, morning, fog, haze, nature, netherlands, drenthe",
+     "duration": 34,
+     "query": "child drawing alone quietly",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "A week or two later, the promised-prize kids drew about half as much.",
+   "candidates": [
+    {
+     "pixabay_id": 95186,
+     "url": "https://cdn.pixabay.com/video/2021/11/09/95186-644716846_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/09/95186-644716846_small.jpg",
+     "page": "https://pixabay.com/videos/id-95186/",
+     "tags": "marbles, glass sphere, multicoloured, toy, game, child's play, glass, balls, glass marbles, fun, leisure time",
+     "duration": 11,
+     "query": "child playing with toys ignoring crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1638,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1638-148614414_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1638-148614414_small.jpg",
+     "page": "https://pixabay.com/videos/id-1638/",
+     "tags": "kindergarden, hula hoop, rings, game, play, fun, toys, playing, kids, children, nursery, happy, child, girl, caucasian, childhood, friends, exercise, activity",
+     "duration": 14,
+     "query": "child playing with toys ignoring crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 112,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/112-135736238_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/112-135736238_small.jpg",
+     "page": "https://pixabay.com/videos/id-112/",
+     "tags": "yoyo, yo-yo, toy, play, blue, plastic, spinning, playing",
+     "duration": 22,
+     "query": "child playing with toys ignoring crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202749,
+     "url": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_small.jpg",
+     "page": "https://pixabay.com/videos/id-202749/",
+     "tags": "soccer field, soccer, kids, playing, netherlands, drenthe, hoogeveen",
+     "duration": 30,
+     "query": "child playing with toys ignoring crayons",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 144680,
+     "url": "https://cdn.pixabay.com/video/2022/12/29/144680-785139954_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/29/144680-785139954_small.jpg",
+     "page": "https://pixabay.com/videos/id-144680/",
+     "tags": "pigeon, bird, to walk, get away, fly, pens",
+     "duration": 22,
+     "query": "kid walking away from table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33014,
+     "url": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_small.jpg",
+     "page": "https://pixabay.com/videos/id-33014/",
+     "tags": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, ships, sailing, summer, travel, drone, with drone, from above",
+     "duration": 18,
+     "query": "kid walking away from table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8764,
+     "url": "https://cdn.pixabay.com/video/2017/04/19/8764-214077340_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/04/19/8764-214077340_small.jpg",
+     "page": "https://pixabay.com/videos/id-8764/",
+     "tags": "truck, freight, drive, away, logistics, bokeh, fade",
+     "duration": 20,
+     "query": "kid walking away from table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1383,
+     "url": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_small.jpg",
+     "page": "https://pixabay.com/videos/id-1383/",
+     "tags": "airport, slide, slider, passengers, plane, gate, waiting, sitting, glass, reflection, walking, people, route, journey, trip, vacation, i waiting area",
+     "duration": 7,
+     "query": "kid walking away from table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "The surprise award did no harm.",
+   "candidates": [
+    {
+     "pixabay_id": 24449,
+     "url": "https://cdn.pixabay.com/video/2019/06/15/24449-342737501_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/15/24449-342737501_small.jpg",
+     "page": "https://pixabay.com/videos/id-24449/",
+     "tags": "painting, eagle, drawing, art, sketch, sketchbook",
+     "duration": 41,
+     "query": "girl drawing happily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117096,
+     "url": "https://cdn.pixabay.com/video/2022/05/16/117096-710564019_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/16/117096-710564019_small.jpg",
+     "page": "https://pixabay.com/videos/id-117096/",
+     "tags": "girl, beach, sunset, ocean, sea",
+     "duration": 25,
+     "query": "girl drawing happily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2303,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2303-157183648_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2303-157183648_small.jpg",
+     "page": "https://pixabay.com/videos/id-2303/",
+     "tags": "whiteboard, sketch, planning, business, strategy, plan, office, people, development, idea, hand drawing, vision, drawing, solution, creative, project, brainstorming, marketing, chalkboard, businessman, creativity, diagram, bokeh, blur",
+     "duration": 15,
+     "query": "girl drawing happily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43850,
+     "url": "https://cdn.pixabay.com/video/2020/07/04/43850-437611820_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/04/43850-437611820_small.jpg",
+     "page": "https://pixabay.com/videos/id-43850/",
+     "tags": "children, waltz, dance, girl, boy",
+     "duration": 34,
+     "query": "girl drawing happily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 125310,
+     "url": "https://cdn.pixabay.com/video/2022/07/24/125310-733046613_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/24/125310-733046613_small.jpg",
+     "page": "https://pixabay.com/videos/id-125310/",
+     "tags": "kids, game, smiles, fun, boy, girl, family, team, friendship, caf\u00e9",
+     "duration": 6,
+     "query": "boy coloring smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21827,
+     "url": "https://cdn.pixabay.com/video/2019/03/07/21827-336300898_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/07/21827-336300898_small.jpg",
+     "page": "https://pixabay.com/videos/id-21827/",
+     "tags": "boy, jump, dance, man, person, dancing, play",
+     "duration": 6,
+     "query": "boy coloring smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36724,
+     "url": "https://cdn.pixabay.com/video/2020/04/21/36724-412873613_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/21/36724-412873613_small.jpg",
+     "page": "https://pixabay.com/videos/id-36724/",
+     "tags": "children, playground, girl, boy, play",
+     "duration": 10,
+     "query": "boy coloring smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123389,
+     "url": "https://cdn.pixabay.com/video/2022/07/07/123389-727993827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/07/123389-727993827_small.jpg",
+     "page": "https://pixabay.com/videos/id-123389/",
+     "tags": "boy, meditation, yoga, mountains, beads, prayer, nature",
+     "duration": 8,
+     "query": "boy coloring smiling",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Remember:",
+   "candidates": [
+    {
+     "pixabay_id": 169588,
+     "url": "https://cdn.pixabay.com/video/2023/07/01/169588-841557038_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/01/169588-841557038_small.jpg",
+     "page": "https://pixabay.com/videos/id-169588/",
+     "tags": "pool, child, woman, water, entertainment, holiday",
+     "duration": 6,
+     "query": "child picking up crayon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 227137,
+     "url": "https://cdn.pixabay.com/video/2024/08/18/227137_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/18/227137_small.jpg",
+     "page": "https://pixabay.com/videos/id-227137/",
+     "tags": "seafood, food, meal, table, dinner",
+     "duration": 66,
+     "query": "crayons on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 269445,
+     "url": "https://cdn.pixabay.com/video/2025/04/02/269445_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/02/269445_small.jpg",
+     "page": "https://pixabay.com/videos/id-269445/",
+     "tags": "watercourse, water, blossoms, on the water, bach, nature",
+     "duration": 33,
+     "query": "crayons on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1230,
+     "url": "https://cdn.pixabay.com/video/2015/10/31/1230-144234732_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/31/1230-144234732_small.jpg",
+     "page": "https://pixabay.com/videos/id-1230/",
+     "tags": "strawberries, picking, field, fruit, harvest, person, berry, sweet, healthy, red, organic, fresh, food, summer, delicious, tasty, nature, agriculture, nutrition, farm, plant, country, vitamin, farm field, season, ripe, 132644018",
+     "duration": 12,
+     "query": "child picking up crayon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 567,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/567-137189521_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/567-137189521_small.jpg",
+     "page": "https://pixabay.com/videos/id-567/",
+     "tags": "nursery, toys, baby, mobile, child, newborn, birth, offspring, cradle, 84299395",
+     "duration": 13,
+     "query": "child picking up crayon",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

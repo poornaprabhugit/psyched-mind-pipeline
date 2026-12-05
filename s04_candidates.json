@@ -1,0 +1,779 @@
+{
+ "id": "s04",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Picture your favorite chocolate.",
+   "candidates": [
+    {
+     "pixabay_id": 212453,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212453_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212453_small.jpg",
+     "page": "https://pixabay.com/videos/id-212453/",
+     "tags": "flowers, tulips, petals, yellow, golden, close up, springtime, season, green, gold, blossom, grass, field, garden, beauty, summer, bloom, spring",
+     "duration": 20,
+     "query": "chocolate bar close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151629,
+     "url": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_small.jpg",
+     "page": "https://pixabay.com/videos/id-151629/",
+     "tags": "rain, raindrops, close-up, spring, heavy rain",
+     "duration": 30,
+     "query": "chocolate bar close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17285,
+     "url": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_small.jpg",
+     "page": "https://pixabay.com/videos/id-17285/",
+     "tags": "wheat, wheat field, nature, agriculture, field, summer, grain, cereals, cornfield, spike, plant, close up, staple food, wheat grains, yellow, wind, wind blowing through wheat",
+     "duration": 28,
+     "query": "chocolate bar close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126334,
+     "url": "https://cdn.pixabay.com/video/2022/08/01/126334-735976704_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/01/126334-735976704_small.jpg",
+     "page": "https://pixabay.com/videos/id-126334/",
+     "tags": "bar, boats, applause, cocktail, drink, feast, restaurant, woman",
+     "duration": 5,
+     "query": "woman holding chocolate bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 552,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_small.jpg",
+     "page": "https://pixabay.com/videos/id-552/",
+     "tags": "hands, support, marriage, love, romance, together, romantic, touch, fingers, husband, wife, man, woman, couple, gentle, holding hands, 124022428",
+     "duration": 4,
+     "query": "woman holding chocolate bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32387,
+     "url": "https://cdn.pixabay.com/video/2020/02/15/32387-392248830_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/15/32387-392248830_small.jpg",
+     "page": "https://pixabay.com/videos/id-32387/",
+     "tags": "woman, young, beautiful, expression, style, modeling, experience, exclusive, the best, interesting, exotic, people, queen, top, options, black, blue, skin, chocolate",
+     "duration": 44,
+     "query": "woman holding chocolate bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 283533,
+     "url": "https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/03/283533_small.jpg",
+     "page": "https://pixabay.com/videos/id-283533/",
+     "tags": "wave, breaking, sea, ocean, water, coast, slow motion, slowmo",
+     "duration": 40,
+     "query": "breaking chocolate bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160767,
+     "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_small.jpg",
+     "page": "https://pixabay.com/videos/id-160767/",
+     "tags": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+     "duration": 10,
+     "query": "breaking chocolate bar",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Now imagine a week without it.",
+   "candidates": [
+    {
+     "pixabay_id": 45711,
+     "url": "https://cdn.pixabay.com/video/2020/07/27/45711-446485467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/27/45711-446485467_small.jpg",
+     "page": "https://pixabay.com/videos/id-45711/",
+     "tags": "run, field, man, person, run away, wind",
+     "duration": 9,
+     "query": "woman pushing away chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1632,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1632-148614391_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1632-148614391_small.jpg",
+     "page": "https://pixabay.com/videos/id-1632/",
+     "tags": "country girl, gate, countryside, farm, girl, woman, walking, legs, country, fence, rural, wooden, young, caucasian, exit, leaving, walking away",
+     "duration": 15,
+     "query": "woman pushing away chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2302,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2302-157183630_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2302-157183630_small.jpg",
+     "page": "https://pixabay.com/videos/id-2302/",
+     "tags": "walking away, feet, legs, walk, rain, pavement, going, raindrops",
+     "duration": 12,
+     "query": "woman pushing away chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117293,
+     "url": "https://cdn.pixabay.com/video/2022/05/17/117293-711039354_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/17/117293-711039354_small.jpg",
+     "page": "https://pixabay.com/videos/id-117293/",
+     "tags": "rabbit, field hare, field, run away, escape, animal, nature, curious, anxious, fear, hop away, voltage, wildlife, runs, hops, rodent, looks, observed",
+     "duration": 17,
+     "query": "woman pushing away chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11230,
+     "url": "https://cdn.pixabay.com/video/2017/08/08/11230-228904636_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/08/11230-228904636_small.jpg",
+     "page": "https://pixabay.com/videos/id-11230/",
+     "tags": "onion, cut, hands, knife, cook, prepare, food, kitchen, close-up",
+     "duration": 14,
+     "query": "closing kitchen cupboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213748,
+     "url": "https://cdn.pixabay.com/video/2024/05/26/213748_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/26/213748_small.jpg",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "tags": "egg, food, protein, breakfast, healthy, kitchen",
+     "duration": 10,
+     "query": "closing kitchen cupboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 128186,
+     "url": "https://cdn.pixabay.com/video/2022/08/17/128186-740906939_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/17/128186-740906939_small.jpg",
+     "page": "https://pixabay.com/videos/id-128186/",
+     "tags": "corn, roasted, cooking, kitchen, food",
+     "duration": 12,
+     "query": "closing kitchen cupboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1498,
+     "url": "https://cdn.pixabay.com/video/2015/12/03/1498-147827932_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/03/1498-147827932_small.jpg",
+     "page": "https://pixabay.com/videos/id-1498/",
+     "tags": "cooking, wok, squid, kitchen, food, food preparation",
+     "duration": 14,
+     "query": "closing kitchen cupboard",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Students split into three groups for a week.",
+   "candidates": [
+    {
+     "pixabay_id": 90933,
+     "url": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_small.jpg",
+     "page": "https://pixabay.com/videos/id-90933/",
+     "tags": "hanover, campus, leibniz university hannover, guelph castle, historical, architecture, campus welfengarten, building",
+     "duration": 23,
+     "query": "university students talking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 378586,
+     "url": "https://cdn.pixabay.com/video/2026/09/24/378586_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/24/378586_small.jpg",
+     "page": "https://pixabay.com/videos/id-378586/",
+     "tags": "drone, aerial, mcewan hall, bristo square, city, edinburgh, uk, student, university, campus, cityscape, 4k drone, panning shot, academic building, college, campus life, architecture, castle, edinburgh old town, sky, 4k drone view, wide landscape, dome, blue dome, tourism",
+     "duration": 10,
+     "query": "university students talking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32708,
+     "url": "https://cdn.pixabay.com/video/2020/02/22/32708-394004598_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/22/32708-394004598_small.jpg",
+     "page": "https://pixabay.com/videos/id-32708/",
+     "tags": "vietnam university, kien giang university, student, building, education, build, kien giang province, vietnam, Vietnam, Kien Giang, Binh An",
+     "duration": 36,
+     "query": "university students talking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26666,
+     "url": "https://cdn.pixabay.com/video/2019/09/08/26666-359268463_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/08/26666-359268463_small.jpg",
+     "page": "https://pixabay.com/videos/id-26666/",
+     "tags": "shanghai jiao tong university, jiaotong university, delay, new ceremony, students, people",
+     "duration": 9,
+     "query": "university students talking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 114945,
+     "url": "https://cdn.pixabay.com/video/2022/04/24/114945-702640230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/24/114945-702640230_small.jpg",
+     "page": "https://pixabay.com/videos/id-114945/",
+     "tags": "male, person, friends, people, girl, group, together, school, boy, students, happy, young, student, education, class, sitting, fun, student group, outdoors, students in classroom, outdoor, cheerful, asian, studying",
+     "duration": 11,
+     "query": "group of students sitting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132048,
+     "url": "https://cdn.pixabay.com/video/2022/09/21/132048-752333809_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/21/132048-752333809_small.jpg",
+     "page": "https://pixabay.com/videos/id-132048/",
+     "tags": "lesson, class, education, classroom, kindergarten, learning, listening, color, colour, attentive, sitting, elementary, teacher, group, smiling, childhood, boy, paying, adult, student, library, occupation, child, happy, cheerful",
+     "duration": 15,
+     "query": "group of students sitting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 206779,
+     "url": "https://cdn.pixabay.com/video/2024/04/03/206779_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/03/206779_small.jpg",
+     "page": "https://pixabay.com/videos/id-206779/",
+     "tags": "people, group, students, classmates, school",
+     "duration": 17,
+     "query": "group of students sitting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 248340,
+     "url": "https://cdn.pixabay.com/video/2024/12/23/248340_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/23/248340_small.jpg",
+     "page": "https://pixabay.com/videos/id-248340/",
+     "tags": "seagulls, birds, group, sitting, flying, water bird, white, plumage, wildlife",
+     "duration": 25,
+     "query": "group of students sitting",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "One gave up chocolate.",
+   "candidates": [
+    {
+     "pixabay_id": 233024,
+     "url": "https://cdn.pixabay.com/video/2024/09/24/233024_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/24/233024_small.jpg",
+     "page": "https://pixabay.com/videos/id-233024/",
+     "tags": "pie, fruit pie, dessert, coffee, cup",
+     "duration": 12,
+     "query": "woman says no to dessert",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 370568,
+     "url": "https://cdn.pixabay.com/video/2026/08/14/370568_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/14/370568_small.jpg",
+     "page": "https://pixabay.com/videos/id-370568/",
+     "tags": "man, say, waterfall",
+     "duration": 11,
+     "query": "woman says no to dessert",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 258562,
+     "url": "https://cdn.pixabay.com/video/2025/02/16/258562_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/16/258562_small.jpg",
+     "page": "https://pixabay.com/videos/id-258562/",
+     "tags": "cake, baker, dessert, decoration",
+     "duration": 18,
+     "query": "woman says no to dessert",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 252951,
+     "url": "https://cdn.pixabay.com/video/2025/01/16/252951_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/16/252951_small.jpg",
+     "page": "https://pixabay.com/videos/id-252951/",
+     "tags": "ice cream, meal, dessert, yummy, food, cute, sin",
+     "duration": 12,
+     "query": "woman says no to dessert",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35005,
+     "url": "https://cdn.pixabay.com/video/2020/04/04/35005-405620753_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/04/35005-405620753_small.jpg",
+     "page": "https://pixabay.com/videos/id-35005/",
+     "tags": "hand sanitizer, sanitizer, hygiene, washing, hand",
+     "duration": 23,
+     "query": "hand refusing sweets",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33742,
+     "url": "https://cdn.pixabay.com/video/2020/03/15/33742-398256907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/15/33742-398256907_small.jpg",
+     "page": "https://pixabay.com/videos/id-33742/",
+     "tags": "wash your hands, water, soap, water tap, hygiene, hand, clean, hand washing, bathroom sink, coronavirus",
+     "duration": 32,
+     "query": "hand refusing sweets",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131615,
+     "url": "https://cdn.pixabay.com/video/2022/09/17/131615-750742396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/17/131615-750742396_small.jpg",
+     "page": "https://pixabay.com/videos/id-131615/",
+     "tags": "hand, field, grass, running through crops, relax, green, beautiful, nature",
+     "duration": 20,
+     "query": "hand refusing sweets",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107242,
+     "url": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_small.jpg",
+     "page": "https://pixabay.com/videos/id-107242/",
+     "tags": "ink, pen, retro, nostalgia, typewriter, book, paris, antique, hand writing",
+     "duration": 9,
+     "query": "hand refusing sweets",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "One got two pounds of it.",
+   "candidates": [
+    {
+     "pixabay_id": 9741,
+     "url": "https://cdn.pixabay.com/video/2017/06/09/9741-221158551_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/09/9741-221158551_small.jpg",
+     "page": "https://pixabay.com/videos/id-9741/",
+     "tags": "clouds, home from a bar, house",
+     "duration": 12,
+     "query": "pile of chocolate bars",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 348214,
+     "url": "https://cdn.pixabay.com/video/2026/04/22/348214_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/22/348214_small.jpg",
+     "page": "https://pixabay.com/videos/id-348214/",
+     "tags": "animal, nature, beautiful, bird, multicoloured, bar, forest",
+     "duration": 10,
+     "query": "pile of chocolate bars",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 69546,
+     "url": "https://cdn.pixabay.com/video/2021/03/31/69546-533374239_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/31/69546-533374239_small.jpg",
+     "page": "https://pixabay.com/videos/id-69546/",
+     "tags": "coffee, bar tender, coffee maker, grains, preparation",
+     "duration": 9,
+     "query": "pile of chocolate bars",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36473,
+     "url": "https://cdn.pixabay.com/video/2020/04/18/36473-411342209_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/18/36473-411342209_small.jpg",
+     "page": "https://pixabay.com/videos/id-36473/",
+     "tags": "landfill, drone, trash, waste, garbage, recycling, pollution, plastic, disposal, junk, rubbish, environment, icon, litter, reuse, paper, pencil, mountain, pile, renewable, energy, travel, earth day",
+     "duration": 16,
+     "query": "pile of chocolate bars",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11721,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11721-231759067_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11721-231759067_small.jpg",
+     "page": "https://pixabay.com/videos/id-11721/",
+     "tags": "full moon, night, spooky, woods, forest, moon, moonlight, dark, darkness, ghosts",
+     "duration": 29,
+     "query": "box full of chocolates",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216568,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216568_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216568_small.jpg",
+     "page": "https://pixabay.com/videos/id-216568/",
+     "tags": "man, box, boxer, gloves, sport, training",
+     "duration": 8,
+     "query": "box full of chocolates",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 52101,
+     "url": "https://cdn.pixabay.com/video/2020/10/11/52101-467180032_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/10/11/52101-467180032_small.jpg",
+     "page": "https://pixabay.com/videos/id-52101/",
+     "tags": "boxer, athlete, gloves, box, fighting, mma, boxing, fitness",
+     "duration": 9,
+     "query": "box full of chocolates",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 65672,
+     "url": "https://cdn.pixabay.com/video/2021/02/19/65672-515351571_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/19/65672-515351571_small.jpg",
+     "page": "https://pixabay.com/videos/id-65672/",
+     "tags": "honey, honey bees, honey box, crate, farm",
+     "duration": 52,
+     "query": "box full of chocolates",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "One got no rules.",
+   "candidates": [
+    {
+     "pixabay_id": 131989,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_small.jpg",
+     "page": "https://pixabay.com/videos/id-131989/",
+     "tags": "to write, to study, work, desk, office, feel, men, task, issue, student, school",
+     "duration": 19,
+     "query": "student eating snack at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122229,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_small.jpg",
+     "page": "https://pixabay.com/videos/id-122229/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "student eating snack at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122230,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_small.jpg",
+     "page": "https://pixabay.com/videos/id-122230/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 11,
+     "query": "student eating snack at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11691,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11691-231758938_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11691-231758938_small.jpg",
+     "page": "https://pixabay.com/videos/id-11691/",
+     "tags": "cola, chicken, wings, food, fast, meat, snack, meal, french, fastfood, menu, fried, eating, fries, cup, sauce, restaurant, ketchup, lettuce, set",
+     "duration": 31,
+     "query": "student eating snack at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47886,
+     "url": "https://cdn.pixabay.com/video/2020/08/23/47886-452144015_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/23/47886-452144015_small.jpg",
+     "page": "https://pixabay.com/videos/id-47886/",
+     "tags": "man, walking, alone, single, hiking, forest, young, nature, landscape, green, summer, environment, grass, tree, garden, spring, clouds, flower, field",
+     "duration": 28,
+     "query": "young man walking with snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212477,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212477_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212477_small.jpg",
+     "page": "https://pixabay.com/videos/id-212477/",
+     "tags": "man, walking, trees, forest, alone, nature, netherlands, landscape",
+     "duration": 15,
+     "query": "young man walking with snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245583,
+     "url": "https://cdn.pixabay.com/video/2024/12/08/245583_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/08/245583_small.jpg",
+     "page": "https://pixabay.com/videos/id-245583/",
+     "tags": "man, kefalonia, greece, island, walking, alone, landscape",
+     "duration": 22,
+     "query": "young man walking with snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212474,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212474_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212474_small.jpg",
+     "page": "https://pixabay.com/videos/id-212474/",
+     "tags": "man, walking, forest, alone, trees, nature, netherlands, landscape",
+     "duration": 10,
+     "query": "young man walking with snack",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Then everyone ate a piece.",
+   "candidates": [
+    {
+     "pixabay_id": 2717,
+     "url": "https://cdn.pixabay.com/video/2016/04/05/2717-161687558_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/05/2717-161687558_small.jpg",
+     "page": "https://pixabay.com/videos/id-2717/",
+     "tags": "squirrel, head, grey squirrel, eating, feeding, bird feeder, wildlife, fur, nature, wild, brown, gray, grey, paws, rodent, ears, eyes, legs, mouth, seeds, sunflower, tree, cute, outdoors",
+     "duration": 25,
+     "query": "woman eating piece of chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25230,
+     "url": "https://cdn.pixabay.com/video/2019/07/14/25230-349020656_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/14/25230-349020656_small.jpg",
+     "page": "https://pixabay.com/videos/id-25230/",
+     "tags": "nature, birds, eating, tree",
+     "duration": 15,
+     "query": "woman eating piece of chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 153806,
+     "url": "https://cdn.pixabay.com/video/2023/03/08/153806-806178180_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/08/153806-806178180_small.jpg",
+     "page": "https://pixabay.com/videos/id-153806/",
+     "tags": "flower, pastry shop, tasty, breakfast, kitchen, sweet, cream, to eat, floret, chocolate",
+     "duration": 11,
+     "query": "woman eating piece of chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 358447,
+     "url": "https://cdn.pixabay.com/video/2026/06/14/358447_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/06/14/358447_small.jpg",
+     "page": "https://pixabay.com/videos/id-358447/",
+     "tags": "squirrel, mammal, animal, wildlife, nature, wild, eating, pinecone",
+     "duration": 30,
+     "query": "woman eating piece of chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44572,
+     "url": "https://cdn.pixabay.com/video/2020/07/13/44572-439924977_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/13/44572-439924977_small.jpg",
+     "page": "https://pixabay.com/videos/id-44572/",
+     "tags": "china, tea co, tea culture, purple clay teapot, tea cup, poetry, zen, the buddha system, tasting, drink tea, man, chinese, chinese man, classical poetry, a collection of poems, chinese traditional culture, artistic conception, beautiful, chinese aesthetics, bonsai, poetry clothing, the poem means, hanfu",
+     "duration": 41,
+     "query": "man tasting chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man tasting chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181376,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_small.jpg",
+     "page": "https://pixabay.com/videos/id-181376/",
+     "tags": "boat, man, fishing boat, wooden boat, water, lake, mountains, landscape, zille, hallst\u00e4ttersee, hallstatt, austria",
+     "duration": 15,
+     "query": "man tasting chocolate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44571,
+     "url": "https://cdn.pixabay.com/video/2020/07/13/44571-439924966_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/13/44571-439924966_small.jpg",
+     "page": "https://pixabay.com/videos/id-44571/",
+     "tags": "china, tea co, tea culture, purple clay teapot, blue and white porcelain, tea cup, poetry, zen, the buddha system, tasting, drink tea, man, chinese, chinese people, classical poetry, a collection of poems, chinese traditional culture, chinese aesthetics, bonsai, poetry clothing, the poem means, hanfu, read the poem, read",
+     "duration": 29,
+     "query": "man tasting chocolate",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "The ones who gave it up enjoyed it most, and felt better.",
+   "candidates": [
+    {
+     "pixabay_id": 254787,
+     "url": "https://cdn.pixabay.com/video/2025/01/26/254787_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/26/254787_small.jpg",
+     "page": "https://pixabay.com/videos/id-254787/",
+     "tags": "mountain, evening adventure, clouds, sky, enjoying nature, amazing nature, hike, wanderlust, beautiful, mountain air, outdoors, bavaria, eibsee, upper bavaria, alpine panorama, landscape",
+     "duration": 12,
+     "query": "woman enjoying chocolate eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eye shadows, eyelashes, makeup, woman, face, beauty, skin, women, appearance",
+     "duration": 6,
+     "query": "woman enjoying chocolate eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 176207,
+     "url": "https://cdn.pixabay.com/video/2023/08/15/176207-855196216_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/15/176207-855196216_small.jpg",
+     "page": "https://pixabay.com/videos/id-176207/",
+     "tags": "bird, pelican, eye, beak, animal, close up",
+     "duration": 9,
+     "query": "woman enjoying chocolate eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 135138,
+     "url": "https://cdn.pixabay.com/video/2022/10/16/135138-761273464_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/16/135138-761273464_small.jpg",
+     "page": "https://pixabay.com/videos/id-135138/",
+     "tags": "horror, ghostly, fear, eyes, woman, anxious, dark",
+     "duration": 14,
+     "query": "woman enjoying chocolate eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11616,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11616-231571907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11616-231571907_small.jpg",
+     "page": "https://pixabay.com/videos/id-11616/",
+     "tags": "cooking, honey, pork, meat, belly pork, food, sweet, kitchen, fresh, cuisine, homemade, ingredient, eating, meal, traditional, tasty, nutrition, cha",
+     "duration": 55,
+     "query": "smiling woman eating sweet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11612,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11612-231571889_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11612-231571889_small.jpg",
+     "page": "https://pixabay.com/videos/id-11612/",
+     "tags": "slicing, peppers, sweet, food, fresh, vegetable, healthy, slice, ingredient, meal, red, vegetarian, cooking, kitchen, green, spice, raw, gourmet, organic, ripe, dinner, tasty, cut, spicy, nutrition, eating",
+     "duration": 57,
+     "query": "smiling woman eating sweet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 951,
+     "url": "https://cdn.pixabay.com/video/2015/10/12/951-142236639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/12/951-142236639_small.jpg",
+     "page": "https://pixabay.com/videos/id-951/",
+     "tags": "pancakes, breakfast, plate, food, meal, sweet, morning, healthy, homemade, dessert, stack, delicious, tasty, hot, fresh, round, eating, snack, baked, pastry, preparation, 142026319",
+     "duration": 6,
+     "query": "smiling woman eating sweet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33631,
+     "url": "https://cdn.pixabay.com/video/2020/03/13/33631-398856295_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/13/33631-398856295_small.jpg",
+     "page": "https://pixabay.com/videos/id-33631/",
+     "tags": "child, child smiling, baby, kid, happy, smile, childhood, person, little, children, cheerful, girl, happiness, female, cute, family, smiling, laugh, playing",
+     "duration": 30,
+     "query": "smiling woman eating sweet",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "The two-pound group? No better. So:",
+   "candidates": [
+    {
+     "pixabay_id": 47139,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_small.jpg",
+     "page": "https://pixabay.com/videos/id-47139/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress",
+     "duration": 18,
+     "query": "man eating chocolate bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21963,
+     "url": "https://cdn.pixabay.com/video/2019/03/12/21963-323495886_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/12/21963-323495886_small.jpg",
+     "page": "https://pixabay.com/videos/id-21963/",
+     "tags": "nature, birds, parrots, parakeets, tree, eating",
+     "duration": 15,
+     "query": "man eating chocolate bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123027,
+     "url": "https://cdn.pixabay.com/video/2022/07/03/123027-726548100_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/03/123027-726548100_small.jpg",
+     "page": "https://pixabay.com/videos/id-123027/",
+     "tags": "elephant, trunk, tusk, eating, grass, zoo",
+     "duration": 22,
+     "query": "man eating chocolate bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 153969,
+     "url": "https://cdn.pixabay.com/video/2023/03/09/153969-806571964_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/09/153969-806571964_small.jpg",
+     "page": "https://pixabay.com/videos/id-153969/",
+     "tags": "lemur, fruit, eating, ruffed, animal, madagascar",
+     "duration": 5,
+     "query": "man eating chocolate bored",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 49395,
+     "url": "https://cdn.pixabay.com/video/2020/09/08/49395-459436810_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/08/49395-459436810_small.jpg",
+     "page": "https://pixabay.com/videos/id-49395/",
+     "tags": "girl, drawing, colors, paper, table, school, kindergarten, kids, draw",
+     "duration": 18,
+     "query": "chocolate wrappers on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 118497,
+     "url": "https://cdn.pixabay.com/video/2022/05/28/118497-715426654_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/28/118497-715426654_small.jpg",
+     "page": "https://pixabay.com/videos/id-118497/",
+     "tags": "ethnographic museum, trees on the roof, meadow, grass, city, grass on the roof, curved square, hungary, budapest",
+     "duration": 15,
+     "query": "chocolate wrappers on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8389,
+     "url": "https://cdn.pixabay.com/video/2017/03/15/8389-208562373_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/15/8389-208562373_small.jpg",
+     "page": "https://pixabay.com/videos/id-8389/",
+     "tags": "candle, macro, burn, tea light, wooden table",
+     "duration": 53,
+     "query": "chocolate wrappers on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253475,
+     "url": "https://cdn.pixabay.com/video/2025/01/19/253475_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/19/253475_small.jpg",
+     "page": "https://pixabay.com/videos/id-253475/",
+     "tags": "sunrise, fog, mist, fog ceiling, nature, landscape, on the wisenberg",
+     "duration": 30,
+     "query": "chocolate wrappers on table",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

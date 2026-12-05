@@ -1,0 +1,427 @@
+{
+ "id": "s08",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Look at the phone in your hand.",
+   "candidates": [
+    {
+     "pixabay_id": 387303,
+     "url": "https://cdn.pixabay.com/video/2026/11/05/387303_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/05/387303_small.jpg",
+     "page": "https://pixabay.com/videos/id-387303/",
+     "tags": "smartphone, texting, hands, mobile phone, typing, text message, messaging, communication, phone, close up, mobile communication, smartphone usage, digital communication, chatting, technology, holding phone, sending message, social media, mobile device, sms, wireless, digital lifestyle, communication technology, touch screen",
+     "duration": 14,
+     "query": "hand holding smartphone close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 101795,
+     "url": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_small.jpg",
+     "page": "https://pixabay.com/videos/id-101795/",
+     "tags": "cigarette, tobacco, smoke, smoking, hand, addiction, burning, holding",
+     "duration": 9,
+     "query": "hand holding smartphone close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61702,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_small.jpg",
+     "page": "https://pixabay.com/videos/id-61702/",
+     "tags": "woman, television, watch, quarantine, home, human, portrait, epidemic, disease, relax, covid-19, virus, health, corona, at home, comfortable, screen, night, winter, cold, flu",
+     "duration": 22,
+     "query": "person holding phone looking at screen",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Over three hundred people ate out with friends or family.",
+   "candidates": [
+    {
+     "pixabay_id": 3625,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_small.jpg",
+     "page": "https://pixabay.com/videos/id-3625/",
+     "tags": "running sushi, sushi, japanese food, food, fish, asian, meal, restaurant, rice, seafood, cuisine, sashimi, traditional, salmon, dish, dinner, rolls, gourmet, diet, wasabi, culture, ginger, culinary, healthy, eat, tradition, sauce, shrimp, tuna, raw",
+     "duration": 17,
+     "query": "friends eating at restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7457,
+     "url": "https://cdn.pixabay.com/video/2017/01/20/7457-200336830_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/20/7457-200336830_small.jpg",
+     "page": "https://pixabay.com/videos/id-7457/",
+     "tags": "chicken, grill, bbq, roasted, food, meat, grilled, dinner, lunch, fresh, eating, restaurant, delicious, natural, rustic, hot, tasty, brown",
+     "duration": 16,
+     "query": "friends eating at restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11638,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11638-231758689_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11638-231758689_small.jpg",
+     "page": "https://pixabay.com/videos/id-11638/",
+     "tags": "chop, vegetables, food, cooking, kitchen, meal, dinner, healthy, cuisine, chopping, vegetarian, preparation, knife, fresh, cutting, meat, cook, board, recipe, diet, nutrition, table, pepper, restaurant, ingredient, eating, rustic, woman, green",
+     "duration": 60,
+     "query": "friends eating at restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14127,
+     "url": "https://cdn.pixabay.com/video/2018/02/05/14127-254487714_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/05/14127-254487714_small.jpg",
+     "page": "https://pixabay.com/videos/id-14127/",
+     "tags": "food, kitchen, meat, cooking, nutrition, a restaurant, knife, dinner",
+     "duration": 17,
+     "query": "family dinner at restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 227131,
+     "url": "https://cdn.pixabay.com/video/2024/08/18/227131_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/18/227131_small.jpg",
+     "page": "https://pixabay.com/videos/id-227131/",
+     "tags": "fried chicken, chicken, food, fried, meal, rooster, lunch, dinner, meat, restaurant, delicious",
+     "duration": 10,
+     "query": "family dinner at restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6410,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6410-191719118_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6410-191719118_small.jpg",
+     "page": "https://pixabay.com/videos/id-6410/",
+     "tags": "glass, restaurant, table setting, table, dinner, food, drink, lunch, beautiful wallpaper, bar, bokeh, blur, background",
+     "duration": 23,
+     "query": "family dinner at restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3132,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_small.jpg",
+     "page": "https://pixabay.com/videos/id-3132/",
+     "tags": "work space, meeting, startup, notebook, laptops, teamwork, office, corporate, communication, people, computer, internet, businessman, professional, group, coworking, network, brainstorming, conference, discussion, table, seminar",
+     "duration": 33,
+     "query": "group of friends at cafe table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 236256,
+     "url": "https://cdn.pixabay.com/video/2024/10/13/236256_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/13/236256_small.jpg",
+     "page": "https://pixabay.com/videos/id-236256/",
+     "tags": "coffee, cup, cafe, caffeine, colombia, drink, smell, breakfast, clock, hot, cappuccino, magazine, roast, beans, process",
+     "duration": 7,
+     "query": "group of friends at cafe table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Half kept their phones on the table.",
+   "candidates": [
+    {
+     "pixabay_id": 267473,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267473_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267473_small.jpg",
+     "page": "https://pixabay.com/videos/id-267473/",
+     "tags": "snowdrop, flower, spring, nature, at the river, on the watercourse, blossoms, harbinger of spring, early bloomer, m\u00e4rzenbecher",
+     "duration": 39,
+     "query": "friends at dinner looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 336532,
+     "url": "https://cdn.pixabay.com/video/2026/02/24/336532_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/02/24/336532_small.jpg",
+     "page": "https://pixabay.com/videos/id-336532/",
+     "tags": "m\u00e4rzenbecher, spring flower, spring, plant, at the river, fruehlingsknotenblume, leucojum vernum, maerzgloeckchen, big snowdrop",
+     "duration": 41,
+     "query": "friends at dinner looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131985,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131985-751915283_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131985-751915283_small.jpg",
+     "page": "https://pixabay.com/videos/id-131985/",
+     "tags": "beach, relaxing, meditation, waves, sky, sunset, sea of galilee, tiberias, tiberias at sunset",
+     "duration": 14,
+     "query": "friends at dinner looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25613,
+     "url": "https://cdn.pixabay.com/video/2019/07/29/25613-351374234_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/29/25613-351374234_small.jpg",
+     "page": "https://pixabay.com/videos/id-25613/",
+     "tags": "lunar eclipse, moon, night, partial lunar eclipse, at night, clouds, heaven, mystical, time lapse, timelapse",
+     "duration": 30,
+     "query": "friends at dinner looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 214512,
+     "url": "https://cdn.pixabay.com/video/2024/05/30/214512_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/30/214512_small.jpg",
+     "page": "https://pixabay.com/videos/id-214512/",
+     "tags": "fries, food, fried, meal, close up",
+     "duration": 12,
+     "query": "phone face up next to food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 246644,
+     "url": "https://cdn.pixabay.com/video/2024/12/14/246644_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/14/246644_small.jpg",
+     "page": "https://pixabay.com/videos/id-246644/",
+     "tags": "egg, pan, close up, hot, yummy, egg yolk, protein, food",
+     "duration": 5,
+     "query": "phone face up next to food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39117,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39117-421020218_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39117-421020218_small.jpg",
+     "page": "https://pixabay.com/videos/id-39117/",
+     "tags": "honey, sweet, food, nature, close-up, honey bee, macro, summer, liquid",
+     "duration": 14,
+     "query": "phone face up next to food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216579,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216579_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216579_small.jpg",
+     "page": "https://pixabay.com/videos/id-216579/",
+     "tags": "strawberry, sugar, macro, close up, cute, food, fruit, calories, nourishment",
+     "duration": 9,
+     "query": "phone face up next to food",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Half put them away.",
+   "candidates": [
+    {
+     "pixabay_id": 275891,
+     "url": "https://cdn.pixabay.com/video/2025/04/30/275891_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/30/275891_small.jpg",
+     "page": "https://pixabay.com/videos/id-275891/",
+     "tags": "ship at sunset, ship, sea, ocean, dusk, seascape, sky, port, sailing, ships, breaking sunset in water",
+     "duration": 11,
+     "query": "putting phone in bag at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41869,
+     "url": "https://cdn.pixabay.com/video/2020/06/13/41869-431407027_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/13/41869-431407027_small.jpg",
+     "page": "https://pixabay.com/videos/id-41869/",
+     "tags": "trash, rubbish, garbage, waste, throwing away, paper, plastic, black bin bag, plastic bottles, plastic bag, event, pollution, disposal, overflow, environmental, foam, road, people, thailand, runners",
+     "duration": 10,
+     "query": "putting phone in bag at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137036,
+     "url": "https://cdn.pixabay.com/video/2022/10/29/137036-765458136_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/29/137036-765458136_small.jpg",
+     "page": "https://pixabay.com/videos/id-137036/",
+     "tags": "people, friends, hut, cabin, communication, house, ocean, sea, vancouver, waterfront, city, boat, ship, talking, sunset, sun",
+     "duration": 23,
+     "query": "friends talking and laughing at dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 363873,
+     "url": "https://cdn.pixabay.com/video/2026/07/13/363873_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/13/363873_small.jpg",
+     "page": "https://pixabay.com/videos/id-363873/",
+     "tags": "motivation, motivational, inspiration, friends",
+     "duration": 6,
+     "query": "friends talking and laughing at dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42047,
+     "url": "https://cdn.pixabay.com/video/2020/06/14/42047-431407115_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/14/42047-431407115_small.jpg",
+     "page": "https://pixabay.com/videos/id-42047/",
+     "tags": "squirrel, animal, garden friend, watching",
+     "duration": 18,
+     "query": "friends talking and laughing at dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, pet, spitz, river, mountains, water, animal, friend, nature",
+     "duration": 10,
+     "query": "friends talking and laughing at dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 340276,
+     "url": "https://cdn.pixabay.com/video/2026/03/14/340276_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/03/14/340276_small.jpg",
+     "page": "https://pixabay.com/videos/id-340276/",
+     "tags": "wood anemones, spring, nature, blossoms, flower, at the river",
+     "duration": 29,
+     "query": "putting phone in bag at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77626,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_small.jpg",
+     "page": "https://pixabay.com/videos/id-77626/",
+     "tags": "dog, puppy, pet, field, friend, playing, animal, freedom, playful, nature, outdoors",
+     "duration": 8,
+     "query": "friends talking and laughing at dinner",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "With phones out, people felt more distracted\u2026",
+   "candidates": [
+    {
+     "pixabay_id": 115788,
+     "url": "https://cdn.pixabay.com/video/2022/05/02/115788-705553532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/02/115788-705553532_small.jpg",
+     "page": "https://pixabay.com/videos/id-115788/",
+     "tags": "man, fabric, cutter, knives, cutting table, tool, work, human, employee, drawing",
+     "duration": 10,
+     "query": "man distracted by phone at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 115789,
+     "url": "https://cdn.pixabay.com/video/2022/05/02/115789-705553535_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/02/115789-705553535_small.jpg",
+     "page": "https://pixabay.com/videos/id-115789/",
+     "tags": "fabric, cutter, knives, cutting table, tool, work, man, human, employee, drawing",
+     "duration": 10,
+     "query": "man distracted by phone at table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "\u2026and enjoyed the meal a little less.",
+   "candidates": [
+    {
+     "pixabay_id": 82789,
+     "url": "https://cdn.pixabay.com/video/2021/07/26/82789-580050832_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/26/82789-580050832_small.jpg",
+     "page": "https://pixabay.com/videos/id-82789/",
+     "tags": "meat, pork, meal, food, dinner, beef, grill, barbecue, snack, roast, grilled, cooked, sausage, ingredient, table, lunch",
+     "duration": 11,
+     "query": "bored friends at dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82790,
+     "url": "https://cdn.pixabay.com/video/2021/07/26/82790-580050831_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/26/82790-580050831_small.jpg",
+     "page": "https://pixabay.com/videos/id-82790/",
+     "tags": "meat, pork, meal, food, dinner, beef, grill, barbecue, snack, roast, grilled, cooked, sausage, ingredient, table, lunch",
+     "duration": 12,
+     "query": "bored friends at dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14394,
+     "url": "https://cdn.pixabay.com/video/2018/02/20/14394-257376159_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/20/14394-257376159_small.jpg",
+     "page": "https://pixabay.com/videos/id-14394/",
+     "tags": "raw, meat, dinner, animal, table, kitchen, protein, uncooked, beef, steak, fresh, spice, seasoning, ingredient, rosemary, chop, tenderloin, grotesque",
+     "duration": 34,
+     "query": "bored friends at dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11596,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11596-231571835_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11596-231571835_small.jpg",
+     "page": "https://pixabay.com/videos/id-11596/",
+     "tags": "chopping, food, cooking, meal, table, preparation, ginger, organic, nutrition, ingredient, dining, eating, vegetable, homemade, woman, recipe, gourmet, home, dinner, healthy, fresh, cuisine, kitchen, preparing, prepared, raw",
+     "duration": 49,
+     "query": "bored friends at dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180,
+     "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_small.jpg",
+     "page": "https://pixabay.com/videos/id-180/",
+     "tags": "conversation, talk, dialogue, coffee, colleagues, discussion, discuss",
+     "duration": 6,
+     "query": "woman looking away during conversation",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 60859,
+     "url": "https://cdn.pixabay.com/video/2021/01/01/60859-497152422_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/01/60859-497152422_small.jpg",
+     "page": "https://pixabay.com/videos/id-60859/",
+     "tags": "woman, river, waterfall, water, nature, winter, summer, autumn, spring, wood, forest, tree, leaves, wind watching, looking, railing",
+     "duration": 10,
+     "query": "woman looking away during conversation",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25779,
+     "url": "https://cdn.pixabay.com/video/2019/08/04/25779-352026541_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/04/25779-352026541_small.jpg",
+     "page": "https://pixabay.com/videos/id-25779/",
+     "tags": "marguerite, flower, fly, insect, blossom, bloom, wildflowers, flying, fly away, pollen",
+     "duration": 16,
+     "query": "woman looking away during conversation",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148501,
+     "url": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_small.jpg",
+     "page": "https://pixabay.com/videos/id-148501/",
+     "tags": "market, walking, shopping people, looking, verona, italy",
+     "duration": 14,
+     "query": "woman looking away during conversation",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Quick check:",
+   "candidates": [
+    {
+     "pixabay_id": 4954,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_small.jpg",
+     "page": "https://pixabay.com/videos/id-4954/",
+     "tags": "mouse, computer, hand, ring, technology, female hands, the internet, table, keyboard",
+     "duration": 13,
+     "query": "hand reaching for phone on table",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

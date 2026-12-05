@@ -1,0 +1,521 @@
+{
+ "id": "s13",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Pick: a kiss from any movie star.",
+   "candidates": [
+    {
+     "pixabay_id": 286278,
+     "url": "https://cdn.pixabay.com/video/2025/06/17/286278_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/17/286278_small.jpg",
+     "page": "https://pixabay.com/videos/id-286278/",
+     "tags": "waves, water, sea, seascape, ocean, horizon, peaceful, tranquil, water surface, calmness, liquid, surface, dreamy, vibrant, mood",
+     "duration": 30,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 276397,
+     "url": "https://cdn.pixabay.com/video/2025/05/03/276397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/03/276397_small.jpg",
+     "page": "https://pixabay.com/videos/id-276397/",
+     "tags": "beech leaves, leaves, beech, drive out, young drove, book drive, leaf buds, spring awakening, spring, nature",
+     "duration": 26,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 85658,
+     "url": "https://cdn.pixabay.com/video/2021/08/19/85658-591840696_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/19/85658-591840696_small.jpg",
+     "page": "https://pixabay.com/videos/id-85658/",
+     "tags": "meerkat, predator, watch out, guard, savannah, cute, mammal, look out, watch, active, africa, namibia",
+     "duration": 13,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44438,
+     "url": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_small.jpg",
+     "page": "https://pixabay.com/videos/id-44438/",
+     "tags": "emotions, men staring, human, person, facial expressions, head, adult, people, young man, brown man, expression, men, one, facial",
+     "duration": 12,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10091,
+     "url": "https://cdn.pixabay.com/video/2017/06/19/10091-222371338_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/19/10091-222371338_small.jpg",
+     "page": "https://pixabay.com/videos/id-10091/",
+     "tags": "young man, boy, man, to swim, rubber ring, sea, wave, spray, vacation",
+     "duration": 9,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2679,
+     "url": "https://cdn.pixabay.com/video/2016/04/04/2679-161512595_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/04/2679-161512595_small.jpg",
+     "page": "https://pixabay.com/videos/id-2679/",
+     "tags": "calf, livestock, rural, cow, young, farm, agriculture, cattle, animal, grass, beef, meadow, farming, bovine, countryside, looking, standing, head",
+     "duration": 14,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62553,
+     "url": "https://cdn.pixabay.com/video/2021/01/21/62553-504654646_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/21/62553-504654646_small.jpg",
+     "page": "https://pixabay.com/videos/id-62553/",
+     "tags": "man, young, beard, bald, person, light, male, human, model, pose, eyes, move, dance, adult, portrait",
+     "duration": 59,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132316,
+     "url": "https://cdn.pixabay.com/video/2022/09/23/132316-753435396_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/23/132316-753435396_small.jpg",
+     "page": "https://pixabay.com/videos/id-132316/",
+     "tags": "bike, cyclist, cycling, man, transport, freedom, drone, 4k, moving, work out, train, tracks, railway, railroad",
+     "duration": 20,
+     "query": "young man dreamy looking out window",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Now, or in three days?",
+   "candidates": [
+    {
+     "pixabay_id": 141519,
+     "url": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_small.jpg",
+     "page": "https://pixabay.com/videos/id-141519/",
+     "tags": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+     "duration": 15,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/133-135736917_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/133-135736917_small.jpg",
+     "page": "https://pixabay.com/videos/id-133/",
+     "tags": "cars, road, traffic, driving, lanes, turning lane, blur, automobiles",
+     "duration": 13,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111279,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111279-690770674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111279-690770674_small.jpg",
+     "page": "https://pixabay.com/videos/id-111279/",
+     "tags": "antique bible, antique books, candles, compass, dark, gold ring, light, page flipping, read, religious, rhinestones, spirituality, young",
+     "duration": 21,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 59526,
+     "url": "https://cdn.pixabay.com/video/2020/12/17/59526-493557968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/17/59526-493557968_small.jpg",
+     "page": "https://pixabay.com/videos/id-59526/",
+     "tags": "ornament, santa claus, christmas, new year, celebration, traditional, religion, calendar, december, decor, decoration, candles, flame, oil lamp, tradition",
+     "duration": 35,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10,
+     "url": "https://cdn.pixabay.com/video/2015/08/07/10-135702966_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/07/10-135702966_small.jpg",
+     "page": "https://pixabay.com/videos/id-10/",
+     "tags": "black hole, nasa, wormhole, circling, gravity, galaxy, gravity sink, hole, deep space, galaxies, space, stars, time travel, speed of light, universe, astronautics, space exploration, explore, science, extraterrestrial, starlight, endless, spiral, turning",
+     "duration": 14,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8821,
+     "url": "https://cdn.pixabay.com/video/2017/04/22/8821-215617442_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/04/22/8821-215617442_small.jpg",
+     "page": "https://pixabay.com/videos/id-8821/",
+     "tags": "cologne, excursion ship, colonia, turning manoeuvres, river cruise, shipping, excursion steamer, tour, rhine, rhine shipping, ship, water, flow, transport, waterway, inland shipping, traffic, rhine ship",
+     "duration": 46,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9,
+     "url": "https://cdn.pixabay.com/video/2015/08/07/9-135702800_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/07/9-135702800_small.jpg",
+     "page": "https://pixabay.com/videos/id-9/",
+     "tags": "black hole, nasa, wormhole, planetary system, planets, planatoids, gravity, gravity sink, hole, deep space, galaxies, space, stars, time travel, speed of light, universe, astronautics, space exploration, explore, science, extraterrestrial, starlight, endless, spiral, turning",
+     "duration": 9,
+     "query": "calendar page turning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 87,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/87-135733713_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/87-135733713_small.jpg",
+     "page": "https://pixabay.com/videos/id-87/",
+     "tags": "woman, smiling, happy, yosemite nationalpark, girl, turning, showing",
+     "duration": 6,
+     "query": "calendar page turning",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Students said what they'd pay for good and bad things, now or later.",
+   "candidates": [
+    {
+     "pixabay_id": 139802,
+     "url": "https://cdn.pixabay.com/video/2022/11/20/139802-773444492_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/20/139802-773444492_small.jpg",
+     "page": "https://pixabay.com/videos/id-139802/",
+     "tags": "man, student, library, books, shelves, study, read",
+     "duration": 20,
+     "query": "students filling out survey",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140804,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_small.jpg",
+     "page": "https://pixabay.com/videos/id-140804/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 12,
+     "query": "students filling out survey",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139804,
+     "url": "https://cdn.pixabay.com/video/2022/11/20/139804-773444500_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/20/139804-773444500_small.jpg",
+     "page": "https://pixabay.com/videos/id-139804/",
+     "tags": "man, student, library, books, shelves, study, read",
+     "duration": 16,
+     "query": "students filling out survey",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215474,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215474_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215474_small.jpg",
+     "page": "https://pixabay.com/videos/id-215474/",
+     "tags": "girl, student, book, read, reading, story, education, educate, learn",
+     "duration": 10,
+     "query": "students filling out survey",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13053,
+     "url": "https://cdn.pixabay.com/video/2017/11/22/13053-244747066_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/22/13053-244747066_small.jpg",
+     "page": "https://pixabay.com/videos/id-13053/",
+     "tags": "write, writing, calligraphy, letters, paper, lettering, old script, nostalgia, old paper, read, text, font, china, chinese, graphically, art",
+     "duration": 40,
+     "query": "young woman writing on paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12333,
+     "url": "https://cdn.pixabay.com/video/2017/10/05/12333-237438719_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/10/05/12333-237438719_small.jpg",
+     "page": "https://pixabay.com/videos/id-12333/",
+     "tags": "silhouette, dance, young woman, sunset, sun, emotions, dancer, movement",
+     "duration": 15,
+     "query": "young woman writing on paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38919,
+     "url": "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_small.jpg",
+     "page": "https://pixabay.com/videos/id-38919/",
+     "tags": "library, office, books, paper, business, work, to write, annotation",
+     "duration": 11,
+     "query": "young woman writing on paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12330,
+     "url": "https://cdn.pixabay.com/video/2017/10/05/12330-237429305_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/10/05/12330-237429305_small.jpg",
+     "page": "https://pixabay.com/videos/id-12330/",
+     "tags": "young woman, forest, oak, stroll, summer, nature, vacation",
+     "duration": 12,
+     "query": "young woman writing on paper",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Usually, sooner feels better.",
+   "candidates": [
+    {
+     "pixabay_id": 158531,
+     "url": "https://cdn.pixabay.com/video/2023/04/12/158531-816999767_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/12/158531-816999767_small.jpg",
+     "page": "https://pixabay.com/videos/id-158531/",
+     "tags": "meerkat, cute, curious, vigilant, watch, mammal, wildlife",
+     "duration": 22,
+     "query": "impatient man checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 144660,
+     "url": "https://cdn.pixabay.com/video/2022/12/29/144660-785139931_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/29/144660-785139931_small.jpg",
+     "page": "https://pixabay.com/videos/id-144660/",
+     "tags": "meerkat, cute, small, curious, vigilant, watch, wildlife",
+     "duration": 18,
+     "query": "impatient man checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 88335,
+     "url": "https://cdn.pixabay.com/video/2021/09/12/88335-606079325_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/12/88335-606079325_small.jpg",
+     "page": "https://pixabay.com/videos/id-88335/",
+     "tags": "meerkat, animal, curious, vigilant, attentive, cute, watch, wildlife",
+     "duration": 14,
+     "query": "impatient man checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3652,
+     "url": "https://cdn.pixabay.com/video/2016/06/29/3652-173062442_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/29/3652-173062442_small.jpg",
+     "page": "https://pixabay.com/videos/id-3652/",
+     "tags": "frogs, jump, lily pad, animal, nature, amphibian, pond, watch, water",
+     "duration": 44,
+     "query": "impatient man checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44648,
+     "url": "https://cdn.pixabay.com/video/2020/07/14/44648-439940295_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/14/44648-439940295_small.jpg",
+     "page": "https://pixabay.com/videos/id-44648/",
+     "tags": "woman, face, silence, silent, finger, model, pose, human, beautiful, girl, young, adult, person, expression, lips, contact, attractive, portrait, view, gossip",
+     "duration": 9,
+     "query": "woman tapping fingers waiting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45288,
+     "url": "https://cdn.pixabay.com/video/2020/07/22/45288-442643090_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/22/45288-442643090_small.jpg",
+     "page": "https://pixabay.com/videos/id-45288/",
+     "tags": "woman, cigarette, pose, dependent, finger, smoke, harmful, model, girl, human, ash, cigar, beautiful, nicotine, young, smokey",
+     "duration": 33,
+     "query": "woman tapping fingers waiting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10874,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10874-226635348_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10874-226635348_small.jpg",
+     "page": "https://pixabay.com/videos/id-10874/",
+     "tags": "airport, waiting, terminal, passengers, travelers, departure, business, flight, plane, trip, tourists, people, gate, airline",
+     "duration": 45,
+     "query": "woman tapping fingers waiting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19204,
+     "url": "https://cdn.pixabay.com/video/2018/11/07/19204-299997329_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/07/19204-299997329_small.jpg",
+     "page": "https://pixabay.com/videos/id-19204/",
+     "tags": "beach, rocks, pebbles, waves, silhouette, light, ocean, coastline, sea, sculpture, human, shiny, time, observer, witness, waiting, meditation, contemplation, peace",
+     "duration": 30,
+     "query": "woman tapping fingers waiting",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "But for the kiss, they'd pay more to get it in three days than right now.",
+   "candidates": [
+    {
+     "pixabay_id": 65621,
+     "url": "https://cdn.pixabay.com/video/2021/02/18/65621-515085097_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/18/65621-515085097_small.jpg",
+     "page": "https://pixabay.com/videos/id-65621/",
+     "tags": "bridge, river, architecture, water, nature, plane, drone, broken, destroyed, old, ancient, crossing, day, abandoned",
+     "duration": 13,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173333,
+     "url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_small.jpg",
+     "page": "https://pixabay.com/videos/id-173333/",
+     "tags": "street, crosswalk, people, walking, crossing street, city",
+     "duration": 19,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22555,
+     "url": "https://cdn.pixabay.com/video/2019/04/03/22555-328624767_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/03/22555-328624767_small.jpg",
+     "page": "https://pixabay.com/videos/id-22555/",
+     "tags": "day, night, dark, time lapse, timelapse, dusk, star, mountain",
+     "duration": 17,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189020,
+     "url": "https://cdn.pixabay.com/video/2023/11/13/189020-884234925_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/13/189020-884234925_small.jpg",
+     "page": "https://pixabay.com/videos/id-189020/",
+     "tags": "flowers, bridal bouquet, roses, wedding day, marriage, tradition, ceremony",
+     "duration": 15,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181114,
+     "url": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_small.jpg",
+     "page": "https://pixabay.com/videos/id-181114/",
+     "tags": "traffic, crowd, crossing, crosswalk, japan, tokyo, shibuya, big city, skyscrapers",
+     "duration": 10,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9825,
+     "url": "https://cdn.pixabay.com/video/2017/06/11/9825-221185540_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/11/9825-221185540_small.jpg",
+     "page": "https://pixabay.com/videos/id-9825/",
+     "tags": "clouds, blue sky, sky, nature, day, cloudy, time-lapse, motion",
+     "duration": 18,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 64759,
+     "url": "https://cdn.pixabay.com/video/2021/02/10/64759-510850877_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/10/64759-510850877_small.jpg",
+     "page": "https://pixabay.com/videos/id-64759/",
+     "tags": "clouds, cumulus, sky, fluffy, outdoors, exterior, smoothness, cluster, day time, climate, cloudy, nature",
+     "duration": 16,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34608,
+     "url": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_small.jpg",
+     "page": "https://pixabay.com/videos/id-34608/",
+     "tags": "mountain, sky, fog, hills, aerial, forest, gloomy, woods, scenic, landscape, nature, clouds, natural, trees, earth day",
+     "duration": 21,
+     "query": "smiling woman crossing calendar days",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "The waiting was part of the treat. Your turn:",
+   "candidates": [
+    {
+     "pixabay_id": 189290,
+     "url": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_small.jpg",
+     "page": "https://pixabay.com/videos/id-189290/",
+     "tags": "raindrop, drops, rain, window, window glass, wet, glass",
+     "duration": 27,
+     "query": "woman waiting happily by window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 159306,
+     "url": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_small.jpg",
+     "page": "https://pixabay.com/videos/id-159306/",
+     "tags": "moon, window, relax, night",
+     "duration": 7,
+     "query": "woman waiting happily by window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40797,
+     "url": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_small.jpg",
+     "page": "https://pixabay.com/videos/id-40797/",
+     "tags": "men, window, dark, thoughts, person, shadow",
+     "duration": 16,
+     "query": "woman waiting happily by window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31958,
+     "url": "https://cdn.pixabay.com/video/2020/02/05/31958-389713831_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/05/31958-389713831_small.jpg",
+     "page": "https://pixabay.com/videos/id-31958/",
+     "tags": "taxi, motorbike, bangkok, thailand, transport, tuk-tuk, vehicle, traffic, road, travel, sidewalk, waiting, tail",
+     "duration": 34,
+     "query": "woman waiting happily by window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245932,
+     "url": "https://cdn.pixabay.com/video/2024/12/09/245932_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/09/245932_small.jpg",
+     "page": "https://pixabay.com/videos/id-245932/",
+     "tags": "couple, love, lovers, together, relationship, romance, romantic",
+     "duration": 7,
+     "query": "couple smiling looking at each other",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1330,
+     "url": "https://cdn.pixabay.com/video/2015/11/11/1330-147084829_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/11/1330-147084829_small.jpg",
+     "page": "https://pixabay.com/videos/id-1330/",
+     "tags": "marriage, wedding, love, celebration, bride, couple, groom, romantic, wedding couple, ceremony, romance, couple in love, bride and groom, anniversary",
+     "duration": 22,
+     "query": "couple smiling looking at each other",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 175741,
+     "url": "https://cdn.pixabay.com/video/2023/08/12/175741-854057998_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/12/175741-854057998_small.jpg",
+     "page": "https://pixabay.com/videos/id-175741/",
+     "tags": "couple, beach, waves, love, run, sky, nature",
+     "duration": 16,
+     "query": "couple smiling looking at each other",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 177254,
+     "url": "https://cdn.pixabay.com/video/2023/08/22/177254-857376654_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/22/177254-857376654_small.jpg",
+     "page": "https://pixabay.com/videos/id-177254/",
+     "tags": "couple, hands, love, walking",
+     "duration": 17,
+     "query": "couple smiling looking at each other",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

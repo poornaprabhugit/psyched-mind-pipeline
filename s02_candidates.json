@@ -1,0 +1,607 @@
+{
+ "id": "s02",
+ "lines": [
+  {
+   "n": 1,
+   "text": "If you rarely work out, one paid month can leave a habit behind.",
+   "candidates": [
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "man walking into gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202753,
+     "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_small.jpg",
+     "page": "https://pixabay.com/videos/id-202753/",
+     "tags": "man, path, walking, sunrise, netherlands, drenthe, alone",
+     "duration": 26,
+     "query": "man walking into gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, lovers, hands, love, street, walking",
+     "duration": 27,
+     "query": "man walking into gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149452,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_small.jpg",
+     "page": "https://pixabay.com/videos/id-149452/",
+     "tags": "man, walking, hiking, lonely, nature, landscape, green, daylight",
+     "duration": 48,
+     "query": "man walking into gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39183,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_small.jpg",
+     "page": "https://pixabay.com/videos/id-39183/",
+     "tags": "cycling, man, bike, helmet, road, cyclist, safety, sports, fitness",
+     "duration": 6,
+     "query": "woman entering fitness center with bag",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33902,
+     "url": "https://cdn.pixabay.com/video/2020/03/18/33902-399148548_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/18/33902-399148548_small.jpg",
+     "page": "https://pixabay.com/videos/id-33902/",
+     "tags": "pilates, yoga, nature, exercise, fitness, meditation, woman, lifestyle, healthy, female, workout, green, autumn",
+     "duration": 24,
+     "query": "woman entering fitness center with bag",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293082,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293082_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293082_small.jpg",
+     "page": "https://pixabay.com/videos/id-293082/",
+     "tags": "asian woman, post workout, stretching, home workout, yoga mat, online fitness, cool down, fitness blogger, home exercise, digital wellness, fitness at home, sportswear, stretching routine, flexibility, workout recovery, indoor training, healthy lifestyle, virtual trainer, calm workout, wellness habit, active woman, solo workout, online class, athletic female, daily fitness",
+     "duration": 20,
+     "query": "woman entering fitness center with bag",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32934,
+     "url": "https://cdn.pixabay.com/video/2020/02/27/32934-395456365_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/27/32934-395456365_small.jpg",
+     "page": "https://pixabay.com/videos/id-32934/",
+     "tags": "exercise, running, fitness, lifestyle, woman, workout, active, jogging, fit, people, sport, sports, health, athletic, runner, training, healthy, marathon, outdoor, race",
+     "duration": 13,
+     "query": "woman entering fitness center with bag",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Students were offered a hundred dollars\u2026",
+   "candidates": [
+    {
+     "pixabay_id": 46924,
+     "url": "https://cdn.pixabay.com/video/2020/08/11/46924-449295261_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/11/46924-449295261_small.jpg",
+     "page": "https://pixabay.com/videos/id-46924/",
+     "tags": "currency, united states, money, bank, bill, dollar, cash, paper, american, green, financial, detail, business, american dollar",
+     "duration": 30,
+     "query": "hand counting dollar bills",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 18244,
+     "url": "https://cdn.pixabay.com/video/2018/09/15/18244-290348856_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/09/15/18244-290348856_small.jpg",
+     "page": "https://pixabay.com/videos/id-18244/",
+     "tags": "owl, animal, bird, nature, feather, head, eagle owl, raptor, sitting, eyes, bill, animal world",
+     "duration": 20,
+     "query": "hand counting dollar bills",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80024,
+     "url": "https://cdn.pixabay.com/video/2021/07/03/80024-572853488_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/03/80024-572853488_small.jpg",
+     "page": "https://pixabay.com/videos/id-80024/",
+     "tags": "bird, flamingo, beak, bill, feathers, plumage, animal, wildlife, wild, nature",
+     "duration": 8,
+     "query": "hand counting dollar bills",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80027,
+     "url": "https://cdn.pixabay.com/video/2021/07/03/80027-572853496_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/03/80027-572853496_small.jpg",
+     "page": "https://pixabay.com/videos/id-80027/",
+     "tags": "bird, vulture, beak, bill, feathers, plumage, animal, wildlife, wild, nature",
+     "duration": 9,
+     "query": "hand counting dollar bills",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "alone, person, man, people, guitar, sing, lonely, child, love, guy, happy, young, river, life, freedom, streets, night, light, sky, outdoor",
+     "duration": 24,
+     "query": "young man receiving cash",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1651,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_small.jpg",
+     "page": "https://pixabay.com/videos/id-1651/",
+     "tags": "guitarist, music, playing, guitar player, room, studio, musician, life performance, guitar, musical, instrument, play, electric, person, man, young, acoustic, entertainment, musical instrument, player, acoustic guitar, rock music",
+     "duration": 15,
+     "query": "young man receiving cash",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141481,
+     "url": "https://cdn.pixabay.com/video/2022/12/03/141481-777708178_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/03/141481-777708178_small.jpg",
+     "page": "https://pixabay.com/videos/id-141481/",
+     "tags": "home, work, business, money, finance, cash",
+     "duration": 11,
+     "query": "young man receiving cash",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42854,
+     "url": "https://cdn.pixabay.com/video/2020/06/22/42854-433896396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/22/42854-433896396_small.jpg",
+     "page": "https://pixabay.com/videos/id-42854/",
+     "tags": "racism, conflict, people, argument, aggressive, aggression, angry, emotion, emotional, expression, face, facial, fight, gesture, mad, male, man, race, stress, together, white man, young",
+     "duration": 20,
+     "query": "young man receiving cash",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "\u2026to visit the gym eight times in four weeks.",
+   "candidates": [
+    {
+     "pixabay_id": 3068,
+     "url": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_small.jpg",
+     "page": "https://pixabay.com/videos/id-3068/",
+     "tags": "smoke, ascending, haze, blue, step out",
+     "duration": 10,
+     "query": "student working out on treadmill",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22761,
+     "url": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_small.jpg",
+     "page": "https://pixabay.com/videos/id-22761/",
+     "tags": "bud, leaf, sprout, rise up, time lapse, leaf bud, eye, set out, branch, spring awakening, drive out, summit bud",
+     "duration": 47,
+     "query": "student working out on treadmill",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 143431,
+     "url": "https://cdn.pixabay.com/video/2022/12/18/143431-782373969_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/18/143431-782373969_small.jpg",
+     "page": "https://pixabay.com/videos/id-143431/",
+     "tags": "pushups, fitness, exercise, work out",
+     "duration": 12,
+     "query": "student working out on treadmill",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 135157,
+     "url": "https://cdn.pixabay.com/video/2022/10/16/135157-761273549_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/16/135157-761273549_small.jpg",
+     "page": "https://pixabay.com/videos/id-135157/",
+     "tags": "gym, fitness, sport, workout, exercise, lifestyle, equipment, health, training, fit, body, activity, weight, club, dumbbell, power, active, indoors, bodybuilding, strength, trainer",
+     "duration": 12,
+     "query": "young woman lifting dumbbells gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 135162,
+     "url": "https://cdn.pixabay.com/video/2022/10/16/135162-761273567_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/16/135162-761273567_small.jpg",
+     "page": "https://pixabay.com/videos/id-135162/",
+     "tags": "gym, fitness, sport, workout, exercise, lifestyle, equipment, health, training, fit, body, activity, weight, club, dumbbell, power, active, indoors, bodybuilding, strength, trainer",
+     "duration": 10,
+     "query": "young woman lifting dumbbells gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 135160,
+     "url": "https://cdn.pixabay.com/video/2022/10/16/135160-761273559_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/16/135160-761273559_small.jpg",
+     "page": "https://pixabay.com/videos/id-135160/",
+     "tags": "gym, fitness, sport, workout, exercise, lifestyle, equipment, health, training, fit, body, activity, weight, club, dumbbell, power, active, indoors, bodybuilding, strength, trainer",
+     "duration": 19,
+     "query": "young woman lifting dumbbells gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 90877,
+     "url": "https://cdn.pixabay.com/video/2021/10/05/90877-629483574_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/05/90877-629483574_small.jpg",
+     "page": "https://pixabay.com/videos/id-90877/",
+     "tags": "aurora borealis, northern lights, atmosphere, nature, earth day",
+     "duration": 30,
+     "query": "calendar marking days",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 158229,
+     "url": "https://cdn.pixabay.com/video/2023/04/10/158229-816359520_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/10/158229-816359520_small.jpg",
+     "page": "https://pixabay.com/videos/id-158229/",
+     "tags": "waterfall, river, water, drone, nature, ulba, ecuador, earth day",
+     "duration": 20,
+     "query": "calendar marking days",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Then the money stopped.",
+   "candidates": [
+    {
+     "pixabay_id": 63749,
+     "url": "https://cdn.pixabay.com/video/2021/02/01/63749-507811827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/01/63749-507811827_small.jpg",
+     "page": "https://pixabay.com/videos/id-63749/",
+     "tags": "abandoned, building, ruins, old, decay, architecture, destruction, barricaded, empty",
+     "duration": 17,
+     "query": "empty wallet hands",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42057,
+     "url": "https://cdn.pixabay.com/video/2020/06/14/42057-431422943_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/14/42057-431422943_small.jpg",
+     "page": "https://pixabay.com/videos/id-42057/",
+     "tags": "abandoned, house, empty, building, old, mood, decay, architecture, ruin, lapsed, broken",
+     "duration": 26,
+     "query": "empty wallet hands",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38079,
+     "url": "https://cdn.pixabay.com/video/2020/05/04/38079-416330694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/04/38079-416330694_small.jpg",
+     "page": "https://pixabay.com/videos/id-38079/",
+     "tags": "hands, hand cream, cream, health, skin, care",
+     "duration": 10,
+     "query": "empty wallet hands",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138495,
+     "url": "https://cdn.pixabay.com/video/2022/11/10/138495-769724700_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/10/138495-769724700_small.jpg",
+     "page": "https://pixabay.com/videos/id-138495/",
+     "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+     "duration": 17,
+     "query": "empty wallet hands",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 95818,
+     "url": "https://cdn.pixabay.com/video/2021/11/13/95818-649760880_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/13/95818-649760880_small.jpg",
+     "page": "https://pixabay.com/videos/id-95818/",
+     "tags": "dollar, money, economics, america, usa, usd, savings, bank, piggy bank, rich, inflation, finance, expensiveness, paper, cash, trade, earnings, success, investment, close, macro, background, wallet, account, accounting",
+     "duration": 59,
+     "query": "closing wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14338,
+     "url": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_small.jpg",
+     "page": "https://pixabay.com/videos/id-14338/",
+     "tags": "oil, bubbles, water, experiment, abstract, yellow, macro, slow mo, opening, closing, titles, visuals, artistic, pattern, light, circle, creative, liquid, wet, aqua, colorful, color, colour, design, effect",
+     "duration": 60,
+     "query": "closing wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 286029,
+     "url": "https://cdn.pixabay.com/video/2025/06/15/286029_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/15/286029_small.jpg",
+     "page": "https://pixabay.com/videos/id-286029/",
+     "tags": "netherlands, sailboat, canal, bridge, bascule bridge, kornwerderzand, navigation, sailing, water, waterway, transportation, infrastructure, maritime, seascape, aerial view, opening, closing, boat, vessel, sea, lock, harbor",
+     "duration": 47,
+     "query": "closing wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50623,
+     "url": "https://cdn.pixabay.com/video/2020/09/23/50623-460909292_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/23/50623-460909292_small.jpg",
+     "page": "https://pixabay.com/videos/id-50623/",
+     "tags": "money, income, salary, dollars, counting cash, payment, counting, finance, pay, currency, loan, amount, prices, wallet, investments",
+     "duration": 27,
+     "query": "closing wallet",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Their gym visits stayed about double what they were before.",
+   "candidates": [
+    {
+     "pixabay_id": 8294,
+     "url": "https://cdn.pixabay.com/video/2017/03/10/8294-208046219_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/10/8294-208046219_small.jpg",
+     "page": "https://pixabay.com/videos/id-8294/",
+     "tags": "shoes, laces, tying, wrestling, sport, fitness, man, fighter, healthy, exercise, bodybuilder, muscular, training, workout, athlete, power, strong, person, boots, fit",
+     "duration": 29,
+     "query": "man tying running shoes gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26386,
+     "url": "https://cdn.pixabay.com/video/2019/08/30/26386-357512473_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/30/26386-357512473_small.jpg",
+     "page": "https://pixabay.com/videos/id-26386/",
+     "tags": "walk, running, move, shoes, step, quick step, gehbewgung",
+     "duration": 12,
+     "query": "man tying running shoes gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 206294,
+     "url": "https://cdn.pixabay.com/video/2024/03/31/206294_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/31/206294_small.jpg",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "tags": "horses, animals, wildlife, running, ice, nature",
+     "duration": 15,
+     "query": "man tying running shoes gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27268,
+     "url": "https://cdn.pixabay.com/video/2019/09/27/27268-363287559_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/27/27268-363287559_small.jpg",
+     "page": "https://pixabay.com/videos/id-27268/",
+     "tags": "cycling, do exercise, exercise, bike, morning, street, people",
+     "duration": 30,
+     "query": "woman on exercise bike",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207800,
+     "url": "https://cdn.pixabay.com/video/2024/04/12/207800_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/12/207800_small.jpg",
+     "page": "https://pixabay.com/videos/id-207800/",
+     "tags": "bike, cycling, cyclist, sports, exercise, wheels, young, leisure",
+     "duration": 15,
+     "query": "woman on exercise bike",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82636,
+     "url": "https://cdn.pixabay.com/video/2021/07/24/82636-580974567_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/24/82636-580974567_small.jpg",
+     "page": "https://pixabay.com/videos/id-82636/",
+     "tags": "bike, bicycle, cycling, fitness, sport, biking, leisure, healthy, ride, activity, exercise, cyclist, active, road, outdoor, lifestyle",
+     "duration": 13,
+     "query": "woman on exercise bike",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27087,
+     "url": "https://cdn.pixabay.com/video/2019/09/20/27087-361827438_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/20/27087-361827438_small.jpg",
+     "page": "https://pixabay.com/videos/id-27087/",
+     "tags": "yoga, women, vietnam, people, relax, sport, gym, female, human, relaxation, body, zen, exercise",
+     "duration": 9,
+     "query": "people training gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50889,
+     "url": "https://cdn.pixabay.com/video/2020/09/26/50889-462211383_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/26/50889-462211383_small.jpg",
+     "page": "https://pixabay.com/videos/id-50889/",
+     "tags": "workout, fitness, yoga, exercise, health, gym, training, female, healthy, sport, athlete, young, people, strong, fit",
+     "duration": 20,
+     "query": "people training gym",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Almost all of it came from people who hardly went before.",
+   "candidates": [
+    {
+     "pixabay_id": 4553,
+     "url": "https://cdn.pixabay.com/video/2016/08/18/4553-179384330_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/18/4553-179384330_small.jpg",
+     "page": "https://pixabay.com/videos/id-4553/",
+     "tags": "rabbit, wolf down, careful, look around, trees, grass, garden, hobble, escape",
+     "duration": 6,
+     "query": "beginner at gym looking around",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 127644,
+     "url": "https://cdn.pixabay.com/video/2022/08/12/127644-739144690_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/12/127644-739144690_small.jpg",
+     "page": "https://pixabay.com/videos/id-127644/",
+     "tags": "dog, canine, snow, mammal, animal, breed, fauna, german shepherd, looking around, pedigree, pet, snowing, winter, domestic animals, cold temperature, tree, portrait, wolfdog, outdoors, nature",
+     "duration": 25,
+     "query": "beginner at gym looking around",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30582,
+     "url": "https://cdn.pixabay.com/video/2019/12/27/30582-382483794_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/27/30582-382483794_small.jpg",
+     "page": "https://pixabay.com/videos/id-30582/",
+     "tags": "bird, brown, branch, tree, feathers, plumage, watch, look around, small, animal, songbird, beak, garden",
+     "duration": 19,
+     "query": "beginner at gym looking around",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7267,
+     "url": "https://cdn.pixabay.com/video/2017/01/12/7267-199224756_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/12/7267-199224756_small.jpg",
+     "page": "https://pixabay.com/videos/id-7267/",
+     "tags": "toy train, playing, train, model, christmas, xmas, toy, loop, around, wagons, childhood",
+     "duration": 14,
+     "query": "beginner at gym looking around",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8291,
+     "url": "https://cdn.pixabay.com/video/2017/03/10/8291-208046197_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/10/8291-208046197_small.jpg",
+     "page": "https://pixabay.com/videos/id-8291/",
+     "tags": "wrestling, sport, fitness, man, fighter, healthy, exercise, bodybuilder, muscular, fight, training, lucha libre, workout, young, body, lifestyle, athlete, power, strong, person",
+     "duration": 20,
+     "query": "young man first workout",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200657,
+     "url": "https://cdn.pixabay.com/video/2024/02/15/200657-913478674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/15/200657-913478674_small.jpg",
+     "page": "https://pixabay.com/videos/id-200657/",
+     "tags": "man, rope, workout, fitness, exercise, gym, health, training, body, strength, power, sport, healthy, strong, fit, active, sports, athlete, wellness, muscles, person, lifestyle",
+     "duration": 10,
+     "query": "young man first workout",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132305,
+     "url": "https://cdn.pixabay.com/video/2022/09/23/132305-753435364_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/23/132305-753435364_small.jpg",
+     "page": "https://pixabay.com/videos/id-132305/",
+     "tags": "man, cycling, bike, cyclist, freedom, drone, 4k, workout, transport",
+     "duration": 21,
+     "query": "young man first workout",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42332,
+     "url": "https://cdn.pixabay.com/video/2020/06/17/42332-431511271_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/17/42332-431511271_small.jpg",
+     "page": "https://pixabay.com/videos/id-42332/",
+     "tags": "daisy, white flower, butterfly, wind, flowers, wildflower, summer verses the first",
+     "duration": 32,
+     "query": "young man first workout",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Which means",
+   "candidates": [
+    {
+     "pixabay_id": 293079,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293079_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293079_small.jpg",
+     "page": "https://pixabay.com/videos/id-293079/",
+     "tags": "women, workout, gym training, sit ups, fitness motivation, athletic women, core exercise, gym session, strong women, exercise routine, female athletes, health and fitness, abs workout, gym lifestyle, physical strength, sports training, active women, determination, fitness goals, teamwork workout, workout partner, intense training, gym exercise, healthy living, women empowerment",
+     "duration": 25,
+     "query": "gym door opening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20459,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_small.jpg",
+     "page": "https://pixabay.com/videos/id-20459/",
+     "tags": "door, lock, old",
+     "duration": 11,
+     "query": "gym door opening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20263,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20263-308335545_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20263-308335545_small.jpg",
+     "page": "https://pixabay.com/videos/id-20263/",
+     "tags": "ruins, house, burnt, burned, building, door, windows",
+     "duration": 19,
+     "query": "gym door opening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20458,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20458-309694541_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20458-309694541_small.jpg",
+     "page": "https://pixabay.com/videos/id-20458/",
+     "tags": "door, wood, shed, old",
+     "duration": 5,
+     "query": "gym door opening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4722,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_small.jpg",
+     "page": "https://pixabay.com/videos/id-4722/",
+     "tags": "beach, feet, sand, walking, vacation, holidays, summer, foot, travel, sea, water, tropical, barefoot, relaxation, relax, ocean, people, nature, leisure, coast, person, coastline, lifestyle, outdoor, legs, walk, seaside, footprint, seashore, landscape, surf",
+     "duration": 12,
+     "query": "person walking in with water bottle",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19258,
+     "url": "https://cdn.pixabay.com/video/2018/11/10/19258-300109082_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/10/19258-300109082_small.jpg",
+     "page": "https://pixabay.com/videos/id-19258/",
+     "tags": "water, young, bottle, woman, person, drink, beautiful, portrait, sed",
+     "duration": 9,
+     "query": "person walking in with water bottle",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28042,
+     "url": "https://cdn.pixabay.com/video/2019/10/18/28042-367222503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/18/28042-367222503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28042/",
+     "tags": "person, red hair, woman, taking a walk, a walk in the park, walking, forest, tree, path, bridge, exercise, motion, activity, umbrella, knapsack, lifestyle",
+     "duration": 19,
+     "query": "person walking in with water bottle",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1105,
+     "url": "https://cdn.pixabay.com/video/2015/10/19/1105-143052525_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/19/1105-143052525_small.jpg",
+     "page": "https://pixabay.com/videos/id-1105/",
+     "tags": "feet, balance, walking, balancing, bridge, trunk, crossing, walk, legs, barefoot, nature, person, water, river, stream, active, outdoor, fun, 132888453",
+     "duration": 42,
+     "query": "person walking in with water bottle",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

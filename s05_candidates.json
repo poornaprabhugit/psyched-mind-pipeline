@@ -1,0 +1,607 @@
+{
+ "id": "s05",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Hold this number in your head: four-eight-two, nine-one-seven-three.",
+   "candidates": [
+    {
+     "pixabay_id": 130424,
+     "url": "https://cdn.pixabay.com/video/2022/09/06/130424-746934892_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/06/130424-746934892_small.jpg",
+     "page": "https://pixabay.com/videos/id-130424/",
+     "tags": "cat, feline, whiskers, tabby cat, ginger, animal, pet, mammal, close up, eye",
+     "duration": 8,
+     "query": "woman concentrating eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39992,
+     "url": "https://cdn.pixabay.com/video/2020/05/24/39992-424360916_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/24/39992-424360916_small.jpg",
+     "page": "https://pixabay.com/videos/id-39992/",
+     "tags": "lizard, close up, iguana, reptile, wildlife, reptiles, dandruff, scaly, eye",
+     "duration": 18,
+     "query": "woman concentrating eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 178472,
+     "url": "https://cdn.pixabay.com/video/2023/08/31/178472-859955927_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/31/178472-859955927_small.jpg",
+     "page": "https://pixabay.com/videos/id-178472/",
+     "tags": "woman, model, face, eyes, look, hat, fashion, style, natural look",
+     "duration": 8,
+     "query": "woman concentrating eyes closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68367,
+     "url": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_small.jpg",
+     "page": "https://pixabay.com/videos/id-68367/",
+     "tags": "flowers, finger, petals, cherry flower, sakura, spring, bloom, nature, blossom, leaves, cherry, flora, season, blossoming, wind",
+     "duration": 7,
+     "query": "man counting on fingers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11289,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_small.jpg",
+     "page": "https://pixabay.com/videos/id-11289/",
+     "tags": "jewelry, ring, trying, finger, put on, gold, gem, blue, sapphire, engagement, wedding, present, luxury, expensive, gift, gemstone, precious, shiny, stone, crystal, romance, rich, marriage",
+     "duration": 8,
+     "query": "man counting on fingers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3501,
+     "url": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_small.jpg",
+     "page": "https://pixabay.com/videos/id-3501/",
+     "tags": "hand, jewellery, finger jewelry, hands, finger, silver jewelry, bracelet",
+     "duration": 64,
+     "query": "man counting on fingers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 296169,
+     "url": "https://cdn.pixabay.com/video/2025/08/08/296169_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/08/296169_small.jpg",
+     "page": "https://pixabay.com/videos/id-296169/",
+     "tags": "student, education, school",
+     "duration": 7,
+     "query": "student memorizing whispering",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140808,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140808-776043763_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140808-776043763_small.jpg",
+     "page": "https://pixabay.com/videos/id-140808/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "student memorizing whispering",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Now choose: chocolate cake or fruit salad?",
+   "candidates": [
+    {
+     "pixabay_id": 11610,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_small.jpg",
+     "page": "https://pixabay.com/videos/id-11610/",
+     "tags": "slice, chinese, cabbage, food, cuisine, vegetable, healthy, meal, asian, dish, restaurant, delicious, meat, china, dinner, crispy, sweet, oriental, beijing, peking, herb, fried",
+     "duration": 19,
+     "query": "chocolate cake slice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29338,
+     "url": "https://cdn.pixabay.com/video/2019/11/22/29338-374868363_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/22/29338-374868363_small.jpg",
+     "page": "https://pixabay.com/videos/id-29338/",
+     "tags": "cake, wedding cake, cakes, cute, sweet dish, romantic, marriage, wedding, to marry, love, romance, wedding day, before, deco, decoration",
+     "duration": 9,
+     "query": "chocolate cake slice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 205216,
+     "url": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_small.jpg",
+     "page": "https://pixabay.com/videos/id-205216/",
+     "tags": "woman, child, girl, cake, love, people, family, together",
+     "duration": 7,
+     "query": "chocolate cake slice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1019,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1019-142621240_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1019-142621240_small.jpg",
+     "page": "https://pixabay.com/videos/id-1019/",
+     "tags": "fruit salad, bowl, fruits, fruit, healthy, food, fresh, kiwi, strawberry, diet, dessert, orange, tropical, breakfast, juicy, nutrition, organic, delicious, variety, banana, ripe, peach, vitamins, appetizer, green, fresh fruit, apple, vegetarian, citrus, colorful, red, sweet",
+     "duration": 13,
+     "query": "fruit salad bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151156,
+     "url": "https://cdn.pixabay.com/video/2023/02/18/151156-800216738_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/18/151156-800216738_small.jpg",
+     "page": "https://pixabay.com/videos/id-151156/",
+     "tags": "fruit, bowl, breakfast, salad, food",
+     "duration": 13,
+     "query": "fruit salad bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 146013,
+     "url": "https://cdn.pixabay.com/video/2023/01/10/146013-788094717_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/10/146013-788094717_small.jpg",
+     "page": "https://pixabay.com/videos/id-146013/",
+     "tags": "tangerines, fruit, fresh, bowl",
+     "duration": 13,
+     "query": "fruit salad bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141836,
+     "url": "https://cdn.pixabay.com/video/2022/12/06/141836-778906834_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/06/141836-778906834_small.jpg",
+     "page": "https://pixabay.com/videos/id-141836/",
+     "tags": "donut, sweet, dessert, sparkles, baked, creamy, milk",
+     "duration": 7,
+     "query": "dessert table choice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10024,
+     "url": "https://cdn.pixabay.com/video/2017/06/17/10024-222013925_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/17/10024-222013925_small.jpg",
+     "page": "https://pixabay.com/videos/id-10024/",
+     "tags": "table football, game, fun, play, entertainment, football player, table, ball, red, free time, amici, games room, friends, people, video games, soccer",
+     "duration": 8,
+     "query": "dessert table choice",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Students had to remember a number, then pick a snack on the way.",
+   "candidates": [
+    {
+     "pixabay_id": 254,
+     "url": "https://cdn.pixabay.com/video/2015/08/10/254-135872979_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/254-135872979_small.jpg",
+     "page": "https://pixabay.com/videos/id-254/",
+     "tags": "stairs, steps, feet, walking, people, legs, up, down, concrete, floor, walk, entry, busy, city",
+     "duration": 45,
+     "query": "student walking down hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 329674,
+     "url": "https://cdn.pixabay.com/video/2026/01/23/329674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/23/329674_small.jpg",
+     "page": "https://pixabay.com/videos/id-329674/",
+     "tags": "snow, winter, nature, river, wharf, dock, girl, walking, snowy, cold, landscape",
+     "duration": 10,
+     "query": "student walking down hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 327359,
+     "url": "https://cdn.pixabay.com/video/2026/01/13/327359_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/13/327359_small.jpg",
+     "page": "https://pixabay.com/videos/id-327359/",
+     "tags": "bird, kingfisher, female, down down, wind wind, water surface, winter",
+     "duration": 30,
+     "query": "student walking down hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7795,
+     "url": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_small.jpg",
+     "page": "https://pixabay.com/videos/id-7795/",
+     "tags": "spider, arachnid, insect, octapod, animal, walking spider, wood trunk",
+     "duration": 11,
+     "query": "student walking down hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3166,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3166-166338935_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3166-166338935_small.jpg",
+     "page": "https://pixabay.com/videos/id-3166/",
+     "tags": "walking the dog, border-collie, dog, pet, animal, woman, canine, walk, walking dog",
+     "duration": 15,
+     "query": "young woman walking thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6390,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6390-191704476_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6390-191704476_small.jpg",
+     "page": "https://pixabay.com/videos/id-6390/",
+     "tags": "park, people, bokeh, blur, beautiful wallpaper, background, walking, summer, outdoors, relax, leisure, young, lifestyle, man, woman, couple",
+     "duration": 14,
+     "query": "young woman walking thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21557,
+     "url": "https://cdn.pixabay.com/video/2019/02/21/21557-321866799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/21/21557-321866799_small.jpg",
+     "page": "https://pixabay.com/videos/id-21557/",
+     "tags": "snow, woman, person, steps, wind turbines, coat, walking",
+     "duration": 6,
+     "query": "young woman walking thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38962,
+     "url": "https://cdn.pixabay.com/video/2020/05/13/38962-420224580_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/13/38962-420224580_small.jpg",
+     "page": "https://pixabay.com/videos/id-38962/",
+     "tags": "model, walk, female model, beautiful girl, fashion, face, female, young, glamour, attractive, makeup, hair, woman",
+     "duration": 14,
+     "query": "young woman walking thinking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "With a two-digit number, forty-one percent took the cake.",
+   "candidates": [
+    {
+     "pixabay_id": 8639,
+     "url": "https://cdn.pixabay.com/video/2017/04/11/8639-212794817_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/04/11/8639-212794817_small.jpg",
+     "page": "https://pixabay.com/videos/id-8639/",
+     "tags": "fire, campfire, log, flames, piece of wood, wood, glow, embers, heat, endless loop",
+     "duration": 20,
+     "query": "hand taking piece of cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 71745,
+     "url": "https://cdn.pixabay.com/video/2021/04/21/71745-539969566_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/04/21/71745-539969566_small.jpg",
+     "page": "https://pixabay.com/videos/id-71745/",
+     "tags": "cake, pour, pouring, artist, art, sauce, colour, liquid, food",
+     "duration": 10,
+     "query": "hand taking piece of cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 85632,
+     "url": "https://cdn.pixabay.com/video/2021/08/19/85632-591865283_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/19/85632-591865283_small.jpg",
+     "page": "https://pixabay.com/videos/id-85632/",
+     "tags": "fountain, water, wet, splash, flow, drops, tap, the middle ages, piece",
+     "duration": 21,
+     "query": "hand taking piece of cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44857,
+     "url": "https://cdn.pixabay.com/video/2020/07/16/44857-440261056_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/16/44857-440261056_small.jpg",
+     "page": "https://pixabay.com/videos/id-44857/",
+     "tags": "keyboard, hits, hand",
+     "duration": 12,
+     "query": "hand taking piece of cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204490,
+     "url": "https://cdn.pixabay.com/video/2024/03/17/204490-924763711_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/17/204490-924763711_small.jpg",
+     "page": "https://pixabay.com/videos/id-204490/",
+     "tags": "strawberries, bowl, table, fruit, food, fresh, decoration, spring",
+     "duration": 7,
+     "query": "fruit bowl on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 238823,
+     "url": "https://cdn.pixabay.com/video/2024/10/29/238823_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/29/238823_small.jpg",
+     "page": "https://pixabay.com/videos/id-238823/",
+     "tags": "coffee, bread, fruit, breakfast, food, healthy, cup, table, delicious, biscuits",
+     "duration": 17,
+     "query": "fruit bowl on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33687,
+     "url": "https://cdn.pixabay.com/video/2020/03/14/33687-398256859_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/14/33687-398256859_small.jpg",
+     "page": "https://pixabay.com/videos/id-33687/",
+     "tags": "plum blossom, blossom, bloom, spring, bud, fruit tree blossom, branch, plum, fruit tree blossoming, white, to flourish, time lapse, timelapse, live wallpaper",
+     "duration": 28,
+     "query": "fruit bowl on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133587,
+     "url": "https://cdn.pixabay.com/video/2022/10/04/133587-757253054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/04/133587-757253054_small.jpg",
+     "page": "https://pixabay.com/videos/id-133587/",
+     "tags": "kitten, feed, bowl, sweet, siblings, cute",
+     "duration": 12,
+     "query": "fruit bowl on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "With seven digits, sixty-three percent.",
+   "candidates": [
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, flowers, plants, field, garden, nature, gardening, petals, floral, flora, blossom, blooming, fresh, spring, park, outdoors",
+     "duration": 13,
+     "query": "woman grabbing chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33711,
+     "url": "https://cdn.pixabay.com/video/2020/03/14/33711-398277535_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/14/33711-398277535_small.jpg",
+     "page": "https://pixabay.com/videos/id-33711/",
+     "tags": "martabak, manis, indonesia, food, makanan, coklat, chocolate, cheese, sweet, jajanan, pasar, traditional, cheap",
+     "duration": 9,
+     "query": "woman grabbing chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 243647,
+     "url": "https://cdn.pixabay.com/video/2024/11/27/243647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/27/243647_small.jpg",
+     "page": "https://pixabay.com/videos/id-243647/",
+     "tags": "couple, love, together, nature, lovers, relationship, men, woman, romantic, romance, kiss, wedding, sunset, happy",
+     "duration": 16,
+     "query": "woman grabbing chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181408,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181408-866575732_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181408-866575732_small.jpg",
+     "page": "https://pixabay.com/videos/id-181408/",
+     "tags": "candles, lights, new year, 2024, christmas, cake, prayer, calendar, happiness, night, celebration, traditional, beautiful wallpaper, macro, fire, number, fun, background",
+     "duration": 59,
+     "query": "woman grabbing chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31324,
+     "url": "https://cdn.pixabay.com/video/2020/01/17/31324-385863197_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/17/31324-385863197_small.jpg",
+     "page": "https://pixabay.com/videos/id-31324/",
+     "tags": "spoon, fork, restaurant, food",
+     "duration": 12,
+     "query": "man eating cake fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4975,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_small.jpg",
+     "page": "https://pixabay.com/videos/id-4975/",
+     "tags": "power socket, electricity, fork, wire, turn on, switch off, button, extension, close-up, hands",
+     "duration": 13,
+     "query": "man eating cake fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 94170,
+     "url": "https://cdn.pixabay.com/video/2021/11/01/94170-641767869_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/01/94170-641767869_small.jpg",
+     "page": "https://pixabay.com/videos/id-94170/",
+     "tags": "zoo, giraffe, long, neck, eat, eating, wood",
+     "duration": 12,
+     "query": "man eating cake fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 174299,
+     "url": "https://cdn.pixabay.com/video/2023/08/02/174299-851138230_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/02/174299-851138230_small.jpg",
+     "page": "https://pixabay.com/videos/id-174299/",
+     "tags": "parliament, boat, river, margaret bridge, margaret island, budapest, aerial photo, drone video, danube fork, gel\u00e9rt hill",
+     "duration": 15,
+     "query": "man eating cake fork",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "A busier mind went with the craving.",
+   "candidates": [
+    {
+     "pixabay_id": 4737,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_small.jpg",
+     "page": "https://pixabay.com/videos/id-4737/",
+     "tags": "paperwork, office, copier, worker, working, office job, printer, paper, print, photocopier, fax, scanner, secretary",
+     "duration": 14,
+     "query": "stressed office worker eating snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 271463,
+     "url": "https://cdn.pixabay.com/video/2025/04/11/271463_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/11/271463_small.jpg",
+     "page": "https://pixabay.com/videos/id-271463/",
+     "tags": "textile, worker, factory worker",
+     "duration": 16,
+     "query": "stressed office worker eating snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 267359,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267359_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267359_small.jpg",
+     "page": "https://pixabay.com/videos/id-267359/",
+     "tags": "textile, worker, factory worker, indian blue-collar workers, blue collar workers",
+     "duration": 9,
+     "query": "stressed office worker eating snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 262484,
+     "url": "https://cdn.pixabay.com/video/2025/03/04/262484_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/04/262484_small.jpg",
+     "page": "https://pixabay.com/videos/id-262484/",
+     "tags": "blue-collar workers, textile, cotton, worker, factory worker",
+     "duration": 12,
+     "query": "stressed office worker eating snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1190,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1190-143842655_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1190-143842655_small.jpg",
+     "page": "https://pixabay.com/videos/id-1190/",
+     "tags": "restaurant, hotel, dinner, design, decorative, elegant, luxury, gourmet, eating, delicious, resort, dining, dessert, tasty",
+     "duration": 15,
+     "query": "busy woman eating dessert at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11622,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11622-231571933_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11622-231571933_small.jpg",
+     "page": "https://pixabay.com/videos/id-11622/",
+     "tags": "dumplings, steamed, chives, food, chinese, cuisine, delicious, restaurant, gourmet, appetizer, bread, culture, healthy, asian, dessert, dim, steaming, dimsum, eating, vegetable, kitchen, chai, ball, flour, eat",
+     "duration": 22,
+     "query": "busy woman eating dessert at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6389,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6389-191704465_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6389-191704465_small.jpg",
+     "page": "https://pixabay.com/videos/id-6389/",
+     "tags": "office, desk, beautiful wallpaper, work, bokeh, blur, background, people, workers, business, computer, table, room, technology, work space, start-up, corporate",
+     "duration": 13,
+     "query": "busy woman eating dessert at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19454,
+     "url": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_small.jpg",
+     "page": "https://pixabay.com/videos/id-19454/",
+     "tags": "macbook, apple, macbook air, technology, mac, notebook, office, business, desk, computer, laptop",
+     "duration": 20,
+     "query": "busy woman eating dessert at desk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Still got it?",
+   "candidates": [
+    {
+     "pixabay_id": 73711,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_small.jpg",
+     "page": "https://pixabay.com/videos/id-73711/",
+     "tags": "woman, model, look, face, eyes, head, adult, pose, portrait, make-up, human, girl, person, shadow",
+     "duration": 25,
+     "query": "woman thinking looking up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15304,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_small.jpg",
+     "page": "https://pixabay.com/videos/id-15304/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, brown, looking, look, posing, adorable, portrait, cleaned up, licking, tense, calm",
+     "duration": 16,
+     "query": "woman thinking looking up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106340,
+     "url": "https://cdn.pixabay.com/video/2022/02/01/106340-672600365_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/01/106340-672600365_small.jpg",
+     "page": "https://pixabay.com/videos/id-106340/",
+     "tags": "building, architecture, modern, high street, skyscraper, tall, clouds, sky, looking up, perspective, city, cityscape, contemporary architecture, modern architecture",
+     "duration": 20,
+     "query": "woman thinking looking up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73712,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73712-549547413_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73712-549547413_small.jpg",
+     "page": "https://pixabay.com/videos/id-73712/",
+     "tags": "woman, model, look, face, eyes, head, adult, pose, portrait, make-up, human, girl, person, shadow",
+     "duration": 51,
+     "query": "woman thinking looking up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253998,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253998_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253998_small.jpg",
+     "page": "https://pixabay.com/videos/id-253998/",
+     "tags": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man, people, happy, play, girl, cold, winter, snow",
+     "duration": 9,
+     "query": "man trying to remember",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253997,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_small.jpg",
+     "page": "https://pixabay.com/videos/id-253997/",
+     "tags": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look",
+     "duration": 8,
+     "query": "man trying to remember",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216597,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216597_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216597_small.jpg",
+     "page": "https://pixabay.com/videos/id-216597/",
+     "tags": "man, coffee, think, pause, relaxation",
+     "duration": 10,
+     "query": "man trying to remember",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 272620,
+     "url": "https://cdn.pixabay.com/video/2025/04/17/272620_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/17/272620_small.jpg",
+     "page": "https://pixabay.com/videos/id-272620/",
+     "tags": "man, crying, discouraged, rejected, lost",
+     "duration": 15,
+     "query": "man trying to remember",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

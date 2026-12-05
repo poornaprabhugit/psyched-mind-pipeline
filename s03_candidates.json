@@ -1,0 +1,607 @@
+{
+ "id": "s03",
+ "lines": [
+  {
+   "n": 1,
+   "text": "You eat more when your plate has more variety.",
+   "candidates": [
+    {
+     "pixabay_id": 1192,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_small.jpg",
+     "page": "https://pixabay.com/videos/id-1192/",
+     "tags": "restaurant, buffet, cuisine, dinner, lunch, food, dining, meal, delicious, restaurant food, fresh, service, banquet, dish, catering, tasty, gourmet, decorative, luxury, prepared, gourmet food, appetizer, 133411649",
+     "duration": 17,
+     "query": "buffet plate with different foods",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 254753,
+     "url": "https://cdn.pixabay.com/video/2025/01/26/254753_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/26/254753_small.jpg",
+     "page": "https://pixabay.com/videos/id-254753/",
+     "tags": "kitchen, plate, healthy, appetizers, pasta, sweet, organic, food",
+     "duration": 10,
+     "query": "buffet plate with different foods",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11166,
+     "url": "https://cdn.pixabay.com/video/2017/08/05/11166-228530154_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/05/11166-228530154_small.jpg",
+     "page": "https://pixabay.com/videos/id-11166/",
+     "tags": "gas, fire, plate, hotplate, pan, kitchen, cook, food",
+     "duration": 11,
+     "query": "buffet plate with different foods",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 134,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/134-135736963_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/134-135736963_small.jpg",
+     "page": "https://pixabay.com/videos/id-134/",
+     "tags": "espresso, coffee, ristretto, hot beverage, cup, cappuccino, drink, glass, cafe, relax, brown, machine, filling",
+     "duration": 17,
+     "query": "person filling plate at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257182,
+     "url": "https://cdn.pixabay.com/video/2025/02/08/257182_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/08/257182_small.jpg",
+     "page": "https://pixabay.com/videos/id-257182/",
+     "tags": "moon, clouds, at noon, sky",
+     "duration": 12,
+     "query": "person filling plate at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 108365,
+     "url": "https://cdn.pixabay.com/video/2022/02/20/108365-680178192_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/20/108365-680178192_small.jpg",
+     "page": "https://pixabay.com/videos/id-108365/",
+     "tags": "aquarium, fishes, water, freshwater, multicoloured, beautiful, at home",
+     "duration": 18,
+     "query": "person filling plate at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3606,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3606-172488317_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3606-172488317_small.jpg",
+     "page": "https://pixabay.com/videos/id-3606/",
+     "tags": "people, crowd, many, beautiful wallpaper, bokeh, blur, background, city, town, urban, consumers, shopping",
+     "duration": 14,
+     "query": "thali plate many dishes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6033,
+     "url": "https://cdn.pixabay.com/video/2016/10/19/6033-188286467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/10/19/6033-188286467_small.jpg",
+     "page": "https://pixabay.com/videos/id-6033/",
+     "tags": "people, crowd, blur, bokeh, busy, escalators, shopping, train stattion, many",
+     "duration": 40,
+     "query": "thali plate many dishes",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "People were given sandwiches for lunch.",
+   "candidates": [
+    {
+     "pixabay_id": 237504,
+     "url": "https://cdn.pixabay.com/video/2024/10/21/237504_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/21/237504_small.jpg",
+     "page": "https://pixabay.com/videos/id-237504/",
+     "tags": "cup, drink, biscuits, breakfast, food, coffee, healthy, fruits, restaurant, cereal, table, sheet, bread, cappuccino, dinner, plate, waffles, berries, bowl, grapes, nutrition",
+     "duration": 9,
+     "query": "plate of sandwiches on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 283431,
+     "url": "https://cdn.pixabay.com/video/2025/06/03/283431_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/03/283431_small.jpg",
+     "page": "https://pixabay.com/videos/id-283431/",
+     "tags": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky way, reflection on the water surface, japan",
+     "duration": 8,
+     "query": "plate of sandwiches on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11670,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11670-231758819_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11670-231758819_small.jpg",
+     "page": "https://pixabay.com/videos/id-11670/",
+     "tags": "pancake, wrap, food, snack, meal, lunch, cheese, breakfast, delicious, healthy, plate, cuisine, dinner, homemade, gourmet, table, dish, wooden, stuffed, fried, white, menu, top, crepes, pastry, appetizing, fresh, traditional, diet, tasty, filled, cafe, dessert, dill",
+     "duration": 35,
+     "query": "plate of sandwiches on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7922,
+     "url": "https://cdn.pixabay.com/video/2017/02/23/7922-205529267_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/23/7922-205529267_small.jpg",
+     "page": "https://pixabay.com/videos/id-7922/",
+     "tags": "reflecting on the water, mirror lights, light on water, night, river, running",
+     "duration": 13,
+     "query": "plate of sandwiches on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33256,
+     "url": "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_small.jpg",
+     "page": "https://pixabay.com/videos/id-33256/",
+     "tags": "pasta, food, pastas, eat, nutrition, spaghetti, noodles, italian, cooker, restaurant, lunch, tomato, italy, vegetarian, ingredient, carbs, delicious, recipes, yummy, healthy",
+     "duration": 10,
+     "query": "people eating sandwiches at lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 227128,
+     "url": "https://cdn.pixabay.com/video/2024/08/18/227128_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/18/227128_small.jpg",
+     "page": "https://pixabay.com/videos/id-227128/",
+     "tags": "lunch, food, dinner, meal, cooking, restaurant, breakfast, sandwich, delicious, dish",
+     "duration": 6,
+     "query": "people eating sandwiches at lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10878,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10878-226635359_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10878-226635359_small.jpg",
+     "page": "https://pixabay.com/videos/id-10878/",
+     "tags": "discussion, restaurant, people, talk, communication, lunch, dinner, together",
+     "duration": 20,
+     "query": "people eating sandwiches at lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 120739,
+     "url": "https://cdn.pixabay.com/video/2022/06/19/120739-724673230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/19/120739-724673230_small.jpg",
+     "page": "https://pixabay.com/videos/id-120739/",
+     "tags": "lamb, farm animal, sheep, wool, animals, eating, nature, landscape, livestock, countryside",
+     "duration": 19,
+     "query": "people eating sandwiches at lunch",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Some lunches had just one filling.",
+   "candidates": [
+    {
+     "pixabay_id": 240531,
+     "url": "https://cdn.pixabay.com/video/2024/11/09/240531_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_small.jpg",
+     "page": "https://pixabay.com/videos/id-240531/",
+     "tags": "bacon, pan, hot, belly bacon, meal, food, close up",
+     "duration": 7,
+     "query": "cheese sandwich close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4948,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_small.jpg",
+     "page": "https://pixabay.com/videos/id-4948/",
+     "tags": "coffee, grains, black, pour, close-up, coffee beans, fried, dark",
+     "duration": 12,
+     "query": "cheese sandwich close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13100,
+     "url": "https://cdn.pixabay.com/video/2017/11/28/13100-245530611_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/28/13100-245530611_small.jpg",
+     "page": "https://pixabay.com/videos/id-13100/",
+     "tags": "universe, jar, colourful, experiment, close-up, particles, oil, ink, water, abstract, galaxy, pouring",
+     "duration": 53,
+     "query": "cheese sandwich close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 199545,
+     "url": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_small.jpg",
+     "page": "https://pixabay.com/videos/id-199545/",
+     "tags": "beef, patty, hamburger, burger, grill, electric grill, meal, flesh, tasty, close up, food",
+     "duration": 7,
+     "query": "cheese sandwich close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_small.jpg",
+     "page": "https://pixabay.com/videos/id-139/",
+     "tags": "guitarist, acoustic guitar, musical instrument, music, melody, strumming, string instrument, strings, harmony, guitar playing, making music, sitting, relaxing",
+     "duration": 14,
+     "query": "making a simple sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3612,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_small.jpg",
+     "page": "https://pixabay.com/videos/id-3612/",
+     "tags": "glass maker, glass blower, melting, making, molten, hot, glow, warm, glowing, material, heat, work, glass, blower, worker, temperature, fire, flame, tube",
+     "duration": 13,
+     "query": "making a simple sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11606,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_small.jpg",
+     "page": "https://pixabay.com/videos/id-11606/",
+     "tags": "chopping, cutting, ingredients, mortar, garlic, prepare, grind, add, food, kitchen, cooking, adding, cook, making, fresh, table, healthy, preparing, homemade, chef, preparation, hand, organic, vegetarian, vegan",
+     "duration": 38,
+     "query": "making a simple sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16160,
+     "url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_small.jpg",
+     "page": "https://pixabay.com/videos/id-16160/",
+     "tags": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+     "duration": 40,
+     "query": "making a simple sandwich",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Others had four different fillings.",
+   "candidates": [
+    {
+     "pixabay_id": 11683,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11683-231758914_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11683-231758914_small.jpg",
+     "page": "https://pixabay.com/videos/id-11683/",
+     "tags": "vietnamese, dumplings, food, meat, asian, dish, cuisine, chinese, dinner, rice, bowl, chopsticks, vegetable, bean, table, restaurant, oriental, plate, set, china, black, dim, above, assorted, dark, fry, noodles, party, salad, spring, wok, roll",
+     "duration": 28,
+     "query": "assorted sandwiches platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1015,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1015-142621218_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1015-142621218_small.jpg",
+     "page": "https://pixabay.com/videos/id-1015/",
+     "tags": "hamburger, eggs, food, burger, meal, lunch, bread, cuisine, tomato, sandwich, delicious, bun, vegetable, snack, gourmet, american, salad",
+     "duration": 18,
+     "query": "assorted sandwiches platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82786,
+     "url": "https://cdn.pixabay.com/video/2021/07/26/82786-580050836_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/26/82786-580050836_small.jpg",
+     "page": "https://pixabay.com/videos/id-82786/",
+     "tags": "sandwich, beef, pork, meat, meal, dinner, food, grill, barbecue, snack, roast, grilled, sausage, ingredient, table, lunch",
+     "duration": 14,
+     "query": "assorted sandwiches platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82787,
+     "url": "https://cdn.pixabay.com/video/2021/07/26/82787-580050833_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/26/82787-580050833_small.jpg",
+     "page": "https://pixabay.com/videos/id-82787/",
+     "tags": "sandwich, beef, pork, meat, meal, dinner, food, grill, barbecue, snack, roast, grilled, sausage, ingredient, table, lunch",
+     "duration": 14,
+     "query": "assorted sandwiches platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11669,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11669-231758814_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11669-231758814_small.jpg",
+     "page": "https://pixabay.com/videos/id-11669/",
+     "tags": "garlic, salmon, food, diet, fresh, healthy, nutrition, green, red, gourmet, ingredient, raw, spinach, avocado, calories, low, oil, tomato, vegetable, vegetarian, vitamin, wine, beans, berry, care, chia, cholesterol, diabetes, different, eat, eating, fat, flax, fruit, full",
+     "duration": 27,
+     "query": "sandwiches with different fillings",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 349087,
+     "url": "https://cdn.pixabay.com/video/2026/04/26/349087_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/26/349087_small.jpg",
+     "page": "https://pixabay.com/videos/id-349087/",
+     "tags": "file, folder, document, cabinet, archive, spreadsheet, paper, law, libra, justice, weigh, judge, paragraph, balance",
+     "duration": 17,
+     "query": "sandwiches with different fillings",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 349094,
+     "url": "https://cdn.pixabay.com/video/2026/04/26/349094_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/26/349094_small.jpg",
+     "page": "https://pixabay.com/videos/id-349094/",
+     "tags": "business, computer, working, report, marketing, information, office, data, statistics, facts, file, stationary, interview, loan, feedback, flag, credit, investment, think, idea, thinking, human, women, people",
+     "duration": 20,
+     "query": "sandwiches with different fillings",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 164603,
+     "url": "https://cdn.pixabay.com/video/2023/05/26/164603-830873644_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/26/164603-830873644_small.jpg",
+     "page": "https://pixabay.com/videos/id-164603/",
+     "tags": "archive, old files, history, library",
+     "duration": 11,
+     "query": "sandwiches with different fillings",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "With four, people ate about a third more.",
+   "candidates": [
+    {
+     "pixabay_id": 2859,
+     "url": "https://cdn.pixabay.com/video/2016/04/20/2859-163617349_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/20/2859-163617349_small.jpg",
+     "page": "https://pixabay.com/videos/id-2859/",
+     "tags": "road, travel, driving, cars, speed, street, race, taking over",
+     "duration": 7,
+     "query": "hand taking another sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3451,
+     "url": "https://cdn.pixabay.com/video/2016/06/11/3451-170348491_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/11/3451-170348491_small.jpg",
+     "page": "https://pixabay.com/videos/id-3451/",
+     "tags": "camera, retro, old, taking photos, flea market, photo camera",
+     "duration": 74,
+     "query": "hand taking another sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 110462,
+     "url": "https://cdn.pixabay.com/video/2022/03/12/110462-689510229_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/12/110462-689510229_small.jpg",
+     "page": "https://pixabay.com/videos/id-110462/",
+     "tags": "hummingbird, bird, feeder, landing, taking off, flying, hummer, bird feeder, hummingbird feeder, nature, animal, closeup",
+     "duration": 17,
+     "query": "hand taking another sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19600,
+     "url": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_small.jpg",
+     "page": "https://pixabay.com/videos/id-19600/",
+     "tags": "chess, chess board, strategy, play, board game, chess pieces, think, challenge, game board, chess game, king, springer, tower, runners, leadership, decisions, people, hands",
+     "duration": 6,
+     "query": "hand taking another sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2104,
+     "url": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_small.jpg",
+     "page": "https://pixabay.com/videos/id-2104/",
+     "tags": "caterpillar, insect, danaus, gilippus, butterfly, calotropis, gigantea, pest, leaf, eating, animal, lilac",
+     "duration": 22,
+     "query": "man eating sandwich hungrily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28785,
+     "url": "https://cdn.pixabay.com/video/2019/11/06/28785-372045664_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/06/28785-372045664_small.jpg",
+     "page": "https://pixabay.com/videos/id-28785/",
+     "tags": "nature, birds, rain, eating",
+     "duration": 15,
+     "query": "man eating sandwich hungrily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 304418,
+     "url": "https://cdn.pixabay.com/video/2025/09/16/304418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/16/304418_small.jpg",
+     "page": "https://pixabay.com/videos/id-304418/",
+     "tags": "koala eating, koala, marsupial, cute, australian, koala eucalyptus, koala eating eucalyptus, koala gardens, kuranda",
+     "duration": 15,
+     "query": "man eating sandwich hungrily",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47437,
+     "url": "https://cdn.pixabay.com/video/2020/08/17/47437-451297225_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/17/47437-451297225_small.jpg",
+     "page": "https://pixabay.com/videos/id-47437/",
+     "tags": "monkey, eating, lemur, nature, animal, eat, cute, primate, mammal",
+     "duration": 19,
+     "query": "man eating sandwich hungrily",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Same bread. Same lunch. Just more kinds.",
+   "candidates": [
+    {
+     "pixabay_id": 209418,
+     "url": "https://cdn.pixabay.com/video/2024/04/25/209418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/25/209418_small.jpg",
+     "page": "https://pixabay.com/videos/id-209418/",
+     "tags": "bread, cut, slice, preparation, starch, food",
+     "duration": 22,
+     "query": "sliced bread on cutting board",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4973,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_small.jpg",
+     "page": "https://pixabay.com/videos/id-4973/",
+     "tags": "jigsaw, board, construction, repair, square, pencil, to nag, saw, sawdust, cut off, close-up, carpenter, work",
+     "duration": 17,
+     "query": "sliced bread on cutting board",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33250,
+     "url": "https://cdn.pixabay.com/video/2020/03/05/33250-396487943_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/05/33250-396487943_small.jpg",
+     "page": "https://pixabay.com/videos/id-33250/",
+     "tags": "fruit, cutting, food, cut, healthy, pomegranate, mature, watermelon, vitamins, fresh, vegetables, sliced, banana, fig, seeds, sweet, very nice, poop, red, nutrition, juicy, eat",
+     "duration": 15,
+     "query": "sliced bread on cutting board",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33252,
+     "url": "https://cdn.pixabay.com/video/2020/03/05/33252-396487951_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/05/33252-396487951_small.jpg",
+     "page": "https://pixabay.com/videos/id-33252/",
+     "tags": "fruit, cutting, food, cut, healthy, pomegranate, mature, watermelon, vitamins, fresh, vegetables, sliced, banana, fig, seeds, sweet, very nice, poop, red, nutrition, juicy, eat",
+     "duration": 10,
+     "query": "sliced bread on cutting board",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28376,
+     "url": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28376/",
+     "tags": "foosball table, football, game, sport, action, table football",
+     "duration": 29,
+     "query": "sandwich platter on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172667,
+     "url": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_small.jpg",
+     "page": "https://pixabay.com/videos/id-172667/",
+     "tags": "breakfast, family, happiness, joy, mother, father, kids, garden, table",
+     "duration": 23,
+     "query": "sandwich platter on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149935,
+     "url": "https://cdn.pixabay.com/video/2023/02/09/149935-797511795_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/09/149935-797511795_small.jpg",
+     "page": "https://pixabay.com/videos/id-149935/",
+     "tags": "table, meal, dishes, food, cuisine",
+     "duration": 5,
+     "query": "sandwich platter on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25922,
+     "url": "https://cdn.pixabay.com/video/2019/08/10/25922-353764102_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/10/25922-353764102_small.jpg",
+     "page": "https://pixabay.com/videos/id-25922/",
+     "tags": "cigarette, smoke, book, coffee, table",
+     "duration": 13,
+     "query": "sandwich platter on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Each new taste kept them going. Here's the thing:",
+   "candidates": [
+    {
+     "pixabay_id": 145991,
+     "url": "https://cdn.pixabay.com/video/2023/01/10/145991-788094639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/10/145991-788094639_small.jpg",
+     "page": "https://pixabay.com/videos/id-145991/",
+     "tags": "hen, plumage, faucet, multi coloured, farm animal, leaves, looking for food, dig, bird, wildlife",
+     "duration": 20,
+     "query": "person reaching for different food at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80797,
+     "url": "https://cdn.pixabay.com/video/2021/07/09/80797-573496255_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/09/80797-573496255_small.jpg",
+     "page": "https://pixabay.com/videos/id-80797/",
+     "tags": "bird, blue tit, sperling, plumage, songbird, cute, looking for food, nature",
+     "duration": 26,
+     "query": "person reaching for different food at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 5631,
+     "url": "https://cdn.pixabay.com/video/2016/09/22/5631-183849543_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/22/5631-183849543_small.jpg",
+     "page": "https://pixabay.com/videos/id-5631/",
+     "tags": "dog, drinking, pet, food, thirsty, animal, indoor",
+     "duration": 12,
+     "query": "person reaching for different food at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11563,
+     "url": "https://cdn.pixabay.com/video/2017/08/25/11563-231234701_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/25/11563-231234701_small.jpg",
+     "page": "https://pixabay.com/videos/id-11563/",
+     "tags": "chinese, cooking, buns, steamed, steam, bread, making, asian, food, baking, people, person, plain, china, make it, cook it",
+     "duration": 57,
+     "query": "person reaching for different food at buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3152,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_small.jpg",
+     "page": "https://pixabay.com/videos/id-3152/",
+     "tags": "restaurant, wine glasses, wine, glass, drink, celebration, alcohol, dinner, table, romance, wineglass, beverage, luxury, romantic, anniversary, glasses, dining, food, people, taste, tasting, setting",
+     "duration": 30,
+     "query": "woman tasting snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 65692,
+     "url": "https://cdn.pixabay.com/video/2021/02/19/65692-515098526_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/19/65692-515098526_small.jpg",
+     "page": "https://pixabay.com/videos/id-65692/",
+     "tags": "sweet, pastry, dessert, snack, food, cupcake",
+     "duration": 20,
+     "query": "woman tasting snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207994,
+     "url": "https://cdn.pixabay.com/video/2024/04/15/207994_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/15/207994_small.jpg",
+     "page": "https://pixabay.com/videos/id-207994/",
+     "tags": "bread, bun, treat, snack, starch, flour, food",
+     "duration": 44,
+     "query": "woman tasting snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207992,
+     "url": "https://cdn.pixabay.com/video/2024/04/15/207992_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/15/207992_small.jpg",
+     "page": "https://pixabay.com/videos/id-207992/",
+     "tags": "bread, buns, treat, snack, starch, flour",
+     "duration": 13,
+     "query": "woman tasting snack",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
