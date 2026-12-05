@@ -1,0 +1,36 @@
+{
+ "rate": "+10%",
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "1_christopher_now",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:"
+  },
+  {
+   "id": "2_ava",
+   "voice": "en-US-AvaMultilingualNeural",
+   "text": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:"
+  },
+  {
+   "id": "3_emma",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "text": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:"
+  },
+  {
+   "id": "4_jenny",
+   "voice": "en-US-JennyNeural",
+   "text": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:"
+  },
+  {
+   "id": "5_aria",
+   "voice": "en-US-AriaNeural",
+   "text": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:"
+  },
+  {
+   "id": "6_michelle",
+   "voice": "en-US-MichelleNeural",
+   "text": "Guess how many times you've checked your phone today. Researchers logged every time young adults used their phones. Then they asked them to guess. The guess: about thirty-seven times a day. The real number: about eighty-five. More than double. And more than half of those checks lasted under thirty seconds. So, one more time:"
+  }
+ ]
+}
