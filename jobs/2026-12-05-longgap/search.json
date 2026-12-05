@@ -1,0 +1,579 @@
+{
+ "videos": [
+  {
+   "id": "v_l08",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 2,
+     "text": "l08 L2",
+     "queries": [
+      "wallet",
+      "leather wallet",
+      "man wallet money"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "l08 L3",
+     "queries": [
+      "rubber stamp",
+      "loyalty card",
+      "coffee cup counter"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "l08 L4",
+     "queries": [
+      "woman watching tv",
+      "couch tv night",
+      "tv remote"
+     ]
+    },
+    {
+     "n": 11,
+     "text": "l08 L11",
+     "queries": [
+      "office meeting",
+      "people reading documents",
+      "team working laptop"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "l08 L15",
+     "queries": [
+      "cafe entrance",
+      "woman coffee shop",
+      "coffee to go"
+     ]
+    },
+    {
+     "n": 20,
+     "text": "l08 L20",
+     "queries": [
+      "closing laptop",
+      "headphones table",
+      "woman laptop"
+     ]
+    },
+    {
+     "n": 22,
+     "text": "l08 L22",
+     "queries": [
+      "bored woman",
+      "man couch",
+      "looking out window"
+     ]
+    },
+    {
+     "n": 31,
+     "text": "l08 L31",
+     "queries": [
+      "drinking coffee",
+      "coffee shop people",
+      "woman coffee cup"
+     ]
+    },
+    {
+     "n": 41,
+     "text": "l08 L41",
+     "queries": [
+      "tired man desk",
+      "empty coffee cup",
+      "closed laptop"
+     ]
+    },
+    {
+     "n": 25,
+     "text": "l08 L25",
+     "queries": [
+      "white rat",
+      "laboratory mouse",
+      "hamster"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_l08",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 2,
+     "text": "l08 L2",
+     "queries": [
+      "wallet",
+      "leather wallet",
+      "man wallet money"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "l08 L3",
+     "queries": [
+      "rubber stamp",
+      "loyalty card",
+      "coffee cup counter"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "l08 L4",
+     "queries": [
+      "woman watching tv",
+      "couch tv night",
+      "tv remote"
+     ],
+     "photos": true
+    },
+    {
+     "n": 11,
+     "text": "l08 L11",
+     "queries": [
+      "office meeting",
+      "people reading documents",
+      "team working laptop"
+     ],
+     "photos": true
+    },
+    {
+     "n": 15,
+     "text": "l08 L15",
+     "queries": [
+      "cafe entrance",
+      "woman coffee shop",
+      "coffee to go"
+     ],
+     "photos": true
+    },
+    {
+     "n": 20,
+     "text": "l08 L20",
+     "queries": [
+      "closing laptop",
+      "headphones table",
+      "woman laptop"
+     ],
+     "photos": true
+    },
+    {
+     "n": 22,
+     "text": "l08 L22",
+     "queries": [
+      "bored woman",
+      "man couch",
+      "looking out window"
+     ],
+     "photos": true
+    },
+    {
+     "n": 31,
+     "text": "l08 L31",
+     "queries": [
+      "drinking coffee",
+      "coffee shop people",
+      "woman coffee cup"
+     ],
+     "photos": true
+    },
+    {
+     "n": 41,
+     "text": "l08 L41",
+     "queries": [
+      "tired man desk",
+      "empty coffee cup",
+      "closed laptop"
+     ],
+     "photos": true
+    },
+    {
+     "n": 25,
+     "text": "l08 L25",
+     "queries": [
+      "white rat",
+      "laboratory mouse",
+      "hamster"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_l09",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 2,
+     "text": "l09 L2",
+     "queries": [
+      "tv screen dark room",
+      "woman watching tv night",
+      "couple watching tv"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "l09 L3",
+     "queries": [
+      "tv remote hand",
+      "man holding remote",
+      "woman sofa remote"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "l09 L4",
+     "queries": [
+      "man asleep couch",
+      "clock night",
+      "sleeping on sofa"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "l09 L7",
+     "queries": [
+      "woman thinking sofa",
+      "remote on table",
+      "woman sitting couch"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "l09 L9",
+     "queries": [
+      "open fridge night",
+      "woman looking fridge",
+      "man eating snack"
+     ]
+    },
+    {
+     "n": 12,
+     "text": "l09 L12",
+     "queries": [
+      "student distracted phone",
+      "man desk phone",
+      "woman laptop bored"
+     ]
+    },
+    {
+     "n": 14,
+     "text": "l09 L14",
+     "queries": [
+      "woman walking past shop",
+      "phone face down table",
+      "woman walking street"
+     ]
+    },
+    {
+     "n": 16,
+     "text": "l09 L16",
+     "queries": [
+      "man watching tv night",
+      "woman alone couch",
+      "living room night"
+     ]
+    },
+    {
+     "n": 22,
+     "text": "l09 L22",
+     "queries": [
+      "filling out form",
+      "hand ticking checklist",
+      "paper questionnaire"
+     ]
+    },
+    {
+     "n": 23,
+     "text": "l09 L23",
+     "queries": [
+      "brushing teeth",
+      "turning off lamp",
+      "reading in bed"
+     ]
+    },
+    {
+     "n": 25,
+     "text": "l09 L25",
+     "queries": [
+      "man thinking",
+      "woman thinking window",
+      "hand on chin"
+     ]
+    },
+    {
+     "n": 28,
+     "text": "l09 L28",
+     "queries": [
+      "woman covering face laughing",
+      "polar bear",
+      "man laughing alone"
+     ]
+    },
+    {
+     "n": 31,
+     "text": "l09 L31",
+     "queries": [
+      "man watching tv bed",
+      "woman remote table",
+      "tv dark room"
+     ]
+    },
+    {
+     "n": 32,
+     "text": "l09 L32",
+     "queries": [
+      "hand chips bowl",
+      "kitchen cupboard night",
+      "woman snack kitchen"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "l09 L34",
+     "queries": [
+      "woman writing note",
+      "hand writing paper",
+      "sticky note writing"
+     ]
+    },
+    {
+     "n": 36,
+     "text": "l09 L36",
+     "queries": [
+      "polar bear",
+      "potato chips bowl",
+      "woman eating chips"
+     ]
+    },
+    {
+     "n": 37,
+     "text": "l09 L37",
+     "queries": [
+      "sticky note fridge",
+      "writing notebook",
+      "to do list"
+     ]
+    },
+    {
+     "n": 38,
+     "text": "l09 L38",
+     "queries": [
+      "woman writing desk",
+      "planner notebook pen",
+      "putting pen down"
+     ]
+    },
+    {
+     "n": 44,
+     "text": "l09 L44",
+     "queries": [
+      "brushing teeth mirror",
+      "woman standing up sofa",
+      "sticky note"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_l09",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 2,
+     "text": "l09 L2",
+     "queries": [
+      "tv screen dark room",
+      "woman watching tv night",
+      "couple watching tv"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "l09 L3",
+     "queries": [
+      "tv remote hand",
+      "man holding remote",
+      "woman sofa remote"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "l09 L4",
+     "queries": [
+      "man asleep couch",
+      "clock night",
+      "sleeping on sofa"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "l09 L7",
+     "queries": [
+      "woman thinking sofa",
+      "remote on table",
+      "woman sitting couch"
+     ],
+     "photos": true
+    },
+    {
+     "n": 9,
+     "text": "l09 L9",
+     "queries": [
+      "open fridge night",
+      "woman looking fridge",
+      "man eating snack"
+     ],
+     "photos": true
+    },
+    {
+     "n": 12,
+     "text": "l09 L12",
+     "queries": [
+      "student distracted phone",
+      "man desk phone",
+      "woman laptop bored"
+     ],
+     "photos": true
+    },
+    {
+     "n": 14,
+     "text": "l09 L14",
+     "queries": [
+      "woman walking past shop",
+      "phone face down table",
+      "woman walking street"
+     ],
+     "photos": true
+    },
+    {
+     "n": 16,
+     "text": "l09 L16",
+     "queries": [
+      "man watching tv night",
+      "woman alone couch",
+      "living room night"
+     ],
+     "photos": true
+    },
+    {
+     "n": 22,
+     "text": "l09 L22",
+     "queries": [
+      "filling out form",
+      "hand ticking checklist",
+      "paper questionnaire"
+     ],
+     "photos": true
+    },
+    {
+     "n": 23,
+     "text": "l09 L23",
+     "queries": [
+      "brushing teeth",
+      "turning off lamp",
+      "reading in bed"
+     ],
+     "photos": true
+    },
+    {
+     "n": 25,
+     "text": "l09 L25",
+     "queries": [
+      "man thinking",
+      "woman thinking window",
+      "hand on chin"
+     ],
+     "photos": true
+    },
+    {
+     "n": 28,
+     "text": "l09 L28",
+     "queries": [
+      "woman covering face laughing",
+      "polar bear",
+      "man laughing alone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 31,
+     "text": "l09 L31",
+     "queries": [
+      "man watching tv bed",
+      "woman remote table",
+      "tv dark room"
+     ],
+     "photos": true
+    },
+    {
+     "n": 32,
+     "text": "l09 L32",
+     "queries": [
+      "hand chips bowl",
+      "kitchen cupboard night",
+      "woman snack kitchen"
+     ],
+     "photos": true
+    },
+    {
+     "n": 34,
+     "text": "l09 L34",
+     "queries": [
+      "woman writing note",
+      "hand writing paper",
+      "sticky note writing"
+     ],
+     "photos": true
+    },
+    {
+     "n": 36,
+     "text": "l09 L36",
+     "queries": [
+      "polar bear",
+      "potato chips bowl",
+      "woman eating chips"
+     ],
+     "photos": true
+    },
+    {
+     "n": 37,
+     "text": "l09 L37",
+     "queries": [
+      "sticky note fridge",
+      "writing notebook",
+      "to do list"
+     ],
+     "photos": true
+    },
+    {
+     "n": 38,
+     "text": "l09 L38",
+     "queries": [
+      "woman writing desk",
+      "planner notebook pen",
+      "putting pen down"
+     ],
+     "photos": true
+    },
+    {
+     "n": 44,
+     "text": "l09 L44",
+     "queries": [
+      "brushing teeth mirror",
+      "woman standing up sofa",
+      "sticky note"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
