@@ -60,7 +60,7 @@ Guess how many times you've checked your phone today. Researchers logged every t
 **First clip:** a hand picking a phone up from a table/nightstand (literal "checked your phone"); hook card on frame 1.
 **Description:** Young adults guessed they used their phones about 37 times a day. Tracking apps counted about 85 – more than double – and 55% of uses lasted under 30 seconds. (Observational study; small sample.)
 Source: Andrews, Ellis, Shaw & Piwek (2015), "Beyond Self-Report: Tools to Compare Estimated and Real-World Smartphone Use", PLOS ONE 10(10): e0139004 – https://doi.org/10.1371/journal.pone.0139004 (23 adults analyzed, aged 18–33; mean 84.68 uses/day vs 37.20 estimated; 5.05 h/day actual vs 4.12 h estimated, not significantly different).
-Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
+Full video: Why You Can't Stop Scrolling (Dopamine vs Habit).
 **Pinned comment:** What was your guess for today? Just the number 👇
 **Prediction:** high – a self-test anyone can do in 2 s on the device they're holding, plus a big "more than double" number (same opening type as word/gum).
 
@@ -227,7 +227,7 @@ Look at the phone in your hand. At dinner, is it on the table? Over three hundre
 **First clip:** a hand holding a smartphone (literal "the phone in your hand"), then a phone on a restaurant table for "At dinner…".
 **Description:** 304 people ate at a cafe in groups of 3–5 friends or family members and were randomly told to keep their phones on the table or put them away. With phones out, they felt more distracted and enjoyed the meal slightly less (small effect). A second study of 123 students, surveyed five times a day for a week, found less enjoyment of face-to-face time when phones were used (correlational).
 Source: Dwyer, Kushlev & Dunn (2018), "Smartphone use undermines enjoyment of face-to-face social interactions", Journal of Experimental Social Psychology 78: 233–239 – https://doi.org/10.1016/j.jesp.2017.10.007 · author PDF https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/5a57cfe70d92975070d73bf5/1515704296209/Dwyer+Kushlev+Dunn+JESP.pdf (enjoyment 4.98 vs 5.36; distraction 2.84 vs 2.38; average d = −0.31).
-Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
+Full video: Why You Can't Stop Scrolling (Dopamine vs Habit).
 **Pinned comment:** Where's your phone during dinner? Table, pocket or bag?
 **Prediction:** medium – a 1-second action on the device in hand; the result is small ("a little less"), which may cap it.
 
@@ -273,7 +273,7 @@ Checking email just three times a day can lower your daily stress. A hundred and
 **First clip:** a person checking email on a laptop or phone at work (literal).
 **Description:** 124 adults spent one week limited to checking email three times a day and another week checking as often as they wanted (order randomized). In the limited week they reported lower daily stress (d = 0.37) and less tension during important tasks.
 Source: Kushlev & Dunn (2015), "Checking email less frequently reduces stress", Computers in Human Behavior 43: 220–228 – https://doi.org/10.1016/j.chb.2014.11.005 · https://www.interruptions.net/literature/Kushlev-ComputHumBehav15.pdf (within-subjects; weekly stress recall not significantly different).
-Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
+Full video: Why You Can't Stop Scrolling (Dopamine vs Habit).
 **Pinned comment:** How many times did you check email today? Just the number 👇
 **Prediction:** medium – a daily work moment with a clean contrast; email skews older/office, less strong for Indian students.
 
@@ -364,7 +364,7 @@ A black-and-white phone screen may cut almost half an hour a day. Medical studen
 **First clip:** a phone screen in black and white / grayscale (literal); if Pixabay lacks it, a scrolling close-up graded to grayscale in render (fallback, flag in review).
 **Description:** 61 first-year medical students (51 completed) used their phones in color for one week and in grayscale for another (order alternated). Mean daily screen time was 347 minutes in color vs 319 in grayscale – about 28 minutes less per day. Small study, assignment by enrollment order (not fully randomized).
 Source: Hagerty, Saretha, Phung, Le, Vargas, Khan & Wright (2026), Frontiers in Digital Health – https://doi.org/10.3389/fdgth.2026.1816095 · https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1816095/full (crossover, no washout; pooled 318.87 vs 347.29 min/day, p=0.024).
-Full video: Why You Still Scroll When It's Not Fun (Dopamine vs Habit).
+Full video: Why You Can't Stop Scrolling (Dopamine vs Habit).
 **Pinned comment:** Would you try gray mode for a week? Yes or no?
 **Prediction:** medium – the phone moment + a concrete "28 minutes" card fit our winners, but the effect is modest (~8%).
 _"pull them in" is the study's rationale (less visual reward), not a measured cause; "may" in line 1 keeps it hedged._
