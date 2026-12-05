@@ -205,7 +205,9 @@ def pixabay_tags(url):
         return _tag_cache[pid]
     tags = None
     try:
-        with urllib.request.urlopen(f"https://pixabay.com/api/videos/?key={key}&id={pid}", timeout=20) as r:
+        req = urllib.request.Request(f"https://pixabay.com/api/videos/?key={key}&id={pid}",
+                                     headers={"User-Agent": "Mozilla/5.0 (psyched-mind-pipeline jev-review)"})
+        with urllib.request.urlopen(req, timeout=20) as r:
             hits = json.load(r).get("hits", [])
             tags = hits[0]["tags"] if hits else None
     except Exception as e:
