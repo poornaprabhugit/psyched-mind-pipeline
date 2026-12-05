@@ -1,0 +1,1474 @@
+{
+ "videos": [
+  {
+   "id": "v_s01",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s01 L1",
+     "queries": [
+      "picking up phone",
+      "phone on table hand",
+      "woman looks at phone"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s01 L3",
+     "queries": [
+      "woman thinking",
+      "man thinking face",
+      "girl looking up thinking"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s01 L5",
+     "queries": [
+      "people on phones",
+      "subway passengers phone",
+      "crowd smartphone"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s01 L6",
+     "queries": [
+      "woman checking phone cafe",
+      "man looking at phone",
+      "checking phone again"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s01 L7",
+     "queries": [
+      "man phone pocket",
+      "woman glance phone",
+      "checking phone quickly"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "s01 L8",
+     "queries": [
+      "phone on desk",
+      "hand grabs phone",
+      "smartphone table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s01",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s01 L1",
+     "queries": [
+      "picking up phone",
+      "phone on table hand",
+      "woman looks at phone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s01 L3",
+     "queries": [
+      "woman thinking",
+      "man thinking face",
+      "girl looking up thinking"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s01 L5",
+     "queries": [
+      "people on phones",
+      "subway passengers phone",
+      "crowd smartphone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s01 L6",
+     "queries": [
+      "woman checking phone cafe",
+      "man looking at phone",
+      "checking phone again"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s01 L7",
+     "queries": [
+      "man phone pocket",
+      "woman glance phone",
+      "checking phone quickly"
+     ],
+     "photos": true
+    },
+    {
+     "n": 8,
+     "text": "s01 L8",
+     "queries": [
+      "phone on desk",
+      "hand grabs phone",
+      "smartphone table"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s02",
+   "lines": [
+    {
+     "n": 4,
+     "text": "s02 L4",
+     "queries": [
+      "empty wallet",
+      "closing wallet",
+      "wallet hands"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s02 L6",
+     "queries": [
+      "beginner gym",
+      "man first workout",
+      "woman treadmill gym"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s02",
+   "lines": [
+    {
+     "n": 4,
+     "text": "s02 L4",
+     "queries": [
+      "empty wallet",
+      "closing wallet",
+      "wallet hands"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s02 L6",
+     "queries": [
+      "beginner gym",
+      "man first workout",
+      "woman treadmill gym"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s03",
+   "lines": [
+    {
+     "n": 4,
+     "text": "s03 L4",
+     "queries": [
+      "sandwich platter",
+      "assorted sandwiches",
+      "sandwiches plate"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s03 L5",
+     "queries": [
+      "man eating sandwich",
+      "woman eating sandwich",
+      "eating lunch"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s03 L7",
+     "queries": [
+      "woman tasting food",
+      "hand taking food",
+      "people eating buffet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s03",
+   "lines": [
+    {
+     "n": 4,
+     "text": "s03 L4",
+     "queries": [
+      "sandwich platter",
+      "assorted sandwiches",
+      "sandwiches plate"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s03 L5",
+     "queries": [
+      "man eating sandwich",
+      "woman eating sandwich",
+      "eating lunch"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s03 L7",
+     "queries": [
+      "woman tasting food",
+      "hand taking food",
+      "people eating buffet"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s04",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s04 L1",
+     "queries": [
+      "chocolate bar",
+      "breaking chocolate",
+      "chocolate pieces"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "s04 L2",
+     "queries": [
+      "closing cupboard",
+      "woman refuses food",
+      "pushing plate away"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s04 L3",
+     "queries": [
+      "students talking",
+      "college students group",
+      "students campus"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s04 L4",
+     "queries": [
+      "refusing dessert",
+      "woman says no",
+      "hand stop gesture"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s04 L5",
+     "queries": [
+      "chocolate box",
+      "many chocolates",
+      "pile of chocolate"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s04 L6",
+     "queries": [
+      "student eating snack",
+      "man eating chips",
+      "eating at desk"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s04 L7",
+     "queries": [
+      "woman eating chocolate",
+      "man eats chocolate",
+      "chocolate bite"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "s04 L8",
+     "queries": [
+      "woman enjoying chocolate",
+      "smiling woman eating",
+      "happy eating dessert"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "s04 L9",
+     "queries": [
+      "chocolate wrappers",
+      "bored man eating",
+      "man eating snack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s04",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s04 L1",
+     "queries": [
+      "chocolate bar",
+      "breaking chocolate",
+      "chocolate pieces"
+     ],
+     "photos": true
+    },
+    {
+     "n": 2,
+     "text": "s04 L2",
+     "queries": [
+      "closing cupboard",
+      "woman refuses food",
+      "pushing plate away"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s04 L3",
+     "queries": [
+      "students talking",
+      "college students group",
+      "students campus"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s04 L4",
+     "queries": [
+      "refusing dessert",
+      "woman says no",
+      "hand stop gesture"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s04 L5",
+     "queries": [
+      "chocolate box",
+      "many chocolates",
+      "pile of chocolate"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s04 L6",
+     "queries": [
+      "student eating snack",
+      "man eating chips",
+      "eating at desk"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s04 L7",
+     "queries": [
+      "woman eating chocolate",
+      "man eats chocolate",
+      "chocolate bite"
+     ],
+     "photos": true
+    },
+    {
+     "n": 8,
+     "text": "s04 L8",
+     "queries": [
+      "woman enjoying chocolate",
+      "smiling woman eating",
+      "happy eating dessert"
+     ],
+     "photos": true
+    },
+    {
+     "n": 9,
+     "text": "s04 L9",
+     "queries": [
+      "chocolate wrappers",
+      "bored man eating",
+      "man eating snack"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s05",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s05 L1",
+     "queries": [
+      "woman concentrating",
+      "counting on fingers",
+      "student memorizing"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s05 L3",
+     "queries": [
+      "students walking hallway",
+      "student walking campus",
+      "young woman walking"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s05 L5",
+     "queries": [
+      "eating chocolate cake",
+      "chocolate cake slice",
+      "cake fork"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s05 L6",
+     "queries": [
+      "office worker eating",
+      "eating at desk",
+      "woman snack laptop"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s05 L7",
+     "queries": [
+      "thoughtful man",
+      "man thinking",
+      "woman thinking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s05",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s05 L1",
+     "queries": [
+      "woman concentrating",
+      "counting on fingers",
+      "student memorizing"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s05 L3",
+     "queries": [
+      "students walking hallway",
+      "student walking campus",
+      "young woman walking"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s05 L5",
+     "queries": [
+      "eating chocolate cake",
+      "chocolate cake slice",
+      "cake fork"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s05 L6",
+     "queries": [
+      "office worker eating",
+      "eating at desk",
+      "woman snack laptop"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s05 L7",
+     "queries": [
+      "thoughtful man",
+      "man thinking",
+      "woman thinking"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s06",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s06 L1",
+     "queries": [
+      "phone on table",
+      "man puts phone down",
+      "smartphone screen off"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "s06 L2",
+     "queries": [
+      "turning off smartphone",
+      "finger tapping phone",
+      "phone power button"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s06 L4",
+     "queries": [
+      "woman smiling window",
+      "happy man coffee",
+      "smiling woman home"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s06 L5",
+     "queries": [
+      "picking up phone",
+      "phone screen lights",
+      "hand grabs smartphone"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s06 L6",
+     "queries": [
+      "woman scrolling phone",
+      "man checks phone",
+      "phone into pocket"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s06 L7",
+     "queries": [
+      "smartphone on desk",
+      "phone lying table",
+      "phone face down"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s06",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s06 L1",
+     "queries": [
+      "phone on table",
+      "man puts phone down",
+      "smartphone screen off"
+     ],
+     "photos": true
+    },
+    {
+     "n": 2,
+     "text": "s06 L2",
+     "queries": [
+      "turning off smartphone",
+      "finger tapping phone",
+      "phone power button"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s06 L4",
+     "queries": [
+      "woman smiling window",
+      "happy man coffee",
+      "smiling woman home"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s06 L5",
+     "queries": [
+      "picking up phone",
+      "phone screen lights",
+      "hand grabs smartphone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s06 L6",
+     "queries": [
+      "woman scrolling phone",
+      "man checks phone",
+      "phone into pocket"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s06 L7",
+     "queries": [
+      "smartphone on desk",
+      "phone lying table",
+      "phone face down"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s07",
+   "lines": [
+    {
+     "n": 3,
+     "text": "s07 L3",
+     "queries": [
+      "child receiving gift",
+      "mother gives child gift",
+      "kid holding present"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s07 L4",
+     "queries": [
+      "child opening present",
+      "surprised happy child",
+      "kid unwrapping gift"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s07 L5",
+     "queries": [
+      "child drawing alone",
+      "girl coloring paper",
+      "kid with crayons"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s07 L6",
+     "queries": [
+      "child playing toys",
+      "kid building blocks",
+      "child playing"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s07 L7",
+     "queries": [
+      "girl drawing smiling",
+      "boy coloring picture",
+      "child painting happy"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "s07 L8",
+     "queries": [
+      "crayons on table",
+      "colored pencils closeup",
+      "child picks crayon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s07",
+   "lines": [
+    {
+     "n": 3,
+     "text": "s07 L3",
+     "queries": [
+      "child receiving gift",
+      "mother gives child gift",
+      "kid holding present"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s07 L4",
+     "queries": [
+      "child opening present",
+      "surprised happy child",
+      "kid unwrapping gift"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s07 L5",
+     "queries": [
+      "child drawing alone",
+      "girl coloring paper",
+      "kid with crayons"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s07 L6",
+     "queries": [
+      "child playing toys",
+      "kid building blocks",
+      "child playing"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s07 L7",
+     "queries": [
+      "girl drawing smiling",
+      "boy coloring picture",
+      "child painting happy"
+     ],
+     "photos": true
+    },
+    {
+     "n": 8,
+     "text": "s07 L8",
+     "queries": [
+      "crayons on table",
+      "colored pencils closeup",
+      "child picks crayon"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s08",
+   "lines": [
+    {
+     "n": 2,
+     "text": "s08 L2",
+     "queries": [
+      "friends eating restaurant",
+      "family dinner table",
+      "friends dinner laughing"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s08 L3",
+     "queries": [
+      "friends looking at phones",
+      "people phones dinner",
+      "phone next to food"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s08 L4",
+     "queries": [
+      "friends talking dinner",
+      "people toasting dinner",
+      "family eating together"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s08 L5",
+     "queries": [
+      "woman texting restaurant",
+      "man phone at table",
+      "using phone while eating"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s08 L6",
+     "queries": [
+      "bored woman restaurant",
+      "bored man dinner",
+      "sad woman eating"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s08 L7",
+     "queries": [
+      "hand takes phone table",
+      "picking up smartphone",
+      "phone on wooden table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s08",
+   "lines": [
+    {
+     "n": 2,
+     "text": "s08 L2",
+     "queries": [
+      "friends eating restaurant",
+      "family dinner table",
+      "friends dinner laughing"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s08 L3",
+     "queries": [
+      "friends looking at phones",
+      "people phones dinner",
+      "phone next to food"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s08 L4",
+     "queries": [
+      "friends talking dinner",
+      "people toasting dinner",
+      "family eating together"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s08 L5",
+     "queries": [
+      "woman texting restaurant",
+      "man phone at table",
+      "using phone while eating"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s08 L6",
+     "queries": [
+      "bored woman restaurant",
+      "bored man dinner",
+      "sad woman eating"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s08 L7",
+     "queries": [
+      "hand takes phone table",
+      "picking up smartphone",
+      "phone on wooden table"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s09",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s09 L1",
+     "queries": [
+      "stomach ache woman",
+      "man holding belly",
+      "hungry man kitchen"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "s09 L2",
+     "queries": [
+      "woman shopping clothes",
+      "shop window looking",
+      "browsing clothing store"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s09 L3",
+     "queries": [
+      "paper clips",
+      "office supplies desk",
+      "binder clips"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s09 L4",
+     "queries": [
+      "handful paper clips",
+      "hand grabbing clips",
+      "pile of clips"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s09 L5",
+     "queries": [
+      "man shrugging",
+      "woman shrugs shoulders",
+      "bored man desk"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s09 L6",
+     "queries": [
+      "shopping cart filling",
+      "hand reaching shelf",
+      "woman shopping basket"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "s09 L8",
+     "queries": [
+      "hand on belly",
+      "woman touching stomach",
+      "hungry woman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s09",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s09 L1",
+     "queries": [
+      "stomach ache woman",
+      "man holding belly",
+      "hungry man kitchen"
+     ],
+     "photos": true
+    },
+    {
+     "n": 2,
+     "text": "s09 L2",
+     "queries": [
+      "woman shopping clothes",
+      "shop window looking",
+      "browsing clothing store"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s09 L3",
+     "queries": [
+      "paper clips",
+      "office supplies desk",
+      "binder clips"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s09 L4",
+     "queries": [
+      "handful paper clips",
+      "hand grabbing clips",
+      "pile of clips"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s09 L5",
+     "queries": [
+      "man shrugging",
+      "woman shrugs shoulders",
+      "bored man desk"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s09 L6",
+     "queries": [
+      "shopping cart filling",
+      "hand reaching shelf",
+      "woman shopping basket"
+     ],
+     "photos": true
+    },
+    {
+     "n": 8,
+     "text": "s09 L8",
+     "queries": [
+      "hand on belly",
+      "woman touching stomach",
+      "hungry woman"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s10",
+   "lines": [
+    {
+     "n": 4,
+     "text": "s10 L4",
+     "queries": [
+      "man checking phone",
+      "scrolling phone office",
+      "woman texting desk"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s10 L5",
+     "queries": [
+      "woman smiling laptop",
+      "relaxed woman office",
+      "calm man working"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s10",
+   "lines": [
+    {
+     "n": 4,
+     "text": "s10 L4",
+     "queries": [
+      "man checking phone",
+      "scrolling phone office",
+      "woman texting desk"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s10 L5",
+     "queries": [
+      "woman smiling laptop",
+      "relaxed woman office",
+      "calm man working"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s11",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s11 L1",
+     "queries": [
+      "salad tongs",
+      "buffet tongs",
+      "serving salad bowl"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s11 L3",
+     "queries": [
+      "kitchen tongs",
+      "tongs grabbing food",
+      "serving spoon"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s11 L4",
+     "queries": [
+      "buffet food trays",
+      "salad bar",
+      "hotel breakfast buffet"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s11 L5",
+     "queries": [
+      "filling plate buffet",
+      "salad on plate",
+      "woman eating salad"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s11 L6",
+     "queries": [
+      "putting down fork",
+      "plate of salad",
+      "cafeteria tray"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s11",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s11 L1",
+     "queries": [
+      "salad tongs",
+      "buffet tongs",
+      "serving salad bowl"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s11 L3",
+     "queries": [
+      "kitchen tongs",
+      "tongs grabbing food",
+      "serving spoon"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s11 L4",
+     "queries": [
+      "buffet food trays",
+      "salad bar",
+      "hotel breakfast buffet"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s11 L5",
+     "queries": [
+      "filling plate buffet",
+      "salad on plate",
+      "woman eating salad"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s11 L6",
+     "queries": [
+      "putting down fork",
+      "plate of salad",
+      "cafeteria tray"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s12",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s12 L1",
+     "queries": [
+      "woman talking camera",
+      "vlogger talking",
+      "girl speaking selfie"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "s12 L2",
+     "queries": [
+      "woman smiling",
+      "happy man laughing",
+      "girl laughing"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "s12 L3",
+     "queries": [
+      "brain scan",
+      "mri scanner",
+      "friends chatting"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s12 L4",
+     "queries": [
+      "coins table",
+      "counting coins",
+      "money hand"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s12 L5",
+     "queries": [
+      "friends talking cafe",
+      "woman telling story",
+      "people conversation"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s12 L6",
+     "queries": [
+      "pile of coins",
+      "dropping coins",
+      "coins jar"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "s12 L7",
+     "queries": [
+      "video call laptop",
+      "man phone call",
+      "woman talking phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s12",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s12 L1",
+     "queries": [
+      "woman talking camera",
+      "vlogger talking",
+      "girl speaking selfie"
+     ],
+     "photos": true
+    },
+    {
+     "n": 2,
+     "text": "s12 L2",
+     "queries": [
+      "woman smiling",
+      "happy man laughing",
+      "girl laughing"
+     ],
+     "photos": true
+    },
+    {
+     "n": 3,
+     "text": "s12 L3",
+     "queries": [
+      "brain scan",
+      "mri scanner",
+      "friends chatting"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s12 L4",
+     "queries": [
+      "coins table",
+      "counting coins",
+      "money hand"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s12 L5",
+     "queries": [
+      "friends talking cafe",
+      "woman telling story",
+      "people conversation"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s12 L6",
+     "queries": [
+      "pile of coins",
+      "dropping coins",
+      "coins jar"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "s12 L7",
+     "queries": [
+      "video call laptop",
+      "man phone call",
+      "woman talking phone"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s13",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s13 L1",
+     "queries": [
+      "woman daydreaming",
+      "girl smiling window",
+      "dreamy woman"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "s13 L2",
+     "queries": [
+      "calendar",
+      "wall calendar",
+      "flipping calendar"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "s13 L4",
+     "queries": [
+      "checking watch",
+      "man waiting impatient",
+      "wristwatch time"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "s13 L5",
+     "queries": [
+      "woman reading phone smiling",
+      "calendar marking",
+      "girl texting happy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s13",
+   "lines": [
+    {
+     "n": 1,
+     "text": "s13 L1",
+     "queries": [
+      "woman daydreaming",
+      "girl smiling window",
+      "dreamy woman"
+     ],
+     "photos": true
+    },
+    {
+     "n": 2,
+     "text": "s13 L2",
+     "queries": [
+      "calendar",
+      "wall calendar",
+      "flipping calendar"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "s13 L4",
+     "queries": [
+      "checking watch",
+      "man waiting impatient",
+      "wristwatch time"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "s13 L5",
+     "queries": [
+      "woman reading phone smiling",
+      "calendar marking",
+      "girl texting happy"
+     ],
+     "photos": true
+    }
+   ]
+  },
+  {
+   "id": "v_s14",
+   "lines": [
+    {
+     "n": 5,
+     "text": "s14 L5",
+     "queries": [
+      "hands holding smartphone",
+      "phone on desk",
+      "smartphone on table"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "s14 L6",
+     "queries": [
+      "putting phone down",
+      "phone face down",
+      "man looks up phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p_s14",
+   "lines": [
+    {
+     "n": 5,
+     "text": "s14 L5",
+     "queries": [
+      "hands holding smartphone",
+      "phone on desk",
+      "smartphone on table"
+     ],
+     "photos": true
+    },
+    {
+     "n": 6,
+     "text": "s14 L6",
+     "queries": [
+      "putting phone down",
+      "phone face down",
+      "man looks up phone"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
