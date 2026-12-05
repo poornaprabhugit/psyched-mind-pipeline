@@ -22,11 +22,101 @@ TMP = tempfile.mkdtemp(prefix="jevtests-")
 REPO = os.environ.get("GITHUB_REPOSITORY", "poornaprabhugit/psyched-mind-pipeline")
 UA = {"User-Agent": "Mozilla/5.0 (psyched-mind-pipeline jev-tests)"}
 
+import base64, uuid
+
+class Img:
+    """An image to send inline. The raw client turns it into the right wire shape."""
+    def __init__(self, path):
+        self.b64 = base64.b64encode(open(path, "rb").read()).decode()
+        self.ref = f"<image:{uuid.uuid4().hex}>"
+
 def image(path, dry):
     if dry:
         return {"image": os.path.basename(path)}
-    from typesafe_sdk import Image
-    return Image(open(path, "rb").read())
+    return Img(path)
+
+# plain-JSON question builders (the raw client sends JSON, not SDK objects)
+def _noul(instructions, criteria=None): return {"type": "noul", "instructions": instructions}
+def _choice(instructions, criteria): return {"type": "choice", "instructions": instructions, "criteria": criteria}
+def _score(instructions, criteria): return {"type": "score", "instructions": instructions, "criteria": criteria}
+DICT_Q = (_noul, _choice, _score)
+
+class RawImageClient:
+    """Direct HTTP to OpenRouter for requests that carry images (the SDK's multipart upload is refused there).
+    Tries (A) /api/v1/systemone with an `assets` map, then (B) /api/alpha/decisions with image_url parts in state."""
+    def __init__(self):
+        self.key = os.environ["OPENROUTER_API_KEY"]
+        self.model = os.environ.get("JEV_IMAGE_MODEL", "typesafe/jev-1.14")
+        self.mode = None
+        self.sem = asyncio.Semaphore(4)
+
+    def _walk(self, x, fn):
+        if isinstance(x, Img): return fn(x)
+        if isinstance(x, dict): return {k: self._walk(v, fn) for k, v in x.items()}
+        if isinstance(x, list): return [self._walk(v, fn) for v in x]
+        return x
+
+    def _body(self, mode, state, qs):
+        if mode == "A":
+            assets = {}
+            def ref(img):
+                assets[img.ref] = {"type": "image", "format": "jpg", "data_base64": img.b64}
+                return img.ref
+            st = self._walk(state, ref)
+            return "https://openrouter.ai/api/v1/systemone", {"model": self.model, "state": st, "questions": qs, "assets": assets}
+        # mode B: top-level state array – text as strings, images as image_url parts
+        parts = []
+        for k, v in state.items():
+            if isinstance(v, Img):
+                parts += [f"{k}:", {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + v.b64}}]
+            else:
+                parts.append(f"{k}: {v}")
+        return "https://openrouter.ai/api/alpha/decisions", {"model": self.model, "state": parts, "questions": qs}
+
+    def _post(self, url, body):
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
+            "Authorization": f"Bearer {self.key}", "Content-Type": "application/json",
+            "TypeSafe-Danger-Zone-Images": "true", **UA})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.load(r)
+
+    def _call(self, state, qs):
+        modes = [self.mode] if self.mode else ["A", "B"]
+        last = None
+        for m in modes:
+            url, body = self._body(m, state, qs)
+            for attempt in range(3):
+                try:
+                    r = self._post(url, body)
+                    if self.mode is None:
+                        self.mode = m
+                        print("image request format that works:", m, "· raw answer sample:", json.dumps(r)[:400], flush=True)
+                    return r
+                except urllib.error.HTTPError as e:
+                    last = f"{m} {e.code} {e.read()[:300]!r}"
+                    if e.code in (429, 500, 502, 503): time.sleep(3 * (attempt + 1)); continue
+                    break
+                except Exception as e:
+                    last = f"{m} {e}"; time.sleep(3)
+            print("image call failed:", last, file=sys.stderr)
+        raise RuntimeError(last)
+
+    async def ask(self, state, qs):
+        async with self.sem:
+            try:
+                r = await asyncio.to_thread(self._call, state, qs)
+            except Exception:
+                return {k: {"noul": None, "choice": None, "score": None} for k in qs}, "failed"
+        answers = r.get("answers", r)
+        if isinstance(answers, list):  # Decisions-style: list of {name, ...}
+            answers = {a.get("name") or a.get("question"): a for a in answers}
+        out = {}
+        for k in qs:
+            a = answers.get(k, {}) or {}
+            out[k] = {"noul": a.get("noul", a.get("probability") if qs[k]["type"] == "noul" else None),
+                      "choice": a.get("choice"), "score": a.get("score"),
+                      "confidence": a.get("confidence"), "probabilities": a.get("probabilities")}
+        return out, r.get("model", self.model)
 
 def auc(pos, neg):
     pos = [p for p in pos if isinstance(p, (int, float))]; neg = [n for n in neg if isinstance(n, (int, float))]
@@ -260,7 +350,7 @@ def summarize_clips(rows):
     for k in ("jev_shows_line", "jev_fits_line", "jev_fit_score"):
         re_ = [r[k] for r in rows if r["pair"] == "real"]; mm = [r[k] for r in rows if r["pair"] == "mismatched"]
         L.append(f"| {k[4:]} | {mean(re_)} | {mean(mm)} | {auc(re_, mm)} |")
-    real = sorted([r for r in rows if r["pair"] == "real"], key=lambda r: r["jev_shows_line"])[:8]
+    real = sorted([r for r in rows if r["pair"] == "real" and isinstance(r.get("jev_shows_line"), float)], key=lambda r: r["jev_shows_line"])[:8]
     L += ["", "Weakest real pairs (check by eye):", *[f"- {r['video']} · P={round(r['jev_shows_line'], 2)} · {r['line'][:70]} · {r['clip']}" for r in real], ""]
     return L
 
@@ -278,10 +368,11 @@ async def main():
     L = [f"# Jev capability tests – {J.TODAY}", "", "Generated by scripts/jev_tests.py. Every number below is computed in code from Jev's typed answers.", ""]
     for part in a.parts.split(","):
         t = time.time()
-        if part == "openings": rows = await part_openings(client, Q, a.dry_run); L += summarize_openings(rows)
+        img_client, img_Q = (client, Q) if a.dry_run else (RawImageClient(), DICT_Q)
+        if part == "openings": rows = await part_openings(img_client, img_Q, a.dry_run); L += summarize_openings(rows)
         elif part == "rules": rows = await part_rules(client, Q); L += summarize_rules(rows)
         elif part == "structure": rows = await part_structure(client, Q); L += summarize_structure(rows)
-        elif part == "clips": rows = await part_clips(client, Q, a.dry_run); L += summarize_clips(rows)
+        elif part == "clips": rows = await part_clips(img_client, img_Q, a.dry_run); L += summarize_clips(rows)
         else: continue
         J.write_csv(f"test_{part}.csv", rows)
         print(f"{part}: {len(rows)} rows in {time.time() - t:.0f}s", flush=True)
