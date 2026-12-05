@@ -20,3 +20,7 @@ Reviewer: fresh subagent (psyched-mind-review skill, checks 1–8 at script stag
 
 **Check 8 (re-hooks): PASS** – marks at 0:41 · 1:28 · 2:34 · 3:38 · 4:41 · 5:50 [TRY TODAY]; gaps 47/66/64/63/68 s; every loop paid off. Passed also: spelling, banned words, persona, advice, currency lines, ≤ 2-sentence lab setups, TRY TODAY ~15 s, pointer names a public video (long 05).
 Next review: rendered video (frames, tech, clips) after approval.
+
+## Rendered video – final review (5 Dec ~01:00)
+Round 1 (fresh reviewer, v2 render): FIX – smiling clips under "you're not even enjoying it" (0:00–0:07), logo clock (0:22), AI-look lake clip (3:02), blue mock-looking phone (4:22), cards fading/restarting mid-line (2:32, 4:20), static switch 7 s (2:37), A/V end 0.147 s; end screen must sit above the subtitles. Passed: 1920×1080, −14.1 LUFS, no pause > 0.65 s, cards readable, first 30 s deliver the title, thumbnails.
+Fixes in v3 (54b5653): bored café/hands-on-cheeks photos for L2, clock-logo clip and lake clip removed, real lock-screen phone photo for L45, second clip (finger on power button) for L30, cards/diagrams 14 s so they hold for the whole line. A/V difference now 0.06 s. Checked on a frame grid; end-screen placement note in the upload sheet. Ship.
