@@ -1,6 +1,6 @@
 # Handoff for the Chrome session (Sat 5 Dec 2026)
 
-Repo: poornaprabhugit/psyched-mind-pipeline (pull first). Files were sent in the cloud chat of 4–5 Dec; download them to the computer first (e.g. C:\Prabhu\Projects\28112026\2026-12-05\).
+Repo: poornaprabhugit/psyched-mind-pipeline (pull first). Files were sent in the cloud chat of 4–5 Dec; they are on the computer in **C:\Prabhu\Projects\12052026** (user, 5 Dec).
 
 ## 1 · YouTube uploads (in this order)
 1. **Long 07 – TODAY Sat 5 Dec 18:00** (most urgent). File `long07_why_you_still_scroll.mp4`, thumbnails `long07_thumb_A.jpg` + `long07_thumb_B.jpg` (Test & compare). All fields: `batches/2026-12-04-long/upload-long07.md`. Title: **Why You Can't Stop Scrolling (Dopamine vs Habit)**. End screen elements in the upper two-thirds.
