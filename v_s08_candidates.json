@@ -1,0 +1,471 @@
+{
+ "id": "v_s08",
+ "lines": [
+  {
+   "n": 2,
+   "text": "s08 L2",
+   "candidates": [
+    {
+     "pixabay_id": 3625,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_small.jpg",
+     "page": "https://pixabay.com/videos/id-3625/",
+     "tags": "running sushi, sushi, japanese food, food, fish, asian, meal, restaurant, rice, seafood, cuisine, sashimi, traditional, salmon, dish, dinner, rolls, gourmet, diet, wasabi, culture, ginger, culinary, healthy, eat, tradition, sauce, shrimp, tuna, raw",
+     "duration": 17,
+     "query": "friends eating restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7457,
+     "url": "https://cdn.pixabay.com/video/2017/01/20/7457-200336830_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/20/7457-200336830_small.jpg",
+     "page": "https://pixabay.com/videos/id-7457/",
+     "tags": "chicken, grill, bbq, roasted, food, meat, grilled, dinner, lunch, fresh, eating, restaurant, delicious, natural, rustic, hot, tasty, brown",
+     "duration": 16,
+     "query": "friends eating restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11638,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11638-231758689_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11638-231758689_small.jpg",
+     "page": "https://pixabay.com/videos/id-11638/",
+     "tags": "chop, vegetables, food, cooking, kitchen, meal, dinner, healthy, cuisine, chopping, vegetarian, preparation, knife, fresh, cutting, meat, cook, board, recipe, diet, nutrition, table, pepper, restaurant, ingredient, eating, rustic, woman, green",
+     "duration": 60,
+     "query": "friends eating restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 388453,
+     "url": "https://cdn.pixabay.com/video/2026/11/11/388453_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/11/388453_small.jpg",
+     "page": "https://pixabay.com/videos/id-388453/",
+     "tags": "christmas, jesus, family, christ, prayer, anime, christian, holiday, dinner, table, gratitude, eve, tree, fireplace, faith, togetherness, greeting, december, seasonal",
+     "duration": 10,
+     "query": "family dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6410,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6410-191719118_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6410-191719118_small.jpg",
+     "page": "https://pixabay.com/videos/id-6410/",
+     "tags": "glass, restaurant, table setting, table, dinner, food, drink, lunch, beautiful wallpaper, bar, bokeh, blur, background",
+     "duration": 23,
+     "query": "family dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82789,
+     "url": "https://cdn.pixabay.com/video/2021/07/26/82789-580050832_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/26/82789-580050832_small.jpg",
+     "page": "https://pixabay.com/videos/id-82789/",
+     "tags": "meat, pork, meal, food, dinner, beef, grill, barbecue, snack, roast, grilled, cooked, sausage, ingredient, table, lunch",
+     "duration": 11,
+     "query": "family dinner table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11620,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11620-231571928_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11620-231571928_small.jpg",
+     "page": "https://pixabay.com/videos/id-11620/",
+     "tags": "roast, pork, meat, food, roasted, dinner, meal, grilled, lunch, barbecue, cooked, bbq, gourmet, cuisine, delicious, cooking, steak, restaurant, dish, baked, hot, cook, loin, fillet",
+     "duration": 20,
+     "query": "friends dinner laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42047,
+     "url": "https://cdn.pixabay.com/video/2020/06/14/42047-431407115_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/14/42047-431407115_small.jpg",
+     "page": "https://pixabay.com/videos/id-42047/",
+     "tags": "squirrel, animal, garden friend, watching",
+     "duration": 18,
+     "query": "friends dinner laughing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s08 L3",
+   "candidates": [
+    {
+     "pixabay_id": 109817,
+     "url": "https://cdn.pixabay.com/video/2022/03/06/109817-685705725_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/06/109817-685705725_small.jpg",
+     "page": "https://pixabay.com/videos/id-109817/",
+     "tags": "dog, animal, pet, domestic, puppy, happy, funny, adorable, breed, pedigree, looking, nature, friend, mammal, eyes, doggy, lovely",
+     "duration": 24,
+     "query": "friends looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109816,
+     "url": "https://cdn.pixabay.com/video/2022/03/06/109816-685705722_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/06/109816-685705722_small.jpg",
+     "page": "https://pixabay.com/videos/id-109816/",
+     "tags": "dog, animal, pet, domestic, puppy, happy, funny, adorable, breed, pedigree, looking, nature, friend, mammal, eyes, doggy, lovely",
+     "duration": 27,
+     "query": "friends looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 397,
+     "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_small.jpg",
+     "page": "https://pixabay.com/videos/id-397/",
+     "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+     "duration": 7,
+     "query": "friends looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10878,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10878-226635359_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10878-226635359_small.jpg",
+     "page": "https://pixabay.com/videos/id-10878/",
+     "tags": "discussion, restaurant, people, talk, communication, lunch, dinner, together",
+     "duration": 20,
+     "query": "people phones dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21116,
+     "url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_small.jpg",
+     "page": "https://pixabay.com/videos/id-21116/",
+     "tags": "seoul, street, night, neon, traffic, lights, road, cars, vehicles, people, movement, live wallpaper",
+     "duration": 7,
+     "query": "people phones dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16406,
+     "url": "https://cdn.pixabay.com/video/2018/05/23/16406-271607438_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/23/16406-271607438_small.jpg",
+     "page": "https://pixabay.com/videos/id-16406/",
+     "tags": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, lunch, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked, flame, smoke",
+     "duration": 32,
+     "query": "people phones dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 340276,
+     "url": "https://cdn.pixabay.com/video/2026/03/14/340276_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/03/14/340276_small.jpg",
+     "page": "https://pixabay.com/videos/id-340276/",
+     "tags": "wood anemones, spring, nature, blossoms, flower, at the river",
+     "duration": 29,
+     "query": "friends looking at phones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, pet, spitz, river, mountains, water, animal, friend, nature",
+     "duration": 10,
+     "query": "friends looking at phones",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s08 L4",
+   "candidates": [
+    {
+     "pixabay_id": 137036,
+     "url": "https://cdn.pixabay.com/video/2022/10/29/137036-765458136_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/29/137036-765458136_small.jpg",
+     "page": "https://pixabay.com/videos/id-137036/",
+     "tags": "people, friends, hut, cabin, communication, house, ocean, sea, vancouver, waterfront, city, boat, ship, talking, sunset, sun",
+     "duration": 23,
+     "query": "friends talking dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77626,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_small.jpg",
+     "page": "https://pixabay.com/videos/id-77626/",
+     "tags": "dog, puppy, pet, field, friend, playing, animal, freedom, playful, nature, outdoors",
+     "duration": 8,
+     "query": "friends talking dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 309668,
+     "url": "https://cdn.pixabay.com/video/2025/10/13/309668_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/10/13/309668_small.jpg",
+     "page": "https://pixabay.com/videos/id-309668/",
+     "tags": "grackle, bird, windy, perched, talking, plumage, feathers, highkey",
+     "duration": 12,
+     "query": "friends talking dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22476,
+     "url": "https://cdn.pixabay.com/video/2019/03/31/22476-328008668_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/31/22476-328008668_small.jpg",
+     "page": "https://pixabay.com/videos/id-22476/",
+     "tags": "beef, dish, dinner, nutrition, food",
+     "duration": 7,
+     "query": "people toasting dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 283098,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/283098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/283098_small.jpg",
+     "page": "https://pixabay.com/videos/id-283098/",
+     "tags": "drink, alcohol, glass, dinner, beverage, pasta, food",
+     "duration": 14,
+     "query": "people toasting dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1049,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_small.jpg",
+     "page": "https://pixabay.com/videos/id-1049/",
+     "tags": "relaxing, sitting, lake, shore, outdoors, beach, people, young, person, lifestyle, relaxation, relax, leisure",
+     "duration": 10,
+     "query": "people toasting dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16111,
+     "url": "https://cdn.pixabay.com/video/2018/05/10/16111-269128115_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/10/16111-269128115_small.jpg",
+     "page": "https://pixabay.com/videos/id-16111/",
+     "tags": "hawthorn, blossoms, to flourish, roses, pome fruit family, bloom, time lapse, timelapse",
+     "duration": 10,
+     "query": "family eating together",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10685,
+     "url": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_small.jpg",
+     "page": "https://pixabay.com/videos/id-10685/",
+     "tags": "rooster, chicken, village, farm, polygamy, country house, family, bird, natural economy, animal husbandry",
+     "duration": 14,
+     "query": "family eating together",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s08 L5",
+   "candidates": [
+    {
+     "pixabay_id": 126334,
+     "url": "https://cdn.pixabay.com/video/2022/08/01/126334-735976704_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/01/126334-735976704_small.jpg",
+     "page": "https://pixabay.com/videos/id-126334/",
+     "tags": "bar, boats, applause, cocktail, drink, feast, restaurant, woman",
+     "duration": 5,
+     "query": "woman texting restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3157,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3157-166336070_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3157-166336070_small.jpg",
+     "page": "https://pixabay.com/videos/id-3157/",
+     "tags": "cocktail, woman, beer, restaurant, chatting, orange, evening, beverage, pub",
+     "duration": 14,
+     "query": "woman texting restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141046,
+     "url": "https://cdn.pixabay.com/video/2022/11/30/141046-776768279_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/30/141046-776768279_small.jpg",
+     "page": "https://pixabay.com/videos/id-141046/",
+     "tags": "cooking, food, chef, restaurant",
+     "duration": 17,
+     "query": "woman texting restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122229,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_small.jpg",
+     "page": "https://pixabay.com/videos/id-122229/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "man phone at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 115788,
+     "url": "https://cdn.pixabay.com/video/2022/05/02/115788-705553532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/02/115788-705553532_small.jpg",
+     "page": "https://pixabay.com/videos/id-115788/",
+     "tags": "man, fabric, cutter, knives, cutting table, tool, work, human, employee, drawing",
+     "duration": 10,
+     "query": "man phone at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122230,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_small.jpg",
+     "page": "https://pixabay.com/videos/id-122230/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 11,
+     "query": "man phone at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17177,
+     "url": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_small.jpg",
+     "page": "https://pixabay.com/videos/id-17177/",
+     "tags": "pizza oven, pizza, restaurant, job, food",
+     "duration": 51,
+     "query": "woman texting restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 238826,
+     "url": "https://cdn.pixabay.com/video/2024/10/29/238826_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/29/238826_small.jpg",
+     "page": "https://pixabay.com/videos/id-238826/",
+     "tags": "coffee, cup, breakfast, food, healthy, fruits, restaurant, drink, bread, fruit",
+     "duration": 9,
+     "query": "woman texting restaurant",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s08 L6",
+   "candidates": [
+    {
+     "pixabay_id": 44641,
+     "url": "https://cdn.pixabay.com/video/2020/07/14/44641-439940283_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/14/44641-439940283_small.jpg",
+     "page": "https://pixabay.com/videos/id-44641/",
+     "tags": "woman, coronavirus, mask, quarantine, will be bored, depression, stress, home, virus, health, epidemic, infection, protection, covid, flu, disease, portrait, beautiful, isolation, girl, covid-19, hygiene, model, pose",
+     "duration": 16,
+     "query": "bored woman restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 75267,
+     "url": "https://cdn.pixabay.com/video/2021/05/25/75267-555047158_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/25/75267-555047158_small.jpg",
+     "page": "https://pixabay.com/videos/id-75267/",
+     "tags": "knife, sharp, utensils, cook, kitchen, restaurant",
+     "duration": 7,
+     "query": "bored woman restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11291,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11291-229221027_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11291-229221027_small.jpg",
+     "page": "https://pixabay.com/videos/id-11291/",
+     "tags": "sushi, sashimi, cooking, salmon, cut, knife, man, male, cook, chef, seafood, food, fish, japanese, meal, traditional, cuisine, dinner, fresh, raw, healthy, delicacy",
+     "duration": 22,
+     "query": "bored man dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141853,
+     "url": "https://cdn.pixabay.com/video/2022/12/06/141853-778906865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/06/141853-778906865_small.jpg",
+     "page": "https://pixabay.com/videos/id-141853/",
+     "tags": "mushrooms, knife, cut, vegetables, food, cook, dinner, prepare, kitchen",
+     "duration": 18,
+     "query": "bored man dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16395,
+     "url": "https://cdn.pixabay.com/video/2018/05/23/16395-271607412_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/23/16395-271607412_small.jpg",
+     "page": "https://pixabay.com/videos/id-16395/",
+     "tags": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, roast, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked",
+     "duration": 25,
+     "query": "bored man dinner",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 272667,
+     "url": "https://cdn.pixabay.com/video/2025/04/17/272667_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/17/272667_small.jpg",
+     "page": "https://pixabay.com/videos/id-272667/",
+     "tags": "sad, depression, sadness, stress",
+     "duration": 17,
+     "query": "sad woman eating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 272633,
+     "url": "https://cdn.pixabay.com/video/2025/04/17/272633_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/17/272633_small.jpg",
+     "page": "https://pixabay.com/videos/id-272633/",
+     "tags": "sad, depression, sadness, loneliness, stress",
+     "duration": 10,
+     "query": "sad woman eating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45287,
+     "url": "https://cdn.pixabay.com/video/2020/07/22/45287-442643087_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/22/45287-442643087_small.jpg",
+     "page": "https://pixabay.com/videos/id-45287/",
+     "tags": "slap, beaten, model, pose, human, woman, girl, young, portrait, face, el, stress, depression, emotions, injustice, sadness, failure, loneliness, sad, concern",
+     "duration": 14,
+     "query": "sad woman eating",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s08 L7",
+   "candidates": [
+    {
+     "pixabay_id": 20536,
+     "url": "https://cdn.pixabay.com/video/2019/01/08/20536-310204884_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/08/20536-310204884_small.jpg",
+     "page": "https://pixabay.com/videos/id-20536/",
+     "tags": "sunrise, nature, take-off airplane, landscape",
+     "duration": 44,
+     "query": "hand takes phone table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11750,
+     "url": "https://cdn.pixabay.com/video/2017/09/01/11750-232583783_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/09/01/11750-232583783_small.jpg",
+     "page": "https://pixabay.com/videos/id-11750/",
+     "tags": "glass processing, grinding wheel, drill, glass, polishing, grinding, cutting, grinding machine, table, work, worker, works, workshop, hands",
+     "duration": 13,
+     "query": "hand takes phone table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131992,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_small.jpg",
+     "page": "https://pixabay.com/videos/id-131992/",
+     "tags": "ballpoint, pen, to write, ink, work, study, students, office, take",
+     "duration": 9,
+     "query": "hand takes phone table",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

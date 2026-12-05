@@ -1,0 +1,607 @@
+{
+ "id": "v_s12",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s12 L1",
+   "candidates": [
+    {
+     "pixabay_id": 314643,
+     "url": "https://cdn.pixabay.com/video/2025/11/07/314643_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/11/07/314643_small.jpg",
+     "page": "https://pixabay.com/videos/id-314643/",
+     "tags": "drone, nature, beach, landscape, camera, technology, tech, aircraft, uav, travel, sea, summer",
+     "duration": 8,
+     "query": "woman talking camera",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24497,
+     "url": "https://cdn.pixabay.com/video/2019/06/17/24497-344562750_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/17/24497-344562750_small.jpg",
+     "page": "https://pixabay.com/videos/id-24497/",
+     "tags": "cam, camera, analog camera, camera equipment, camera man, digital camera, action camera, vintage camera, video recording, videographer, videotape, video production, filmmakers",
+     "duration": 41,
+     "query": "woman talking camera",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 234920,
+     "url": "https://cdn.pixabay.com/video/2024/10/06/234920_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/06/234920_small.jpg",
+     "page": "https://pixabay.com/videos/id-234920/",
+     "tags": "woman, photographer, camera, photography, professional, lens, technology, dslr, portrait, nature",
+     "duration": 13,
+     "query": "woman talking camera",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180,
+     "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_small.jpg",
+     "page": "https://pixabay.com/videos/id-180/",
+     "tags": "conversation, talk, dialogue, coffee, colleagues, discussion, discuss",
+     "duration": 6,
+     "query": "vlogger talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 229071,
+     "url": "https://cdn.pixabay.com/video/2024/08/31/229071_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/31/229071_small.jpg",
+     "page": "https://pixabay.com/videos/id-229071/",
+     "tags": "nurse, elderly, wheelchair, garden, outdoor, walk, retirement, care, happy, knee, pain, discussing, senior, talking, smiling, helping, friendly, rehabilitation, compassion, patience, listening",
+     "duration": 22,
+     "query": "vlogger talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137250,
+     "url": "https://cdn.pixabay.com/video/2022/10/31/137250-766326162_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/31/137250-766326162_small.jpg",
+     "page": "https://pixabay.com/videos/id-137250/",
+     "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+     "duration": 7,
+     "query": "vlogger talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15239,
+     "url": "https://cdn.pixabay.com/video/2018/03/28/15239-262569965_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/28/15239-262569965_small.jpg",
+     "page": "https://pixabay.com/videos/id-15239/",
+     "tags": "drone selfie, italian alps, log footage, lost girl, spring in alps, mountain valley",
+     "duration": 33,
+     "query": "girl speaking selfie",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 174004,
+     "url": "https://cdn.pixabay.com/video/2023/07/31/174004-850361301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/31/174004-850361301_small.jpg",
+     "page": "https://pixabay.com/videos/id-174004/",
+     "tags": "woman, selfie, social networking, post, website management, communication, network, online, internet, asian",
+     "duration": 18,
+     "query": "girl speaking selfie",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "s12 L2",
+   "candidates": [
+    {
+     "pixabay_id": 40289,
+     "url": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_small.jpg",
+     "page": "https://pixabay.com/videos/id-40289/",
+     "tags": "pool, infinity pool, relax, woman, turquoise, vacations, happy, smiling, luxury holiday, swim, the pool area, asia, thailand, fun, fun activity, joy, summer time, dream life, beautiful view",
+     "duration": 39,
+     "query": "woman smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 85213,
+     "url": "https://cdn.pixabay.com/video/2021/08/15/85213-590779453_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/15/85213-590779453_small.jpg",
+     "page": "https://pixabay.com/videos/id-85213/",
+     "tags": "woman, model, pier, walk, ocean, sea, summer, beach, happy, young, vacation, female, smile, person",
+     "duration": 17,
+     "query": "woman smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8758,
+     "url": "https://cdn.pixabay.com/video/2017/04/19/8758-214077330_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/04/19/8758-214077330_small.jpg",
+     "page": "https://pixabay.com/videos/id-8758/",
+     "tags": "cumbia, colombia, peace, joy, culture, caribbean, people, celebration, crowd, carnival, funny, woman, dance, native, smiles, liberty, attractive",
+     "duration": 18,
+     "query": "woman smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132653,
+     "url": "https://cdn.pixabay.com/video/2022/09/26/132653-754103324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/26/132653-754103324_small.jpg",
+     "page": "https://pixabay.com/videos/id-132653/",
+     "tags": "man, guy, young, fun, happy, joke, glasses, style, summer, smile, face",
+     "duration": 8,
+     "query": "happy man laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2301,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2301-157183628_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2301-157183628_small.jpg",
+     "page": "https://pixabay.com/videos/id-2301/",
+     "tags": "couple, love, romance, valentine, loving couple, woman, young, love couple, man, bench, sitting, hugging, happy, hug, two, relationship, together, adult, romantic, boyfriend, girlfriend, chubby, lumpy",
+     "duration": 17,
+     "query": "happy man laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117096,
+     "url": "https://cdn.pixabay.com/video/2022/05/16/117096-710564019_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/16/117096-710564019_small.jpg",
+     "page": "https://pixabay.com/videos/id-117096/",
+     "tags": "girl, beach, sunset, ocean, sea",
+     "duration": 25,
+     "query": "girl laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36724,
+     "url": "https://cdn.pixabay.com/video/2020/04/21/36724-412873613_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/21/36724-412873613_small.jpg",
+     "page": "https://pixabay.com/videos/id-36724/",
+     "tags": "children, playground, girl, boy, play",
+     "duration": 10,
+     "query": "girl laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80817,
+     "url": "https://cdn.pixabay.com/video/2021/07/09/80817-573496287_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/09/80817-573496287_small.jpg",
+     "page": "https://pixabay.com/videos/id-80817/",
+     "tags": "hair, wind, girl, person, young, portrait",
+     "duration": 15,
+     "query": "girl laughing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s12 L3",
+   "candidates": [
+    {
+     "pixabay_id": 3013,
+     "url": "https://cdn.pixabay.com/video/2016/05/04/3013-165457883_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/04/3013-165457883_small.jpg",
+     "page": "https://pixabay.com/videos/id-3013/",
+     "tags": "stereo, tuner, music, technology, sound, radio, audio, equipment, entertainment, volume, button, dial, player, electrical, system, panel, control, adjusting, knob, power, display, hand, fm, air, channel, electronics, scan, switch, man, playing, analogue, vintage, retro, 1970's, station, old, music player, style, broadcast, device, nostalgia, listen",
+     "duration": 24,
+     "query": "brain scan",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26967,
+     "url": "https://cdn.pixabay.com/video/2019/09/17/26967-361107936_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/17/26967-361107936_small.jpg",
+     "page": "https://pixabay.com/videos/id-26967/",
+     "tags": "radio telescope, telescope, bluesky, sky, landscape, astronomy, atmosphere, radio, scanning, space, satellite, earth, phenomenon",
+     "duration": 25,
+     "query": "brain scan",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26968,
+     "url": "https://cdn.pixabay.com/video/2019/09/17/26968-361107935_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/17/26968-361107935_small.jpg",
+     "page": "https://pixabay.com/videos/id-26968/",
+     "tags": "radio telescope, telescope, bluesky, sky, landscape, astronomy, atmosphere, radio, scanning, space, satellite, earth, phenomenon",
+     "duration": 26,
+     "query": "brain scan",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132355,
+     "url": "https://cdn.pixabay.com/video/2022/09/24/132355-753435444_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/24/132355-753435444_small.jpg",
+     "page": "https://pixabay.com/videos/id-132355/",
+     "tags": "spitz, pet, dog, friend, morning, animal, muzzle, wool",
+     "duration": 20,
+     "query": "friends chatting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77623,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_small.jpg",
+     "page": "https://pixabay.com/videos/id-77623/",
+     "tags": "dog, puppy, field, playing, running, friend, pet, animal, playful, nature, outdoors",
+     "duration": 24,
+     "query": "friends chatting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131920,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131920-751934631_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131920-751934631_small.jpg",
+     "page": "https://pixabay.com/videos/id-131920/",
+     "tags": "dog, spitz, pet, friend, house, wool, animal",
+     "duration": 10,
+     "query": "friends chatting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 79581,
+     "url": "https://cdn.pixabay.com/video/2021/06/29/79581-569653331_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/29/79581-569653331_small.jpg",
+     "page": "https://pixabay.com/videos/id-79581/",
+     "tags": "social media, safety in jeopardy, cyber bullying, hacker, identity theft, facial scan, internet, privacy, digital technology, data manipulation",
+     "duration": 30,
+     "query": "brain scan",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 60078,
+     "url": "https://cdn.pixabay.com/video/2020/12/23/60078-494026868_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/23/60078-494026868_small.jpg",
+     "page": "https://pixabay.com/videos/id-60078/",
+     "tags": "rorschach, proof, ink, silhouette, abstract, psychology, psychiatry, ink stains, icon, brain, doctor, isolated, paper, black, white, hand, medicine, paint, splatter",
+     "duration": 20,
+     "query": "brain scan",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s12 L4",
+   "candidates": [
+    {
+     "pixabay_id": 27453,
+     "url": "https://cdn.pixabay.com/video/2019/10/01/27453-363961164_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/01/27453-363961164_small.jpg",
+     "page": "https://pixabay.com/videos/id-27453/",
+     "tags": "bitcoin, coin, rotate, stock exchange, courses, cryptocurrency, currency, digital, internet, cryptography, electronic, financial",
+     "duration": 11,
+     "query": "coins table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 119,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/119-135736472_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/119-135736472_small.jpg",
+     "page": "https://pixabay.com/videos/id-119/",
+     "tags": "coin, spinning, head or tails, money, currency, finance, financial, business, trade, cash, specie, hard money, metal, blur",
+     "duration": 15,
+     "query": "coins table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10024,
+     "url": "https://cdn.pixabay.com/video/2017/06/17/10024-222013925_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/17/10024-222013925_small.jpg",
+     "page": "https://pixabay.com/videos/id-10024/",
+     "tags": "table football, game, fun, play, entertainment, football player, table, ball, red, free time, amici, games room, friends, people, video games, soccer",
+     "duration": 8,
+     "query": "coins table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27710,
+     "url": "https://cdn.pixabay.com/video/2019/10/10/27710-365891006_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/10/27710-365891006_small.jpg",
+     "page": "https://pixabay.com/videos/id-27710/",
+     "tags": "money, counting money, rich, wealth, dollar, coins, bank",
+     "duration": 37,
+     "query": "counting coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 74779,
+     "url": "https://cdn.pixabay.com/video/2021/05/22/74779-554220620_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/22/74779-554220620_small.jpg",
+     "page": "https://pixabay.com/videos/id-74779/",
+     "tags": "nft video, nft logo, nft hologram, nft business, non-fungible token, non fungible token, finance, cryptography, cryptocurrency, business, ethereum, blockchain, bitcoin, digital, payment, coin, litecoin, crypto, mining",
+     "duration": 17,
+     "query": "counting coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 74778,
+     "url": "https://cdn.pixabay.com/video/2021/05/22/74778-554220624_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/22/74778-554220624_small.jpg",
+     "page": "https://pixabay.com/videos/id-74778/",
+     "tags": "nft video, nft logo, nft hologram, nft business, non-fungible token, non fungible token, finance, cryptography, cryptocurrency, business, ethereum, blockchain, bitcoin, digital, payment, coin, litecoin, crypto, mining",
+     "duration": 8,
+     "query": "counting coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44639,
+     "url": "https://cdn.pixabay.com/video/2020/07/13/44639-439413049_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/13/44639-439413049_small.jpg",
+     "page": "https://pixabay.com/videos/id-44639/",
+     "tags": "success, work, victory, beautiful, ok, good, you're right, woman, portrait, youth, human, person, hand, finger, sign, icon, economics, idea, career, money, strategy, growth, professional, leadership",
+     "duration": 8,
+     "query": "money hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 127341,
+     "url": "https://cdn.pixabay.com/video/2022/08/09/127341-738456834_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/09/127341-738456834_small.jpg",
+     "page": "https://pixabay.com/videos/id-127341/",
+     "tags": "coins, bitcoin, blockchain, money, magnifying glass, golden, cryptocurrency, hand, silver, finances",
+     "duration": 15,
+     "query": "money hand",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s12 L5",
+   "candidates": [
+    {
+     "pixabay_id": 47245,
+     "url": "https://cdn.pixabay.com/video/2020/08/15/47245-451163949_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/15/47245-451163949_small.jpg",
+     "page": "https://pixabay.com/videos/id-47245/",
+     "tags": "coffee, pot, caffeine, aroma, cafe, beverage, barista, drink",
+     "duration": 42,
+     "query": "friends talking cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77509,
+     "url": "https://cdn.pixabay.com/video/2021/06/13/77509-563001934_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/13/77509-563001934_small.jpg",
+     "page": "https://pixabay.com/videos/id-77509/",
+     "tags": "dog, puppy, pet, animal, canine, friend, playing, playful, funny, nature, agility, outdoors",
+     "duration": 14,
+     "query": "friends talking cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 69435,
+     "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_small.jpg",
+     "page": "https://pixabay.com/videos/id-69435/",
+     "tags": "cup, coffee, caffeine, drink, cafe, espresso, morning, mug, cappuccino",
+     "duration": 10,
+     "query": "friends talking cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 298643,
+     "url": "https://cdn.pixabay.com/video/2025/08/20/298643_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/20/298643_small.jpg",
+     "page": "https://pixabay.com/videos/id-298643/",
+     "tags": "landscape, five story pagoda, buddhist temple, sunset, cloud, old capital kyoto, japan",
+     "duration": 20,
+     "query": "woman telling story",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40706,
+     "url": "https://cdn.pixabay.com/video/2020/05/31/40706-426189559_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/31/40706-426189559_small.jpg",
+     "page": "https://pixabay.com/videos/id-40706/",
+     "tags": "love, story, relationship, fantasy, magic, novel, young woman, romance, picnic, mood, romantic, beautiful, dance, angel",
+     "duration": 19,
+     "query": "woman telling story",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184370,
+     "url": "https://cdn.pixabay.com/video/2023/10/10/184370-873181596_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/10/184370-873181596_small.jpg",
+     "page": "https://pixabay.com/videos/id-184370/",
+     "tags": "five-story tower, crescent moon, night, kyoto, japan, thundercloud, landscape",
+     "duration": 24,
+     "query": "woman telling story",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109288,
+     "url": "https://cdn.pixabay.com/video/2022/03/01/109288-684053708_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/01/109288-684053708_small.jpg",
+     "page": "https://pixabay.com/videos/id-109288/",
+     "tags": "fireplace, coffee shop, warmth, time out, relaxation, quiet, fire, coffee, conversation, entertainment, few, people, love, romance",
+     "duration": 12,
+     "query": "people conversation",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57315,
+     "url": "https://cdn.pixabay.com/video/2020/11/25/57315-484331186_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/25/57315-484331186_small.jpg",
+     "page": "https://pixabay.com/videos/id-57315/",
+     "tags": "woman, phone, talk, walk, contact, travel, music, landscape, marine, beach, ocean, wave, sunset, solar, sunny, dialogue, discussion, people, network, message, link, social, share, conversation",
+     "duration": 22,
+     "query": "people conversation",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s12 L6",
+   "candidates": [
+    {
+     "pixabay_id": 144490,
+     "url": "https://cdn.pixabay.com/video/2022/12/27/144490-784867257_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/27/144490-784867257_small.jpg",
+     "page": "https://pixabay.com/videos/id-144490/",
+     "tags": "coins, cash, currency, quarters, cent, pennies, closeup, coins pile, finance, financial, metal, money, rotating, savings",
+     "duration": 32,
+     "query": "pile of coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44528,
+     "url": "https://cdn.pixabay.com/video/2020/07/12/44528-439384616_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/12/44528-439384616_small.jpg",
+     "page": "https://pixabay.com/videos/id-44528/",
+     "tags": "abandoned, broken, collapse, daytime, debris, destroyed, empty, rundown, waste, wall, structure, old, building, garbage, trash, demolition, nobody, pile, stone, brick, ruin",
+     "duration": 19,
+     "query": "pile of coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44517,
+     "url": "https://cdn.pixabay.com/video/2020/07/12/44517-439384492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/12/44517-439384492_small.jpg",
+     "page": "https://pixabay.com/videos/id-44517/",
+     "tags": "abandoned, broken, collapse, daytime, debris, destroyed, empty, ruins, rundown, walls, waste, structure, old, building, garbage, trash, demolition, nobody, pile, stone, brick",
+     "duration": 15,
+     "query": "pile of coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17013,
+     "url": "https://cdn.pixabay.com/video/2018/07/02/17013-278400948_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/07/02/17013-278400948_small.jpg",
+     "page": "https://pixabay.com/videos/id-17013/",
+     "tags": "rain, water, wet, drops, drip, raindrop, raindrops, droplets, puddle, reflections, live wallpaper",
+     "duration": 37,
+     "query": "dropping coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181916,
+     "url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_small.jpg",
+     "page": "https://pixabay.com/videos/id-181916/",
+     "tags": "raindrop, rain, water, lake, rainy weather, drops, wet, raindrops jump, slow motion, nature",
+     "duration": 45,
+     "query": "dropping coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10885,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10885-226635374_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10885-226635374_small.jpg",
+     "page": "https://pixabay.com/videos/id-10885/",
+     "tags": "rain, raindrops, puddle, drops, water, weather, wet, nature, liquid, autumn, season, environment",
+     "duration": 19,
+     "query": "dropping coins",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173315,
+     "url": "https://cdn.pixabay.com/video/2023/07/26/173315-849202482_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/26/173315-849202482_small.jpg",
+     "page": "https://pixabay.com/videos/id-173315/",
+     "tags": "bell jar, ceramic, porcelain, decoration, shrub, nature",
+     "duration": 18,
+     "query": "coins jar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160783,
+     "url": "https://cdn.pixabay.com/video/2023/04/28/160783-822206426_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/28/160783-822206426_small.jpg",
+     "page": "https://pixabay.com/videos/id-160783/",
+     "tags": "bell jar, porcelain, yellow, decoration, construction pole, smoke, nature, decorative",
+     "duration": 20,
+     "query": "coins jar",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s12 L7",
+   "candidates": [
+    {
+     "pixabay_id": 34485,
+     "url": "https://cdn.pixabay.com/video/2020/03/29/34485-402606951_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/29/34485-402606951_small.jpg",
+     "page": "https://pixabay.com/videos/id-34485/",
+     "tags": "stay home, skype, video conference, social distancing, video call, remote work, isolating, laptop, computer, technology, internet, student, business, learning, white, people, young, covid-19, quarantine",
+     "duration": 36,
+     "query": "video call laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34484,
+     "url": "https://cdn.pixabay.com/video/2020/03/29/34484-402606947_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/29/34484-402606947_small.jpg",
+     "page": "https://pixabay.com/videos/id-34484/",
+     "tags": "stay at home, skype, video conference, social distancing, video call, remote work, isolating, laptop, computer, technology, internet, student, business, learning, white, people, young, covid-19, quarantine",
+     "duration": 14,
+     "query": "video call laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26537,
+     "url": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_small.jpg",
+     "page": "https://pixabay.com/videos/id-26537/",
+     "tags": "video, recording, cinema, camera, image, the media, technology, monitoring, production, notebook, monitor, internet, computer, screen, laptop, people, digital, keyboard, pc",
+     "duration": 18,
+     "query": "video call laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 273931,
+     "url": "https://cdn.pixabay.com/video/2025/04/23/273931_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/23/273931_small.jpg",
+     "page": "https://pixabay.com/videos/id-273931/",
+     "tags": "man, phone, call, work, technology",
+     "duration": 22,
+     "query": "man phone call",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 366163,
+     "url": "https://cdn.pixabay.com/video/2026/07/24/366163_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/24/366163_small.jpg",
+     "page": "https://pixabay.com/videos/id-366163/",
+     "tags": "man, masculine, face, model, style, old, living room, smile, smartphone, cellphone, mobile, call, phone call",
+     "duration": 19,
+     "query": "man phone call",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 366324,
+     "url": "https://cdn.pixabay.com/video/2026/07/25/366324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/25/366324_small.jpg",
+     "page": "https://pixabay.com/videos/id-366324/",
+     "tags": "living room, interior, homeland, house, apartment, man, person, masculine, face, smile, posing, old, make a phone call, smartphone, cellphone",
+     "duration": 18,
+     "query": "man phone call",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26533,
+     "url": "https://cdn.pixabay.com/video/2019/09/04/26533-357855242_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/04/26533-357855242_small.jpg",
+     "page": "https://pixabay.com/videos/id-26533/",
+     "tags": "video production, camera, macbook, computer, laptop, technology, apple, screen, event, equipments, professional, focus, photo, lens, image, man, transmission, live, recording",
+     "duration": 9,
+     "query": "video call laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 370570,
+     "url": "https://cdn.pixabay.com/video/2026/08/14/370570_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/14/370570_small.jpg",
+     "page": "https://pixabay.com/videos/id-370570/",
+     "tags": "man, call, service",
+     "duration": 11,
+     "query": "video call laptop",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "v_s14",
+ "lines": [
+  {
+   "n": 5,
+   "text": "s14 L5",
+   "candidates": [
+    {
+     "pixabay_id": 11288,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11288-229221020_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11288-229221020_small.jpg",
+     "page": "https://pixabay.com/videos/id-11288/",
+     "tags": "iphone, cellphone, for cgi, markers, smartphone, mobile, screen, app, business, device, technology, communication, electronic, modern, man, hand, holding",
+     "duration": 6,
+     "query": "hands holding smartphone",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s14 L6",
+   "candidates": [
+    {
+     "pixabay_id": 90290,
+     "url": "https://cdn.pixabay.com/video/2021/09/30/90290-619556498_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/30/90290-619556498_small.jpg",
+     "page": "https://pixabay.com/videos/id-90290/",
+     "tags": "panda, red panda, animal, cute, furry, leaf, wolf down, hunger",
+     "duration": 18,
+     "query": "putting phone down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3609,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3609-172488326_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3609-172488326_small.jpg",
+     "page": "https://pixabay.com/videos/id-3609/",
+     "tags": "escalator, downstairs, down, shopping mall, technology",
+     "duration": 10,
+     "query": "putting phone down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46192,
+     "url": "https://cdn.pixabay.com/video/2020/08/02/46192-447175463_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/02/46192-447175463_small.jpg",
+     "page": "https://pixabay.com/videos/id-46192/",
+     "tags": "stork, white stork, bird, animal, plumage, water, cooling down",
+     "duration": 12,
+     "query": "putting phone down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 154835,
+     "url": "https://cdn.pixabay.com/video/2023/03/15/154835-808562582_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/15/154835-808562582_small.jpg",
+     "page": "https://pixabay.com/videos/id-154835/",
+     "tags": "woman, phone, business, beautiful wallpaper, casual, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, young, asian, arm, background, confident, corporate, face, lady, person",
+     "duration": 12,
+     "query": "phone face down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 154830,
+     "url": "https://cdn.pixabay.com/video/2023/03/15/154830-808562567_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/15/154830-808562567_small.jpg",
+     "page": "https://pixabay.com/videos/id-154830/",
+     "tags": "woman, phone, business, beautiful wallpaper, casual, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, young, asian, arm, background, confident, corporate, face, lady, person",
+     "duration": 15,
+     "query": "phone face down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133583,
+     "url": "https://cdn.pixabay.com/video/2022/10/04/133583-757253040_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/04/133583-757253040_small.jpg",
+     "page": "https://pixabay.com/videos/id-133583/",
+     "tags": "horses, pasture, herd, grass, wolf down, forest, wild, stallion, mares",
+     "duration": 17,
+     "query": "phone face down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61291,
+     "url": "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_small.jpg",
+     "page": "https://pixabay.com/videos/id-61291/",
+     "tags": "man, male, model, human, expression, adult, face, person, eyes, look, beard, mustache, portrait",
+     "duration": 15,
+     "query": "man looks up phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73711,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_small.jpg",
+     "page": "https://pixabay.com/videos/id-73711/",
+     "tags": "woman, model, look, face, eyes, head, adult, pose, portrait, make-up, human, girl, person, shadow",
+     "duration": 25,
+     "query": "man looks up phone",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

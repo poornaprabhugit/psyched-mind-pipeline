@@ -1,0 +1,349 @@
+{
+ "id": "v_s13",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s13 L1",
+   "candidates": [
+    {
+     "pixabay_id": 134537,
+     "url": "https://cdn.pixabay.com/video/2022/10/12/134537-759714607_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/12/134537-759714607_small.jpg",
+     "page": "https://pixabay.com/videos/id-134537/",
+     "tags": "woman, bikini, beach",
+     "duration": 14,
+     "query": "woman daydreaming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 240659,
+     "url": "https://cdn.pixabay.com/video/2024/11/10/240659_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/10/240659_small.jpg",
+     "page": "https://pixabay.com/videos/id-240659/",
+     "tags": "woman, exploration, nature, outdoors",
+     "duration": 14,
+     "query": "woman daydreaming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73404,
+     "url": "https://cdn.pixabay.com/video/2021/05/07/73404-548671139_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/07/73404-548671139_small.jpg",
+     "page": "https://pixabay.com/videos/id-73404/",
+     "tags": "woman, tree, flowers, petals, sunrays, sunset",
+     "duration": 33,
+     "query": "woman daydreaming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 125310,
+     "url": "https://cdn.pixabay.com/video/2022/07/24/125310-733046613_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/24/125310-733046613_small.jpg",
+     "page": "https://pixabay.com/videos/id-125310/",
+     "tags": "kids, game, smiles, fun, boy, girl, family, team, friendship, caf\u00e9",
+     "duration": 6,
+     "query": "girl smiling window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41130,
+     "url": "https://cdn.pixabay.com/video/2020/06/04/41130-427876286_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/04/41130-427876286_small.jpg",
+     "page": "https://pixabay.com/videos/id-41130/",
+     "tags": "girl, blonde, portrait, casual clothes, smile, pretty, green eyes",
+     "duration": 8,
+     "query": "girl smiling window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 159306,
+     "url": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_small.jpg",
+     "page": "https://pixabay.com/videos/id-159306/",
+     "tags": "moon, window, relax, night",
+     "duration": 7,
+     "query": "girl smiling window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 288893,
+     "url": "https://cdn.pixabay.com/video/2025/07/01/288893_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/01/288893_small.jpg",
+     "page": "https://pixabay.com/videos/id-288893/",
+     "tags": "woman, dreamy girl, bed, girl, sitting, thinking",
+     "duration": 13,
+     "query": "dreamy woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 286278,
+     "url": "https://cdn.pixabay.com/video/2025/06/17/286278_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/17/286278_small.jpg",
+     "page": "https://pixabay.com/videos/id-286278/",
+     "tags": "waves, water, sea, seascape, ocean, horizon, peaceful, tranquil, water surface, calmness, liquid, surface, dreamy, vibrant, mood",
+     "duration": 30,
+     "query": "dreamy woman",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "s13 L2",
+   "candidates": [
+    {
+     "pixabay_id": 59526,
+     "url": "https://cdn.pixabay.com/video/2020/12/17/59526-493557968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/17/59526-493557968_small.jpg",
+     "page": "https://pixabay.com/videos/id-59526/",
+     "tags": "ornament, santa claus, christmas, new year, celebration, traditional, religion, calendar, december, decor, decoration, candles, flame, oil lamp, tradition",
+     "duration": 35,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181408,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181408-866575732_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181408-866575732_small.jpg",
+     "page": "https://pixabay.com/videos/id-181408/",
+     "tags": "candles, lights, new year, 2024, christmas, cake, prayer, calendar, happiness, night, celebration, traditional, beautiful wallpaper, macro, fire, number, fun, background",
+     "duration": 59,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 102135,
+     "url": "https://cdn.pixabay.com/video/2021/12/21/102135-659185641_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/21/102135-659185641_small.jpg",
+     "page": "https://pixabay.com/videos/id-102135/",
+     "tags": "year, 2021, model, calendar, love",
+     "duration": 23,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15230,
+     "url": "https://cdn.pixabay.com/video/2018/03/28/15230-262569937_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/28/15230-262569937_small.jpg",
+     "page": "https://pixabay.com/videos/id-15230/",
+     "tags": "israel, jerusalem, western wall, wailing wall, wall, religion, fanatism",
+     "duration": 58,
+     "query": "wall calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37131,
+     "url": "https://cdn.pixabay.com/video/2020/04/25/37131-413256539_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/25/37131-413256539_small.jpg",
+     "page": "https://pixabay.com/videos/id-37131/",
+     "tags": "cat, calico cat, cat on stone wall, calico cat on stone wall, feline, pet, animal, complacent, complacent cat, stone wall, rock wall, domestic shorthair, domestic short hair, fur, furry, cute",
+     "duration": 25,
+     "query": "wall calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20466,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20466-309694567_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20466-309694567_small.jpg",
+     "page": "https://pixabay.com/videos/id-20466/",
+     "tags": "window, old, wall",
+     "duration": 9,
+     "query": "wall calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111279,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111279-690770674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111279-690770674_small.jpg",
+     "page": "https://pixabay.com/videos/id-111279/",
+     "tags": "antique bible, antique books, candles, compass, dark, gold ring, light, page flipping, read, religious, rhinestones, spirituality, young",
+     "duration": 21,
+     "query": "flipping calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16359,
+     "url": "https://cdn.pixabay.com/video/2018/05/22/16359-271607304_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/22/16359-271607304_small.jpg",
+     "page": "https://pixabay.com/videos/id-16359/",
+     "tags": "flipping, pages, book, reading, library",
+     "duration": 17,
+     "query": "flipping calendar",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s13 L4",
+   "candidates": [
+    {
+     "pixabay_id": 39863,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39863-425400884_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39863-425400884_small.jpg",
+     "page": "https://pixabay.com/videos/id-39863/",
+     "tags": "watch, oris, time",
+     "duration": 31,
+     "query": "checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 85658,
+     "url": "https://cdn.pixabay.com/video/2021/08/19/85658-591840696_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/19/85658-591840696_small.jpg",
+     "page": "https://pixabay.com/videos/id-85658/",
+     "tags": "meerkat, predator, watch out, guard, savannah, cute, mammal, look out, watch, active, africa, namibia",
+     "duration": 13,
+     "query": "checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 158531,
+     "url": "https://cdn.pixabay.com/video/2023/04/12/158531-816999767_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/12/158531-816999767_small.jpg",
+     "page": "https://pixabay.com/videos/id-158531/",
+     "tags": "meerkat, cute, curious, vigilant, watch, mammal, wildlife",
+     "duration": 22,
+     "query": "checking watch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1383,
+     "url": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_small.jpg",
+     "page": "https://pixabay.com/videos/id-1383/",
+     "tags": "airport, slide, slider, passengers, plane, gate, waiting, sitting, glass, reflection, walking, people, route, journey, trip, vacation, i waiting area",
+     "duration": 7,
+     "query": "man waiting impatient",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10874,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10874-226635348_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10874-226635348_small.jpg",
+     "page": "https://pixabay.com/videos/id-10874/",
+     "tags": "airport, waiting, terminal, passengers, travelers, departure, business, flight, plane, trip, tourists, people, gate, airline",
+     "duration": 45,
+     "query": "man waiting impatient",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19204,
+     "url": "https://cdn.pixabay.com/video/2018/11/07/19204-299997329_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/07/19204-299997329_small.jpg",
+     "page": "https://pixabay.com/videos/id-19204/",
+     "tags": "beach, rocks, pebbles, waves, silhouette, light, ocean, coastline, sea, sculpture, human, shiny, time, observer, witness, waiting, meditation, contemplation, peace",
+     "duration": 30,
+     "query": "man waiting impatient",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 231544,
+     "url": "https://cdn.pixabay.com/video/2024/09/15/231544_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/15/231544_small.jpg",
+     "page": "https://pixabay.com/videos/id-231544/",
+     "tags": "watch, rolex, time, clock, luxury, wristwatch, timepiece, omega",
+     "duration": 15,
+     "query": "wristwatch time",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13026,
+     "url": "https://cdn.pixabay.com/video/2017/11/20/13026-244124728_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/20/13026-244124728_small.jpg",
+     "page": "https://pixabay.com/videos/id-13026/",
+     "tags": "time, watch, hour, minute, black, fossil watch, wristwatch",
+     "duration": 8,
+     "query": "wristwatch time",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s13 L5",
+   "candidates": [
+    {
+     "pixabay_id": 263961,
+     "url": "https://cdn.pixabay.com/video/2025/03/11/263961_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/11/263961_small.jpg",
+     "page": "https://pixabay.com/videos/id-263961/",
+     "tags": "woman, quran, read, book reading, quranic verse, mosque, verses, truth, islamic, religion, muslim, forgiveness, islam, quran reading, woman reading quran",
+     "duration": 13,
+     "query": "woman reading phone smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 185092,
+     "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_small.jpg",
+     "page": "https://pixabay.com/videos/id-185092/",
+     "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+     "duration": 19,
+     "query": "woman reading phone smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 818,
+     "url": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_small.jpg",
+     "page": "https://pixabay.com/videos/id-818/",
+     "tags": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+     "duration": 11,
+     "query": "woman reading phone smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27261,
+     "url": "https://cdn.pixabay.com/video/2019/09/26/27261-362770012_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/26/27261-362770012_small.jpg",
+     "page": "https://pixabay.com/videos/id-27261/",
+     "tags": "butterfly, insect, wing, marking, flower, flutter",
+     "duration": 13,
+     "query": "calendar marking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 120529,
+     "url": "https://cdn.pixabay.com/video/2022/06/16/120529-721287031_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/16/120529-721287031_small.jpg",
+     "page": "https://pixabay.com/videos/id-120529/",
+     "tags": "butterfly, insect, wings, animal, markings, resting, leaf, vanessa atalanta, red admiral",
+     "duration": 19,
+     "query": "calendar marking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 86633,
+     "url": "https://cdn.pixabay.com/video/2021/08/28/86633-594416672_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/28/86633-594416672_small.jpg",
+     "page": "https://pixabay.com/videos/id-86633/",
+     "tags": "church, building, bell tower, saint mark, square, venice, italy, architecture, city, tourism, trip, famous, historical",
+     "duration": 12,
+     "query": "calendar marking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29313,
+     "url": "https://cdn.pixabay.com/video/2019/11/21/29313-374747478_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/21/29313-374747478_small.jpg",
+     "page": "https://pixabay.com/videos/id-29313/",
+     "tags": "girl, to dance, music, festival, light, lighting, mood, dance, woman, elegant, ease, happy, happiness, ballerina",
+     "duration": 21,
+     "query": "girl texting happy",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42695,
+     "url": "https://cdn.pixabay.com/video/2020/06/20/42695-432087099_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/20/42695-432087099_small.jpg",
+     "page": "https://pixabay.com/videos/id-42695/",
+     "tags": "kids, grass, park, play, people, baby, girl, games, happiness, mom, joy, happy, young, entertainment, laughter",
+     "duration": 44,
+     "query": "girl texting happy",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

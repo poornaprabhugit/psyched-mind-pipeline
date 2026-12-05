@@ -1,0 +1,435 @@
+{
+ "id": "v_s11",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s11 L1",
+   "candidates": [
+    {
+     "pixabay_id": 26666,
+     "url": "https://cdn.pixabay.com/video/2019/09/08/26666-359268463_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/08/26666-359268463_small.jpg",
+     "page": "https://pixabay.com/videos/id-26666/",
+     "tags": "shanghai jiao tong university, jiaotong university, delay, new ceremony, students, people",
+     "duration": 9,
+     "query": "salad tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 75271,
+     "url": "https://cdn.pixabay.com/video/2021/05/25/75271-555047154_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/25/75271-555047154_small.jpg",
+     "page": "https://pixabay.com/videos/id-75271/",
+     "tags": "tomato, fruit, knife, vegan, vegetables, vegetarian, diet, salad, food",
+     "duration": 24,
+     "query": "salad tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 197205,
+     "url": "https://cdn.pixabay.com/video/2024/01/18/197205-904265109_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/01/18/197205-904265109_small.jpg",
+     "page": "https://pixabay.com/videos/id-197205/",
+     "tags": "cook, kitchen, chef, food, salad, vegetables, healthy, nutrition, gastronomy",
+     "duration": 19,
+     "query": "salad tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 274614,
+     "url": "https://cdn.pixabay.com/video/2025/04/25/274614_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/25/274614_small.jpg",
+     "page": "https://pixabay.com/videos/id-274614/",
+     "tags": "wedding, marriage, dinner, feast, food, silverware, glasses, crystal, greetings, event, buffet",
+     "duration": 9,
+     "query": "buffet tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24380,
+     "url": "https://cdn.pixabay.com/video/2019/06/13/24380-342737466_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/13/24380-342737466_small.jpg",
+     "page": "https://pixabay.com/videos/id-24380/",
+     "tags": "indian, food, snack, panipuri, chats, delicious, flavor, buffet, spices, ingredient",
+     "duration": 5,
+     "query": "buffet tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 390133,
+     "url": "https://cdn.pixabay.com/video/2026/11/19/390133_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/19/390133_small.jpg",
+     "page": "https://pixabay.com/videos/id-390133/",
+     "tags": "yakgwa, korean, honey, cookies, pastry, dessert, confectionery, traditional, seollal, tongs, ceramic, celadon, brass, glaze, handcrafted, luxury, culinary, gastronomy, macro, gourmet",
+     "duration": 15,
+     "query": "buffet tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11659,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11659-231758756_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11659-231758756_small.jpg",
+     "page": "https://pixabay.com/videos/id-11659/",
+     "tags": "prawn, salad, food, seafood, meal, dinner, shrimp, fresh, healthy, lunch, cuisine, vegetable, dish, appetizer, cooking, delicious, lettuce, gourmet, restaurant, diet, green, nutrition, snack, natural, eat, bowl",
+     "duration": 42,
+     "query": "serving salad bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11621,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11621-231571931_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11621-231571931_small.jpg",
+     "page": "https://pixabay.com/videos/id-11621/",
+     "tags": "noodle, salad, dish, vegetable, dinner, asian, cuisine, chinese, food, bowl, green, restaurant, top, rice, healthy, meal, thai, shrimp, plate, cooking, lunch, menu, fresh, chopsticks, spicy, sauce",
+     "duration": 17,
+     "query": "serving salad bowl",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s11 L3",
+   "candidates": [
+    {
+     "pixabay_id": 128186,
+     "url": "https://cdn.pixabay.com/video/2022/08/17/128186-740906939_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/17/128186-740906939_small.jpg",
+     "page": "https://pixabay.com/videos/id-128186/",
+     "tags": "corn, roasted, cooking, kitchen, food",
+     "duration": 12,
+     "query": "kitchen tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1498,
+     "url": "https://cdn.pixabay.com/video/2015/12/03/1498-147827932_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/03/1498-147827932_small.jpg",
+     "page": "https://pixabay.com/videos/id-1498/",
+     "tags": "cooking, wok, squid, kitchen, food, food preparation",
+     "duration": 14,
+     "query": "kitchen tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 23757,
+     "url": "https://cdn.pixabay.com/video/2019/05/17/23757-337232389_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/05/17/23757-337232389_small.jpg",
+     "page": "https://pixabay.com/videos/id-23757/",
+     "tags": "stove, fire, gas, kitchen",
+     "duration": 21,
+     "query": "kitchen tongs",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 197190,
+     "url": "https://cdn.pixabay.com/video/2024/01/18/197190-904257543_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/01/18/197190-904257543_small.jpg",
+     "page": "https://pixabay.com/videos/id-197190/",
+     "tags": "vegetables, organic food, healthy food, food, healthy, fresh, herbs, nutrition, diet",
+     "duration": 29,
+     "query": "tongs grabbing food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24602,
+     "url": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.jpg",
+     "page": "https://pixabay.com/videos/id-24602/",
+     "tags": "seoul, night street, korea, tourism, neon, night, street food, food trader, people",
+     "duration": 9,
+     "query": "tongs grabbing food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 381248,
+     "url": "https://cdn.pixabay.com/video/2026/10/07/381248_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/10/07/381248_small.jpg",
+     "page": "https://pixabay.com/videos/id-381248/",
+     "tags": "gourmet burger, hamburger, burger, cheeseburger, artisan burger, beef burger, juicy burger, grilled beef, melted cheese, brioche bun, comfort food, fast food, street food, gourmet food, food close up, stock footage",
+     "duration": 8,
+     "query": "tongs grabbing food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21198,
+     "url": "https://cdn.pixabay.com/video/2019/02/06/21198-315829560_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/06/21198-315829560_small.jpg",
+     "page": "https://pixabay.com/videos/id-21198/",
+     "tags": "pepper, spoon, spice, cook, kitchen, food, foodstuffs",
+     "duration": 23,
+     "query": "serving spoon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204411,
+     "url": "https://cdn.pixabay.com/video/2024/03/16/204411-924209338_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/16/204411-924209338_small.jpg",
+     "page": "https://pixabay.com/videos/id-204411/",
+     "tags": "rabbit, chews, eats, nose, spoon, eyes, fur, beautiful, cute, funny",
+     "duration": 6,
+     "query": "serving spoon",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s11 L4",
+   "candidates": [
+    {
+     "pixabay_id": 1489,
+     "url": "https://cdn.pixabay.com/video/2015/12/03/1489-147827940_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/03/1489-147827940_small.jpg",
+     "page": "https://pixabay.com/videos/id-1489/",
+     "tags": "broccoli, cutting, cooking, knife, wok, kitchen, food, food preparation",
+     "duration": 14,
+     "query": "buffet food trays",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44534,
+     "url": "https://cdn.pixabay.com/video/2020/07/12/44534-439384681_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/12/44534-439384681_small.jpg",
+     "page": "https://pixabay.com/videos/id-44534/",
+     "tags": "fishing, fish, fisherman, water, animal, angler, blue, salmon, lake, boat, nature, mountain lake, switzerland, fishing rod, quiet, relaxation, rowing, food",
+     "duration": 10,
+     "query": "buffet food trays",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1490,
+     "url": "https://cdn.pixabay.com/video/2015/12/03/1490-147827948_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/03/1490-147827948_small.jpg",
+     "page": "https://pixabay.com/videos/id-1490/",
+     "tags": "cooking, onions, cutting, vegetables, herbs, spices, knife, kitchen, food, food preparation",
+     "duration": 14,
+     "query": "buffet food trays",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1765,
+     "url": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_small.jpg",
+     "page": "https://pixabay.com/videos/id-1765/",
+     "tags": "greek roast chicken, cooking, chicken, roast, greek, cooked, lunch, salad, cook, ingredient, meal, meat",
+     "duration": 54,
+     "query": "salad bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132072,
+     "url": "https://cdn.pixabay.com/video/2022/09/21/132072-752333864_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/21/132072-752333864_small.jpg",
+     "page": "https://pixabay.com/videos/id-132072/",
+     "tags": "union, downtown, night, san jose, california, city, urban, bar",
+     "duration": 30,
+     "query": "salad bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46918,
+     "url": "https://cdn.pixabay.com/video/2020/08/11/46918-449573592_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/11/46918-449573592_small.jpg",
+     "page": "https://pixabay.com/videos/id-46918/",
+     "tags": "snail, wolf down, salad, quickly, mucus, slimy, snail shell, to crawl, slow",
+     "duration": 18,
+     "query": "salad bar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25639,
+     "url": "https://cdn.pixabay.com/video/2019/07/30/25639-351374270_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/30/25639-351374270_small.jpg",
+     "page": "https://pixabay.com/videos/id-25639/",
+     "tags": "breakfast, hotel, holiday, summer, food, delicious, nutrition, fresh, luxury, service, morning, architectural, beautiful wallpaper, decoration, design, gastronomy, pool, that, comfortable, relax, modern, tourist, tourism, background, wave",
+     "duration": 20,
+     "query": "hotel breakfast buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 169349,
+     "url": "https://cdn.pixabay.com/video/2023/06/29/169349-841069126_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/29/169349-841069126_small.jpg",
+     "page": "https://pixabay.com/videos/id-169349/",
+     "tags": "breakfast, cooking, food, meal",
+     "duration": 5,
+     "query": "hotel breakfast buffet",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s11 L5",
+   "candidates": [
+    {
+     "pixabay_id": 4905,
+     "url": "https://cdn.pixabay.com/video/2016/09/03/4905-181288857_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/03/4905-181288857_small.jpg",
+     "page": "https://pixabay.com/videos/id-4905/",
+     "tags": "plate, tableware, wash, tap, water, clean, sink",
+     "duration": 9,
+     "query": "filling plate buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11166,
+     "url": "https://cdn.pixabay.com/video/2017/08/05/11166-228530154_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/05/11166-228530154_small.jpg",
+     "page": "https://pixabay.com/videos/id-11166/",
+     "tags": "gas, fire, plate, hotplate, pan, kitchen, cook, food",
+     "duration": 11,
+     "query": "filling plate buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141854,
+     "url": "https://cdn.pixabay.com/video/2022/12/06/141854-778906872_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/06/141854-778906872_small.jpg",
+     "page": "https://pixabay.com/videos/id-141854/",
+     "tags": "plate, gas, fire, kitchen, matches, burns, prepare",
+     "duration": 5,
+     "query": "filling plate buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11686,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11686-231758926_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11686-231758926_small.jpg",
+     "page": "https://pixabay.com/videos/id-11686/",
+     "tags": "prawn, noodles, food, cuisine, shrimp, asian, dish, seafood, dinner, vegetable, meal, green, white, chinese, plate, healthy, lunch, red, rice, delicious, gourmet, traditional, fresh, restaurant, sauce, oriental, stir, salad, thai, spicy, chili, eat",
+     "duration": 24,
+     "query": "salad on plate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11714,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11714-231759036_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11714-231759036_small.jpg",
+     "page": "https://pixabay.com/videos/id-11714/",
+     "tags": "sushi, japanese, japan, seafood, rice, roll, salmon, traditional, meal, restaurant, fish, healthy, fresh, food, dinner, cuisine, asia, delicious, raw, shrimp, ginger, plate, diet, eat, lunch, tasty, black, set, sashimi, maki, oriental, tuna, natural, seaweed, gourmet, salad",
+     "duration": 22,
+     "query": "salad on plate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11674,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11674-231758834_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11674-231758834_small.jpg",
+     "page": "https://pixabay.com/videos/id-11674/",
+     "tags": "chicken, chips, food, meal, meat, dinner, fried, lunch, delicious, french, plate, fast, cooked, fries, snack, potato, vegetable, tasty, grilled, salad, dish, poultry, portion, restaurant, white, wooden, roast, crispy, appetizer, ketchup, roasted, leg",
+     "duration": 18,
+     "query": "salad on plate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11604,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11604-231571852_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11604-231571852_small.jpg",
+     "page": "https://pixabay.com/videos/id-11604/",
+     "tags": "slice, cabbage, food, healthy, fresh, vegetable, vegetarian, diet, nutrition, raw, green, cut, white, ingredient, leaf, cuisine, meal, nature, tasty, eating, dish, cooking, dinner, salad",
+     "duration": 44,
+     "query": "woman eating salad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22944,
+     "url": "https://cdn.pixabay.com/video/2019/04/22/22944-331768765_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/22/22944-331768765_small.jpg",
+     "page": "https://pixabay.com/videos/id-22944/",
+     "tags": "nature, ave, bird, eating",
+     "duration": 15,
+     "query": "woman eating salad",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s11 L6",
+   "candidates": [
+    {
+     "pixabay_id": 41471,
+     "url": "https://cdn.pixabay.com/video/2020/06/08/41471-429661224_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/08/41471-429661224_small.jpg",
+     "page": "https://pixabay.com/videos/id-41471/",
+     "tags": "golfer, golf, ball, putt, putter, bogey, clubs, golfing, green, hit, hole, man, par, player, playing, putting, shot, sport",
+     "duration": 10,
+     "query": "putting down fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 174299,
+     "url": "https://cdn.pixabay.com/video/2023/08/02/174299-851138230_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/02/174299-851138230_small.jpg",
+     "page": "https://pixabay.com/videos/id-174299/",
+     "tags": "parliament, boat, river, margaret bridge, margaret island, budapest, aerial photo, drone video, danube fork, gel\u00e9rt hill",
+     "duration": 15,
+     "query": "putting down fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 142300,
+     "url": "https://cdn.pixabay.com/video/2022/12/09/142300-779684895_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/09/142300-779684895_small.jpg",
+     "page": "https://pixabay.com/videos/id-142300/",
+     "tags": "bird, kingfisher, scalpel, down, reflection on the water surface, morning, japan",
+     "duration": 15,
+     "query": "putting down fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11692,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11692-231758946_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11692-231758946_small.jpg",
+     "page": "https://pixabay.com/videos/id-11692/",
+     "tags": "vegetable, pancakes, food, dish, breakfast, cuisine, meal, lunch, snack, dinner, fresh, plate, fried, sauce, gourmet, delicious, menu, meat, potato, green, table, traditional, pork, healthy, parsley, roasted, onion, cooked, tasty, decoration, herb, homemade, white, salad, cooking",
+     "duration": 25,
+     "query": "plate of salad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11693,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11693-231758951_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11693-231758951_small.jpg",
+     "page": "https://pixabay.com/videos/id-11693/",
+     "tags": "pig's ear, salad, appetite, asia, bacon, barbeque, boracay, brautwurst, butcher, chewy, china, chinese, cooked, cooking, cuisine, cut, delicacy, delicious, dish, ear, fat, food, fried, gourmet, greasy, green, hot, lunch, meal, meat, nutrition, oil, pepper, pig, plate, pork, red",
+     "duration": 19,
+     "query": "plate of salad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11719,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11719-231759056_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11719-231759056_small.jpg",
+     "page": "https://pixabay.com/videos/id-11719/",
+     "tags": "cabbage tomato, stir fry, dish, food, meal, vegetable, cabbage, plate, cuisine, dinner, tomato, fried, meat, healthy, hot, gourmet, red, delicious, vegetarian, cooked, homemade, sauce, cook, green, onion, traditional, salad, cherry, fast, thai, white, mushroom, chopped, shiitake, restaurant, snack, chinese, spicy, thailand, slice",
+     "duration": 25,
+     "query": "plate of salad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 5632,
+     "url": "https://cdn.pixabay.com/video/2016/09/22/5632-183849646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/22/5632-183849646_small.jpg",
+     "page": "https://pixabay.com/videos/id-5632/",
+     "tags": "espresso, espresso machine, coffee, hot, beverage, brew, drink, cafe, cup, restaurant, caffeine, morning, breakfast, italian, maker, cappuccino, cafeteria, food",
+     "duration": 14,
+     "query": "cafeteria tray",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31058,
+     "url": "https://cdn.pixabay.com/video/2020/01/08/31058-384511627_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/08/31058-384511627_small.jpg",
+     "page": "https://pixabay.com/videos/id-31058/",
+     "tags": "chickadee, feeding, bird feeding tray, grains, birds, garden, food, beak, figure, fatten, plumage, child care",
+     "duration": 43,
+     "query": "cafeteria tray",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

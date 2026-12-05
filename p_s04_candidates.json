@@ -1,0 +1,779 @@
+{
+ "id": "p_s04",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s04 L1",
+   "candidates": [
+    {
+     "pixabay_id": 2554,
+     "url": "https://pixabay.com/get/ga450f8e6635d4a792ef2ac3055ec9096986bcac2983566ceaed0a3639b29ac269dd897b59b243170a30faedf60311451_1280.jpg",
+     "thumb": "https://pixabay.com/get/g37e14201ecf23a5619ce7133f71ae0b9d4bdf4c02904b38250adf5c9b638a1a47e1b6acbf64652135c46aef2e4f14d13_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-bars-cocoa-chocolate-bars-2554/",
+     "tags": "chocolate, bars, cocoa, chocolate bars, bars of chocolate, chocolate barks, nuts, nutty chocolate, confections, sweets, desserts, calories, candies, food, treats, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "chocolate bar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2562840,
+     "url": "https://pixabay.com/get/g097503d8718ba07a364ac627d82b74f015728becbce8bb7883e6038af873b72d0618b4ad75f3a3cdde8bc47208cbb0f54279be1f25b4940b2a298b6813ca8a60_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb7f77dd0049894a30f9b3cb048b3605b3f9d04fb0a55e946d6c8cc20d41db922743db7f5fd02c483064eba2cc318781e7b5d02250c25fce2f76ef1bd42d8ce80_640.jpg",
+     "page": "https://pixabay.com/photos/dark-chocolate-bar-food-black-dark-2562840/",
+     "tags": "dark, chocolate, bar, food, black dark, black chocolate, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "chocolate bar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 183543,
+     "url": "https://pixabay.com/get/g6b7754d3c4471635512a64f03e8fd87418f8cfd36b355e804df9ce4e8aff05256f1fe9f31a69d49968ed5b88786435879dbccf2eb4be3ba2b258670a76edbce9_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge0fc0e42bc92c955fda92c1e01871497cc701b653b64f402075bd44aeeb937676c24c638a1cac29d921b5055f7c54aee_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-bars-dark-chocolate-183543/",
+     "tags": "chocolate, bars, dark chocolate, chocolate bars, chocolatier, cocoa, cocoa powder, calories, confectionery, delicious, nibble, sweets, chocolate candy, bitter chocolate, chocolate pieces, close up, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "chocolate bar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3163596,
+     "url": "https://pixabay.com/get/g1c628f3372d88efaa3a6e0c1322b991dcd3a4cbf84875c51b17423b2e22dfd51a0bde2e0b10f8c6c7a8cbbf22cec8e7663f0c853f779d61a7a1c0aa077115bd5_1280.jpg",
+     "thumb": "https://pixabay.com/get/gba3541a94e1821dab04a06a9950b9189c5b872445acb1b4e99fa282cac8fda19641ab90f39836380de880298a9df633324ac48bf9fc92e81e9d8a47818589b25_640.jpg",
+     "page": "https://pixabay.com/photos/coffee-drink-cup-chocolate-food-3163596/",
+     "tags": "coffee, drink, cup, chocolate, food, chocolate cake, yummy, nibble, dark chocolate, snack, cakes, tea party, dishes, indian blue, coffee cup, ostfriesland, coffee and cake, date of birth, birthday cake, feasting, calories, to celebrate, cake, chat, coffee gossip",
+     "duration": 0,
+     "query": "breaking chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5804140,
+     "url": "https://pixabay.com/get/g7fdc75f2c30b570181e4cc1149007c91d66ca26e9d45de605d80ecbb5ae740c4b861008bd8e31ad4f71011809d391bbaf9488a55629a43d2ea25c462b225e181_1280.jpg",
+     "thumb": "https://pixabay.com/get/g41ff97909b91aa4415837255e8b842a3b263eebf65db07222dfad9f6e29bfb620340116e3a93aa99dead40945aea179dbd7ab8ec719bc1c0448985eaea075604_640.jpg",
+     "page": "https://pixabay.com/photos/cookies-chocolate-chips-vanilla-5804140/",
+     "tags": "cookies, chocolate chips, vanilla, dessert, sweet, sugary, plate, bowl, homemade",
+     "duration": 0,
+     "query": "breaking chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2340433,
+     "url": "https://pixabay.com/get/g0efea2e8c00e42d285d310f9721d995dcba9c40d621dbbdffa8869159e3131faec02c7bf79f28160ddf5e1831a42313c9d247d6d8d643c4de53993bfe1ae1144_1280.jpg",
+     "thumb": "https://pixabay.com/get/g018cc7c0ce9c4b165434c70455ebc68b0fb00c922d4aab6479e935fe2e584a36cf2ff4262affc558e10107e7e240a77a28f80eb0f8b31ee35bd7598144d03840_640.jpg",
+     "page": "https://pixabay.com/photos/coffee-coffee-pot-cup-beans-drink-2340433/",
+     "tags": "coffee, coffee pot, cup, beans, drink, coffee beans, spoon, saucer, porcelain, enjoyment, coffee foam, coffee cup, crema, hot, caffeine, pick-me-up, aroma, coffee break, taste, relaxation, chocolate, time out, wood, wooden floor, oak",
+     "duration": 0,
+     "query": "breaking chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 380702,
+     "url": "https://pixabay.com/get/g79960565eb08b98a0c97d1d273f5182ddc54d86a1853081131c3b44af7027c227b021de2550a173b07fb174ad45b57e30f157498cee528d260129e9cc9efbf0c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g39e144417a79c722ce35bca65f430a45e1c1c2725ec48298958f3f8518812b7d1bad25eba46667ce333f8cc898a58783_640.jpg",
+     "page": "https://pixabay.com/photos/white-chocolate-chocolate-food-380702/",
+     "tags": "white chocolate, chocolate, food, dessert, confectionery, sweet, tasty, close up, food photography, white chocolate, white chocolate, white chocolate, white chocolate, white chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "chocolate pieces",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2290244,
+     "url": "https://pixabay.com/get/g1872cf84feecde88c7bdc505103b18bac2fa97f2e08928b0011e1ef27c5e3084133a66cb92401f8ac5ebc846c97b61f7cfd02bad94e7450beca1b700aea96c6f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g38c087bcecf228975e5c6b76b5fe45fe77520bb8ed5a721a3f6938c5b50689a2480ab647784138ee6cd57b3791b642d5c903559062f387fce690161c3f3c6ae0_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-chopped-chocolate-cocoa-2290244/",
+     "tags": "chocolate, chopped chocolate, cocoa, chocolate shavings, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "chocolate pieces",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "s04 L2",
+   "candidates": [
+    {
+     "pixabay_id": 4649520,
+     "url": "https://pixabay.com/get/g005530e12c8a1090f173adf2c6385d66fc822876dfdfd0ae4aa57868619f7e235544385638ac40edacfb06e42a4bc0b4e18967ba33f8ad010b60bda21a1d54b6_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga8b86770e2a18737940dc2e0b1ca005c49fa4dee9b1a88ccd9a96a79c859a61cb9492d186fb9b7c15e1c89a2a13490fa14506fc9c7e20aac1ad9e7f11bf6d3d3_640.jpg",
+     "page": "https://pixabay.com/photos/kitchen-gold-details-furniture-4649520/",
+     "tags": "kitchen, nature, gold, details, furniture, interior, countertop, the fa\u00e7ade of the, thread, tree, wood, white",
+     "duration": 0,
+     "query": "closing cupboard",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6555151,
+     "url": "https://pixabay.com/get/g95f2d60640f3914d8fab47c5dd0dcf4f8e12aac2bc64135035d82907c681e10521d5b144ab4aece7674f9e198bcdb3b2a47cebf19ecc8f7e285be857cb43a387_1280.jpg",
+     "thumb": "https://pixabay.com/get/gdd71e586089849a91adc79e964db77b3d3f921f1315012f08078f8904b9ec12b7b5fd3778b890b11a92290fd62b484a5a18649ecc182234852e1acb79c0a554c_640.jpg",
+     "page": "https://pixabay.com/photos/heart-wood-decoration-vintage-6555151/",
+     "tags": "heart, wood, decoration, vintage, wooden cabinet, showcase, old, memory, nostalgic, frame, rustic, closeup",
+     "duration": 0,
+     "query": "closing cupboard",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4970583,
+     "url": "https://pixabay.com/get/g7fdfe3afda89e75fab3050dff249be83c17e90b6e414ba3d3ea8d243cf4e531dad5471032f703e2e4011bc976f64ef3afbba0b446b573713e6e81728890630d0_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbf0d2843951b75299f5a41a148a42afe0a346de9d063d3b9beda74fc81951f4692bdf824c279df15cbd9011b3d9fd81f97ab879639b0f83c77f1b01986a84390_640.jpg",
+     "page": "https://pixabay.com/photos/mug-mugs-ceramics-kitchen-cups-4970583/",
+     "tags": "mug, mugs, ceramics, kitchen, cups, dishes",
+     "duration": 0,
+     "query": "closing cupboard",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1979272,
+     "url": "https://pixabay.com/get/g0ce42cc3cbd97c7ea246fa101cfd5b07f269ec20484d63ec02c9fe7017a56ba5e4adcec4f16c5fb23ef090777684ed91ac29cc876cd9aa971801e449124fb3f4_1280.jpg",
+     "thumb": "https://pixabay.com/get/gac045eb277e1e9857f5c6b533a502e2046c90333a3bf71202ee0f57ea2c851ef49b3ce5cdd440f50da9fbfde2cf96f79061c10a4a2e71d3cd705f61a253f3f01_640.jpg",
+     "page": "https://pixabay.com/photos/happy-valentines-day-woman-man-1979272/",
+     "tags": "happy valentines day, woman, man, kitchen, food preparation, couple, relationship, together, cooking, pair, cutting, chopping, everyday life, blonde, cutting board, vegetables, happy couple, stove, cook, knife, noodles",
+     "duration": 0,
+     "query": "woman refuses food",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1807547,
+     "url": "https://pixabay.com/get/ge1e5fe11c9b932c0785020b4c88e035e89582a08da5968cbcb3a2cbb4b08706f324aa1355deac273de84627563dfb129153a0715efe320d7c13866364fdf8d09_1280.jpg",
+     "thumb": "https://pixabay.com/get/gda0e5a825a37a2eebb12e92916bb679f815ca035742fc051becd13cc69c777e079bdbd174d87701ebd332b137a2f86cadc3c3b0ccf73781c719a426683846a73_640.jpg",
+     "page": "https://pixabay.com/photos/rice-women-sitting-harvest-sow-1807547/",
+     "tags": "rice, women, sitting, harvest, sow, sieve, adult, asia, labor, work, beauty, people, clean, countryside, dry, food, girl, laos, lifestyle, myanmar, burma, native, portrait, thailand, traditional, vietnamese, rice, rice, women, women, women, women, women, work, people, food, thailand",
+     "duration": 0,
+     "query": "woman refuses food",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1807617,
+     "url": "https://pixabay.com/get/g2db010749fac85bb04e840cbce405f0000801583c0466fc19314c28aaace5e92098d95822c8c19dca1bd3974ef105f0486bf9509bfc2e1e4d4af57f37485a11e_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6b376a081858a6eab992614cc46d308fb00676978fcb2dc355064434ed6f815d00936dc4ff9804fac79a0c46b740371fc39cde81251dbd4652926a06c968b8b8_640.jpg",
+     "page": "https://pixabay.com/photos/happy-valentines-day-couple-1807617/",
+     "tags": "happy valentines day, couple, restaurant, dating, drink, smiling, man, woman, adult, girlfriend, boyfriend, talk, conversation, together, lovers, romance, relationship, cheers, food, valentines, leisure, eating, dinner, asian",
+     "duration": 0,
+     "query": "woman refuses food",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1995624,
+     "url": "https://pixabay.com/get/gc47ae0141a0f23ff568b5d5adeb6b3a12a98351573b4ad51eb15736a67d88a50b7952caa0d05ae9a9e616ff112ba3539ed7766c34f7a27ddb1404afb7af3a8b9_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge897bd490e0d313958541197c94e19c7b1843a2be247485f0c0eb9d04e676cbc78dfb3a7a05c14a1c34629d78ff8377425be3b025bd6f9265984781830a9af34_640.jpg",
+     "page": "https://pixabay.com/photos/woman-portrait-model-brunette-1995624/",
+     "tags": "woman, portrait, model, brunette, hairstyle, makeup, cosmetics, knitted, knitwear, fashion, style, look away, girl, outdoors, face, female, lady, scarf, young woman, woman, woman, fashion, girl, girl, girl, girl, girl, face, lady, lady",
+     "duration": 0,
+     "query": "pushing plate away",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3083453,
+     "url": "https://pixabay.com/get/g683ff9f9ab4b9b07374951f69dbee40c15f2a32cf64decc371919f7705c538b05b7aeae2d2dc161163ce68f90cca7e5b71bc1dd46cc671695c7bd00d153e9849_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge0ed4a959cb2265b7dc6b9ebfff2aeb530423e88c26598bc9a576024b8e43202c9bf9fe146624bc173cf57a41d8158dd6e39515a9a702b48e832ff8e7ef0964d_640.jpg",
+     "page": "https://pixabay.com/photos/woman-portrait-fashion-model-3083453/",
+     "tags": "woman, portrait, fashion, model, elegant, beautiful, glamour, caucasian, fashion, fashion, model, model, model, model, model",
+     "duration": 0,
+     "query": "pushing plate away",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s04 L3",
+   "candidates": [
+    {
+     "pixabay_id": 6076978,
+     "url": "https://pixabay.com/get/g9b13bee41e79ee289a641baf06870e8b2f520019a81e9ae8bc829ec86e412bd8c4626d8a079521e1533380e703c629f01dd1e1968895c2fa0836f7e535204352_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga9fc5c9f6427be70881c6e5c3623cd2e39b5b7535384b7c4f5a4207120bf635bde6be7a5d6933202a1d6f4b5db6d8e4764dbb6e1de23667e8e1f889b74fdd5b8_640.jpg",
+     "page": "https://pixabay.com/photos/video-call-video-conference-computer-6076978/",
+     "tags": "video call, video conference, computer, tablet, communication, zoom, video chat, call, skype, online, e-learning, meeting, internet, connection, work, conference, homework, virtual, teacher, technology, concept, idea, video call, video call, video call, video call, video call, video conference, video conference, video conference, video conference, video chat, video chat, video chat, skype",
+     "duration": 0,
+     "query": "students talking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2557396,
+     "url": "https://pixabay.com/get/g1b68dfd12460ae2db7636310715b87c2b38ee1c710c215c24c1860294543b1a20432fdfd6ffbc1c87cb4a87699f993107aa31acc7cc64677fd90fd07e6e47c01_1280.jpg",
+     "thumb": "https://pixabay.com/get/g61f9f2b23ee351854a28ecee5950ea070f98b53ad359c42a26af3a6e302be3ad6cb3933d3fbe2283be715837896dd5c64b525d6aa2542f73438bff5f0237c50a_640.jpg",
+     "page": "https://pixabay.com/photos/people-girls-women-students-2557396/",
+     "tags": "people, girls, women, students, friends, talking, meeting, study, group, activity, homework, group work, brainstorming, group study, people, people, people, students, students, students, friends, friends, friends, talking, meeting, meeting, meeting, meeting, meeting, study, study, group",
+     "duration": 0,
+     "query": "students talking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3087585,
+     "url": "https://pixabay.com/get/g6a7c70adbcc2e9b63b81c1b9bd5c8a6473481f28106f2324aaa73d3b7505a883c7020d5763057047b0c4dc156b94294f413c088edf6c3ac4126f9f14fb681d62_1280.jpg",
+     "thumb": "https://pixabay.com/get/geab11462ee44aa004aab4031488e061fbd7f23f7ed4cdce46e3e0c50d8a6d0c0b9eb6eff7a33c3ccb39335758e50c6c77958d375466146e39db16b47a4dda090_640.jpg",
+     "page": "https://pixabay.com/photos/laptop-woman-education-study-young-3087585/",
+     "tags": "laptop, woman, education, study, young, computer, beautiful, desk, girl, homework, college, school, internet, people, lifestyle, office, student, studying, learning, person, stressed, burn-out, spectacles, tense, pressure, laptop, education, education, education, study, study, study, study, study, computer, computer, computer, college, school, school, internet, people, office, student, student, student, studying, learning, learning, learning",
+     "duration": 0,
+     "query": "students talking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6027028,
+     "url": "https://pixabay.com/get/g326f679ca8ed98a3208c83b328c4481e97767fd8cbe860e8786e5e37e9f02121a7263d5afcf65194f2ba38a41982e64413e15907ff59ec5fe12a9f66fca837e2_1280.jpg",
+     "thumb": "https://pixabay.com/get/gcdfb4351dc9fe60979ba67534112e04073456301f39a356435014ffaefa94fb016f010c2fcd29a8b9a9de65efb474989ca23bd8124a7e565627521051b310b7f_640.jpg",
+     "page": "https://pixabay.com/photos/people-students-university-campus-6027028/",
+     "tags": "people, students, nature, university, campus, classmates, friends, discuss, discussing, group work, groupmates, grass, field, friendship day",
+     "duration": 0,
+     "query": "college students group",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2562626,
+     "url": "https://pixabay.com/get/gf8b29a5fd4811d90b996c7961d138d3f01a8d18aad2416481d1cbeaff2e9eb0982d2931e4407de98f818d2767c741ff6c00ce7288cfe09e7f07262e6a4c18390_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb28a16c68383602d6940e7f834dbf09113dd1f14ed7997e26511275b235677588a6298ba78fefbbe3caf24ffe8e70b64262e5160e527011edb6a9cba075537a1_640.jpg",
+     "page": "https://pixabay.com/photos/people-men-women-graduation-school-2562626/",
+     "tags": "people, men, women, graduation, school, university, college, students, black school, black graduation, graduation, graduation, graduation, graduation, university, university, university, university, university, college, college, college, college, students, students, students",
+     "duration": 0,
+     "query": "college students group",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 15593,
+     "url": "https://pixabay.com/get/g83538425f69e22cf17b47242b72fa465eab396a637606a7cad428e7678695b0cfd3c7f69f1ae9a91c31c609f87a3f6ea_1280.jpg",
+     "thumb": "https://pixabay.com/get/gdda4f4df43724c2800b1aa17cfe2448f91162223c53214c165ed8aed5c883aea0ad3ebe22543936bfc26521b0c0771a6_640.jpg",
+     "page": "https://pixabay.com/photos/classroom-students-school-class-15593/",
+     "tags": "classroom, students, school, class, learning, young, college, university, teacher, studying, teenager, education, academic, learn, lesson, study, knowledge, elementary, pupil, science, information, math, intelligence, scholastic, physics, professor, reading, college, college, college, university, teacher, teacher, teacher, teacher, teacher, math",
+     "duration": 0,
+     "query": "college students group",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2557399,
+     "url": "https://pixabay.com/get/g66a7601ab9b398b9ad3aac6ef845cca42b4567b912fc8f5081f283cbd32cc475acadfb486a99b145a5e77b4be17748b17263eb15c63d1448d594a98cf659e398_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf41ec92b30574d1b3efef8980b352b8217e6206f2412e455451ea4da6f60ad9640c2babd49618e833a79c60925afaf56a90e68c60bd078bf6d3bcfab70d3eb46_640.jpg",
+     "page": "https://pixabay.com/photos/people-girls-women-students-2557399/",
+     "tags": "people, girls, women, students, friends, study, school, activity, homework, colorful, pens, drawing, sketch, students, students, students, friends, study, study, school, school, school, school, school",
+     "duration": 0,
+     "query": "students campus",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1807505,
+     "url": "https://pixabay.com/get/g09c973cf1a00e7a192133eedc106e7b1f7988e19ea33447eb51464e2350077596c2696cf62e2bbdbf61bb8a460bcda9e3a1ec2f8ab63c31546d06cbcfbc767c9_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga6a2b029d508a521ac7d5f6d7ab0e578f950f5767dd20477569321de6dec97f8e404ef7228d304f96aec443f7df7fb1ecd4409e53adbb6f9747b9ca0cb22ecda_640.jpg",
+     "page": "https://pixabay.com/photos/students-computers-laptops-smiling-1807505/",
+     "tags": "students, computers, laptops, smiling, park, study, studying, group work, classmates, friends, asian, asia, computer, friendship, girls, happy, people, technology, thailand, young, teamwork, friendship day, study, study, study, study, study, studying",
+     "duration": 0,
+     "query": "students campus",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s04 L4",
+   "candidates": [
+    {
+     "pixabay_id": 2277,
+     "url": "https://pixabay.com/get/gc39306bdc471341f63798d5eaf62bc4351578805e0d350130c9506771084ac5ffce16e144426d573b9b66de88ef80a84_1280.jpg",
+     "thumb": "https://pixabay.com/get/gafd0309dd2a4248b68949f60b701675cab6f24688f13bf376afd07d4a0b3b325a25716d11f1acd5fb36f26003ece66df_640.jpg",
+     "page": "https://pixabay.com/photos/berries-fruits-food-blackberries-2277/",
+     "tags": "berries, free background, 4k wallpaper 1920x1080, fruits, beautiful wallpaper, food, wallpaper 4k, full hd wallpaper, blackberries, 4k wallpaper, hd wallpaper, desktop backgrounds, blueberries, raspberries, windows wallpaper, mac wallpaper, wallpaper hd, free wallpaper, fresh, organic, ripe, cool backgrounds, laptop wallpaper, vitamins, nutrition, healthy, background",
+     "duration": 0,
+     "query": "refusing dessert",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2367029,
+     "url": "https://pixabay.com/get/gc0dd324dc98091e2b12c4d6c2c626ab4fa5711c77ba209bfa298260df00747aa631c6c6875891626fae96c421232e0c565d7b7ca047e4539542bc04f3e89faf7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g34e546283f5878b3e9759769c11f6a83ab7dc59ccd08319e2d21450405ac9b34130a0ba6663058c86fe485e1ec340a6937736a12b1c53a51cfe3d401faf0c781_640.jpg",
+     "page": "https://pixabay.com/photos/watermelon-berry-fruit-heart-2367029/",
+     "tags": "watermelon, berry, fruit, heart, blueberries, blackberries, raspberries, fresh, ripe, organic, vitamins, nature, detoxify, diet, healthy, dessert, summer, food, cookie cutter, vegetarian, fructose",
+     "duration": 0,
+     "query": "refusing dessert",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2991174,
+     "url": "https://pixabay.com/get/g32caaea97c043bbf9e33d212e4a6f3a80eebee4bdc22e28fca173686721764f5e96cad3996a6996eb125b45b040dd30a485bb628e4b460c2c063bb8a61685262_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3e66e0589222af59a08b11ea3a2f367e76b251ca67b033658e47f7bc63822b590b0f60f65445942891058107476ba098731ad8ef9c805610f59dead67b8f67e7_640.jpg",
+     "page": "https://pixabay.com/photos/cookies-walnuts-cinnamon-sticks-2991174/",
+     "tags": "cookies, walnuts, cinnamon sticks, pine cones, christmas, christmas cookies, sweets, treats, pastries, desserts, food, food photography, composition, advent, christmas time, christmas background, christmas, christmas, christmas, christmas, christmas, food",
+     "duration": 0,
+     "query": "refusing dessert",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5477042,
+     "url": "https://pixabay.com/get/ge0ba187858367048ae18f4f7e1a307d4549db96f583c15dc2498813ba66acf331e614e3cd7883f53ee991a13fcd553278ece31248b2084ecd6ed4c174d93a257_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6f088715776ada2d2d77cd647a0206d3b7b281d06bea72dd7a755efa1e61c5b780bf92a0e27f763b032a0e7ecb1dab184d15832c8f3464f1544a80e08cecccc0_640.jpg",
+     "page": "https://pixabay.com/photos/woman-platform-waiting-train-5477042/",
+     "tags": "woman, platform, waiting, train, tracks, train station, traveler, platform, waiting, waiting, train, train, train, train, train, train station, train station, train station, train station",
+     "duration": 0,
+     "query": "woman says no",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3444212,
+     "url": "https://pixabay.com/get/g6506cf5a86a0f4cd13394eb56be530a4818d0e3dfe250cbeb0c1a0d989632b8dfda668567882e28f972a22a7166664297fdc3e9c4db41aabd927cf32e41639ca_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga6e11c8674f52e14c34a5837b40d66e3b99e71918ffba067d50b5c7f6e9dba3f4b241c351ba914ee995f261a83d72a2c7d9472b7d45ef44cd004210bd30633b8_640.jpg",
+     "page": "https://pixabay.com/photos/see-no-evil-hear-no-evil-3444212/",
+     "tags": "see no evil, hear no evil, speak no evil, frog, kermit, stuffed toy, plush toy, frog, frog, frog, frog, frog",
+     "duration": 0,
+     "query": "woman says no",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1159013,
+     "url": "https://pixabay.com/get/g48c552023947b2ec896e0c934a8e9392bbfa5e893ba5635518b03be62f443c78f4a0340260e592c03b6ae714723685b9f47208a1ab8b59169a8ad624e0d77ad9_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge3fda689c523b300a3a30576a10c349ee6d849f7c6cdc10396803015508e77ed78b9d865700defd7590012907b712b4f5085f47e8a6ed26d2e00ec883c71fe50_640.jpg",
+     "page": "https://pixabay.com/photos/tree-trunk-tree-just-say-no-etched-1159013/",
+     "tags": "tree trunk, tree, just say no, etched, engraved, letters, saying, trunk, nature, green, branch, leaves, leaf, outdoors, environment, natural, shrubbery, town, street, man, person, carving",
+     "duration": 0,
+     "query": "woman says no",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6871220,
+     "url": "https://pixabay.com/get/g33f0b573705648a63db1aa58707fd34ce9dac7e64d69c9ebe8bbe12e6cc1b57edf207f266a3eb4395561b25cf25a305fcfe27a00ae559ef6f2e36194822831d3_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2ae942e79122eac81c81e084a96402cfd8e71d388291a8a204bb87f89a368e62060efed96f38a9fc57c0a0723f38ee041c7605bbc0bf18f45345c8fe38e3a888_640.jpg",
+     "page": "https://pixabay.com/photos/book-page-man-stop-shades-paper-6871220/",
+     "tags": "book, page, man, stop, shades, paper, hand, book, book, book, book, man, stop, stop, stop, stop, stop",
+     "duration": 0,
+     "query": "hand stop gesture",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5842706,
+     "url": "https://pixabay.com/get/g49296e24b59a9971e37b95ca6a7160c2f5bb575931fc69208b3e26f4cb5081c4d0093614ac6e4f41ddd839e35d94312bf49d367b185cc8a9ee27cb4a9784ff70_1280.jpg",
+     "thumb": "https://pixabay.com/get/g98e9c5c46feaa2dc93d50bcbc4682e090918d86da81359559332b3e896bd9c05ef0b07325f3d9973503a800e7c24bb0b85f41cce6eec05e7a0dc8a36d5d64d9c_640.jpg",
+     "page": "https://pixabay.com/photos/teenager-hoodie-hand-no-gesture-5842706/",
+     "tags": "teenager, hoodie, hand, no, gesture, eyes, boy, teen, young, portrait, teenager, teenager, teenager, teenager, teenager, teen, teen",
+     "duration": 0,
+     "query": "hand stop gesture",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s04 L5",
+   "candidates": [
+    {
+     "pixabay_id": 2057745,
+     "url": "https://pixabay.com/get/g593ecfe4ca32a0c5be49020b0b236c73008f38062dee85a4b108c8a405a8d4080383e45150a3d76824a6288b72f437046277dbb9d6bb5bf18537be2ec9510635_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga51bac14ebf1a43292ca540f97afa81af8f41bcccedfbbc4ed1fa8d815b450f6fa1193bca9ad3c36a912a940df99bd24532e0e4a61c6088b6d7a52cd3fff6d04_640.jpg",
+     "page": "https://pixabay.com/photos/valentines-day-chocolates-candies-2057745/",
+     "tags": "valentine's day, chocolates, candies, confections, confectionery, sweets, bonbons, heart, love, valentine, red, romance, romantic, gift, valentine's day, valentine's day, valentine's day, valentine's day, valentine's day, chocolates, chocolates, chocolates, sweets, heart, love, love, valentine, valentine, gift",
+     "duration": 0,
+     "query": "chocolate box",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1844538,
+     "url": "https://pixabay.com/get/g7d598145fb464c8c18f3f142c7842278df737fa7c84be9c56e682fb7d0937e498470823ff70842d0dce8d159ff1fefcc6fc6cc9c8832f8b9e2a30b0aa46436ec_1280.jpg",
+     "thumb": "https://pixabay.com/get/g7ffb42d320b07f0613c1e93d5abc459808219a2197e4658feee1aeda3eef110e49e6e9355f9b031eb901de3678d1fd382bc8a35822741f9ea247657241aa505e_640.jpg",
+     "page": "https://pixabay.com/photos/muffins-chocolate-muffins-pastries-1844538/",
+     "tags": "muffins, chocolate muffins, pastries, cupcake, to bake, powdered sugar, cakes, cute, nibble, muffins, pastries, cupcake, cupcake, cupcake, powdered sugar, cakes, cakes, cakes, cakes, cakes",
+     "duration": 0,
+     "query": "chocolate box",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8455786,
+     "url": "https://pixabay.com/get/gf1ce2002f50a09701cda5a4124ef72e4b6cada2a216abc0b6100573cc20175312eee2b7b9909cc3a39ee40cf4da1779c54ce675589e70023aecb5f868c250995_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9464715de5e510da45c2175debd5923d699a09f74b3e0279524ed86182126450d294fb3e6e6f71959493701cc0668648bbec0466170ccf54d5a5b249fac78ec1_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-chocolate-truffles-8455786/",
+     "tags": "chocolate, chocolate truffles, chocolate praline, confiserie, nibble, cute, truffles, enjoyment, christmas, gift, food, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "chocolate box",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1737503,
+     "url": "https://pixabay.com/get/g5fc9392e73fe46da2bad1448961a0bc5936a44af3273471bb01b789484e60fbac110e767c8b7530919fcf4bf31747d170e5049f005ac50cca67ba78bff920858_1280.jpg",
+     "thumb": "https://pixabay.com/get/g24cde25f08aa033d18f4f6f7b02641d86b25622fa94405b10f76b3594c009f9e3d66099f5dc2319633d9b62b4ceecac80be07936906e73eae63d05263fb26779_640.jpg",
+     "page": "https://pixabay.com/photos/chocolates-chocolate-confiserie-1737503/",
+     "tags": "chocolates, chocolate, confiserie, sweets, nibble, chocolate praline, cute, food, yummy, enjoyment, nourishment, dessert, candy, chocolatier, meal, chocolate confectionery, gourmet, belgian chocolates, chocolate truffles, fine chocolates, white chocolate, truffles chocolates, cocoa, candy ball, dark chocolate, calories, calorie bomb, confectionery, snack, round chocolates, schokokugel, specialty, truffle, truffle chocolates, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "many chocolates",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1731511,
+     "url": "https://pixabay.com/get/ged259582eeba86cb7118996e54b439a9629b41f65a6dfc1c27d541316bfdf9bdde9a72cacc8e64ff1d37b05bdd2b8e99c604865f84e32f7c2ecd254661c9908f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9456e2fa0243451d018a3b6968d60364aaadc013da1303deb3a837a78eb31f5257367c248b2874a6a633d2c37e363eb9cd993dbb8aa6bbcb357f2cc80d801974_640.jpg",
+     "page": "https://pixabay.com/photos/black-headed-gulls-swarm-1731511/",
+     "tags": "black headed gulls, swarm, flock of birds, swarm, swarm, swarm, swarm, swarm, flock of birds",
+     "duration": 0,
+     "query": "many chocolates",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2224998,
+     "url": "https://pixabay.com/get/g5befded723c415c0a5b40cd74451e049f24c06f5bfd9cfb449e7fbe02e6622ed58577c2499431813c692a4cb8f214059c0e1f0a1686a06f87ee6575ce628c388_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc9665eb6a4e6a302a9bb7566c636b051369c7306ffb135d389217c0bbc5000f92ae10d69ff59b3a87d041317c9c54c93f5fce521a8b2074051fbfbffc8fb1ec2_640.jpg",
+     "page": "https://pixabay.com/photos/chocolates-shaving-chopped-chocolate-2224998/",
+     "tags": "chocolates, shaving, chopped chocolate, ingredient, cut, chocolate pieces, food, sweet, bittersweet, close up, chocolates, chocolates, chocolates, chocolates, chocolates, food, food, sweet",
+     "duration": 0,
+     "query": "many chocolates",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 50838,
+     "url": "https://pixabay.com/get/gc4c49bc38d4b2975336ebaf316c9029e85b7abf247a0ea811da9cd49df1c9aa1667ddba5a0514d1b3e372cb38fc45a0d_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga69b58c37719b08d72a27da449b96acc0eda6884428c0211f26efe546466592b8aa819f6ca302a9ac2872b44d6a12bd9_640.jpg",
+     "page": "https://pixabay.com/photos/candy-confectionery-sweet-smarties-50838/",
+     "tags": "candy, confectionery, sweet, smarties, colorful, snack, dessert, chocolates, treat, candy, candy, candy, candy, candy",
+     "duration": 0,
+     "query": "pile of chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1063751,
+     "url": "https://pixabay.com/get/g810b343fe5f6795bfba34b8db4a7234016dfa42f7caecd0ce3a05ab1229407d335cb7f2b85617ba95fa0441ba18096dc27634604afa03f0a84332d384e2c694c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb5ff0a566b7f5603eb25a1c643fcf5e47a8981d753f0a383fa68ad5a6fe111c51835848f2fda88b10a83952cf1d0a7fe1570f91f7b0672f09969e7db4ca03a32_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-white-chocolate-1063751/",
+     "tags": "chocolate, white chocolate, brown chocolate, sweets, chocolates, candy store balls, snack, sweetness, chocolate praline, dark chocolate, food, cute, white, chocolate, chocolate, chocolate, chocolate, chocolate, white chocolate, dark chocolate",
+     "duration": 0,
+     "query": "pile of chocolate",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s04 L6",
+   "candidates": [
+    {
+     "pixabay_id": 9245954,
+     "url": "https://pixabay.com/get/g2b428bfa696632aefba0a94a7cdf5c19b54851b89de9d2d915402318c496e081537b9b774a64c3ae436b7492385833c870d153f074470316a313155cfa59832b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g30c05d1c19b7adcfb788b8c51c8427a5334784f15653f496d3d47f685a33d5371cb09ce55208696fe4a0cf2d243d0fb93840a43e02beb48970fc23c5c945a589_640.jpg",
+     "page": "https://pixabay.com/photos/girls-two-relaxing-sitting-bench-9245954/",
+     "tags": "girls, two, relaxing, sitting, nature, bench, bags, casual, smartphone, chips, yard, tree, plants, lifestyle",
+     "duration": 0,
+     "query": "student eating snack",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7434482,
+     "url": "https://pixabay.com/get/ge4bb5aa4a990cbda50a25214194fbd1eacfc03e2186845bbd7fadca72d739275b09b8ca9a088e852236f0391751183a577d8ca940c22d9d7a5e34e68418c3b44_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4f773db374a64ced6f882deca07e2719c8b09b6524098290a77c518a979745fed43d64cb036900b326b81057d2f0a7d7acdae0950881a9f2dda767a4e26e01d2_640.jpg",
+     "page": "https://pixabay.com/photos/girl-eating-noodles-food-meal-7434482/",
+     "tags": "girl, eating, noodles, food, meal, child, kid, young, chinese, little girl, primary school student, eating noodles, camping",
+     "duration": 0,
+     "query": "student eating snack",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1145451,
+     "url": "https://pixabay.com/get/g89c416eb50fd0923ae1008bc7acac0ebf060e89c5abea53381421727727c7658b36bb165ca7339d70f1c833e20c323d4dabac0a62d99106c08f59f48c30e80cd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g0f1e7591f9559a90a868e4f18c5141c20225211c60045691fe16f4eed9ae5b7e73386096d8931607c84d751988f0d8914d51d9a7a44afbbd2b321e9d32b2b2bd_640.jpg",
+     "page": "https://pixabay.com/photos/girl-india-travel-asia-young-1145451/",
+     "tags": "girl, india, travel, asia, young, people, indian girl, culture, pose, close-up, eat, corn, student, indian girl, indian girl, indian girl, indian girl, indian girl",
+     "duration": 0,
+     "query": "student eating snack",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5955981,
+     "url": "https://pixabay.com/get/gdae4c36f1e02fc5ee0680b9e9a39634defcead2de7cbcdd30adedd28dc312d52f8e54552aea04c82664492501275e74a7c2d3f0929b239daa6da47e99c450191_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd885f93e73f7b5c9c9a20e9b7297c0f4a0df6fa714fd1e01a0a7cd0d5b1b5fc4605c9025b79d9180e18fa2f5d2df8b777f284862d0a2244e06109bd261ad2fce_640.jpg",
+     "page": "https://pixabay.com/photos/santa-claus-eating-cookies-face-5955981/",
+     "tags": "santa claus, eating, cookies, face, santa, glasses, eyeglasses, happy, happiness, christmas, funny, portrait, santa claus, santa claus, santa claus, santa claus, santa claus",
+     "duration": 0,
+     "query": "man eating chips",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2368350,
+     "url": "https://pixabay.com/get/gc8e3a2e68cfddf0d6251a9861712d60871a825c19d6a03a8776a5db6c2a48b532d6ac7777f21536200fde64e417724666912e3ae16da11754195a84a67bfb046_1280.jpg",
+     "thumb": "https://pixabay.com/get/g84bbcb322bf100faabd701b929b78afd13e94acde521d384fb570a47948a1b78a809622070c32cc586b474f125f9c66b4d1ffafa771b2cb6628902a774ac70a3_640.jpg",
+     "page": "https://pixabay.com/photos/shopping-eat-shopping-eat-2368350/",
+     "tags": "shopping eat shopping eat, dinner's ready, gourmet, stuff",
+     "duration": 0,
+     "query": "man eating chips",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 413685,
+     "url": "https://pixabay.com/get/g9085f096ef55044e42fd19525414bedc7477c7791d447c87927f7b6a7b4f62fb21557742540af386d8c4c75a0757d0d3ee3194f6da5b2936a9ad13e447b32acd_1280.jpg",
+     "thumb": "https://pixabay.com/get/gde2c8ec651609bfed4eb45c87035c261e9988920ae13ddcfd7ffed2d3b41659929892e8711837996b3b2247e4a06f964_640.jpg",
+     "page": "https://pixabay.com/photos/hunger-hungry-eating-cookie-413685/",
+     "tags": "hunger, hungry, eating, cookie, biscuit, cracker, people, snack, man, male, businessman, tie suit, face, expression, hand, tasty, yummy, food, nutrition, delicious, diet, meal, eat, sweet, dessert, fat, guy, dress shirt, tie, donut, stain, messy, hungry, eating, eating, eating, eating, eating, man, food, diet, eat",
+     "duration": 0,
+     "query": "man eating chips",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 620817,
+     "url": "https://pixabay.com/get/gadcef2daf427a3968f7c7e78705bfcbc5777135da5d290304196d9d5d2832c7c5ad57548b6ff06aa16175fc91c9b2471a324262a3d18421e43887f0cf72a0f49_1280.jpg",
+     "thumb": "https://pixabay.com/get/g29bd9747df0bdd6b301e87d62cc47851dce365f87d8dca75bd7a3707a1b84f0945cb6561a60fa4b4ccdf942f59289c1a_640.jpg",
+     "page": "https://pixabay.com/photos/office-notes-notepad-entrepreneur-620817/",
+     "tags": "office, notes, notepad, entrepreneur, hand, secretary, employer, macbook, writing, pen, iphone, iphone6, accounting, desk, job, workplace, home office, female, office, office, office, entrepreneur, writing, writing, writing, writing, writing, iphone, accounting, job, job, job",
+     "duration": 0,
+     "query": "eating at desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1185626,
+     "url": "https://pixabay.com/get/g33c3ff1d7ab1bf41859bf26e1860fffaafde62ec6bcef1696ce938d1bb316dfc74fd847a252d1447ebb7969555b1c5c0b61647e69f2742571697ec7696b063c2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6b5c33b8fc19eaba25ca35a3e4dbf2724bb5f30d4c360c89233026d77d9d9e84dd5b31a12f6331ef413dd7faf4be6145edb7864b37d2378050a1ef193872cbfa_640.jpg",
+     "page": "https://pixabay.com/photos/computer-pc-workplace-home-office-1185626/",
+     "tags": "computer, pc, workplace, home office, desktop computer, startup, technology, work, office, screen, keyboard, business, display, electronics, business woman, young woman, blond, person, digital, student, studies, study, web, write, internet, marketing, surf, contact, computer, computer, computer, computer, work, office, business, business, student, study, study, study, study, study, internet, marketing",
+     "duration": 0,
+     "query": "eating at desk",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s04 L7",
+   "candidates": [
+    {
+     "pixabay_id": 5688276,
+     "url": "https://pixabay.com/get/ge91f5435811198f07ba602c95775f993175c996aab661eacf083a0f2b1c0e3653052a3a7253938d96e8095823ef517336bfe143b522abf1aa5baaa2034b2bfa5_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfa2066f44000da246477ae253119724c1c077b8390d36665e7c37912018816db770afbada755fd89d70687e526a9085c1bb7f6c306ec6e5dcc1de8ba0f55b7bd_640.jpg",
+     "page": "https://pixabay.com/photos/girl-portrait-model-woman-female-5688276/",
+     "tags": "girl, portrait, model, woman, female, female model, profile, makeup, cosmetics, candies, theme, themed photoshoot, studio photography, modeling, pose, posing",
+     "duration": 0,
+     "query": "woman eating chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7258708,
+     "url": "https://pixabay.com/get/g92d46118763748c34f0c9db96b9c43c1cbd6b36973a84ecb76c547578eea31b8b0b3f8b91c3a4d436434eb06e2290023071d3ad855b38619c8b33ae68d36e8f9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6ae890deb71bde38686ce4b2c92f85bdebf29a82fbe3e439deae93c99f8e95e3dc5b6a8961b88a0995413d14e08521500e48fd724aa9d235ef7ab79b96020f18_640.jpg",
+     "page": "https://pixabay.com/photos/woman-sitting-street-outdoors-7258708/",
+     "tags": "woman, sitting, street, outdoors, pavement, street wear, casual wear",
+     "duration": 0,
+     "query": "woman eating chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2629267,
+     "url": "https://pixabay.com/get/gf2ca851f42b0e0045b6282b95697a29d78583ac739dcdcaf9148942af39b5e98c78e30e4da63185f0330190d9f385b6bbc82ff0541d628aede2f3f991fc0819d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5214ca6ef6ad0c792c6a3f2e4d5616fdf2acca67cab445f5841e7521a7e667e91d477c5063ca497dac2bd9f463d7d6013c454ba302e5e7fea60db4b5a0fe491e_640.jpg",
+     "page": "https://pixabay.com/photos/ice-cream-almond-almond-chocolate-2629267/",
+     "tags": "ice cream, almond, almond chocolate, chocolates, chocolate, dessert, dark chocolate, fine chocolates, gourmet, cocoa, calories, calorie bomb, candy store balls, round chocolates, chocolate truffles, specialty, sweet, candy, truffle, truffle chocolates, truffles chocolates, dark, dark chocolate, dark chocolate, dark chocolate, dark chocolate, dark chocolate",
+     "duration": 0,
+     "query": "woman eating chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7042425,
+     "url": "https://pixabay.com/get/gec9b0f588ef689521d68a643fa5fdcd8dd912ba111f4deb1a604b66c0864f72771e3c32957653518928ca6bd3cb77e4cc656a1fea3f8623098fb45f55971e9fa_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfcee3a7240b3243901bc0bc6c7829cc74181375c4f769593c6e3fc5122aba05e9b4fd5210e2c740c6023d87a3d529bb97ba2c569dbaabf10fd46af1185d7a2c4_640.jpg",
+     "page": "https://pixabay.com/photos/gluttonous-gluttony-dessert-7042425/",
+     "tags": "gluttonous, gluttony, dessert, cupcakes, cookies, diabetes, obesity, sweets, eating, gluttony, gluttony, gluttony, gluttony, diabetes, diabetes, diabetes, diabetes, obesity, obesity, obesity, obesity, obesity",
+     "duration": 0,
+     "query": "man eats chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1900194,
+     "url": "https://pixabay.com/get/gdb3bd3a4290364016e0e566bf6313a7e5518bd31edb87412882ec89a81e07582175f6ad36d1f9ddd6fc0aa7dc89b27638ddf3f7a6e416dee1a94c240e8c026b8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g72474fa66e2fe406432c2205ee1a2fb0db4de5052246acc55924b4bd4ce390b818632b3635892ca41731e69c79ae65dcfad34f45adb03eba2992d5591000e401_640.jpg",
+     "page": "https://pixabay.com/photos/coffee-chocolate-cinnamon-anise-1900194/",
+     "tags": "coffee, chocolate, cinnamon, anise, star anise, coffee beans, food, aroma, spices, coffee, chocolate, chocolate, chocolate, chocolate, chocolate",
+     "duration": 0,
+     "query": "man eats chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8499837,
+     "url": "https://pixabay.com/get/g7ae26c9a82defc53ec4aa4d1f78ee2c9c0c721a2b3336ccbf7cc4ea96221237bac699e6725cea6cc31627ddc0ab8f1d3e6d606830b4e923c5bdb1757f95ed4ee_1280.jpg",
+     "thumb": "https://pixabay.com/get/g96cb75a4a62b3cb5236faa74c5e0ae89487f0c7492a842990c512d5656b727aa1833b743119c9201ca4486824d61854cdbbe4a0be2db7318af36d74a25200158_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-truffles-confectionery-8499837/",
+     "tags": "chocolate, truffles, confectionery, rose truffle, petals, sweets",
+     "duration": 0,
+     "query": "man eats chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2987955,
+     "url": "https://pixabay.com/get/gcf37c4d20920f6f53bb44ce28d1bff35450d1d41390dfc7a7a6dd6f8d878966d82ea060d535abd8812da49048ab784bf52f615f221d379690c8ea7fe16080ef9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g75be929a9bd7cef2c95b82952f35b069b8c9fc8573399aa2255742f83db30adfacf9bb1c27d34d70f0c634312d6a0fb20b369f8525bfae75d5cb1956cbe1f34c_640.jpg",
+     "page": "https://pixabay.com/photos/ice-cream-chocolate-dessert-frozen-2987955/",
+     "tags": "ice cream, chocolate, dessert, frozen, vanilla, ice-cream, snack, cool, summer, cold, sweet, delicious, nature, treat, refreshing, icecream, dairy product, magnum ice cream",
+     "duration": 0,
+     "query": "chocolate bite",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 567234,
+     "url": "https://pixabay.com/get/gd99cca99ede13cb4139b92ccc977ece5574e2fa2ed59ce04e5d182c2819f90cf57f4908ca49217899d2252bbc782cf95e728453ccbd4ad062f895ca6191e3555_1280.jpg",
+     "thumb": "https://pixabay.com/get/g75bba5faac6716acf6a6e894487f19d0bee67e2b50b0dc8118a9e484307ed8f1540bc93ce00ae5a45e5353a21520f995_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-chocolate-bar-567234/",
+     "tags": "chocolate, chocolate bar, dark chocolate, orange filling, cute, yummy, temptation, chocolate, chocolate, chocolate, chocolate, chocolate, chocolate bar, chocolate bar, chocolate bar, dark chocolate, dark chocolate, dark chocolate, dark chocolate",
+     "duration": 0,
+     "query": "chocolate bite",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "s04 L8",
+   "candidates": [
+    {
+     "pixabay_id": 8139065,
+     "url": "https://pixabay.com/get/gf9c959f3d94da39562dd694a101865b39abdea7cfaf79ee8deeb8091d86fe0024923e9f7917cfd92faf457318067a0ac466057a256bb8f7f284618c03512619d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2fc2207fdd5a227e2aada77fccb6c859ea4ecc8fe51440caf72bdb780358956279318fcc62fa257ced9ec7d92c0bdcd4a64bc165f7d66108f741a65a3f44736c_640.jpg",
+     "page": "https://pixabay.com/photos/muffin-chocolate-flavor-calories-8139065/",
+     "tags": "muffin, chocolate, flavor, calories, sweet, chocolate muffin, almond flour, zero sugar, tasty, muffin, muffin, chocolate, chocolate, chocolate, chocolate, chocolate, tasty",
+     "duration": 0,
+     "query": "woman enjoying chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8082386,
+     "url": "https://pixabay.com/get/g9e412ef6589fb2691278ab79db8bf25589ab9a7911a9acfe36ecb6a2cb511de3c39bfbb0f0baba1ee9ef8d2803994649515ee8b5f1dc35ff93604d5c3951774b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g89b317e8632a310aa38ab6cc1a14cf6b1fd6ba2e8589a1486d5b15238ffcb631aeee6de4d64728d765601a55b5aa633f55bfa11082b4f0d21e5b482244780cb5_640.jpg",
+     "page": "https://pixabay.com/photos/cookies-sweets-dessert-8082386/",
+     "tags": "cookies, sweets, dessert, chocolate chip, sugar, food, baking, calories, cookies, cookies, cookies, cookies, cookies",
+     "duration": 0,
+     "query": "woman enjoying chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4401300,
+     "url": "https://pixabay.com/get/ga1c78a1339f194f71cf699b9582887c3bfe421fc3cff2719e929c36767008cdc359fd89049b61d3659769691a3c4e42a6dde227cdd17f8a49b180f2cccf3a2f4_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc632d27342eafe63ae3313493ccfd6dfaa32d8b6554d4e784c6bc4724cd0290feb52332b00f22e372a9ec80ce5ebee464239efb97d4ee1c6524327e97f327374_640.jpg",
+     "page": "https://pixabay.com/photos/ice-cream-flavor-chocolate-vanilla-4401300/",
+     "tags": "ice cream, flavor, chocolate, vanilla, sweet, cone, dessert, ice cream, ice cream, ice cream, ice cream, ice cream",
+     "duration": 0,
+     "query": "woman enjoying chocolate",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5199202,
+     "url": "https://pixabay.com/get/ga1e3fc54874d9ade8e073de3a2b5aba63114488f547ccc2fcf01054a5b5f03965ee8e6e003abaa7a757a3d643e7f5b3fab0927a35420dfe303e2385ed1410972_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc60c60945d0323dd6353ee78a16c50e2793b8313110b479291ca5dd569981577cbdc50f0be8447fef4a6df6bb54e05dcb638981be147f85547f480452d97f9aa_640.jpg",
+     "page": "https://pixabay.com/photos/face-portrait-model-people-person-5199202/",
+     "tags": "face, portrait, model, people, person, female, frut, fruits, happy, fashion, friends, adult, makeup, attractive, smile, young, granatapfel, lifestyle, eat",
+     "duration": 0,
+     "query": "smiling woman eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 841169,
+     "url": "https://pixabay.com/get/g62fbb02867afb8c1d5d0e6a2a03bee736b887a924002938e2ad9a8583562295ffe7deb37d3bd6bf5542f33277c57acfc4b4f0b66eb424a96532a13781944bbd0_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8eb4a09ec1c26e1edeab89a17195ff228ddb96ef788b3d393e25d4c025944bba94dcf3da633473609c47fb5bdfa146d5_640.jpg",
+     "page": "https://pixabay.com/photos/apple-health-woman-diet-meal-841169/",
+     "tags": "apple, health, woman, diet, meal, snack, girl, health, health, health, health, health, diet, diet, diet",
+     "duration": 0,
+     "query": "smiling woman eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5688261,
+     "url": "https://pixabay.com/get/gb2e64e568aa41d4e2637fdb5d5bfc96e97179ef76925037d1a7de022087fbea4c7be968f280a0c7f0fc25a5a7d00cddf656f8041f8de84659a6fd1188f54fd95_1280.jpg",
+     "thumb": "https://pixabay.com/get/g7a78d64bf93ee8284855ae1042d8072437942f39adbe56184bc4a8811ef1bd7284bc7494b404a77abadd5ea24a377ed133d84df1e36f75397f5fa727bf3551ac_640.jpg",
+     "page": "https://pixabay.com/photos/model-female-portrait-fruits-5688261/",
+     "tags": "model, female, portrait, fruits, fresh fruits, fruit basket, basket, basket of fuits, accessories, accessorize, dress, style, fashion, outfit, female model, young woman, girl, modeling, pose, posing, studio photography",
+     "duration": 0,
+     "query": "smiling woman eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 709943,
+     "url": "https://pixabay.com/get/g9ee56ec00575d5cd648335ce6047b05074585ebc23323602daac3b0ae216a78a44798a0b4bd8714c906f33260e05d40c547f1860cca5b38815b692d487ec2c28_1280.jpg",
+     "thumb": "https://pixabay.com/get/g009575f899e8ceeb19a97104599e580a873f6a981e83ba896e46a8659650d8935547329d904f47e6dbc70b0861d11a03_640.jpg",
+     "page": "https://pixabay.com/photos/boy-eating-chocolate-muffin-709943/",
+     "tags": "boy, eating, chocolate, muffin, smiling, dirty, brown, child, food, kid, happy, cute, healthy, people, little, family, childhood, baby, toddler, portrait, person, young, table, meal, happiness, fun, holidays, dinner, home, smile, love, kitchen, cheerful, white, male, eating, chocolate, chocolate, chocolate, chocolate, chocolate, family, baby, smile",
+     "duration": 0,
+     "query": "happy eating dessert",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1852940,
+     "url": "https://pixabay.com/get/g90bb5a0ade2388b68e31affad8a32c4cb7d6ef51c67ed8e94a399159f517899368e06d722b19a2dfb884c90e096dc170f741a7ce2a5be8dc885154781eca770c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfd95b2ee6e02ba0d5405b1a70713a884a8aa21c054db2c8b4bca4ba9c0fa107b98b89df4cf6163bfd20ed0c84834653bf9cb949ddf78f557f5eeebd7096399ca_640.jpg",
+     "page": "https://pixabay.com/photos/baby-boy-child-cute-food-1852940/",
+     "tags": "baby, boy, child, cute, food, happiness, happy, indoors, kid, smile",
+     "duration": 0,
+     "query": "happy eating dessert",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "s04 L9",
+   "candidates": [
+    {
+     "pixabay_id": 66552,
+     "url": "https://pixabay.com/get/g3816ca6f2eb2f0fcf8231f5feed2e57dc968a7b950cb1adcf515415b9f12d83b9ee48e73650794e1008a413489020855_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd5045b4bee9edd53195e4a8add932dc3206a7eb0de15598a119e3b254ea601df4f062023a9184029f140ee4520890dc8_640.jpg",
+     "page": "https://pixabay.com/photos/santa-claus-chocolate-sweet-treat-66552/",
+     "tags": "santa claus, chocolate, sweet, treat, christmas, saint nicholas, decoration, decor, xmas, santa claus, santa claus, santa claus, santa claus, chocolate, chocolate, chocolate, christmas, christmas, christmas, christmas, christmas, saint nicholas, saint nicholas, Hamburg, Germany",
+     "duration": 0,
+     "query": "chocolate wrappers",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1312524,
+     "url": "https://pixabay.com/get/g52f52429e9cf5c4209dd34b98b5e532b04f1f3c7b8712932f0f428cf87798b35a406c4e1c96e3d584c54492018a59ffa98d47074fef5167c4e56bfc62af9014d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g82b26139597e823753645664f06329a2e435eb9e6101dddf3bc3f1e4c89e4d62402c7fc22df1764ca6bee4f4ca00c9241ac1097abbd35aafd2a45c5862b81fee_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-dark-chocolate-tablet-1312524/",
+     "tags": "chocolate, dark chocolate, tablet, cocoa, chocolate, chocolate, chocolate, chocolate, chocolate, dark chocolate, dark chocolate",
+     "duration": 0,
+     "query": "chocolate wrappers",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1277002,
+     "url": "https://pixabay.com/get/g0964e70e009734c7fc844517e590df8000bffc63f60c18da42a728a02af19587433bab5c1c46c5616515b8e3007f41bdf0c583a16da6e9a8cfca00b0db48d2d0_1280.jpg",
+     "thumb": "https://pixabay.com/get/g90558cabe07855bde585cc674d8a8f0b72e72b2c726146dccf894596e2d638492fda641898e35bfa268b2590921f28c240ea7f4c003f30b1086f25c820f74c7f_640.jpg",
+     "page": "https://pixabay.com/photos/chocolate-tablet-to-taste-1277002/",
+     "tags": "chocolate, tablet, to taste, chocolate bar, confectionery, cocoa, chocolate, chocolate, chocolate, chocolate, chocolate, chocolate bar, chocolate bar",
+     "duration": 0,
+     "query": "chocolate wrappers",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1839623,
+     "url": "https://pixabay.com/get/ga3798ddb8304f41795292a626a2634a3999fb02adadcec719fd6a34c57d5a39334c4150d53f2db797435b4c4abea08a42f8801896d5355b294c74300d1a15054_1280.jpg",
+     "thumb": "https://pixabay.com/get/g19a32f7876d0bd2e01e500fc625740da90e7d0277ab8dfcdf9c4393bc0986aa3f6931c23e8ffe540dc03a6212737f500b7517a9846de24023f142f7ef267c96a_640.jpg",
+     "page": "https://pixabay.com/photos/girl-grass-nature-summer-cute-1839623/",
+     "tags": "girl, grass, nature, summer, cute, outdoors, leisure, childhood, pretty, small, little girl, headband, pink dress, innocence, bored, annoyed, kid, lying down, girl, girl, girl, girl, girl, little girl, little girl, little girl, little girl, bored, bored, bored, annoyed, annoyed, kid",
+     "duration": 0,
+     "query": "bored man eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 731165,
+     "url": "https://pixabay.com/get/gb57abcbc69d2e68cfa9a0742096874a1beccbf90e267e5c68110084b5a2403366ea00d9950f305711a76586edd81d14a6695c97401fc28199313b13322b64733_1280.jpg",
+     "thumb": "https://pixabay.com/get/g75085f255cf326430fdd64ce158766d424d72f2661c951696fea58edb47fd849a6581a1c4bde7ab48d006fb1c62d5736_640.jpg",
+     "page": "https://pixabay.com/photos/little-boy-window-waiting-bored-731165/",
+     "tags": "little boy, window, waiting, bored, tired, nature, rainy weather, glass window, raindrops, water droplets, wet, kid, child, inside, train, looking out, boring, travel, rain, weather, water, droplets, sad",
+     "duration": 0,
+     "query": "bored man eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2437110,
+     "url": "https://pixabay.com/get/g1fa6896f3a818ae473b2bd8532328e7352576c81133b44dadb7c9cf0552bd7f350b30c0c503deab9f01bdc5b3b8035a34e2b35559dcd94fd5979180b5aff3cdd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3be2dffbc793ec2403cfcc26cdb53c1543d249cc2b1c0417827f70c5ddd264b8cfbdad69081ab4ccc6f6971248bb517705940a5536f7dca18de5026a2affd080_640.jpg",
+     "page": "https://pixabay.com/photos/continental-bulldog-dog-animal-pet-2437110/",
+     "tags": "continental bulldog, dog, animal, pet, animal portrait, lazy, tired, bored, nature, boredom, brown dog, fur, animal world, dog portrait, dog breed, purebred",
+     "duration": 0,
+     "query": "bored man eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2852341,
+     "url": "https://pixabay.com/get/gbbe7be21de29c148beffeaa5683066d39eb81c8e33c914a7086b09d01a956edaa4049324159150617c4b7ac60bac78ae841eb3d23b033a99da26b4cd4695ad2c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfea967e4ef43e6daf57e77a3352121ce63dc53a6c9ebfff74a37b47d7f0f6194cd5c2aba452aacb359dda478cae427250718c8d864b72305f7918db126ffc6f7_640.jpg",
+     "page": "https://pixabay.com/photos/hunger-hungry-eating-cookie-2852341/",
+     "tags": "hunger, hungry, eating, cookie, biscuit, cracker, people, snack, man, male, businessman, tie suit, face, expression, hand, tasty, yummy, food, nutrition, delicious, diet, meal, eat, sweet, dessert, fat, guy, dress shirt, tie, donut, stain, messy, human, digital sketch, digital manipulation, hunger, hunger, hunger, hunger, hunger, hungry, hungry, hungry, cookie, people, eat, donut",
+     "duration": 0,
+     "query": "man eating snack",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7370469,
+     "url": "https://pixabay.com/get/g540ad7459e91719ad34b836e9d6a2bcd6661136b1997b1e33bb87f64f83f49642d3db9ac021c8dfd89040e7616c0674731e0f91fa767dacd29394f6e97d98fcf_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8f669f308b6f22ed3c0c86d286ffd8e47451e12f9835b9625e6860cf1164afc417b4013541dcae243007a1ddcb5dc2ad15288d7e7f9a159624730f64fcd9a68c_640.jpg",
+     "page": "https://pixabay.com/photos/people-curb-ice-cream-group-7370469/",
+     "tags": "people, curb, ice cream, group, sitting, street, gelato, resting",
+     "duration": 0,
+     "query": "man eating snack",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}

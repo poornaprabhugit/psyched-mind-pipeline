@@ -1,0 +1,607 @@
+{
+ "id": "p_s12",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s12 L1",
+   "candidates": [
+    {
+     "pixabay_id": 629726,
+     "url": "https://pixabay.com/get/gd6dba8be2aad8f56ccadfac31a7fb0033458c234a7f2cb41d779e39c700ea89ceec7ef52fe272a36dbd57a09c56ddf38e2f04477ba1b56f5ec1c943632d604dc_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd1722a7ce5a787218161561a1e6bf3555ff65cc78f3d06fd6216735ecb1ff880af59bf244af8223a48e0368788a1b152_640.jpg",
+     "page": "https://pixabay.com/photos/blonde-girl-taking-photo-629726/",
+     "tags": "blonde, girl, taking, photo, photography, vintage, camera, lifestyle, picture, retro, photographer, film camera, old camera, oldtimer, nostalgia, photo, camera, camera, camera, camera, camera, photographer",
+     "duration": 0,
+     "query": "woman talking camera",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 601552,
+     "url": "https://pixabay.com/get/gb6861b61d10bf7e616f19994c94fa65f61bdf9bc1dfb05f29f61c843b6bdff7701768be634d71225ca46eeb331276b156b00bcfac6a9b54ea761f2488e9a60ad_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf2e7f31649a21365d3e534d0d72c8301a607ba2430bd091459165919d2cd73bf1f9ba6c11e8870a4be15eaf2e1827a33_640.jpg",
+     "page": "https://pixabay.com/photos/girl-camera-vintage-hand-legs-601552/",
+     "tags": "girl, camera, vintage, hand, legs, skin, beach, photographer, photography, old camera, nature, retro, woman, female, person, lifestyle",
+     "duration": 0,
+     "query": "woman talking camera",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5584377,
+     "url": "https://pixabay.com/get/gf75dd96a19aae72390779e643747210b951012ea7ea9338082fcbe114d3020afe858893fe23be3a286739e89d9fd67497a13ec9530514ea36099717345e47de1_1280.jpg",
+     "thumb": "https://pixabay.com/get/g15d1dde3925d54f0d1a82a8290ac79b39ec55c32fddb638a9edb1e7e37d111592985836f49720ef1c4c3848343a320114a399bc7db3713e5de1d73bdcd834778_640.jpg",
+     "page": "https://pixabay.com/photos/woman-camera-photographer-tool-5584377/",
+     "tags": "woman, camera, photographer, nature, tool, equipment, trees, leaves, foliage",
+     "duration": 0,
+     "query": "woman talking camera",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4371566,
+     "url": "https://pixabay.com/get/gdcaeded4d978361c43ae71b024bcd44c8eaede87b9559079f152f98eef9f2e2e294380f85659cd5370877fd2e3bbb4346a0ad0e6a7b78adb5f147bdbe97b47de_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf079cb2cf9d3fd0eb1462e7711798444c42b8ce7cec699d362dec9c9f4bdc45165d2b82399f86adc0eee630d4c049e38ce4ea9a081651ae8141b431ad364f7c3_640.jpg",
+     "page": "https://pixabay.com/photos/filming-cellular-camera-video-4371566/",
+     "tags": "filming, cellular, camera, video, woman, smartphone, technology, mobile, photography, screen, telecommunications, digital, to photograph, photographer, electronics, picture, phone, filming, video, video, video, video, video",
+     "duration": 0,
+     "query": "vlogger talking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3188744,
+     "url": "https://pixabay.com/get/g5e806c1818bbbadac4fc7cb824816211c3ae42796ddd38c9a32dc15ec732747f5165559994b6c649cf5fc18bf487f169e9e27adfec0bf23086c0b85275f1a092_1280.jpg",
+     "thumb": "https://pixabay.com/get/g81757d9dff02c96d99a1927f6a8ae4abc9bdf21bcacfbf3ea89e94ddb462b24b6ccab699328b47fa2ed5e75fe7d53d42fd0218c7263c8a2f7577281a66a69c25_640.jpg",
+     "page": "https://pixabay.com/photos/woman-grandmother-elderly-3188744/",
+     "tags": "woman, grandmother, elderly, grandparent, lady, old, grandma, granny, mother, gray hair, wrinkles, hand, telephone, indoors",
+     "duration": 0,
+     "query": "vlogger talking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1586480,
+     "url": "https://pixabay.com/get/g6bce8416b4c873d83543a65311878fe5fe8866ebf71a5b1562ad32e6f6dc1892d0b6179858a58bf1e69601bee0ae4d61661505f8413a127241da733a47ba7466_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbae0a5c50ce3b59e1513fb7f841fbfd4eb8977481154345ffe8057d83c3029341ae099e18eb8bee1fba572c8c0f5d4598361f5912bf2b19c3221ce39211babcc_640.jpg",
+     "page": "https://pixabay.com/photos/women-a-meeting-talk-blonde-1586480/",
+     "tags": "women, a meeting, talk, blonde, brunette, discussion, the park, bench, stroll, calmness, outdoors, trees, nature, vacation",
+     "duration": 0,
+     "query": "vlogger talking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1822449,
+     "url": "https://pixabay.com/get/g03a13326ac12e9f4ebac3b8f00bd47b3d12a51184f34e9976d2ae40b52363327e2e5ab06615c79dfc401807e39553e60bce9c7dfbe010422b26412d786aaefbd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g76544fecbf598ce5ff3d3de56e1c31325cef07db1ab2f591db54a17827f036481241f81dffe9eb8ccc45a3557a47acc811625d673353f3678f4bfa00e2f5ac9b_640.jpg",
+     "page": "https://pixabay.com/photos/students-announcement-communication-1822449/",
+     "tags": "students, announcement, communication, asia, demonstration, girl, loudspeaker, megaphone, young, boys, loud, noise, speaking, loudness, volume, communication, communication, communication, communication, communication, megaphone, loud, noise, noise, speaking",
+     "duration": 0,
+     "query": "girl speaking selfie",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 951000,
+     "url": "https://pixabay.com/get/gcb8d1abad7cf610ee45eed6d8187d34429d2765f6e2576b56f380d702b6e9206bd460e617521e6079446ecbb5acd192096622054abc4001c82bf8d9c63fa326e_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge25d39533677deb4dc04fc0af94a43c2c5991f945a07723a0f81bece80553e9de41b5511f21093c6b254eea19a008b52_640.jpg",
+     "page": "https://pixabay.com/photos/lights-scenario-kids-theatre-951000/",
+     "tags": "lights, scenario, kids, theatre, spectators, people, scene, act, reading, education, representation, dress, school, little girl, shyness, backlighting, microphone, blur, theatre, theatre, education, school, school, microphone, microphone, microphone, microphone, microphone",
+     "duration": 0,
+     "query": "girl speaking selfie",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "s12 L2",
+   "candidates": [
+    {
+     "pixabay_id": 1741941,
+     "url": "https://pixabay.com/get/g85b6ee0d31e283acb87bffd537fbaffcfed422b5707226c85d6ddaf7f2eb8fc31e05039552f68eda19e16d7cb3ab61b1f52463ae5861521549c9d1bd4ff5c422_1280.jpg",
+     "thumb": "https://pixabay.com/get/g73db361a8efe743550c90657971ad362be86cff74a0185154ff8c4d3dffc47867187db19b7dfb636f703cd182bc0ee5a9ab2dcde76fd4d70a30b6fcbe6bf2337_640.jpg",
+     "page": "https://pixabay.com/photos/girl-asian-fashion-woman-happy-1741941/",
+     "tags": "girl, asian, fashion, woman, happy, young, female, portrait, smiling, smile, model, lady, young woman, asian, asian, smiling, smile, smile, smile, smile, smile, lady, lady, lady",
+     "duration": 0,
+     "query": "woman smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2936245,
+     "url": "https://pixabay.com/get/g5e8ef6ce4b41aa8b6bab8c35cf7b21ff53867606c1c362cfe71461f108cdd6757a5ca20c221954e0272ba0cb78bf5a539ab816e3efb1fdd8cd0eb8f754126812_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb825e7c8d301bf97045c2c6bf31c2edc0cd8571601c7585c98889e1359b1aa9254bcf8be44a90db9d9addf76dc57e7095355d0a0cd8be122c3d0414e7c66f212_640.jpg",
+     "page": "https://pixabay.com/photos/face-girl-close-up-looking-up-2936245/",
+     "tags": "face, girl, close up, looking up, upside down, makeup, cosmetics, look up, smiling, happy, smiling woman, young woman, smile, hair, pose, female, model, look, smiling, happy, happy, smile, smile, smile, smile, smile",
+     "duration": 0,
+     "query": "woman smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 71493,
+     "url": "https://pixabay.com/get/ge175823d9e3e73f1a24a603af961b678dec80da595d370f9160f60922899ddd7e3100e06e55a74a0f96081e55c3b7451_1280.jpg",
+     "thumb": "https://pixabay.com/get/g35a055041d1e30190e4943c5854c233bbbde2890fd1401b4c5d5975e3a16adad87c3e1663a0cd4012e6af71dd4c90ddd_640.jpg",
+     "page": "https://pixabay.com/photos/girl-grass-laying-down-brunette-71493/",
+     "tags": "girl, grass, laying down, brunette, smile, smiling, young woman, female, portrait, nature, model, relax, face, outdoors, smile, smile, smile, smile, smile, relax",
+     "duration": 0,
+     "query": "woman smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1838940,
+     "url": "https://pixabay.com/get/g0a6d41b26d018dbb68581068196a5c09a340487cf25e931229be391f766f8c889f540321dbd49d76f0f6eaad5f009ed573f2b94b6d9b6c8231a10450fc432103_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3f9df7df63ba36d726f3855314394ed6abab5f339397c932e5361f311a4790eb28c4893c5ff8fdf0817997dbd56d7ea956dbc645150d483494de89f7c73d7e22_640.jpg",
+     "page": "https://pixabay.com/photos/couple-happy-laughing-lovers-man-1838940/",
+     "tags": "couple, happy, laughing, lovers, man, people, woman, pair, together, relationship, happy couple, laugh, portrait, couple portrait, outdoors, couple, couple, couple, couple, couple, happy, laughing, laughing, laughing, relationship, happy couple, laugh, laugh",
+     "duration": 0,
+     "query": "happy man laughing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1868750,
+     "url": "https://pixabay.com/get/gba15715d36efcf81a8321a43c036aa815f5dfdeb741d2fa0b689ddd2171a1c64e4bfa9db87655fca1d62b8491c586a66f19480dcd5fdcecf03fb569c610ddfd1_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5aa26693c23d21c95ad07133beb464c6a2eb6c86cc1691cd7dd611881b14957e1a0218fca7a1a2054b9feca04c9d6905326aa84ec3cce5f08a7eb7f6862fadee_640.jpg",
+     "page": "https://pixabay.com/photos/adult-bald-beard-corporate-1868750/",
+     "tags": "adult, bald, beard, corporate, designer suit, facial expression, fashion, laughing, male, man, model, outfit, professional, smile, suit, tuxedo, wear, studio photography, man, man, man, man, man, smile",
+     "duration": 0,
+     "query": "happy man laughing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5917529,
+     "url": "https://pixabay.com/get/g90e288e1d808604e6ef8424c085ae8c2c105d72720e1d51253cb000591a47400950011ab6b9a1aec74289d2d7576e7392e82db8c9a07f8e2cd80f0b30d23e27d_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga5fd8ef4fe0c0e709e70550d239df4842176f589dae1348808709df148235e70470fa5536e239ef4df640c98e16f9daaa46e51d9143bdb98abece306c34d7995_640.jpg",
+     "page": "https://pixabay.com/photos/man-elder-senior-old-man-5917529/",
+     "tags": "man, elder, senior, old man, white hair, smile, happiness, happy, laughing, laughter, portrait, old man, old man, old man, old man, old man, laughing",
+     "duration": 0,
+     "query": "happy man laughing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1869265,
+     "url": "https://pixabay.com/get/gfcc2f57a7500fb8f96c6f73b0751d59d6aba0e750ea2b1940ca6443b8a3f299ea6b36664e403f731f6eaeddad00fe1e93a93f31fead795013d529a1f64afe86b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g14c56aad4752bcce44e7d12708f5b4a8dcd4cd47a8ebdd5288c20343cd6bda72e3d0b5e5b7fca5a6c030188afadd93a270e752c0a419f25ef052864771450bbf_640.jpg",
+     "page": "https://pixabay.com/photos/children-sisters-cute-girls-1869265/",
+     "tags": "children, sisters, cute, girls, happiness, happy, smile, smiling, childhood, hugging, kids, young, youth, friends, friendship, friendship day, children, children, children, children, children, friendship",
+     "duration": 0,
+     "query": "girl laughing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6174061,
+     "url": "https://pixabay.com/get/gb82620191304e5a4ec1dc910a3d593983bd6a555ce03c2140dae358d7f79d8fcd4d6b2347c5639c19ab8f9ca3525e6218704823a74b7dc48c5e3d7994e1b9829_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc5491bee8290eda717104be8cb6be1ae0bb739fc1dd09e3594fef784679d0b5eda17114c4432389c22344791fe64607690dcd24bc58c91ea412b0633813967bc_640.jpg",
+     "page": "https://pixabay.com/photos/girls-nature-happiness-kids-happy-6174061/",
+     "tags": "girls, nature, happiness, kids, flower background, happy, flower wallpaper, smile, childhood, flowers, beautiful flowers, freedom",
+     "duration": 0,
+     "query": "girl laughing",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s12 L3",
+   "candidates": [
+    {
+     "pixabay_id": 6841384,
+     "url": "https://pixabay.com/get/gaa5e08112bbe9d4fd0fa90a403087d6336f33d2874d745f265786e475d1a7e4e1ae47dd5f6e0c6e425ff8b635d78fec0a43ce6746aaf23195aa8b03cfd6acfe7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g769277e46240336acd48ebd29873fe2358ea1532d5d36090459b0a6c7626e95de0c1a41a4d5f750cbdc843080612f9d69d9171410441972b59061f4d07dddb62_640.jpg",
+     "page": "https://pixabay.com/photos/x-ray-mri-ct-scan-6841384/",
+     "tags": "x-ray, mri, ct scan, computed tomography, magnetic resonance imaging, medicine, neurology, healthcare, x-ray, mri, mri, mri, mri, mri, ct scan, medicine, neurology, neurology, healthcare, healthcare",
+     "duration": 0,
+     "query": "brain scan",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 254863,
+     "url": "https://pixabay.com/get/gacef2738556c64a3339b6c72721c8a2d54eb42b4719355761799d880eca7c40c3bf1244c2c9d825e7bc5088037af7529f7a75a54cc1544dae361563c3df209dd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2ae5ef4356389c5e893c8cae20093291aef6425894817eda14b89cc031eac88b2e149f99fcb6be129f31eef9fecc9086_640.jpg",
+     "page": "https://pixabay.com/photos/head-magnetic-resonance-imaging-mrt-254863/",
+     "tags": "head, magnetic resonance imaging, mrt, roentgen, x-ray image, brain, mrt, mrt, roentgen, brain, brain, brain, brain, brain",
+     "duration": 0,
+     "query": "brain scan",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 254866,
+     "url": "https://pixabay.com/get/g7a8f4d4340aa2af792559e5ac95e504ffd3f5aece221dccf12cd8ecf3e2c55690551e108538ec3813df0dd5f7eeec29bf92f7b415e4a5f22791b86edc9ec36eb_1280.jpg",
+     "thumb": "https://pixabay.com/get/g992f7ef31f3be40e0a4e2419159ea30038b3fd6751a19e60af6bec7bd797e3414c4732900f5e718207a9fb2519d8f10a_640.jpg",
+     "page": "https://pixabay.com/photos/head-magnetic-resonance-imaging-mrt-254866/",
+     "tags": "head, magnetic resonance imaging, mrt, roentgen, x-ray image, brain, blue, brain, brain, brain, brain, brain",
+     "duration": 0,
+     "query": "brain scan",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4904921,
+     "url": "https://pixabay.com/get/g32734f2ecd05f5536297303cee3db6b298954644321cdc17f70f6de834216f685ee71164f45df99bcfcc68c7f8e4785e2eb473f55966f10dc1003419027e7198_1280.jpg",
+     "thumb": "https://pixabay.com/get/g803e5b7b515aec8adf47cab2a19a4c293a3adb019dd4984201f79fcd3bec0e1d0ab80001bd82bd14156404e324d82ad46dfdeb28faf5c7ccc6bd081aa8539a00_640.jpg",
+     "page": "https://pixabay.com/photos/hospital-healthcare-medical-4904921/",
+     "tags": "hospital, healthcare, medical, medicine, laboratory, clinic, nurse, doctor, blue hospital, blue medical, blue doctors, blue medicine, blue laboratory, blue healthcare, hospital, hospital, hospital, hospital, hospital, healthcare, nurse",
+     "duration": 0,
+     "query": "mri scanner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2815637,
+     "url": "https://pixabay.com/get/g27edba9ea6f6df1ba516bfbf4ba669411792e8f98265b98745eb9d2ff5a78715765b36be82bb8fdfe54b743083d776980d977fb5071c870e61938c96eeefa349_1280.jpg",
+     "thumb": "https://pixabay.com/get/g868d3f022124042879aeb725c1af9acaae6294c7395a4ee47baa7dddcfc85112c14229bd45d56e7c68a07a9e50de776cf73f03cb317ac7eb7037f0dc0957cb4b_640.jpg",
+     "page": "https://pixabay.com/photos/mri-magnetic-resonance-imaging-2815637/",
+     "tags": "mri, magnetic resonance imaging, diagnostics, hospital, test, tests, medical, health, illness, the doctor, medic, treatment, patient, diagnostician, technique, mri, mri, mri, mri, mri",
+     "duration": 0,
+     "query": "mri scanner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2813908,
+     "url": "https://pixabay.com/get/g37b571ddef40395b3e6c6929eab1e9c241222c5f3ec6bc15a1ef43b4023ea93996ff3159dc7d2fc39547600ffbdea77eadccae517ab3ca138ec6988489ad3110_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc163efe98c67192e5e7418dd97a6e27be8f05c38d5c48021deaeb7e8de698699116edc945b90bf7a91f5486a4c84615f1c55bdbb867a0d8be96fee421d35cec5_640.jpg",
+     "page": "https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813908/",
+     "tags": "mri, magnetic resonance imaging, diagnostics, hospital, test, tests, medical, health, illness, the doctor, medic, treatment, patient, diagnostician, technique, mri, mri, mri, mri, mri",
+     "duration": 0,
+     "query": "mri scanner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1548194,
+     "url": "https://pixabay.com/get/g0f41a5a0df3c820d579e4287283f8c7b7d2da053f4a80fbdd228ab4705a05a4db18f4f91f2e8fd359ca0e63b0fe3d696aace94438045b81652330b88479fec95_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3a7e5013cfc31431b8e035dcd37085eba3aace1d6d8bb9ba38f453fe5091b8db0d9337205d444e43e5adefa9b467e111e83e25bed9e3b39da40c5dbac3697944_640.jpg",
+     "page": "https://pixabay.com/photos/pokemon-pokemongo-friends-school-1548194/",
+     "tags": "pokemon, pokemongo, friends, school, internet, phone, iphone, technology, young, smartphone, communication, looking, cellphone, american, app, mobile, cellular, lifestyle, playing, happy, network, kid, smart, game, hobby, challenge, activity, brown technology, brown happy, brown school, brown phone, brown mobile, brown network, brown community, brown internet, brown communication, brown gaming, brown game, brown games, brown smartphone, brown telephone, brown iphone, brown happiness, pokemon, pokemon, pokemon, pokemon, pokemon, friends, school, internet, smartphone, cellphone, cellphone, cellphone, american, app, challenge, challenge",
+     "duration": 0,
+     "query": "friends chatting",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3339835,
+     "url": "https://pixabay.com/get/g5b5f4cccd1602e0529adf33674a225769d0cf689b1b269805c91083c533f0a3839e056ebc75979b671d90394585ca9c48c031b21e1a0cb7a53ff8269f54b1dc6_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge705dab96428c3e840c32621952544e4a091177145a2adde24dc2fbd579cea7d8647eaaa29a5b8f56642e2292a56010ac9bdff34ec72f447597c8b080410eb65_640.jpg",
+     "page": "https://pixabay.com/photos/person-man-young-man-guy-guys-two-3339835/",
+     "tags": "person, man, young man, guy, guys, two, two guys, friends, together, side by side, smartphone, walking, checking phone, outdoors, hand, holding phone, obsession, addicted, sunshine, sunny day, two guys, checking phone, holding phone, holding phone, holding phone, holding phone, obsession, obsession, obsession, obsession, obsession, addicted, addicted",
+     "duration": 0,
+     "query": "friends chatting",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s12 L4",
+   "candidates": [
+    {
+     "pixabay_id": 758770,
+     "url": "https://pixabay.com/get/g7deb424fe4b6c3bda6c4525dc238f0811c241f85dd6b579cdbe3d66fd6d96d2c5324f6761dc16ec9da2cedfd6e4b98a1b53ad91fc573ac114c53cca77e3d8690_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb0cebbc361dfd702b5f04f5b48d9346706e1ce75e25a6742381b1c682161c69c9b989d9be24e74aea025ebb32133a54f_640.jpg",
+     "page": "https://pixabay.com/photos/coin-purse-little-bag-handbag-758770/",
+     "tags": "coin purse, little bag, handbag, female, coins, money, coin purse, coin purse, coin purse, coin purse, coin purse, handbag, coins, coins, coins, coins, money, money",
+     "duration": 0,
+     "query": "coins table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3402476,
+     "url": "https://pixabay.com/get/g6b3bb974763be4b626649a4789fe0329a6275fd5eaa039d106fc9247da0a32230a74eca5d26955f46bf9662f4efe7a0bdd42f84d5bd069e67bd6a78441f67a17_1280.jpg",
+     "thumb": "https://pixabay.com/get/g23a0fdc3bad76c527fb51294c9a7a07c537e4fb0c7bb0f543b7d1ab2a930e45e29e2f7e55e15d008bc838e540f15868067122cda8196c73abdac881e8a8d1678_640.jpg",
+     "page": "https://pixabay.com/photos/save-up-piggy-bank-money-coins-3402476/",
+     "tags": "save up, piggy bank, money, coins, finance, business, household, quandary, economical, resources, capital, stock exchange, world economy, budget, currency, thrift, expenditure, revenue, taxes, piggy bank, piggy bank, piggy bank, piggy bank, piggy bank, budget, budget, budget, budget",
+     "duration": 0,
+     "query": "coins table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2696235,
+     "url": "https://pixabay.com/get/gd403728afc9c7720a1f183d1c698b1374aa8684d6ce70c5a6034ae40d5996734edb8ac3a7f02b16a7b24493d70fbc6aba0f5eb8ecfde145b0f908b783db94c9b_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd14791827f5b5eeded1faaaf78a62733b1e958f1cc06a182fc2f229ab688855ad4924401bcfd1eea0d176c503226369645eea594f2c990ba7b8e4889b4b4fa06_640.jpg",
+     "page": "https://pixabay.com/photos/money-finance-business-success-2696235/",
+     "tags": "money, finance, business, success, exchange, financial, cash, currency, bank, investment, banking, wealth, coin, economy, loan, profit, salary, hand, rich, credit, payment, savings, paper, save, deposit, stack, banknote, growth, symbol, income, accounting, sign, dollar, investment, economy, loan, loan, profit, salary, salary, salary, salary, salary, rich, credit, income, income, accounting, accounting, accounting",
+     "duration": 0,
+     "query": "coins table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4561704,
+     "url": "https://pixabay.com/get/gca480f208d32436dde3ad5372e4ed58a198a7f8a6892de342269c6033cd1b35fe18d4f208686001ed0bf06f238dcb995b356519b8f8236171423212bdf4b1c8a_1280.jpg",
+     "thumb": "https://pixabay.com/get/g249243e9ce43105410a3098c376cc90e7331ff0c09f126aca35e4a0a5ab125469670a27dbeb0ce7e62e99fa534fd3a4e358e74c9a7d6641533551b456a4c3b7a_640.jpg",
+     "page": "https://pixabay.com/photos/poverty-black-and-white-emotion-4561704/",
+     "tags": "poverty, black and white, emotion, sadness, life, money, pension, age, hands, poverty, money, money, money, money, money",
+     "duration": 0,
+     "query": "counting coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8975531,
+     "url": "https://pixabay.com/get/g056d28ce69984c7ff08cbaec5343a7178a77ee8e0ed85d23b0495752831ce2e51540f09976d5404dd1d737631ada6c3bb5bac3f7d2a8fc0578f9d0f1e4553174_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfa15a922a988cb9dd5fa17ecc1c99e35a9350233996d9ee6ee346aca82a7a3059b5c4bdf3a391efad166c1c09726a9d3c8f38544eade260775cf1eb710e32aa8_640.jpg",
+     "page": "https://pixabay.com/photos/coins-money-poverty-homeless-8975531/",
+     "tags": "coins, money, poverty, homeless, unemployed, old, lonely, person, alone, pension reform, old-age pension, pensioners, euro, pension increase, save up",
+     "duration": 0,
+     "query": "counting coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10563189,
+     "url": "https://pixabay.com/get/gf62e56d94da5ef5793b8c7c2de37f89f69f19084af90301d11ecb9da0a3f0436b01ede757e8d5adc9a30a214d274086968951fb12970eb3dff515ffc6cf402c9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g06b571c49e9f837231f143dbfa116c214376eec2ed89e333057d32f6c6d20acadbab14adbb8cba8c02332e4c395e105fd5962ced6ad12ebb2dd157610faaf50d_640.jpg",
+     "page": "https://pixabay.com/photos/coins-coin-box-pile-of-coins-money-10563189/",
+     "tags": "coins, coin box, pile of coins, money, numismatics, collecting, saving, black and white, hand, market, transaction, business, economy, investment, value, vintage, from above, monochrome",
+     "duration": 0,
+     "query": "counting coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 517114,
+     "url": "https://pixabay.com/get/g94c55d6b9d23dc495b7145b5abc4685a922b445987ee8ea32a7c14e3d70c0142a6c50c7bc262d710d2188ba0701ba39b3e2b6fa18c986e0801b9929518fb0980_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf3724e3d3d8557b14cceb6551f3eb7983953468c4aa75956d02cae54ede05e339268910a075f0fc84dfc62f4bf238844_640.jpg",
+     "page": "https://pixabay.com/photos/hand-keep-finger-euro-coin-money-517114/",
+     "tags": "hand, keep, finger, euro, coin, money, currency, finance, donation, presentation, euro, euro, euro, coin, coin, coin, money, donation, donation, donation, donation, donation",
+     "duration": 0,
+     "query": "money hand",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1005464,
+     "url": "https://pixabay.com/get/gdfdea9de26f2ef82cc18391c0193ad16c8c6207549fe167728ea08ee1ae7b40bc597c40ec43de446df933a8276042177cb268daa813665783c094388eca563aa_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1ebc03c19089db923f4166a4af5a3c3b513355e3d41a8d89fb2628be020c694657410a41a3e10a6422a3a0c1432ac179558ab9c14963c4c776d2b10fa48f215b_640.jpg",
+     "page": "https://pixabay.com/photos/money-banknotes-euro-hand-banknote-1005464/",
+     "tags": "money, banknotes, euro, hand, banknote, currency, paper money, seem, 50 euro, 100 euro, 10 euro, 20 euro, finance, pay, hand over, business, stack, lots, financial world, cash, funds, money, money, euro, euro, euro, euro, euro, pay",
+     "duration": 0,
+     "query": "money hand",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s12 L5",
+   "candidates": [
+    {
+     "pixabay_id": 2937181,
+     "url": "https://pixabay.com/get/ga0c5649b73c988a3a8a9bbe341c2b278e967664061a8a5ab50ab88c64d4eded0e372c2192b5b8ff0c1c2864d8181a2706719fe0777c14d657cbc929b377c47e2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6fab396525be1ed250eb40ee0c91c972178f983c2a00660f5c063e8d04540c1722457d89ec4138150120c08446b3b631254d563d187b4d8208fe2669bf03f82f_640.jpg",
+     "page": "https://pixabay.com/photos/coffee-kind-smile-2937181/",
+     "tags": "coffee, kind, smile, kind, kind, kind, kind, kind",
+     "duration": 0,
+     "query": "friends talking cafe",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9633169,
+     "url": "https://pixabay.com/get/ge87f97a88508dd62e70590e4029647ff629677d20fa45ec4c1c62b7a97075c8a4363be30a739b40dc67ff2cca99fbfab252955dc6b9e05c172372b1ad652136a_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb546d5e011d4ce6a7d3fd49ed5778faba7d10b76023bcb9d277bdeaa05c9be6028cda540597720fc0893aa83f9f3a6005f97cb2d0a2106e8c670a8b5e72dd51c_640.jpg",
+     "page": "https://pixabay.com/photos/girls-sitting-tables-terrace-9633169/",
+     "tags": "girls, sitting, tables, terrace, restaurant, brasserie, recreation, entertainment, urban, lifestyle, people",
+     "duration": 0,
+     "query": "friends talking cafe",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2559723,
+     "url": "https://pixabay.com/get/g252b2b50f7464b0c5b0e19a43da0fbfcb22937a2fa65f9ddc5c1057e7ff3cf5edbd6142ad6478cd36eb17b00499176bfd58a53932a17177cf82471024d91b676_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb580674bc5c1d1b22f111d6f505a5f66cbbcbda5f81014575a7aa679bd47fae1d0a669eec9163ba12f03dd0d4826a336951db6fe0e2583e6da9a54f5f019b7b2_640.jpg",
+     "page": "https://pixabay.com/photos/people-girls-women-coffee-drink-2559723/",
+     "tags": "people, girls, women, coffee, drink, unwind, relax, talking, friend, wooden, talking, talking, talking, talking, talking",
+     "duration": 0,
+     "query": "friends talking cafe",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 991041,
+     "url": "https://pixabay.com/get/gebdcefbcf2d3900dff871f539dfb4fa1fda08ddf95964620dfdd771de73f76c6861def6fd5c8141b001c4fb4ff366394cc1eaf36e63900c7481e6ba6b85765cb_1280.jpg",
+     "thumb": "https://pixabay.com/get/g678b88d2cd21a6fb167688e9435beeb1b39b21e1022f4a5784e7a84402ef31f3aa4f1c7a0fe7ae7d71becb7698c8f900_640.jpg",
+     "page": "https://pixabay.com/photos/tarot-cards-magic-fortune-telling-991041/",
+     "tags": "tarot, cards, magic, fortune, telling, gypsy, esoteric, mystical, prediction, spiritual, witch, wizard, witchcraft, spirituality, occult, paranormal, astrology, halloween, sorcerer, superstition, psychic, tarot, tarot, tarot, tarot, tarot, cards, magic, magic, witch, witchcraft, astrology, astrology, halloween, psychic",
+     "duration": 0,
+     "query": "woman telling story",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 993127,
+     "url": "https://pixabay.com/get/g5fc25e3d231d0c2724afd17030b88385c73ae4674546ac144e51e5b729f66849badd1cda01e6611bc4727ff857ca63b3605707c05eff6dfaa1d86d5ff3a147e5_1280.jpg",
+     "thumb": "https://pixabay.com/get/g00502cb72d23973f9bc0a9376d4085042c00ee94334f5d1abffe3f8983046a9fa7311f4c983967f3369c9a6dc85daf40_640.jpg",
+     "page": "https://pixabay.com/photos/astrology-divination-chart-993127/",
+     "tags": "astrology, divination, chart, horoscope, zodiac, libra, aquarius, virgo, leo, aries, sign, gemini, astrological, mysticism, esoteric, capricorn, sagittarius, cancer, scorpio, constellation, taurus, astrologer, fortune teller, astrology, astrology, astrology, astrology, astrology, horoscope, zodiac",
+     "duration": 0,
+     "query": "woman telling story",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3060241,
+     "url": "https://pixabay.com/get/g3155e6235752f09164965a4d86179dd78b1c825894227738f100c309a8f79236b6ea647e3603a4de1b62b3d8013873e8262d3673b4953d3198e74f2a2cf2c582_1280.jpg",
+     "thumb": "https://pixabay.com/get/gaedc8b0893fb3b9ec1ce0f2a8b81083d094b0eea6b38a7801179e18d08125dc771126b613567ae3ae6f38c3a10aa37c6b39a2d1d82c006776772e2f3cec96a18_640.jpg",
+     "page": "https://pixabay.com/photos/valentines-day-background-love-story-3060241/",
+     "tags": "valentines day background, love story, valentine's day, book, rose flower, literature, page, valentine, vintage, rose, romantic, love, romance, concept, bloom",
+     "duration": 0,
+     "query": "woman telling story",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4660847,
+     "url": "https://pixabay.com/get/g540630e8b8142ef090e82d51bc0d7f1cc2b6febb616222bde34f3d26f348cf6466324f4048b917e0205a2f3f30f6c67aefe84de2935de65e4ea3e9c2badcba0b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g08b4b69805895fdbbb48d14f55515643e633e8ee99f3456c94ebb3e8f41fd4b6cb001fab87eaaa8b6ea9cb764e54f9bb37c82a669f19bcb135ee269c187129ea_640.jpg",
+     "page": "https://pixabay.com/photos/space-interior-design-architecture-4660847/",
+     "tags": "space, interior, design, architecture, wall, frame, meeting, furniture, old, floor, vintage, retro, window, meeting, meeting, meeting, meeting, meeting",
+     "duration": 0,
+     "query": "people conversation",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 791942,
+     "url": "https://pixabay.com/get/gf600e87b110061cc994d50339aca7d6c8d4f3f8f12543410820018f7c9ebaf9053c7698c0a9f5e35df2edb0c0ae0d895b02ab38c3799272b9ad5de7f1db7b81a_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfde2bb66cc73baea60704786b2ccece428c00051d6740f9f854594722d32b7c003e619a3fb74a37071da245ec1e3a9f7_640.jpg",
+     "page": "https://pixabay.com/photos/vintage-restaurant-window-lamps-791942/",
+     "tags": "vintage, restaurant, window, lamps, interior, design, home, decor, people, talking, conversation, restaurant, restaurant, restaurant, restaurant, restaurant, conversation",
+     "duration": 0,
+     "query": "people conversation",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s12 L6",
+   "candidates": [
+    {
+     "pixabay_id": 1353420,
+     "url": "https://pixabay.com/get/g69aa2855e37a437ca545f37eacdea3b71e76f46d3f097124e48271122ef8e616c743baa3d50a45d66b24ea01be1a6817d73f42983ab5798fcfab6e2ac0c49de8_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc1e3192ca0c448ebbcc21bba6d484807cd29398eb49fb8babf9793128f3e7d80f918de063e6b8c4f52fa08f9799ad9b343ec922ac82f359d828b8e96325d925b_640.jpg",
+     "page": "https://pixabay.com/photos/euro-coins-currency-cent-euro-cent-1353420/",
+     "tags": "euro, coins, currency, cent, euro cent, money, finance, savings, wealth, income, budget, ten, twenty, cash, credit, golden, financial, europe, money, money, money, money, money",
+     "duration": 0,
+     "query": "pile of coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 515058,
+     "url": "https://pixabay.com/get/gb286fec9c286ffba07f4f1b5ef667390faa92bf62c5cf5c635ddd9d729eb1a910dccae831bc85f8a6da361b8d86185d28c578605243f3671f3532214a57debce_1280.jpg",
+     "thumb": "https://pixabay.com/get/g275fa1bd934261c7f168ac8cd10ebf3bed4850b28260c2dfc375a6a088b7d581c8fc78725d4bf98431ba4247f4cfcc6d_640.jpg",
+     "page": "https://pixabay.com/photos/money-coins-euro-coins-currency-515058/",
+     "tags": "money, coins, euro coins, currency, euro, metal, loose change, hard money, cent, metal money, coin, money, money, money, money, money, coins, coins, coin",
+     "duration": 0,
+     "query": "pile of coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1595995,
+     "url": "https://pixabay.com/get/ga29dbb7ef13980bba60f75ada1f437b3d9217fcfd3fdeabba802c46567d041a231efe8cb58029162f7dc0e07972a2e1092779d4dfdd814be871e6e81ea1e56d8_1280.jpg",
+     "thumb": "https://pixabay.com/get/gda7966f8d3906fab86d94d054337191e04494a6deca688930b4a5e34e1e6b5f4cdd495099bc16e01a7e050f3accb0ef79b36f4339bca1b46998f408d175c4aba_640.jpg",
+     "page": "https://pixabay.com/photos/money-coins-euro-currency-1595995/",
+     "tags": "money, coins, euro, currency, hard money, loose change, euro cent, euro coins, metal money, finance, money, coins, coins, coins, coins, coins, euro, euro, euro coins",
+     "duration": 0,
+     "query": "pile of coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 406856,
+     "url": "https://pixabay.com/get/g97bb39ae9e9678352376dd5b16e06826d105469b1823d204c156508e931044d06b3ff99a58a973ef4e1e84e0ae31240c6e388730b765180de0168295ba7df3e0_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8af39d8659cc5e0484ac73cbed4044377e859051bc746cb63c21e147bf4ea3c7f9af01eefb0888d903785207bba64048_640.jpg",
+     "page": "https://pixabay.com/photos/donation-funnel-gravity-funnel-406856/",
+     "tags": "donation funnel, gravity funnel, money collector, coin dispenser, monetary donation, fundraising, funnel, money slot, money, coins, circle, spiral, brown, coin slot",
+     "duration": 0,
+     "query": "dropping coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1660456,
+     "url": "https://pixabay.com/get/g549ac76f2bc177ee4792164f137437ff28631356cc0e2221b3c89f7c00c72e4c86113e9652733d2402cd19d08b177f57ce0a4244554031aecf3f2af9bae509f3_1280.jpg",
+     "thumb": "https://pixabay.com/get/g697725d67c9b72d1eeb0fe9b35600a3e21c4e0c2b0c05900569721fd568891433b83e1c8a96d4faa9f62f314706266f2f48165d5b2f55e77bcfbedaeb25832b5_640.jpg",
+     "page": "https://pixabay.com/photos/euro-fall-money-future-europe-1660456/",
+     "tags": "euro, fall, money, future, europe, european, business, eu, hover, euro, euro, euro, euro, euro, europe",
+     "duration": 0,
+     "query": "dropping coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2732948,
+     "url": "https://pixabay.com/get/g92ee5ff0845c7859c69c3c2b35ee270bd9416426ad30677e8d71d68569933e6e9cec22006f1c5993ae01d1c10c533cd5d660dd889a5c33bcb8c16dde381f7c42_1280.jpg",
+     "thumb": "https://pixabay.com/get/g100ea423a920716d6512178c18c64e39b9df3615e9a478f7ec1ba3ea67daf8ecbc4eb1a991ad1675b90c216002a9339aaacee118d397bdf0f74fa8335d4c502c_640.jpg",
+     "page": "https://pixabay.com/photos/coins-water-luxury-money-2732948/",
+     "tags": "coins, water, luxury, money, whisky tumbler, nature, water splash",
+     "duration": 0,
+     "query": "dropping coins",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2724241,
+     "url": "https://pixabay.com/get/g9f0d8484a7449801a32678973f7a8ec5dc29ef974649be8ab640a745cce486014dea62b99d0effeefbb3296def1024b8a808c7de67068a07de0f738d562f5031_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc6608cfe8aa340b83248c2a02ec42df966535b415d7604737cc069cb27966be18f1b816452975763d91588292b0d0808f483233581d021ec1fd5b9e52b335fe8_640.jpg",
+     "page": "https://pixabay.com/photos/money-coin-investment-business-2724241/",
+     "tags": "money, coin, investment, business, finance, bank, currency, loan, cash, mortgage, banking, wealth, value, buy, savings, success, growth, invest, economy, credit, market, payment, deposit, debt, money, money, money, money, money, business, finance",
+     "duration": 0,
+     "query": "coins jar",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2696228,
+     "url": "https://pixabay.com/get/g514a85f7035a1a76df34ed7626b747fed2d8e94e8c4ca0aadf5eff65742c6c7d7dd160efaadc63a78551d0cdd83c2cf12010287a85e6b26901d43aacb75a55b5_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd7800b43df68a7fff6d91084012e4813d45f0007b13f6a8b8ab261e0ddb8532b4c75c63f1dee69b94f409bc01c530a582aa2a4c7dc554e59f8843e311ea184ae_640.jpg",
+     "page": "https://pixabay.com/photos/money-profit-finance-business-2696228/",
+     "tags": "money, profit, finance, business, return, yield, financial, cash, currency, bank, investment, banking, wealth, coin, economy, success, loan, exchange, credit, deposit, growth, income, accounting, money, money, money, money, money, finance, business",
+     "duration": 0,
+     "query": "coins jar",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s12 L7",
+   "candidates": [
+    {
+     "pixabay_id": 3207841,
+     "url": "https://pixabay.com/get/gc28317e0d316804ebf483f4e659b7ac1981745839c5f65a9732ad8b3de2ba22677e560c2d29b16d7ce92c2fa779c7906ec336c63f20a056aadc8c4e7bcc61ba5_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4af8d9f62e1090f1532e965a091364dba30720101e0fb56b8c14a6b34d8572de6a60f78b507f43e640a4416a2e2434fd006add6c9e76db410c3e4c2ebc602a00_640.jpg",
+     "page": "https://pixabay.com/photos/training-course-3207841/",
+     "tags": "training, course, learning and development, online, laptop, conference, video call, meeting, business, technology, smartphone, smiling, teacher, female, college, student, office people, success, woman, manager, scale, process, graphic, risks, course, course, video call, video call, video call, teacher, teacher, teacher, teacher, teacher",
+     "duration": 0,
+     "query": "video call laptop",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5962733,
+     "url": "https://pixabay.com/get/g544cc7446e4bec60da6d87ce61f14949d890c841390416a3fd4c62f7da9f59d06b2804d4837737cfe3717404bca6a1d1dd00a2b24788d75bca9cc31bf88c9f3a_1280.jpg",
+     "thumb": "https://pixabay.com/get/gaaf3890e5612cbeb6297ac08b7e6ce3f564b0c6d39952e24412e4202bf7494423e72340b9529006257a920c5ae9f64d9202269e8c7a15295e3a53a60695076c5_640.jpg",
+     "page": "https://pixabay.com/photos/video-call-video-conference-zoom-5962733/",
+     "tags": "video call, video, conference, zoom, online, skype, meeting, computer, laptop, homework, meet, web, zoo, animal, animals, funny animals, nature, cat, giraffe, tiger, pet, dolphin, horse, sheep, dog, cow, funny tiger, funny zoom",
+     "duration": 0,
+     "query": "video call laptop",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10542985,
+     "url": "https://pixabay.com/get/g0976f904e5214d0f162e8ef20ff66c2e3cfa4d607eee2e83a7a18c7eed4efedd870e5e3e09e2d4f89b2752ddd3c7524ba0a158daba95dcd51ff9ff7cb4ac0413_1280.jpg",
+     "thumb": "https://pixabay.com/get/g58306e8798d0c965dfad944ccee2543653fa31184064df3a570186d46b744599113d22e8563f67f3e49011c17bbeec80c91c99e776f000a3b859a851f85e198f_640.jpg",
+     "page": "https://pixabay.com/photos/woman-headphones-computer-smile-10542985/",
+     "tags": "woman, headphones, computer, smile, home, desk, workspace, plant, interior, leaves, wooden table, home office, green sweater, monstera, nature, remote work, indoor plants, entertainment, working from home, comfort, productivity",
+     "duration": 0,
+     "query": "video call laptop",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1582238,
+     "url": "https://pixabay.com/get/gf182f020d9465c8df41f05fa4145eb8702f6e8ebdbb56ebe08f0c41ae854db7a02c92a7077f720a3481b35d3b5dc10d45232b1a5ac310571bac3f5b248d30920_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3aa308fc6e0fbe03ab840de659597cdb752f172a36ded3b6ceb996f1d023c1ae9b4b2ebf6e150344afebff9d687d97305c9d48cd22e7124a69ff601d95b8aa60_640.jpg",
+     "page": "https://pixabay.com/photos/man-talking-on-the-phone-smartphone-1582238/",
+     "tags": "man talking on the phone, smartphone, city, communication, telephone, talking, cellphone, mobile, young, man, cell, male, technology, person, smart, business, lifestyle, conversation, people, urban, businessman, holding, caucasian, using, guy, casual, call, work, brown business, brown technology, brown city, brown work, brown phone, brown mobile, brown community, brown communication, brown talk, brown company, brown talking, brown conversation, brown businessman, brown smartphone, brown telephone, talking, conversation, call, call, call, call, call",
+     "duration": 0,
+     "query": "man phone call",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5928821,
+     "url": "https://pixabay.com/get/g5aee43bfc226cee50fac42ba6e5b69fae4e77772baf023ad40ac08ea0fe8939d66815cccf971725cb8cbe1d45b203c9fb0b6752fcf46ffe420ef8d884c56dea2_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga47026c17d543b0f8cff2820fa8d341c15a6b54e1dde8a75082f1850124120904252a6397485e35c2b6d89d5044ae6a0b4ee9346aba6536d509ec1d90aaff8f0_640.jpg",
+     "page": "https://pixabay.com/photos/man-businessman-city-male-guy-5928821/",
+     "tags": "man, businessman, city, male, guy, person, handsome, suit, fashion, phone call, outdoors, moscow, portrait, handsome, phone call, phone call, phone call, phone call, phone call",
+     "duration": 0,
+     "query": "man phone call",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2561695,
+     "url": "https://pixabay.com/get/g751547553a08ce302236003c6ef79f14755567009d638f357f5ff670b7b30f06d43e2933495b81c6404a435dcf8bb05170171c51c46179b4d1abb1e9b186dedc_1280.jpg",
+     "thumb": "https://pixabay.com/get/gaac1f72eea2c86fbc6d955317924a33c3b511a20611a9b69956f2eee82cac4c54d13767f758d9d67f56bf137dbe41965e9bf092c5001ae83e8ff3c73212a71c5_640.jpg",
+     "page": "https://pixabay.com/photos/people-man-woman-couple-mobile-2561695/",
+     "tags": "people, man, woman, couple, mobile, phone, call, blue phone, blue mobile, blue smartphone, blue telephone, call, call, call, call, call",
+     "duration": 0,
+     "query": "man phone call",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1280521,
+     "url": "https://pixabay.com/get/gc16d067dfcf4c0cc07295e167e107568ea0a257c48dac3c66a8409df52f40a1b1a9639c564af986a39735605fd753ac6e6cd6732973400542df28ca1258a6384_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd1212b892cfbf849a401a1ae04638b420ebc2cd822267c69d15ca1dace33c62d3c5de2c9dae1929540f4f844b64878b18e78d4d762662ea13d12de97ae017f1b_640.jpg",
+     "page": "https://pixabay.com/photos/budapest-girl-girl-talking-hungary-1280521/",
+     "tags": "budapest, girl, girl talking, hungary, phone, phone booth, phone box, retro, sad girl, woman, woman talking, vintage, budapest, phone booth, phone booth, phone booth, phone booth, phone booth, phone box, sad girl, sad girl",
+     "duration": 0,
+     "query": "woman talking phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5190644,
+     "url": "https://pixabay.com/get/g4292e385f6eddbf6d57b608b059312743ad2f0a2ca51e92ea1b2554a5b6bf909815ba529cf669e3b94f6cea35f8cc5acce54fadce5513be948e89e13737251b6_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge89089f8ed802cc1775858112ca25728817e777691c88aeacd301649f43cf711b083d3be212897e7c396f3621a36d38962c7b6b83eff5e83f7dd02a553102d0f_640.jpg",
+     "page": "https://pixabay.com/photos/make-a-phone-call-mobile-phone-5190644/",
+     "tags": "make a phone call, mobile, phone, smartphone, communication, contact, iphone, community, accessible, at home, home, friendship, woman, female, home office, web, reception, talk, talking, chat, at home, at home, home office, reception, talk, talk, talk, talk, talking, talking, talking, talking, talking, chat",
+     "duration": 0,
+     "query": "woman talking phone",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}

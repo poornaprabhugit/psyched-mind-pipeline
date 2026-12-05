@@ -1,0 +1,177 @@
+{
+ "id": "v_s02",
+ "lines": [
+  {
+   "n": 4,
+   "text": "s02 L4",
+   "candidates": [
+    {
+     "pixabay_id": 42057,
+     "url": "https://cdn.pixabay.com/video/2020/06/14/42057-431422943_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/14/42057-431422943_small.jpg",
+     "page": "https://pixabay.com/videos/id-42057/",
+     "tags": "abandoned, house, empty, building, old, mood, decay, architecture, ruin, lapsed, broken",
+     "duration": 26,
+     "query": "empty wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63749,
+     "url": "https://cdn.pixabay.com/video/2021/02/01/63749-507811827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/01/63749-507811827_small.jpg",
+     "page": "https://pixabay.com/videos/id-63749/",
+     "tags": "abandoned, building, ruins, old, decay, architecture, destruction, barricaded, empty",
+     "duration": 17,
+     "query": "empty wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63750,
+     "url": "https://cdn.pixabay.com/video/2021/02/01/63750-507811837_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/01/63750-507811837_small.jpg",
+     "page": "https://pixabay.com/videos/id-63750/",
+     "tags": "abandoned, building, old, decay, architecture, destruction, ruins, barricaded, empty",
+     "duration": 20,
+     "query": "empty wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14338,
+     "url": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_small.jpg",
+     "page": "https://pixabay.com/videos/id-14338/",
+     "tags": "oil, bubbles, water, experiment, abstract, yellow, macro, slow mo, opening, closing, titles, visuals, artistic, pattern, light, circle, creative, liquid, wet, aqua, colorful, color, colour, design, effect",
+     "duration": 60,
+     "query": "closing wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 286029,
+     "url": "https://cdn.pixabay.com/video/2025/06/15/286029_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/15/286029_small.jpg",
+     "page": "https://pixabay.com/videos/id-286029/",
+     "tags": "netherlands, sailboat, canal, bridge, bascule bridge, kornwerderzand, navigation, sailing, water, waterway, transportation, infrastructure, maritime, seascape, aerial view, opening, closing, boat, vessel, sea, lock, harbor",
+     "duration": 47,
+     "query": "closing wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30470,
+     "url": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_small.jpg",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "tags": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "duration": 6,
+     "query": "closing wallet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19600,
+     "url": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_small.jpg",
+     "page": "https://pixabay.com/videos/id-19600/",
+     "tags": "chess, chess board, strategy, play, board game, chess pieces, think, challenge, game board, chess game, king, springer, tower, runners, leadership, decisions, people, hands",
+     "duration": 6,
+     "query": "wallet hands",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38079,
+     "url": "https://cdn.pixabay.com/video/2020/05/04/38079-416330694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/04/38079-416330694_small.jpg",
+     "page": "https://pixabay.com/videos/id-38079/",
+     "tags": "hands, hand cream, cream, health, skin, care",
+     "duration": 10,
+     "query": "wallet hands",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s02 L6",
+   "candidates": [
+    {
+     "pixabay_id": 148196,
+     "url": "https://cdn.pixabay.com/video/2023/01/27/148196-793717922_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/27/148196-793717922_small.jpg",
+     "page": "https://pixabay.com/videos/id-148196/",
+     "tags": "fitness, workout, gym, sport, equipment, lifestyle, training, exercise, body, fit, weight, activity, power, bodybuilding",
+     "duration": 13,
+     "query": "beginner gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148208,
+     "url": "https://cdn.pixabay.com/video/2023/01/27/148208-793717949_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/27/148208-793717949_small.jpg",
+     "page": "https://pixabay.com/videos/id-148208/",
+     "tags": "fitness, workout, gym, sport, equipment, healthy, lifestyle, training, exercise, health, body, fit, weight, activity, power, bodybuilding",
+     "duration": 5,
+     "query": "beginner gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148197,
+     "url": "https://cdn.pixabay.com/video/2023/01/27/148197-793717924_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/27/148197-793717924_small.jpg",
+     "page": "https://pixabay.com/videos/id-148197/",
+     "tags": "fitness, workout, gym, sport, equipment, healthy, lifestyle, training, exercise, health, body, fit, weight, activity, power, bodybuilding",
+     "duration": 14,
+     "query": "beginner gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200657,
+     "url": "https://cdn.pixabay.com/video/2024/02/15/200657-913478674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/15/200657-913478674_small.jpg",
+     "page": "https://pixabay.com/videos/id-200657/",
+     "tags": "man, rope, workout, fitness, exercise, gym, health, training, body, strength, power, sport, healthy, strong, fit, active, sports, athlete, wellness, muscles, person, lifestyle",
+     "duration": 10,
+     "query": "man first workout",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10809,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10809-226624946_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10809-226624946_small.jpg",
+     "page": "https://pixabay.com/videos/id-10809/",
+     "tags": "runner, shore, coast, coastline, jogging, run, sports, active, freedom, beach, healthy, lifestyle, person, training, sport, jogger, fitness, sea, exercise, workout, morning, athlete",
+     "duration": 12,
+     "query": "man first workout",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132305,
+     "url": "https://cdn.pixabay.com/video/2022/09/23/132305-753435364_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/23/132305-753435364_small.jpg",
+     "page": "https://pixabay.com/videos/id-132305/",
+     "tags": "man, cycling, bike, cyclist, freedom, drone, 4k, workout, transport",
+     "duration": 21,
+     "query": "man first workout",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1194,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1194-143842667_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1194-143842667_small.jpg",
+     "page": "https://pixabay.com/videos/id-1194/",
+     "tags": "training, fitness, spa, body, woman, shape, exercise, health, gym, fit, sport, workout, active, lifestyle, adult, female, swimming, relaxing, massage, athletic, recovery, physiotherapist, treatment, care, 133411649",
+     "duration": 10,
+     "query": "woman treadmill gym",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148212,
+     "url": "https://cdn.pixabay.com/video/2023/01/27/148212-793717957_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/27/148212-793717957_small.jpg",
+     "page": "https://pixabay.com/videos/id-148212/",
+     "tags": "fitness, workout, gym, sport, equipment, healthy, lifestyle, training, exercise, health, body, fit, weight, activity, power, bodybuilding",
+     "duration": 13,
+     "query": "woman treadmill gym",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

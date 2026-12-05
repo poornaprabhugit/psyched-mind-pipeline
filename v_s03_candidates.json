@@ -1,0 +1,263 @@
+{
+ "id": "v_s03",
+ "lines": [
+  {
+   "n": 4,
+   "text": "s03 L4",
+   "candidates": [
+    {
+     "pixabay_id": 227128,
+     "url": "https://cdn.pixabay.com/video/2024/08/18/227128_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/18/227128_small.jpg",
+     "page": "https://pixabay.com/videos/id-227128/",
+     "tags": "lunch, food, dinner, meal, cooking, restaurant, breakfast, sandwich, delicious, dish",
+     "duration": 6,
+     "query": "sandwich platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1015,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1015-142621218_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1015-142621218_small.jpg",
+     "page": "https://pixabay.com/videos/id-1015/",
+     "tags": "hamburger, eggs, food, burger, meal, lunch, bread, cuisine, tomato, sandwich, delicious, bun, vegetable, snack, gourmet, american, salad",
+     "duration": 18,
+     "query": "sandwich platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 389495,
+     "url": "https://cdn.pixabay.com/video/2026/11/16/389495_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/16/389495_small.jpg",
+     "page": "https://pixabay.com/videos/id-389495/",
+     "tags": "turntable, music, vinyl, record, audio, vintage, retro, entertainment, disk, classic, nostalgia, album, analog, memories, needle, platter",
+     "duration": 5,
+     "query": "sandwich platter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11683,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11683-231758914_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11683-231758914_small.jpg",
+     "page": "https://pixabay.com/videos/id-11683/",
+     "tags": "vietnamese, dumplings, food, meat, asian, dish, cuisine, chinese, dinner, rice, bowl, chopsticks, vegetable, bean, table, restaurant, oriental, plate, set, china, black, dim, above, assorted, dark, fry, noodles, party, salad, spring, wok, roll",
+     "duration": 28,
+     "query": "assorted sandwiches",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36006,
+     "url": "https://cdn.pixabay.com/video/2020/04/15/36006-409042491_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/15/36006-409042491_small.jpg",
+     "page": "https://pixabay.com/videos/id-36006/",
+     "tags": "hamburger, sandwich, burger, food, cheeseburger, meat, cheese, beef, bread, lunch, meal, fast, restaurant, grilled, bbq, tasty",
+     "duration": 12,
+     "query": "assorted sandwiches",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36007,
+     "url": "https://cdn.pixabay.com/video/2020/04/15/36007-409042493_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/15/36007-409042493_small.jpg",
+     "page": "https://pixabay.com/videos/id-36007/",
+     "tags": "hamburger, salad, burger, sandwich, food, meat, delicious, cheese, beef, bread, cheeseburger, grill, grilled, bbq, restaurant",
+     "duration": 12,
+     "query": "assorted sandwiches",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 357161,
+     "url": "https://cdn.pixabay.com/video/2026/06/08/357161_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/06/08/357161_small.jpg",
+     "page": "https://pixabay.com/videos/id-357161/",
+     "tags": "woman, model, fashion, modeling, kitchen, food, cooking, pizza, bread, tasty, eat, plate, delicious, eggs, pasta, sandwich",
+     "duration": 18,
+     "query": "sandwiches plate",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 254753,
+     "url": "https://cdn.pixabay.com/video/2025/01/26/254753_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/26/254753_small.jpg",
+     "page": "https://pixabay.com/videos/id-254753/",
+     "tags": "kitchen, plate, healthy, appetizers, pasta, sweet, organic, food",
+     "duration": 10,
+     "query": "sandwiches plate",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s03 L5",
+   "candidates": [
+    {
+     "pixabay_id": 120739,
+     "url": "https://cdn.pixabay.com/video/2022/06/19/120739-724673230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/19/120739-724673230_small.jpg",
+     "page": "https://pixabay.com/videos/id-120739/",
+     "tags": "lamb, farm animal, sheep, wool, animals, eating, nature, landscape, livestock, countryside",
+     "duration": 19,
+     "query": "man eating sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2104,
+     "url": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_small.jpg",
+     "page": "https://pixabay.com/videos/id-2104/",
+     "tags": "caterpillar, insect, danaus, gilippus, butterfly, calotropis, gigantea, pest, leaf, eating, animal, lilac",
+     "duration": 22,
+     "query": "man eating sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28785,
+     "url": "https://cdn.pixabay.com/video/2019/11/06/28785-372045664_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/06/28785-372045664_small.jpg",
+     "page": "https://pixabay.com/videos/id-28785/",
+     "tags": "nature, birds, rain, eating",
+     "duration": 15,
+     "query": "man eating sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 304418,
+     "url": "https://cdn.pixabay.com/video/2025/09/16/304418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/16/304418_small.jpg",
+     "page": "https://pixabay.com/videos/id-304418/",
+     "tags": "koala eating, koala, marsupial, cute, australian, koala eucalyptus, koala eating eucalyptus, koala gardens, kuranda",
+     "duration": 15,
+     "query": "woman eating sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47437,
+     "url": "https://cdn.pixabay.com/video/2020/08/17/47437-451297225_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/17/47437-451297225_small.jpg",
+     "page": "https://pixabay.com/videos/id-47437/",
+     "tags": "monkey, eating, lemur, nature, animal, eat, cute, primate, mammal",
+     "duration": 19,
+     "query": "woman eating sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2717,
+     "url": "https://cdn.pixabay.com/video/2016/04/05/2717-161687558_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/05/2717-161687558_small.jpg",
+     "page": "https://pixabay.com/videos/id-2717/",
+     "tags": "squirrel, head, grey squirrel, eating, feeding, bird feeder, wildlife, fur, nature, wild, brown, gray, grey, paws, rodent, ears, eyes, legs, mouth, seeds, sunflower, tree, cute, outdoors",
+     "duration": 25,
+     "query": "woman eating sandwich",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33256,
+     "url": "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_small.jpg",
+     "page": "https://pixabay.com/videos/id-33256/",
+     "tags": "pasta, food, pastas, eat, nutrition, spaghetti, noodles, italian, cooker, restaurant, lunch, tomato, italy, vegetarian, ingredient, carbs, delicious, recipes, yummy, healthy",
+     "duration": 10,
+     "query": "eating lunch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2642,
+     "url": "https://cdn.pixabay.com/video/2016/04/02/2642-161442838_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/02/2642-161442838_small.jpg",
+     "page": "https://pixabay.com/videos/id-2642/",
+     "tags": "cooking, lunch, kitchen, food, cook, meal, vegetables, dinnerware, dish, eat, healthy food, agriculture, closeup, vitamins, taste, tasty, nutrition, natural food, healthy eating, natural",
+     "duration": 22,
+     "query": "eating lunch",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s03 L7",
+   "candidates": [
+    {
+     "pixabay_id": 3152,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_small.jpg",
+     "page": "https://pixabay.com/videos/id-3152/",
+     "tags": "restaurant, wine glasses, wine, glass, drink, celebration, alcohol, dinner, table, romance, wineglass, beverage, luxury, romantic, anniversary, glasses, dining, food, people, taste, tasting, setting",
+     "duration": 30,
+     "query": "woman tasting food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1192,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_small.jpg",
+     "page": "https://pixabay.com/videos/id-1192/",
+     "tags": "restaurant, buffet, cuisine, dinner, lunch, food, dining, meal, delicious, restaurant food, fresh, service, banquet, dish, catering, tasty, gourmet, decorative, luxury, prepared, gourmet food, appetizer, 133411649",
+     "duration": 17,
+     "query": "woman tasting food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 5631,
+     "url": "https://cdn.pixabay.com/video/2016/09/22/5631-183849543_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/22/5631-183849543_small.jpg",
+     "page": "https://pixabay.com/videos/id-5631/",
+     "tags": "dog, drinking, pet, food, thirsty, animal, indoor",
+     "duration": 12,
+     "query": "woman tasting food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 167735,
+     "url": "https://cdn.pixabay.com/video/2023/06/18/167735-837429013_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/18/167735-837429013_small.jpg",
+     "page": "https://pixabay.com/videos/id-167735/",
+     "tags": "vegetables, vegan, hand, organic, food, 4k",
+     "duration": 31,
+     "query": "hand taking food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2859,
+     "url": "https://cdn.pixabay.com/video/2016/04/20/2859-163617349_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/20/2859-163617349_small.jpg",
+     "page": "https://pixabay.com/videos/id-2859/",
+     "tags": "road, travel, driving, cars, speed, street, race, taking over",
+     "duration": 7,
+     "query": "hand taking food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 240531,
+     "url": "https://cdn.pixabay.com/video/2024/11/09/240531_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_small.jpg",
+     "page": "https://pixabay.com/videos/id-240531/",
+     "tags": "bacon, pan, hot, belly bacon, meal, food, close up",
+     "duration": 7,
+     "query": "hand taking food",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11562,
+     "url": "https://cdn.pixabay.com/video/2017/08/25/11562-231234700_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/25/11562-231234700_small.jpg",
+     "page": "https://pixabay.com/videos/id-11562/",
+     "tags": "cooking, rice, dumplings, asian, chinese, recipe, bamboo, parcels, sticky rice, making, preparing, boiling, how to, kitchen, baking, steaming, recipes, people, demonstration, eating, dinning, snack, party, buffet",
+     "duration": 57,
+     "query": "people eating buffet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21115,
+     "url": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_small.jpg",
+     "page": "https://pixabay.com/videos/id-21115/",
+     "tags": "seoul, street, traffic, cars, speed, motorcycle, people, movement",
+     "duration": 6,
+     "query": "people eating buffet",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

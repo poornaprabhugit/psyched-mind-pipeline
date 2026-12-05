@@ -1,0 +1,607 @@
+{
+ "id": "v_s09",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s09 L1",
+   "candidates": [
+    {
+     "pixabay_id": 296296,
+     "url": "https://cdn.pixabay.com/video/2025/08/08/296296_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/08/296296_small.jpg",
+     "page": "https://pixabay.com/videos/id-296296/",
+     "tags": "moon, full moon, heaven, satellite, ache, harvest moon, clouds",
+     "duration": 21,
+     "query": "stomach ache woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 128118,
+     "url": "https://cdn.pixabay.com/video/2022/08/17/128118-740854486_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/17/128118-740854486_small.jpg",
+     "page": "https://pixabay.com/videos/id-128118/",
+     "tags": "full moon, moon, moonrise, night, night sky, ache, moonlight",
+     "duration": 32,
+     "query": "stomach ache woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 296294,
+     "url": "https://cdn.pixabay.com/video/2025/08/08/296294_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/08/296294_small.jpg",
+     "page": "https://pixabay.com/videos/id-296294/",
+     "tags": "moon, full moon, heaven, satellite, ache, harvest moon, clouds",
+     "duration": 16,
+     "query": "stomach ache woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 552,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_small.jpg",
+     "page": "https://pixabay.com/videos/id-552/",
+     "tags": "hands, support, marriage, love, romance, together, romantic, touch, fingers, husband, wife, man, woman, couple, gentle, holding hands, 124022428",
+     "duration": 4,
+     "query": "man holding belly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 136699,
+     "url": "https://cdn.pixabay.com/video/2022/10/27/136699-764817255_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/27/136699-764817255_small.jpg",
+     "page": "https://pixabay.com/videos/id-136699/",
+     "tags": "baby, pregnant, woman, belly, movement, motherhood, mom, child, family",
+     "duration": 60,
+     "query": "man holding belly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 79759,
+     "url": "https://cdn.pixabay.com/video/2021/07/01/79759-570129603_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/01/79759-570129603_small.jpg",
+     "page": "https://pixabay.com/videos/id-79759/",
+     "tags": "ammo, ammunition, barrel, bullet, charge, closeup, crime, double-barreled, gun, handgun, holding, hunter, load, man, metal, object, opening, outdoors, prepare, reload, reloading, rifle, shooting, shotgun, weapon",
+     "duration": 10,
+     "query": "man holding belly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138306,
+     "url": "https://cdn.pixabay.com/video/2022/11/09/138306-769163773_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/09/138306-769163773_small.jpg",
+     "page": "https://pixabay.com/videos/id-138306/",
+     "tags": "elephant, apple, trainer, zoo, zookeeper, eating, hungry, food, mammal, animal, mouth, fun, young",
+     "duration": 15,
+     "query": "hungry man kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213748,
+     "url": "https://cdn.pixabay.com/video/2024/05/26/213748_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/26/213748_small.jpg",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "tags": "egg, food, protein, breakfast, healthy, kitchen",
+     "duration": 10,
+     "query": "hungry man kitchen",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "s09 L2",
+   "candidates": [
+    {
+     "pixabay_id": 209896,
+     "url": "https://cdn.pixabay.com/video/2024/04/29/209896_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/29/209896_small.jpg",
+     "page": "https://pixabay.com/videos/id-209896/",
+     "tags": "woman, clothes, shop, retail store, casual, fashion, shopping",
+     "duration": 19,
+     "query": "woman shopping clothes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 209895,
+     "url": "https://cdn.pixabay.com/video/2024/04/29/209895_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/29/209895_small.jpg",
+     "page": "https://pixabay.com/videos/id-209895/",
+     "tags": "woman, clothes, store, retail store, style, fashion, shopping",
+     "duration": 19,
+     "query": "woman shopping clothes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1331,
+     "url": "https://cdn.pixabay.com/video/2015/11/11/1331-147084832_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/11/1331-147084832_small.jpg",
+     "page": "https://pixabay.com/videos/id-1331/",
+     "tags": "clothing, fashion, suit, male, collection, elegance, shopping, lifestyle, shop",
+     "duration": 26,
+     "query": "woman shopping clothes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46230,
+     "url": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_small.jpg",
+     "page": "https://pixabay.com/videos/id-46230/",
+     "tags": "cat, pet, animal, window, waiting, looking, white cat",
+     "duration": 7,
+     "query": "shop window looking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148501,
+     "url": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_small.jpg",
+     "page": "https://pixabay.com/videos/id-148501/",
+     "tags": "market, walking, shopping people, looking, verona, italy",
+     "duration": 14,
+     "query": "shop window looking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 206029,
+     "url": "https://cdn.pixabay.com/video/2024/03/29/206029_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/29/206029_small.jpg",
+     "page": "https://pixabay.com/videos/id-206029/",
+     "tags": "tailor, clothing, fashion designer, tailor shop",
+     "duration": 46,
+     "query": "shop window looking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43238,
+     "url": "https://cdn.pixabay.com/video/2020/06/27/43238-435970498_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/27/43238-435970498_small.jpg",
+     "page": "https://pixabay.com/videos/id-43238/",
+     "tags": "china, the poet, tea culture, read, read the poem, poetry clothes, poetry, tea, hanfu, poetry clothing, teapot, engraved poem, man, zen, metrical poetry, classical poetry, palindrome poems",
+     "duration": 46,
+     "query": "browsing clothing store",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140587,
+     "url": "https://cdn.pixabay.com/video/2022/11/26/140587-775389277_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/26/140587-775389277_small.jpg",
+     "page": "https://pixabay.com/videos/id-140587/",
+     "tags": "books, book store, library, reading, knowledge, education, learning, berkley",
+     "duration": 30,
+     "query": "browsing clothing store",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s09 L3",
+   "candidates": [
+    {
+     "pixabay_id": 13053,
+     "url": "https://cdn.pixabay.com/video/2017/11/22/13053-244747066_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/22/13053-244747066_small.jpg",
+     "page": "https://pixabay.com/videos/id-13053/",
+     "tags": "write, writing, calligraphy, letters, paper, lettering, old script, nostalgia, old paper, read, text, font, china, chinese, graphically, art",
+     "duration": 40,
+     "query": "paper clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38919,
+     "url": "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_small.jpg",
+     "page": "https://pixabay.com/videos/id-38919/",
+     "tags": "library, office, books, paper, business, work, to write, annotation",
+     "duration": 11,
+     "query": "paper clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207982,
+     "url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/14/207982_small.jpg",
+     "page": "https://pixabay.com/videos/id-207982/",
+     "tags": "book, paper, old, pages, antique, vintage, wood, retro, bible, literature, leather, object, civilization",
+     "duration": 7,
+     "query": "paper clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131989,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_small.jpg",
+     "page": "https://pixabay.com/videos/id-131989/",
+     "tags": "to write, to study, work, desk, office, feel, men, task, issue, student, school",
+     "duration": 19,
+     "query": "office supplies desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19454,
+     "url": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_small.jpg",
+     "page": "https://pixabay.com/videos/id-19454/",
+     "tags": "macbook, apple, macbook air, technology, mac, notebook, office, business, desk, computer, laptop",
+     "duration": 20,
+     "query": "office supplies desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46688,
+     "url": "https://cdn.pixabay.com/video/2020/08/08/46688-448489485_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/08/46688-448489485_small.jpg",
+     "page": "https://pixabay.com/videos/id-46688/",
+     "tags": "mouse, blue, illuminated, scroll, computer, technology, light, office, hardware, desk, workplace",
+     "duration": 19,
+     "query": "office supplies desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35266,
+     "url": "https://cdn.pixabay.com/video/2020/04/07/35266-407130741_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/07/35266-407130741_small.jpg",
+     "page": "https://pixabay.com/videos/id-35266/",
+     "tags": "corvette, car, racing car, red car, driving, countryside, drone, aerial, drone footage, drone video, drone clip, aerial footage, aerial video, co",
+     "duration": 7,
+     "query": "binder clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35259,
+     "url": "https://cdn.pixabay.com/video/2020/04/07/35259-407130709_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/07/35259-407130709_small.jpg",
+     "page": "https://pixabay.com/videos/id-35259/",
+     "tags": "milan, milano, italy, lombardy, urban, city, europe, european, drone, aerial, drone footage, drone video, drone clip, aerial footage, aerial video, roads, cars, traffic, summer, co",
+     "duration": 15,
+     "query": "binder clips",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s09 L4",
+   "candidates": [
+    {
+     "pixabay_id": 9081,
+     "url": "https://cdn.pixabay.com/video/2017/05/10/9081-217264504_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/05/10/9081-217264504_small.jpg",
+     "page": "https://pixabay.com/videos/id-9081/",
+     "tags": "origami, paper, bend, plane, isolated, close up, transport, bent, hand, time lapse",
+     "duration": 30,
+     "query": "handful paper clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41121,
+     "url": "https://cdn.pixabay.com/video/2020/06/04/41121-427876237_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/04/41121-427876237_small.jpg",
+     "page": "https://pixabay.com/videos/id-41121/",
+     "tags": "book, pencil, notebook, paper, document, education, diary, notes",
+     "duration": 13,
+     "query": "handful paper clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9082,
+     "url": "https://cdn.pixabay.com/video/2017/05/10/9082-217264517_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/05/10/9082-217264517_small.jpg",
+     "page": "https://pixabay.com/videos/id-9082/",
+     "tags": "origami, fold, paper, boat, transport, marine",
+     "duration": 30,
+     "query": "handful paper clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35005,
+     "url": "https://cdn.pixabay.com/video/2020/04/04/35005-405620753_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/04/35005-405620753_small.jpg",
+     "page": "https://pixabay.com/videos/id-35005/",
+     "tags": "hand sanitizer, sanitizer, hygiene, washing, hand",
+     "duration": 23,
+     "query": "hand grabbing clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33742,
+     "url": "https://cdn.pixabay.com/video/2020/03/15/33742-398256907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/15/33742-398256907_small.jpg",
+     "page": "https://pixabay.com/videos/id-33742/",
+     "tags": "wash your hands, water, soap, water tap, hygiene, hand, clean, hand washing, bathroom sink, coronavirus",
+     "duration": 32,
+     "query": "hand grabbing clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131615,
+     "url": "https://cdn.pixabay.com/video/2022/09/17/131615-750742396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/17/131615-750742396_small.jpg",
+     "page": "https://pixabay.com/videos/id-131615/",
+     "tags": "hand, field, grass, running through crops, relax, green, beautiful, nature",
+     "duration": 20,
+     "query": "hand grabbing clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44514,
+     "url": "https://cdn.pixabay.com/video/2020/07/12/44514-439384467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/12/44514-439384467_small.jpg",
+     "page": "https://pixabay.com/videos/id-44514/",
+     "tags": "abandoned, broken, collapse, daytime, debris, destroyed, empty, ruins, rundown, walls, waste, structure, old, building, garbage, trash, demolition, nobody, pile, stone, brick",
+     "duration": 14,
+     "query": "pile of clips",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44536,
+     "url": "https://cdn.pixabay.com/video/2020/07/12/44536-439384637_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/12/44536-439384637_small.jpg",
+     "page": "https://pixabay.com/videos/id-44536/",
+     "tags": "abandoned, broken, collapse, daytime, debris, destroyed, empty, rundown, waste, wall, structure, old, building, garbage, trash, demolition, nobody, pile, stone, brick, ruin",
+     "duration": 16,
+     "query": "pile of clips",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s09 L5",
+   "candidates": [
+    {
+     "pixabay_id": 272620,
+     "url": "https://cdn.pixabay.com/video/2025/04/17/272620_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/17/272620_small.jpg",
+     "page": "https://pixabay.com/videos/id-272620/",
+     "tags": "man, crying, discouraged, rejected, lost",
+     "duration": 15,
+     "query": "man shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216598,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216598_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216598_small.jpg",
+     "page": "https://pixabay.com/videos/id-216598/",
+     "tags": "man, coffee, pause, relaxation",
+     "duration": 17,
+     "query": "man shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21827,
+     "url": "https://cdn.pixabay.com/video/2019/03/07/21827-336300898_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/07/21827-336300898_small.jpg",
+     "page": "https://pixabay.com/videos/id-21827/",
+     "tags": "boy, jump, dance, man, person, dancing, play",
+     "duration": 6,
+     "query": "man shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45286,
+     "url": "https://cdn.pixabay.com/video/2020/07/22/45286-442643079_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/22/45286-442643079_small.jpg",
+     "page": "https://pixabay.com/videos/id-45286/",
+     "tags": "yawn, woman, relax, back, shoulder, ache, pain, disease, bone, spine, healthy, morning, wake, stress, exercise, joint, model, girl, portrait, pose, human, young, beauty, beautiful",
+     "duration": 21,
+     "query": "woman shrugs shoulders",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, flowers, plants, field, garden, nature, gardening, petals, floral, flora, blossom, blooming, fresh, spring, park, outdoors",
+     "duration": 13,
+     "query": "woman shrugs shoulders",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 275498,
+     "url": "https://cdn.pixabay.com/video/2025/04/29/275498_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/29/275498_small.jpg",
+     "page": "https://pixabay.com/videos/id-275498/",
+     "tags": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, lifestyle, urban, extreme, skateboarder, board",
+     "duration": 13,
+     "query": "woman shrugs shoulders",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 377601,
+     "url": "https://cdn.pixabay.com/video/2026/09/19/377601_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/19/377601_small.jpg",
+     "page": "https://pixabay.com/videos/id-377601/",
+     "tags": "women, vietnam, feminism, friends, nature, computer, business, office, laptop, work, working, writing, man, study, technology, desk, typing, coffee, meeting",
+     "duration": 20,
+     "query": "bored man desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31806,
+     "url": "https://cdn.pixabay.com/video/2020/01/31/31806-388997519_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/31/31806-388997519_small.jpg",
+     "page": "https://pixabay.com/videos/id-31806/",
+     "tags": "keyboard, computer, laptop, desk, light, blue, lighting, gaming, workplace",
+     "duration": 12,
+     "query": "bored man desk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s09 L6",
+   "candidates": [
+    {
+     "pixabay_id": 275107,
+     "url": "https://cdn.pixabay.com/video/2025/04/27/275107_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/27/275107_small.jpg",
+     "page": "https://pixabay.com/videos/id-275107/",
+     "tags": "road, highway, street, countryside, roadside, travel, footpath, india, delhi, local, crowd, people, cart, shopping, market, fruits, fresh, organic, mint, peppermint, shiva, juice, drink, smoothie",
+     "duration": 6,
+     "query": "shopping cart filling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57770,
+     "url": "https://cdn.pixabay.com/video/2020/11/29/57770-486809739_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/29/57770-486809739_small.jpg",
+     "page": "https://pixabay.com/videos/id-57770/",
+     "tags": "chinatown, street market, chinese, shopping street, traditional, colorful streets, shopping",
+     "duration": 13,
+     "query": "shopping cart filling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 134,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/134-135736963_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/134-135736963_small.jpg",
+     "page": "https://pixabay.com/videos/id-134/",
+     "tags": "espresso, coffee, ristretto, hot beverage, cup, cappuccino, drink, glass, cafe, relax, brown, machine, filling",
+     "duration": 17,
+     "query": "shopping cart filling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11253,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11253-229053638_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11253-229053638_small.jpg",
+     "page": "https://pixabay.com/videos/id-11253/",
+     "tags": "book, shelf, inserting, library, literature, education, bookshelf, study, knowledge, read, bookcase, hand, male, placing, setting",
+     "duration": 7,
+     "query": "hand reaching shelf",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11254,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_small.jpg",
+     "page": "https://pixabay.com/videos/id-11254/",
+     "tags": "bookshelf, book, library, education, knowledge, literature, shelf, textbook, bookstore, read, bookcase, studying, row, hand, male, man, setting, putting back",
+     "duration": 8,
+     "query": "hand reaching shelf",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129422,
+     "url": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_small.jpg",
+     "page": "https://pixabay.com/videos/id-129422/",
+     "tags": "hand, help, company partner, modern style, offer friendship, partnership agreement, peace negotiations, beautiful wallpaper, polite reaching, positive, professional respect, society occupation, staff acquaintance, student hire, success arrangement, successful business, support representative, team communication, trust gesture, background, support, kindness",
+     "duration": 8,
+     "query": "hand reaching shelf",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 177138,
+     "url": "https://cdn.pixabay.com/video/2023/08/22/177138-856941940_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/22/177138-856941940_small.jpg",
+     "page": "https://pixabay.com/videos/id-177138/",
+     "tags": "flowers, pansy, blossom, bloom, hanging basket, basket, nature",
+     "duration": 25,
+     "query": "woman shopping basket",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126181,
+     "url": "https://cdn.pixabay.com/video/2022/07/31/126181-735667227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/31/126181-735667227_small.jpg",
+     "page": "https://pixabay.com/videos/id-126181/",
+     "tags": "cape basket, raindrop, plant, rain, blossom, bloom, flower",
+     "duration": 47,
+     "query": "woman shopping basket",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "s09 L8",
+   "candidates": [
+    {
+     "pixabay_id": 11616,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11616-231571907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11616-231571907_small.jpg",
+     "page": "https://pixabay.com/videos/id-11616/",
+     "tags": "cooking, honey, pork, meat, belly pork, food, sweet, kitchen, fresh, cuisine, homemade, ingredient, eating, meal, traditional, tasty, nutrition, cha",
+     "duration": 55,
+     "query": "hand on belly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253475,
+     "url": "https://cdn.pixabay.com/video/2025/01/19/253475_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/19/253475_small.jpg",
+     "page": "https://pixabay.com/videos/id-253475/",
+     "tags": "sunrise, fog, mist, fog ceiling, nature, landscape, on the wisenberg",
+     "duration": 30,
+     "query": "hand on belly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11708,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11708-231759009_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11708-231759009_small.jpg",
+     "page": "https://pixabay.com/videos/id-11708/",
+     "tags": "stir fried, belly pork, pork, belly, food, cuisine, delicious, fried, plate, vegetable, lunch, meal, spicy, meat, stir, fresh, chili, thai, garlic, pepper, crispy, oriental, rice, roasted, fat, chinese, dish, restaurant, sauce, hot, red, slice, thailand, cooked, gourmet, dinner, cook, green, cooking, asian",
+     "duration": 26,
+     "query": "hand on belly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4040,
+     "url": "https://cdn.pixabay.com/video/2016/07/27/4040-176748903_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/27/4040-176748903_small.jpg",
+     "page": "https://pixabay.com/videos/id-4040/",
+     "tags": "stomach band surgery, surgery, obese, gastric, weight, obesity, stomach, health, fat, care, medical, band, doctor, overweight, wound, loss, treatment, sterile, lap, injection, food, abdomen, illness, hand, cure, procedure, scar, instrument, control, diet, epidemic, equipment, fluid, healthcare, bariatric, nutrition, banding, needle",
+     "duration": 27,
+     "query": "woman touching stomach",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 421,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_small.jpg",
+     "page": "https://pixabay.com/videos/id-421/",
+     "tags": "hands, wedding, bride, touching, wedding ring, marriage, love, couple, romance, romantic, holding hands, together, bound, promise, groom, husband, wife, loving, 133157334",
+     "duration": 5,
+     "query": "woman touching stomach",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4037,
+     "url": "https://cdn.pixabay.com/video/2016/07/27/4037-176748881_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/27/4037-176748881_small.jpg",
+     "page": "https://pixabay.com/videos/id-4037/",
+     "tags": "stomach surgery, medical, body, health, belly, woman, care, plastic, slim, skin, diet, waist, medicine, cellulite, girl, abdomen, fat, fitness, people, sport, female, weight, hips, liposuction, white, dieting, slender, removal, human, underwear, young, correction, operation, healthcare",
+     "duration": 17,
+     "query": "woman touching stomach",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 169589,
+     "url": "https://cdn.pixabay.com/video/2023/07/01/169589-841557039_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/01/169589-841557039_small.jpg",
+     "page": "https://pixabay.com/videos/id-169589/",
+     "tags": "woman, pregnant, pregnant woman, baby",
+     "duration": 20,
+     "query": "hungry woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38909,
+     "url": "https://cdn.pixabay.com/video/2020/05/12/38909-418897579_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/12/38909-418897579_small.jpg",
+     "page": "https://pixabay.com/videos/id-38909/",
+     "tags": "woman, sunset, nature, sunrise, wind, hair",
+     "duration": 29,
+     "query": "hungry woman",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

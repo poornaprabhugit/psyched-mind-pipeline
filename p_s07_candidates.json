@@ -1,0 +1,521 @@
+{
+ "id": "p_s07",
+ "lines": [
+  {
+   "n": 3,
+   "text": "s07 L3",
+   "candidates": [
+    {
+     "pixabay_id": 1082511,
+     "url": "https://pixabay.com/get/g1889e3823bca4a5edd5a1ba87c86127a3463877049f9368c451a81f7cfe898d3d11518a6b0da66e8737eee2e92c14b35779787eb8ee925def494df5da1bdb4d3_1280.jpg",
+     "thumb": "https://pixabay.com/get/gec4728890e0963f91f168e67206537bc524f760458ddc4cb53db490ed84f84009f638ff1eb5a0a4a0cf6312dfbbc98a94976c891599f5aa71892ab2a6ddba032_640.jpg",
+     "page": "https://pixabay.com/photos/winter-wonderland-red-snow-cold-1082511/",
+     "tags": "winter wonderland, nature, red, snow, cold, season, christmas, white, snowflake, little girl, december, holiday, winter",
+     "duration": 0,
+     "query": "child receiving gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2931287,
+     "url": "https://pixabay.com/get/g1859e0298c7adca0a9e335a9438e5221ed251e32b67b9527f9d315d73f9c329f15f133066e9a881a500fbf825392ea2272a5e1ca4a3f39a57e8e2238944bc19c_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga4b39556a348853c5aec5d38b8502c05670dd1822c7e9fdb8e60431bab0c3e1994c12027e7fe42fda94ad3c185749a77c56390d156c7bdc98bb24917132ea98a_640.jpg",
+     "page": "https://pixabay.com/photos/christmas-wallpaper-girl-gift-2931287/",
+     "tags": "christmas wallpaper, girl, gift, presents, christmas, xmas, kids, holiday, christmas tree, sitting",
+     "duration": 0,
+     "query": "child receiving gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 618879,
+     "url": "https://pixabay.com/get/ga2334e2d697af8ad25c5b64461e7113ee569fdfbc19bfc38963f21c65b2ee5ff1974033b805bbeba3e50c5b9fa6a971b8c18c02d27a2915a24b189893f2db9f1_1280.jpg",
+     "thumb": "https://pixabay.com/get/g467e96824f5b85e7fb68fed4c9a102df58f431501fb312e37dee6199d0af8cb24815a0dbedf925fd78e50a5a8534de97_640.jpg",
+     "page": "https://pixabay.com/photos/valentines-day-little-boy-snow-618879/",
+     "tags": "valentine's day, little boy, snow, winter, heart, gift, surprise, boy, snowy, footprints, winter clothes, nature, winter clothing, walk, walking",
+     "duration": 0,
+     "query": "child receiving gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10531368,
+     "url": "https://pixabay.com/get/g35429294d464222dc7fa018476b0585c1501a57c1d77480be33ad24d8f1eaeba4c63618121cba5b323606f7b63b3cf2f60c3bc3ce74068dc57f1c5aab39c600e_1280.jpg",
+     "thumb": "https://pixabay.com/get/g22673f7be8a5c28c6268738fe2174200cdce0d182b31f59db495bcf7676b92c12ee896c81caceab7ca50964bb6530c841a94270fa1d728d7a6c1d5babdc8c78a_640.jpg",
+     "page": "https://pixabay.com/photos/love-hand-children-family-newborn-10531368/",
+     "tags": "love, hand, children, family, newborn, baby, gentle, care, relationship, touch, support, parent, cute, motherhood, emotions, connection, sensitive, warmth, protection, ancestor, bond",
+     "duration": 0,
+     "query": "mother gives child gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6935336,
+     "url": "https://pixabay.com/get/g0750fa5ef975cf9883a9c26c47c82eada6b57479b3411abb4078e41cae390c00038a68c096a815a7e05f3f9c2afa5cd4ec8e9ca1591aed1876c4545ae9079ec2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1d083c66149ad2d7361e76c3529e3870d8eb3820cbfdbab22c6e7f3fb0662b103ddc34d3bf5efa56efa3aa8c751d2324d8e026473f1152a2d3c87a8056641ce3_640.jpg",
+     "page": "https://pixabay.com/photos/mother-daughter-kiss-parent-child-6935336/",
+     "tags": "mother, daughter, happy mothers day, kiss, parent, child, people, family, love, closeup, mom, mum",
+     "duration": 0,
+     "query": "mother gives child gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10531385,
+     "url": "https://pixabay.com/get/gdc2439248c2b6e45d87b0c96682a23e21bc6c2c8b17bcb59d7c6022cea3c9eefc21aa4981ec8798c5521460160db73114424ec1e3003bc3cee2f5b0aa20615e2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6772dec78c13e8167b93d674aa540a00676c8b2d4143c37fb956e10e50143df4ca564ec10e56dc60a14027fde0db9644ea2db00554b8fcb8cc5a6389693acbe9_640.jpg",
+     "page": "https://pixabay.com/photos/family-nature-forest-walk-10531385/",
+     "tags": "family, nature, forest, walk, mother and child, hiking, green, road, exploration, wild, outdoors, playground, calm, adventure, forest trail, october, autumn, children, play",
+     "duration": 0,
+     "query": "mother gives child gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4098726,
+     "url": "https://pixabay.com/get/g1960ef5ceaa767482108308a31160180904413ff0c1a2c214bbb820707636eabdd4005078594b42fb4990010d125064dbb31f9d96f38bcf541ee239bd5d62efe_1280.jpg",
+     "thumb": "https://pixabay.com/get/gdc20dfc1e63887ba6c703084e697c763bb82ac381380f58fc224c60a48bbc08aeb7795a49ac61c01c442babd2e67b62b2ae60cea6a5a8fe1d7fc3587d6c8fd82_640.jpg",
+     "page": "https://pixabay.com/photos/daisies-spring-took-baby-handle-4098726/",
+     "tags": "daisies, spring, took, baby handle, nature, pink, fresh, took, took, took, took, took",
+     "duration": 0,
+     "query": "kid holding present",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 667951,
+     "url": "https://pixabay.com/get/gb17903dff3e1d3477d2aa811351a2b2b8f385433f5b6d2dbcfd2e8258c7b75aa92f6812eae3b2920d6a6f55002303483d9291fc702d84913bf8c4331c2d7b2a7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g33abcddba14329017b4623dea0146da43c6eb046faefc408f2d135cd417b6e972bf0a646c33573e28fa4ad0e4886fcc0_640.jpg",
+     "page": "https://pixabay.com/photos/flower-hand-child-mother-nature-667951/",
+     "tags": "flower, hand, child, mother, nature, white, female, floral, beautiful flowers, young, happy mothers day, flower wallpaper, flower background, pink, human, summer, spring, cute, girl, love, affection",
+     "duration": 0,
+     "query": "kid holding present",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s07 L4",
+   "candidates": [
+    {
+     "pixabay_id": 7675172,
+     "url": "https://pixabay.com/get/g00f9827e6abc65767389ffbdd519df009ad4069d923dd94cd9c4f70d4279931118da825666cda0f276e1b5be31ca439dd11ca8014369e96921ec7e37dab2970f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g198e45238da989d9935e599c8692b4e92d5c9d99dadecd24f6c2cfbc72d1b26c0eaad74c431523b36a0a3cba477b5620aa556a88d40a075174edeba9eaf3e6fe_640.jpg",
+     "page": "https://pixabay.com/photos/christmas-magic-gift-present-light-7675172/",
+     "tags": "christmas, magic, gift, present, light, little girl, child, opening presents, opening gift",
+     "duration": 0,
+     "query": "child opening present",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3485296,
+     "url": "https://pixabay.com/get/gf4d62a12ebde0bb3e02b6a849f67f0bd720244c4c156b2e455f8cce998fb905a9483c136659ffe922e10d947bd74e7b66e21cd9cdfb7ea74b4f53c0a0a0b53f7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g42f2ac28d2cab2b717caf9be6ff07a9a7253ac2f674561e403b0502f6a5b81b2f7d2928c3deb35db98a2d0958858a2c0c1a357738a4e10139ff96030c06c05ac_640.jpg",
+     "page": "https://pixabay.com/photos/christmas-gift-christmas-tree-3485296/",
+     "tags": "christmas, gift, christmas tree, holiday, new year, surprise, box, congratulation, winter, package, christmas gift, spruce, lights, baby, astonishment, light, secret, sacrament, boy, december, night, cosiness, happiness",
+     "duration": 0,
+     "query": "child opening present",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2947257,
+     "url": "https://pixabay.com/get/gabc8d0c0ecb9b4314db42e7981b33f7e075e8ffdac7ecb13d040a146d1513733b937b2e2b6aca359be7a766ad6c1e91595bd03d140655196eea1536092c1cc77_1280.jpg",
+     "thumb": "https://pixabay.com/get/gba4fb7f70d219bc0c6757eecfc3f856e23e0e81038d6c201bbc50947cc5266fcc46754d42db5aefe002bbca7e59dbd5e26b45399f6a8983cf51056c90527f6e2_640.jpg",
+     "page": "https://pixabay.com/photos/christmas-gifts-gift-bag-bag-red-2947257/",
+     "tags": "christmas, nature, gifts, gift bag, bag, red, surprise, packed, christmas greeting, christmas sack, christmas time, snow, winter, wintertime, bokeh lights, christmas presents, christmas gifts, christmas background",
+     "duration": 0,
+     "query": "child opening present",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1188508,
+     "url": "https://pixabay.com/get/g139eba400369cad4a35819ba0e87fd00ed7132a835449a1e1f6bb1de8f7101974cd0cc6779260a43b15495bba4bce72c282e139f86b81471a7a7de9c81a556b2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g66605f11c7647d5dc5039d67b5ab27ff1c4c90cd767f020679b597ec29f3d97d0665fd1401f15da6401136bd629b472070089023247929b65c96df9d1a85050e_640.jpg",
+     "page": "https://pixabay.com/photos/female-girl-winter-cap-gloves-1188508/",
+     "tags": "female, girl, winter, cap, gloves, face, portrait, close up, winter clothes, winter clothing, excited, surprised, expression, facial expression, emotion, cheerful, excited, excited, excited, excited, surprised, surprised, surprised, surprised, surprised",
+     "duration": 0,
+     "query": "surprised happy child",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 388652,
+     "url": "https://pixabay.com/get/gdc0211e3e01d6a705a1ddd80275023fea8b932c4c6b8ebfea5b96727bc54623dbaa487b88082dc5b67c0152a29e506b19a04e82a219f9d318398abd80c24fd10_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd77e36c107f33f313d0d06cbeff9553f73bdfd0d1c11f1e570c530fa9437913c074d33a86a9bd25c3ca06f931503cd83_640.jpg",
+     "page": "https://pixabay.com/photos/girl-child-astonished-surprised-388652/",
+     "tags": "girl, child, astonished, surprised, joy, portrait, person, eyes, look, black portrait, black eye, black surprise, child, astonished, astonished, astonished, surprised, surprised, surprised, surprised, surprised",
+     "duration": 0,
+     "query": "surprised happy child",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2003849,
+     "url": "https://pixabay.com/get/ge894c70557b58cc118b91f0e72ce121cb8e0ebee302d3169a3379c2d9bc0bf1411e39608eb431394fad6cf2361bed40a3aa5088d5f055eedd73b3787c6dbb7f6_1280.jpg",
+     "thumb": "https://pixabay.com/get/g31ae08349fc46d204db722f44ae47377fbe3d2176b8826696f3c26a0a94198e6284a25efda3cb5b0ddc84feb8438cacc9f4ea75b37fbcfe37fd9da79971526ce_640.jpg",
+     "page": "https://pixabay.com/photos/kid-cute-gripe-naughty-funny-rant-2003849/",
+     "tags": "kid, cute, gripe, naughty, funny, rant, little boy, child, gripe, naughty, naughty, naughty, naughty, rant, rant, rant, rant, rant",
+     "duration": 0,
+     "query": "surprised happy child",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 402199,
+     "url": "https://pixabay.com/get/gcc616111f0f0136289df7bf0adcc66f52fb0155460f27ea7cbdd77a3a73d319f76ae2a295b34db84a3c1164efdc880083633965f03b1006ebe0460904ca67966_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb124d1030a42d1d500d429221821f8c30f1162cbaabf9ac266f4db5a17c89a3dad2dd237188bb6945bbf56ff2e07a7ac_640.jpg",
+     "page": "https://pixabay.com/photos/gift-packaging-ribbon-christmas-402199/",
+     "tags": "gift, packaging, ribbon, christmas, give away, date of birth, parcel, decoration, give a gift, christmas shopping, rich, wishes, pleasure, wrapped up, hand, hands, wrap up, wrapping paper, fixed, celebration, gift, gift, gift, gift, gift, christmas, give away, give away, give away, parcel, parcel, parcel, christmas shopping, christmas shopping, christmas shopping, wrap up, wrapping paper, wrapping paper",
+     "duration": 0,
+     "query": "kid unwrapping gift",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6859710,
+     "url": "https://pixabay.com/get/g8b4dd59e4220d1a78b3168835b1b789d7875fcde47af2e8fbaf7ea58ea553957fa11faf37b98e7826abe07148e1b3beb2df00e6f91fb315eb7e7ee81b0db7596_1280.jpg",
+     "thumb": "https://pixabay.com/get/g60e7d7f1ae2733ac296ade083385cd601dcaa0655afaa8f27dd563a5a4ec3e3fde28e410d12461bc2570749c50f3ebad2c88906fae9e80a9714c029f1ad6ad83_640.jpg",
+     "page": "https://pixabay.com/photos/woman-model-portrait-gift-dress-6859710/",
+     "tags": "woman, model, portrait, gift, dress, pose, style, christmas, fashion, posing, young woman, girl, modeling, female, woman portrait, gift, gift, christmas, christmas, christmas, christmas, christmas",
+     "duration": 0,
+     "query": "kid unwrapping gift",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s07 L5",
+   "candidates": [
+    {
+     "pixabay_id": 2755487,
+     "url": "https://pixabay.com/get/gc344d67caa1c4d70f065f04e05293a4d0db936520210a530389550eaadc59cd1b433ccbc8c033d27e1c63bdf1bcc4591ab195dfe86f63eabff6962bb2c7e5d32_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfd8e278ef5eb9409853e292e3054fa4c98a2b4812e036489cd834f6a8c2489d1733700ddf039b32b054c49293becdbf9d8084b441a69e4c54e1104212d707aa0_640.jpg",
+     "page": "https://pixabay.com/photos/girl-drawing-camping-tree-nature-2755487/",
+     "tags": "girl, drawing, camping, tree, nature, kid, paint, artist, childhood, creative, creativity, female, young, little, playing, camping, camping, camping, camping, camping",
+     "duration": 0,
+     "query": "child drawing alone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3348811,
+     "url": "https://pixabay.com/get/g7cc0a7dcaef0a7e00028463872b30bd6cae566816966615936ff2c67b86090f57cbbe766b91943ca704412d4789794a8b4df2d9287d503270cc8aa676555f347_1280.jpg",
+     "thumb": "https://pixabay.com/get/g815699c5b7028c654469d86b1852e2d6def67625c06d60bd103d60c984b717a20127cea3d613b808faca656d3a7a8c1a6119c6e025550a674e54806ec0601a3a_640.jpg",
+     "page": "https://pixabay.com/photos/abandoned-house-indoors-room-wall-3348811/",
+     "tags": "abandoned, house, indoors, room, wall, people, young, girl, child, female, daughter, alone, sorrow, sympathy, neglected, mistreated, pain, helpless, angel, watching, home, disused, run down, dirty, unhygienic, apartment, interior, teddy bear, crayons, drawing, sun light, sun rays, dust, damp, brown alone, brown pain, brown running, brown run, brown angel, brown drawing, sorrow, sympathy, sympathy, sympathy, sympathy, sympathy, helpless, helpless, run down",
+     "duration": 0,
+     "query": "child drawing alone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 447701,
+     "url": "https://pixabay.com/get/gefc8b53480277a1a7f39c94ccb43c816885bf0087b503ab169eaeecbd765d961cd2e2dd78728ad31b46b40d154ff17d84b3448e52610bdee12d1230ba73b2e71_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc11340c51f446ff0387a335887a341948a0dead73af96b419ade9c8b59c7466ff7621eda72f4d1afd41f40cf5bf4d104_640.jpg",
+     "page": "https://pixabay.com/photos/girl-walking-teddy-bear-child-walk-447701/",
+     "tags": "girl, walking, teddy bear, child, walk, female, young, road, rural, animal, toy, sad girl, nature, childhood, black and white, sad, alone, monochrome",
+     "duration": 0,
+     "query": "child drawing alone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 865116,
+     "url": "https://pixabay.com/get/gd466a841c1d71003efb191324e77c8ea3dabc5f7be9fbc199616c06b30a1f039dde55b33c400bdebbb28e33442d5f43a85d2a2ff153204aa07261fb7d016c7f0_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfd3e1889e59bcd441e8026315a701950699492ae11d5858f04262a4c936a718caf964e6f483e7a56af4d31ffbf0150ce_640.jpg",
+     "page": "https://pixabay.com/photos/child-kid-play-study-color-learn-865116/",
+     "tags": "child, kid, play, study, color, learn, knowledge, creativity, achieve, daughter, girl, children, creative, education, draw, write, study, study, children, children, education, education, education, education, education",
+     "duration": 0,
+     "query": "girl coloring paper",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9013294,
+     "url": "https://pixabay.com/get/ge149346d75969c9be17a9b875eb4890d803709d7a3a97dff6208076d32197f7d06f66aec71afe18bd4d63bb1fb24890ab8cee5dcc654874348a497d2f0155636_1280.jpg",
+     "thumb": "https://pixabay.com/get/g86462ce8afba6ae9a4c5a3a36abea45cf28f36e533858cef0ddea6a765efe09b541dd7fdb9f5394e48a146f7d93c43b0b1ab58b9ee3be27fe4cdad523546237c_640.jpg",
+     "page": "https://pixabay.com/photos/children-playing-kids-girls-9013294/",
+     "tags": "children, playing, kids, girls, together, coloring book, recreation, outdoors, street, happiness, childhood, toddlers",
+     "duration": 0,
+     "query": "girl coloring paper",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1639351,
+     "url": "https://pixabay.com/get/g4d5e60ee7f96ce8593c3c29a56349b4e86c2f67a29daae188d41282d6da079b4e97256a9ed48657c3e1016987e75b1f7b292fbc7de1ddd4b0d5370adcb0c2f9b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3e1612306be0b51e4bdf243aeddcee5f6aa946e2ca19e38bd6e16f57c44a8fa7ffba7a7a885566926d4c0e2ac261bc6fbe301da968d5ff09ef7f24785acb959c_640.jpg",
+     "page": "https://pixabay.com/photos/kids-playing-writing-drawing-1639351/",
+     "tags": "kids, playing, writing, drawing, carpet, colors, happy, child, boy, childhood, children, girl, play, happiness, people, joy, fun, small, friends, family, lifestyle, children playing, friendship, gray happy, gray writing, gray color, gray drawing, gray happiness, gray fun, gray friendship, carpet, carpet, carpet, carpet, carpet, children, children, children, children playing, children playing, children playing",
+     "duration": 0,
+     "query": "girl coloring paper",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10544569,
+     "url": "https://pixabay.com/get/gcb048312e4bf9647d2c2ca6264e06ec49948364a185c4e3462ea0c2ff62e947efb750efb2cfaded13ae010addf18b5dba3ba0b47e45816cc415a3711718ce5c9_1280.jpg",
+     "thumb": "https://pixabay.com/get/gee391f94c160ef773dcd13cb9a4b1a559c235290db168c0a999f8458d0ab26fcd2d38bcffdf93ee45367a60b06d2fab192eacf17b80c5b28807e9b0025648524_640.jpg",
+     "page": "https://pixabay.com/photos/crayons-watercolors-scissors-10544569/",
+     "tags": "crayons, watercolors, scissors, paintbrush, glue stick, crafts, art supplies, children's art, pastel colors, creativity, school supplies, artist's supplies, craft tools, rainbow colors, kids crafts, art education, color palette, fun, home diy projects",
+     "duration": 0,
+     "query": "kid with crayons",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2605810,
+     "url": "https://pixabay.com/get/gec8d0cb0e7a0fd7b4d3d502866ea03bea698db95789f14e0b0ca7f3bb2395bf2261f94e6e2669ea24393d9acf74525cabe3a41fcbd5d1fb0de6db23f0099f05f_1280.jpg",
+     "thumb": "https://pixabay.com/get/gabff10ad8ddfeb7c3efc47a6d9dc9e6fbbabf968fc3479ebc9225336801e12c38d4a06311d70b831f1a2fa98ac5ad936fce0616010665e542f5eae71541966b2_640.jpg",
+     "page": "https://pixabay.com/photos/kid-child-baby-colored-pencil-2605810/",
+     "tags": "kid, child, baby, colored pencil, color, drawing book, hands, bracelet, art, drawing book, drawing book, drawing book, drawing book, drawing book, bracelet, bracelet, bracelet, bracelet, bracelet",
+     "duration": 0,
+     "query": "kid with crayons",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s07 L6",
+   "candidates": [
+    {
+     "pixabay_id": 1842293,
+     "url": "https://pixabay.com/get/g9826b8144ec871d4eb172a818eb2af7bf2da38f02069ee6c417a8a32b0d492f332b3fd4b91869e492f01c1ecac4835866b528b66b61d57aebc16e48821387024_1280.jpg",
+     "thumb": "https://pixabay.com/get/g91ef1b00c25ceab3b7f62b1c0711713b81c1b93daedd139b709ab84efa043844dc0909cbd316cd1fde4446731bb1c756aa4ed63f560216f9237565097271ce7d_640.jpg",
+     "page": "https://pixabay.com/photos/baby-playing-toy-cars-toys-toddler-1842293/",
+     "tags": "baby, playing, toy cars, toys, toddler, child, kid, play, childhood, portrait, baby, playing, toy cars, toys, toys, toys, toys, toys",
+     "duration": 0,
+     "query": "child playing toys",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 818459,
+     "url": "https://pixabay.com/get/gd805bead824f5b3a64a2747204c55fe55c99f93e4d4b5c0ced16a978552f6128dd9b11e0ab4bfc09f5b1e06f38e2f1213a52be0617dd76bcc614bd941c384260_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf62446a8a81fed03f38fe634d6f346837f433cd00663368d0f54daf136d9611351cf9304c4161b9e6631731a452f586c_640.jpg",
+     "page": "https://pixabay.com/photos/music-kids-children-play-xylophone-818459/",
+     "tags": "music, kids, children, play, xylophone, tambourine, happy, conduct, percussion, musical, boy, child, fun, instrument, musician, little, sound, playing, toy, band, toddler, sitting, baby, music, music, music, children, children, child, baby, baby, baby, baby, baby",
+     "duration": 0,
+     "query": "child playing toys",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6053037,
+     "url": "https://pixabay.com/get/g2ae3e6af1ab449759e57df29d57d0df7ad2378f44d4995b15140f4ef66344b98b3a1f98a637439299f1b1089e55547cc8d865a1cba2268a5654ee57e675e2bbc_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6ee4801fa3c5efc5281726693c1eef1a16f485e56d0827399c546551677c6f373d19be6d39c788b054a3fd1c2a2b772a14949877504881772fdc95cddd17fb51_640.jpg",
+     "page": "https://pixabay.com/photos/girl-kid-play-car-lawn-yellow-6053037/",
+     "tags": "girl, kid, play, car, lawn, yellow, child, young, person, childhood, happiness, car wallpapers, playful, outdoors, portrait",
+     "duration": 0,
+     "query": "child playing toys",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1695546,
+     "url": "https://pixabay.com/get/gee6fdf9e7e32d2a7250a925ab21f8b5586a259bad05be5d0dc7d6fbdb2d78d4d916c29ab6605da79d4abeb494764355ebfdd691c370f12ec3ba962aa01375e8a_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1adec92866457eafa3f7d3abe36f5e2c0d86f89305d8f4e0ef609dd514bf7e668d16ab4ad5dd4502a67db3f227241b7b5faab1ee36d8f38c4901db6bced5b25f_640.jpg",
+     "page": "https://pixabay.com/photos/child-to-play-cow-miniature-1695546/",
+     "tags": "child, nature, to play, cow, miniature, children, toy, game, happy, multicoloured, curious, boy, building blocks, children's toys, animal, agriculture, farm yard, duplo, lego",
+     "duration": 0,
+     "query": "kid building blocks",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3116204,
+     "url": "https://pixabay.com/get/g14d12cdb5ce06342b800437274077503089977bf3b1e2b91d6ceb4aac8125eb7f9c42628bfc85b54ec89020534be0560487d2bd54c975549797c7302afa53dc3_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4bf33553c0c0e12dcc72fd2d9608c5d613c991559445d9d0f69e1fe76d57d586488e0e3859cdd8cbfc3d221340d1463eb2dbd3cd9eae84ccdd21226774eb67f0_640.jpg",
+     "page": "https://pixabay.com/photos/construction-set-plastic-toy-child-3116204/",
+     "tags": "construction set, plastic, toy, child, play, color, colorful, colorful toys, childhood, for children, creativity, toys",
+     "duration": 0,
+     "query": "kid building blocks",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3369574,
+     "url": "https://pixabay.com/get/g6292ed4f00c52e0d8cf044782f93ae8a2c05cf2da65f8af7b10e4e34f8c58fcd6badc8f809983bad30dc56ac7a652e21f3fc2c6c33a6c1a04a275db99ee697c8_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga37b46c6a9410435cb96adb9bb2eac0e68321e0fa631b2ad0c4dd8a61019026c33882f4623f36247a7ef809d843495d1939add00796bc31a16fd167a16dfbb7b_640.jpg",
+     "page": "https://pixabay.com/photos/team-industry-machine-toy-3369574/",
+     "tags": "team, industry, machine, toy",
+     "duration": 0,
+     "query": "kid building blocks",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 822803,
+     "url": "https://pixabay.com/get/g01248187e7df380519df08fd230a4fdb3453778348f5d1a94021dfe50e24624f884e6258b298571bea9282ab2b2c9c628be9dc7f4aebbbbc97da155a6cfb3dbe_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc12b7b5a9b6d9141d5316da3b4276fe34f2c78a6ef53f928cad511ed5edbc012244270fbe178a3e30568e8e4b009d16b_640.jpg",
+     "page": "https://pixabay.com/photos/person-human-child-girl-blond-822803/",
+     "tags": "person, human, child, girl, blond, guitar, make music, play guitar, music, outdoors, nature, portrait, human, guitar, guitar, music, music, music, music, music",
+     "duration": 0,
+     "query": "child playing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5353974,
+     "url": "https://pixabay.com/get/g2617c6a4128046dea8c5f23b684e21276802dd30a70f8df6563e584fed86fac20804ff4bd0a9d8348d0a75ba3a01a64572141312f22a39302bd449eda877214c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g020993c48e6612b0926f65063a82c1fba06488be26b844435e7e9535b7d399e6869e52277794c3232bcb9958cd8b66d4ebb7019e1112e67f5c775a804b33afe7_640.jpg",
+     "page": "https://pixabay.com/photos/piano-music-keys-exercise-pianist-5353974/",
+     "tags": "piano, music, keys, exercise, pianist, musician, instrument, musical instrument, sheet music, make music, grades, sound, piano, piano, piano, piano, piano",
+     "duration": 0,
+     "query": "child playing",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s07 L7",
+   "candidates": [
+    {
+     "pixabay_id": 2933736,
+     "url": "https://pixabay.com/get/gdff255bbdd5e753bc3d376208da7e4729038c243efef9b802479ee2cd10e75bf6e62466f0830986fe78aaae28ef440429d56f240544796ec4ee7a5ed55644f78_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga6425cebe6a17e91f2c395613a1296b46e2d4bb0a15c193b05348d7265a3a26e7f31026b2895e241fb0813f82f7632dae527ac407bb566bdee30b2d4df4ebf9f_640.jpg",
+     "page": "https://pixabay.com/photos/avant-garde-abstract-painting-2933736/",
+     "tags": "avant-garde, abstract, painting, creation, a child's drawing, acrylic, oil, canvas, art, artistic, painter, artist, creator, colors, design, for design, girl, mom, kids, paint, abstract, creation, canvas, art, art, painter, painter, creator, creator, creator, creator, creator, paint, paint",
+     "duration": 0,
+     "query": "girl drawing smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 369234,
+     "url": "https://pixabay.com/get/gffa9dd5e17630d40c258147f44279de0e94055009cd26677ef08ecf6380c3994ce7f342acb9f2ed36e4168c262cfc2f243922cb90eb71605d637e929a888bda4_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf79d8357b82c9863911f3d53ffc918a9cc4ecaabdf8180700c4bdf0a0f02b1a8a258d39049d268447b11255a622783a7_640.jpg",
+     "page": "https://pixabay.com/photos/girl-boy-children-people-painting-369234/",
+     "tags": "girl, boy, children, people, painting, brush, children, children, children, children, children",
+     "duration": 0,
+     "query": "girl drawing smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3291496,
+     "url": "https://pixabay.com/get/g8f04061a73e61f39b032fd844c5e978a04768bb1fb31122badc17d00dbd68ce179e5082115a9f809326a7abf051123377e0e0c990f15a178539ee03fa8c0fc07_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9c3f99ee78022d6e1d9697724e97b7e89514a7149b54ac75a54fc48a6362c145cc15270219bb2a43502a0c12eb5d9feed412d365db21db46e70c89b18bc81731_640.jpg",
+     "page": "https://pixabay.com/photos/nature-outdoors-sit-summer-3291496/",
+     "tags": "nature, outdoors, sit, summer, lifestyle, child, cute, girl, looking",
+     "duration": 0,
+     "query": "girl drawing smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7086719,
+     "url": "https://pixabay.com/get/g161dad94d60ff0258bcc2c4c7482d71e1ee797d106fb753c43ce1e8bd9c576cbfe2f0f9a09d8a68748f046daecdca2580262b2b834eb0e9aeb3e7d839358aa34_1280.jpg",
+     "thumb": "https://pixabay.com/get/g7e072cfbc88df7befd9e6c19f909cd0369f09ee18208a3f1ab49607634695cc4f7d554649b49b876d83960a012ae80f066e26d0385e60ca183eaab4820e9d464_640.jpg",
+     "page": "https://pixabay.com/photos/child-boy-cute-kid-young-7086719/",
+     "tags": "child, boy, cute, kid, young, childhood, book, lovely, outdoors, playing, meadow, portrait",
+     "duration": 0,
+     "query": "boy coloring picture",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6680402,
+     "url": "https://pixabay.com/get/g299fe3962e5d7efc87c02cf5df00ba7b491ce8244d8a366d100c998560cdb1048be3baed045816158d3d7180cc63a24e685468880b208c17a4c682af37ec36d8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g59ce4026825fe34a0a140e5da0cda0b99029b94a3cf73c8f45596bdf5858eff20abb7d09875661e39c6f6489ab42b4499e1c7ff29bef2e57b8a8b74026d9821d_640.jpg",
+     "page": "https://pixabay.com/photos/artist-baby-boy-young-artist-paint-6680402/",
+     "tags": "artist, baby, boy, young artist, paint, art, dye, brush, teen, portrait, kids, every, easel, paints, tassels",
+     "duration": 0,
+     "query": "boy coloring picture",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7575438,
+     "url": "https://pixabay.com/get/gbbaa8316eb7c7a6d61102216e7b799379964ab05d8cbad6769574afcc5ab4af9273bcaacfe61307929418793c678f05e4739080dd196e8abff0885e783187d39_1280.jpg",
+     "thumb": "https://pixabay.com/get/g3879a02f50e7ae9ad15c22a22d5a52bc99925da764e1614b7527b52b6c483055c7251ae5a9ce02e0831aa5416420922ea874ab69381867404eca27641915b182_640.jpg",
+     "page": "https://pixabay.com/photos/boy-child-reading-book-read-7575438/",
+     "tags": "boy, child, reading book, read, bookshelf, fun, avatar, bookshelf, bookshelf, bookshelf, bookshelf, bookshelf, avatar, avatar",
+     "duration": 0,
+     "query": "boy coloring picture",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3194977,
+     "url": "https://pixabay.com/get/g8a881215f69ab73a072b611c5de4c7d33fb7fb7fd1d76947d96af0b9bf0a2e05f3acb8e1136e8cd86387216b86b37a9bbdfb3db06173f182dfee2f192a42a554_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9068f36cdeb8c0f128f0d0e344447a6908faa958834d3807b973411e04860aed640615be5720396993ee3e6f3f15a14cb71cc11ca1efe5049826205327776005_640.jpg",
+     "page": "https://pixabay.com/photos/girl-colors-holi-festival-child-3194977/",
+     "tags": "girl, colors, holi, festival, child, asian, tradition, paint, childhood, kid, girl, holi, holi, holi, holi, holi, child, child, child, child, kid",
+     "duration": 0,
+     "query": "child painting happy",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7426792,
+     "url": "https://pixabay.com/get/g2aea003a3895e93e8e45454b6aecc68cf668319a1ae010e018c691a23ccf04ec45f30aea3cd2810b53eb66a4cca0e97690eaf35a2eadcbc3e92738adbc46dd9f_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb67a4f73231035d6bac07440074da13976511ba667401a0a5431a369563790647527ad0454dbada640fd311be8feeaa756312087f158581c14347c6343a74b95_640.jpg",
+     "page": "https://pixabay.com/photos/kids-festival-colour-contest-7426792/",
+     "tags": "kids, festival, colour contest, celebration, holi, outdoors, enjoy, childhood, holi, holi, holi, holi, holi",
+     "duration": 0,
+     "query": "child painting happy",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "s07 L8",
+   "candidates": [
+    {
+     "pixabay_id": 762564,
+     "url": "https://pixabay.com/get/g2977ab9c6026c55179f6b4d9f1945df0cda7a2662056206157abd5f5b9317b8a2d0c882c6b4169bf141373df88da27932d29af645ddae9e2c49939a2ff3001df_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6e0fb38a690946795f3c5139e4dacb18e052eb4f48595f63128bb902506d3208d4c89f956c8a0689f43fd97350d09ab3_640.jpg",
+     "page": "https://pixabay.com/photos/heart-background-card-figure-762564/",
+     "tags": "heart, free background, background, windows wallpaper, card, 4k wallpaper, figure, free wallpaper, 4k wallpaper 1920x1080, cool backgrounds, wallpaper hd, desktop backgrounds, valentine's day, full hd wallpaper, hd wallpaper, love, romanticism, mac wallpaper, romantic, wallpaper 4k, beautiful wallpaper, laptop wallpaper, falling in love, valentine, symbols, colorful",
+     "duration": 0,
+     "query": "crayons on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1445053,
+     "url": "https://pixabay.com/get/gc62801eea526ff1bf0056924da2a7e027f938456f1daeb5647f5c64bd5697f27dac78c0e583ae28ff0fc510e3e504efbb8815ba3f2584dd6feb6e036367d328a_1280.jpg",
+     "thumb": "https://pixabay.com/get/gef6eb25d9b401cf6f2872e3b699d40ac33436cb17eb67bb9a17f98e22a4326c4dcf5f49552ae34835ed474372c2e0aae7dbe617023745c51522a78d6d61d31a6_640.jpg",
+     "page": "https://pixabay.com/photos/crayons-coloring-book-coloring-hand-1445053/",
+     "tags": "crayons, coloring book, coloring, hand, colors, coloring materials, art materials, school supplies, child, playing, colorful, fun, kid, childhood, kindergarten, preschool, education, preschooler, drawing, creativity, creative, crayons, coloring, child, kindergarten, kindergarten, preschool, preschool, education, education, education, education, drawing, drawing, drawing, drawing, drawing",
+     "duration": 0,
+     "query": "crayons on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 286245,
+     "url": "https://pixabay.com/get/g143a9af7e59468d248a914874df57dd00227ca71b120086fe250fc6997a0fea201f319b047f53c02d06d925a9d55a7535c4bcf1d70aead1b87d25eb449f8e130_1280.jpg",
+     "thumb": "https://pixabay.com/get/g75aece9cddd4d9fb06171c0a79807cdea914cd80a1f2ecbb29292d457572bfafb53fc6a5691986f35238d81b364da1cc_640.jpg",
+     "page": "https://pixabay.com/photos/boys-kids-children-happy-sitting-286245/",
+     "tags": "boys, kids, children, happy, sitting, students, siblings, brothers, friendship, childhood, studying, learning, young, school, education, portrait, kids, children, students, students, school, school, school, school, school, education, education, education, education",
+     "duration": 0,
+     "query": "crayons on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2137080,
+     "url": "https://pixabay.com/get/g8d62ea978f64fda38525056d76fdf388d7d4fe0c79e43ee8cc5b3f3ca5aeba6784e7f3c6df238e54201a0e7c6c7354ac2aa0d5472b4023146bf827c78737beec_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbce32a138649a33991b5896b83895adc0435d4ea8a2df81a24dacafcd132b6a4d1c56be3b26efc8b5116dbb7a9e0f541ef79e9c5c16cecd775636d29fc1e4c3b_640.jpg",
+     "page": "https://pixabay.com/photos/colorful-pencils-submerged-2137080/",
+     "tags": "colorful, pencils, submerged, underwater, air bubbles, colored pencils, coloring pencils, art materials, coloring materials, wet, color, creativity, creative, art, color, art, art, art, art, art",
+     "duration": 0,
+     "query": "colored pencils closeup",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9485478,
+     "url": "https://pixabay.com/get/g6712e9ab5f80253e8d0e01100977157177d3023d1ad97836d862fabd237b3659dd657940ab43a5c75d831be37a80685a9a8dc315a75315777ae2b440ed7a6168_1280.jpg",
+     "thumb": "https://pixabay.com/get/gefe3d4888df9e3b98ed8584fbceb222eb3065ee5fe89e007d442289058f126bbf2f98e3294bd519cc98a35a04390917f68700a6522a762f8b2adb368901fdbfc_640.jpg",
+     "page": "https://pixabay.com/photos/art-school-education-creative-9485478/",
+     "tags": "art, school, education, creative, colorful, colour, pencil, creativity, tool, wood, crafts, artistic, imagination, artist, creation, draw, objects, sketch, red, yellow, blue, purple, orange, green, pie",
+     "duration": 0,
+     "query": "colored pencils closeup",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6099511,
+     "url": "https://pixabay.com/get/g9cacb4cd42af78300962f3fd9bdc492f92f08302fd040331de5a64a3272ea62c215da25523f41ba2b76b5cce44aeca1526e7e354a835be97baf2b355a51a60c6_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc7b334370fc33791ca6228b6b898aba1dadbe71c34f58df345f90f524de54c28cbc21f4871b022b8eaa9bfcfa35b3705af71bb82fd62ac114b9c57b9e5646ea1_640.jpg",
+     "page": "https://pixabay.com/photos/pencils-colored-pencils-art-draw-6099511/",
+     "tags": "pencils, colored pencils, art, draw, stationery, creativeness, rainbow, nature, education, colors, students, school",
+     "duration": 0,
+     "query": "colored pencils closeup",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2009817,
+     "url": "https://pixabay.com/get/g0d527391db7940cad55004449ef4148a2af678a201aa8f334f1e7fde99becadfd2b993f1fb069f866ce90bc06f013e7f21ec02b7f185487821d60a068d9f4dad_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf5d0f2536c4980c5003ff7ff86bd1ade10ce54c19aa0f125e9fa5138ca49c87b13abf524ca4247f93f711197e08a3a31809d1e51d65f2b05303eda51d3b1db23_640.jpg",
+     "page": "https://pixabay.com/photos/drawing-child-graffiti-2009817/",
+     "tags": "drawing, child, graffiti, draw a picture, crayon, infatuation, children, art, drawing, drawing, drawing, drawing, drawing, graffiti, crayon, crayon, crayon, children, children, children",
+     "duration": 0,
+     "query": "child picks crayon",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2927793,
+     "url": "https://pixabay.com/get/g0d4b3e89271db620441568c0871503a54f30303542e56226c41c13301ade062722f21f0e4f58b34d72d883773a83afe11644c869a8c14cc0abf9b87fd69f126c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g23456545996853aee9c79bfd22baa2e7403e88f877067fb11eec60bc70fdfe888b7d4fad41132584edac157fce5a171dfebb68614ee7e4836bf5061164a06f2c_640.jpg",
+     "page": "https://pixabay.com/photos/brushes-chalks-colorful-2927793/",
+     "tags": "brushes, chalks, colorful, art materials, art supplies, coloring materials, paint, pens, art, artistic, creative, art supplies, art supplies, art, art, art, art, art",
+     "duration": 0,
+     "query": "child picks crayon",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}

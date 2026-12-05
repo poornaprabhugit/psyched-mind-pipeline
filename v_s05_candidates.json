@@ -1,0 +1,435 @@
+{
+ "id": "v_s05",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s05 L1",
+   "candidates": [
+    {
+     "pixabay_id": 129425,
+     "url": "https://cdn.pixabay.com/video/2022/08/28/129425-744370606_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/28/129425-744370606_small.jpg",
+     "page": "https://pixabay.com/videos/id-129425/",
+     "tags": "meditation, spiritual, yoga, woman, concentration, exercise, healthy, lifestyle, nature, outdoor, people, person, prayer, relax, relaxation, silhouette, sky, sport, student, training",
+     "duration": 11,
+     "query": "woman concentrating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184538,
+     "url": "https://cdn.pixabay.com/video/2023/10/11/184538-873554743_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/11/184538-873554743_small.jpg",
+     "page": "https://pixabay.com/videos/id-184538/",
+     "tags": "woman, meditation, wellness, positivity, relaxing, person, modern, serene, harmony, tranquility, sunrise, sunset, peaceful, green grass, lifestyle, sitting, breathing, concentration, nature",
+     "duration": 15,
+     "query": "woman concentrating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 124251,
+     "url": "https://cdn.pixabay.com/video/2022/07/15/124251-730508536_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/15/124251-730508536_small.jpg",
+     "page": "https://pixabay.com/videos/id-124251/",
+     "tags": "woman, lotus meditation, pose, physical exercise, physical, mother, children, daughter, childhood, instructor, concentration, stretch, healthy, health care, flexibility, technology, healthy lifestyle, zen, yoga, wellness, exercise, training, sport, fitness",
+     "duration": 15,
+     "query": "woman concentrating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68367,
+     "url": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_small.jpg",
+     "page": "https://pixabay.com/videos/id-68367/",
+     "tags": "flowers, finger, petals, cherry flower, sakura, spring, bloom, nature, blossom, leaves, cherry, flora, season, blossoming, wind",
+     "duration": 7,
+     "query": "counting on fingers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11289,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_small.jpg",
+     "page": "https://pixabay.com/videos/id-11289/",
+     "tags": "jewelry, ring, trying, finger, put on, gold, gem, blue, sapphire, engagement, wedding, present, luxury, expensive, gift, gemstone, precious, shiny, stone, crystal, romance, rich, marriage",
+     "duration": 8,
+     "query": "counting on fingers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3501,
+     "url": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_small.jpg",
+     "page": "https://pixabay.com/videos/id-3501/",
+     "tags": "hand, jewellery, finger jewelry, hands, finger, silver jewelry, bracelet",
+     "duration": 64,
+     "query": "counting on fingers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140806,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_small.jpg",
+     "page": "https://pixabay.com/videos/id-140806/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "student memorizing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140805,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140805-776043754_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140805-776043754_small.jpg",
+     "page": "https://pixabay.com/videos/id-140805/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 19,
+     "query": "student memorizing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s05 L3",
+   "candidates": [
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, lovers, hands, love, street, walking",
+     "duration": 27,
+     "query": "students walking hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21782,
+     "url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_small.jpg",
+     "page": "https://pixabay.com/videos/id-21782/",
+     "tags": "walking, busy, people, pace, step, bike, way, street, legs, live wallpaper",
+     "duration": 44,
+     "query": "students walking hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7795,
+     "url": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_small.jpg",
+     "page": "https://pixabay.com/videos/id-7795/",
+     "tags": "spider, arachnid, insect, octapod, animal, walking spider, wood trunk",
+     "duration": 11,
+     "query": "students walking hallway",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 369787,
+     "url": "https://cdn.pixabay.com/video/2026/08/10/369787_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/10/369787_small.jpg",
+     "page": "https://pixabay.com/videos/id-369787/",
+     "tags": "active, stroll, edinburgh, university, university of edinburgh, campus, beautiful day, blue sky, bikes, city, college, education, outside, students, walking, people, trees, buildings, architecture, sunny, graduation, clear day, sun, peaceful, ambience",
+     "duration": 17,
+     "query": "student walking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 90933,
+     "url": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_small.jpg",
+     "page": "https://pixabay.com/videos/id-90933/",
+     "tags": "hanover, campus, leibniz university hannover, guelph castle, historical, architecture, campus welfengarten, building",
+     "duration": 23,
+     "query": "student walking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "student walking campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1632,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1632-148614391_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1632-148614391_small.jpg",
+     "page": "https://pixabay.com/videos/id-1632/",
+     "tags": "country girl, gate, countryside, farm, girl, woman, walking, legs, country, fence, rural, wooden, young, caucasian, exit, leaving, walking away",
+     "duration": 15,
+     "query": "young woman walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6390,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6390-191704476_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6390-191704476_small.jpg",
+     "page": "https://pixabay.com/videos/id-6390/",
+     "tags": "park, people, bokeh, blur, beautiful wallpaper, background, walking, summer, outdoors, relax, leisure, young, lifestyle, man, woman, couple",
+     "duration": 14,
+     "query": "young woman walking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s05 L5",
+   "candidates": [
+    {
+     "pixabay_id": 29338,
+     "url": "https://cdn.pixabay.com/video/2019/11/22/29338-374868363_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/22/29338-374868363_small.jpg",
+     "page": "https://pixabay.com/videos/id-29338/",
+     "tags": "cake, wedding cake, cakes, cute, sweet dish, romantic, marriage, wedding, to marry, love, romance, wedding day, before, deco, decoration",
+     "duration": 9,
+     "query": "eating chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47896,
+     "url": "https://cdn.pixabay.com/video/2020/08/23/47896-452144075_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/23/47896-452144075_small.jpg",
+     "page": "https://pixabay.com/videos/id-47896/",
+     "tags": "crab, eating, riverside, nature, wildlife, algea, food",
+     "duration": 22,
+     "query": "eating chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14306,
+     "url": "https://cdn.pixabay.com/video/2018/02/14/14306-256171738_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/14/14306-256171738_small.jpg",
+     "page": "https://pixabay.com/videos/id-14306/",
+     "tags": "pancake week, pancakes, girl, is eating",
+     "duration": 24,
+     "query": "eating chocolate cake",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11610,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_small.jpg",
+     "page": "https://pixabay.com/videos/id-11610/",
+     "tags": "slice, chinese, cabbage, food, cuisine, vegetable, healthy, meal, asian, dish, restaurant, delicious, meat, china, dinner, crispy, sweet, oriental, beijing, peking, herb, fried",
+     "duration": 19,
+     "query": "chocolate cake slice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 136431,
+     "url": "https://cdn.pixabay.com/video/2022/10/25/136431-764388076_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/25/136431-764388076_small.jpg",
+     "page": "https://pixabay.com/videos/id-136431/",
+     "tags": "pizza, chicago style pizza, fast food, slice, cheese, eating, tasty",
+     "duration": 7,
+     "query": "chocolate cake slice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11612,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11612-231571889_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11612-231571889_small.jpg",
+     "page": "https://pixabay.com/videos/id-11612/",
+     "tags": "slicing, peppers, sweet, food, fresh, vegetable, healthy, slice, ingredient, meal, red, vegetarian, cooking, kitchen, green, spice, raw, gourmet, organic, ripe, dinner, tasty, cut, spicy, nutrition, eating",
+     "duration": 57,
+     "query": "chocolate cake slice",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 167592,
+     "url": "https://cdn.pixabay.com/video/2023/06/17/167592-837412994_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/17/167592-837412994_small.jpg",
+     "page": "https://pixabay.com/videos/id-167592/",
+     "tags": "cheesecake, pastry, cake, food, fruits, strawberres, slice, fork, plate, restaurant, sweet, dessert, bakery",
+     "duration": 5,
+     "query": "cake fork",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31324,
+     "url": "https://cdn.pixabay.com/video/2020/01/17/31324-385863197_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/17/31324-385863197_small.jpg",
+     "page": "https://pixabay.com/videos/id-31324/",
+     "tags": "spoon, fork, restaurant, food",
+     "duration": 12,
+     "query": "cake fork",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s05 L6",
+   "candidates": [
+    {
+     "pixabay_id": 4737,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_small.jpg",
+     "page": "https://pixabay.com/videos/id-4737/",
+     "tags": "paperwork, office, copier, worker, working, office job, printer, paper, print, photocopier, fax, scanner, secretary",
+     "duration": 14,
+     "query": "office worker eating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 271463,
+     "url": "https://cdn.pixabay.com/video/2025/04/11/271463_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/11/271463_small.jpg",
+     "page": "https://pixabay.com/videos/id-271463/",
+     "tags": "textile, worker, factory worker",
+     "duration": 16,
+     "query": "office worker eating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 267359,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267359_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267359_small.jpg",
+     "page": "https://pixabay.com/videos/id-267359/",
+     "tags": "textile, worker, factory worker, indian blue-collar workers, blue collar workers",
+     "duration": 9,
+     "query": "office worker eating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 273921,
+     "url": "https://cdn.pixabay.com/video/2025/04/23/273921_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/23/273921_small.jpg",
+     "page": "https://pixabay.com/videos/id-273921/",
+     "tags": "education, laptop, technology, work, office, keyboard",
+     "duration": 8,
+     "query": "woman snack laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47141,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47141-450995596_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47141-450995596_small.jpg",
+     "page": "https://pixabay.com/videos/id-47141/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, laptop, work, house, office, internet, research, technology",
+     "duration": 36,
+     "query": "woman snack laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47140,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47140-450995612_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47140-450995612_small.jpg",
+     "page": "https://pixabay.com/videos/id-47140/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, laptop, work, house, office, internet, research",
+     "duration": 34,
+     "query": "woman snack laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 262484,
+     "url": "https://cdn.pixabay.com/video/2025/03/04/262484_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/04/262484_small.jpg",
+     "page": "https://pixabay.com/videos/id-262484/",
+     "tags": "blue-collar workers, textile, cotton, worker, factory worker",
+     "duration": 12,
+     "query": "office worker eating",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 271466,
+     "url": "https://cdn.pixabay.com/video/2025/04/11/271466_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/11/271466_small.jpg",
+     "page": "https://pixabay.com/videos/id-271466/",
+     "tags": "textile, worker, factory worker",
+     "duration": 18,
+     "query": "office worker eating",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s05 L7",
+   "candidates": [
+    {
+     "pixabay_id": 137512,
+     "url": "https://cdn.pixabay.com/video/2022/11/02/137512-766715283_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/02/137512-766715283_small.jpg",
+     "page": "https://pixabay.com/videos/id-137512/",
+     "tags": "man, sunset, sea, waves, thoughtful, beach, mountains, summer, italy, nature",
+     "duration": 11,
+     "query": "thoughtful man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35589,
+     "url": "https://cdn.pixabay.com/video/2020/04/10/35589-407701519_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/10/35589-407701519_small.jpg",
+     "page": "https://pixabay.com/videos/id-35589/",
+     "tags": "river, riverside, sit, water, nature, landscape, waiting, snow, hills, boy, man, calm, thoughtful",
+     "duration": 13,
+     "query": "thoughtful man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37629,
+     "url": "https://cdn.pixabay.com/video/2020/04/30/37629-414754491_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/30/37629-414754491_small.jpg",
+     "page": "https://pixabay.com/videos/id-37629/",
+     "tags": "thoughtful, thoughts, serious, mood, man, alone, calm, young, waiting, journey, sand, foot, footprints, beach, travel, vacation, nature, relax, outdoor, water, holiday, coast, landscape, people",
+     "duration": 31,
+     "query": "thoughtful man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20557,
+     "url": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_small.jpg",
+     "page": "https://pixabay.com/videos/id-20557/",
+     "tags": "man, nature, viewpoint, viewing, male, emotions, thinking, adventure, freedom, landscape, outdoor, lake, nature background, relaxing",
+     "duration": 19,
+     "query": "man thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 387827,
+     "url": "https://cdn.pixabay.com/video/2026/11/08/387827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/08/387827_small.jpg",
+     "page": "https://pixabay.com/videos/id-387827/",
+     "tags": "man, sitting, lake, alone, person, male, thinking, mood, solitude, solitary, calm, outdoors, dawn",
+     "duration": 5,
+     "query": "man thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35585,
+     "url": "https://cdn.pixabay.com/video/2020/04/10/35585-407701414_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/10/35585-407701414_small.jpg",
+     "page": "https://pixabay.com/videos/id-35585/",
+     "tags": "walk, lonely, walking, landscape, away, alone, nature, man, mood, fog, mindfulness, freedom, trees, winter, tree, person, cold, human, girl, hiking, inspiration, thinking, trekking, hiker, forest",
+     "duration": 53,
+     "query": "man thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10059,
+     "url": "https://cdn.pixabay.com/video/2017/06/18/10059-222361329_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/18/10059-222361329_small.jpg",
+     "page": "https://pixabay.com/videos/id-10059/",
+     "tags": "a woman stands on the seashore, thoughtfully, looks sad into the distance, beach, wave, breeze, contemplation, sadness, hair, meditation, thinking, thought, wind",
+     "duration": 9,
+     "query": "woman thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10058,
+     "url": "https://cdn.pixabay.com/video/2017/06/18/10058-222361335_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/18/10058-222361335_small.jpg",
+     "page": "https://pixabay.com/videos/id-10058/",
+     "tags": "a woman stands on the seashore, thoughtfully, looks sad into the distance, beach, wave, breeze, contemplation, sadness, hair, meditation, thinking, thought, wind",
+     "duration": 11,
+     "query": "woman thinking",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "id": "p_s05",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s05 L1",
+   "candidates": [
+    {
+     "pixabay_id": 2557571,
+     "url": "https://pixabay.com/get/g18953450111b3237b9b0a5e6480a1b29661ba0a84153ece6e5598f6e037be3f9271743d3097a4417a75a84dc29859371304f0a757717357b869ffbf4bd101735_1280.jpg",
+     "thumb": "https://pixabay.com/get/gac3ba581cfb7b4106df8fb0b457d96269118646420ffe441857c0b612846c2b3861781b44c6972cf341cf416c754b82ecab8555c6819a31540e862676db9df08_640.jpg",
+     "page": "https://pixabay.com/photos/laptop-apple-macbook-computer-2557571/",
+     "tags": "laptop, apple, macbook, computer, browser, research, study, work, desk, people, woman, laptop, laptop, computer, computer, computer, research, research, research, research, study, study, study, study, study, work, work, work, work",
+     "duration": 0,
+     "query": "woman concentrating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6128116,
+     "url": "https://pixabay.com/get/g1b5f6f4cfed54ee42eb92af7f4e380d236ecf77de05884fbb86cc2eac1f80e5002b69aa4558de441088ad404cc8a1d8ab24ea3e200aca2aa1723641b15f42a90_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8a5af748cfed41c0dcdfa899b9d5176458c5c55d142c56dacb5e1aac00ae212a3740471d5a0df3c1f7c08e7fab0d63d274d836ed66fb888efcb46d72e436ea86_640.jpg",
+     "page": "https://pixabay.com/photos/yoga-asana-sports-meditation-6128116/",
+     "tags": "yoga, asana, sports, meditation, exercise, pose, attitude, relaxation, female, stretch, concentration, workout, yoga, yoga, yoga, yoga, yoga, meditation, exercise",
+     "duration": 0,
+     "query": "woman concentrating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5972490,
+     "url": "https://pixabay.com/get/g97a2dc318eb6f39c941746559fa18de3245b739b806220cddf06438f912b32a14b45f2dfdf3c964c7de61fda553e582ab4c3addda820f7580c2f75c3cab18432_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf905711c818fecf57676eab13039bdf2815fb924d361bc41b548eba50fabfb72a29063e3ad140871d47bb79180eaa6cb15ec6d2ffd30d771c687312f48244bee_640.jpg",
+     "page": "https://pixabay.com/photos/cafe-girl-book-reading-read-drink-5972490/",
+     "tags": "cafe, girl, book, reading, read, drink, leisure, beautiful girl, woman, young, person, coffee shop, cafe, cafe, cafe, reading, reading, reading, reading, reading, coffee shop, coffee shop",
+     "duration": 0,
+     "query": "woman concentrating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4594071,
+     "url": "https://pixabay.com/get/g7df3bfa287136c6a4f422e112e2369be5c679af13f8c9830f896aa5cd7ca4f0033fbc1a27b5aed5af0d5cbbf67e12a13d644dbab6afd097df7cf8d907a571d2e_1280.png",
+     "thumb": "https://pixabay.com/get/g213bc6c3739281cd2edbf03d2a493275c9d1f8cf6a7ca626f9f60de5e92d384728eddf66465e9bef3d7330bc3387fd4192851bcd5371c1b14736ae9d1ae19955_640.png",
+     "page": "https://pixabay.com/photos/hand-palm-fingers-one-two-three-4594071/",
+     "tags": "hand, palm, fingers, one, two, three, four, five, gesture, account, wrist, three, five, five, five, five, five",
+     "duration": 0,
+     "query": "counting on fingers",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 629481,
+     "url": "https://pixabay.com/get/g7a9358f6c58466eeb6d3ed6dee1accb5da7f6e21c500d4c0cfa4f22095e79d64fa9e60e4b75e2a5cd28b3ec6c07d54f467d188b2604221fe79729e875874adbc_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc19c8ca6b03f8cf19f5633c14d0191e57aef6ee8461b1122c68fca7b430a4676cb0ec493ce56f595284aa0c5a1e610c1_640.jpg",
+     "page": "https://pixabay.com/photos/hand-finger-gesture-629481/",
+     "tags": "hand, finger, gesture, finger, finger, finger, finger, finger",
+     "duration": 0,
+     "query": "counting on fingers",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 629479,
+     "url": "https://pixabay.com/get/g88258f1e89e6c403319bf16568ad57ce719c17399bf80bb6e723f177e74e42dcdff6a485729a64c5e1d1ebb0d170a3b71950cefd40f6edf428f9c557e7755720_1280.jpg",
+     "thumb": "https://pixabay.com/get/gcb35b38b446ba9846ca97f99e3e2c31e5e6a21061d742c8b55fef9dfee6867adece7a11aa6117bf90262a7e9c9864290_640.jpg",
+     "page": "https://pixabay.com/photos/hand-finger-gesture-629479/",
+     "tags": "hand, finger, gesture, finger, finger, finger, finger, finger",
+     "duration": 0,
+     "query": "counting on fingers",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1866951,
+     "url": "https://pixabay.com/get/g81fbbc2f2978532b1c39663789c6a4edd085b52091b4b84a92cc56002865041bca5dafbb020837d637c607e93e0341815df2ce10615672f69defb29f103af5df_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2d7388c77d094f0cbd3727dff89b73e42ff9726bc5ab7ae458fb4c1b04724910bd8f0563ec8eb1fc7837c24fa02b1bbdaa53d777734f4a9e3883d8465b509306_640.jpg",
+     "page": "https://pixabay.com/photos/blonde-girl-book-reading-sit-1866951/",
+     "tags": "blonde, girl, nature, book, reading, sit, sitting, young woman, reading a book, reading girl, grass, outdoors, woman",
+     "duration": 0,
+     "query": "student memorizing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1093758,
+     "url": "https://pixabay.com/get/gf7cadc99d9c5a18722549eb9ad2918f141c2951b194c073254c047d5ef618d2f13c4dfaf4daf292e73443c69b8f1844b1078b8538a357092da12edd8e4b8d66c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gcabeea38047352819bd8d1298c34c73311484157975743135baff15817104ead1b4c2f090770562ea2eb1a2b2824983eacd575c760fb23cb71a9776ac7910386_640.jpg",
+     "page": "https://pixabay.com/photos/merry-christmas-kids-girls-writing-1093758/",
+     "tags": "merry christmas, kids, girls, writing, pencil, drawing, notebook, study, friends, hands, childhood, joy, school, lesson, learn, draw, concentrate, friendship day",
+     "duration": 0,
+     "query": "student memorizing",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s05 L3",
+   "candidates": [
+    {
+     "pixabay_id": 2805643,
+     "url": "https://pixabay.com/get/g6595a35db4e8ace66467d55760d2b0ec07f01654046dd46a4505fb03bf55fe66b0d70aee9663b8b8a61877a28241b8c6617af550ecba52aef6b0a2efbcb369a2_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8147a428d5876abc4bf521facdf78d63ed0bb8fbcbac0cc9589320f8562205334255db8d62d0969a0611ddee408028aae11436bb669eeca784218f2a3c3513a6_640.jpg",
+     "page": "https://pixabay.com/photos/street-people-students-uniform-2805643/",
+     "tags": "street, people, students, uniform, teens, school boys, school girl, education, friends, friendship, high school, walking, young, students, students, students, education, education, education, education, education, high school, high school, high school, high school",
+     "duration": 0,
+     "query": "students walking hallway",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1666118,
+     "url": "https://pixabay.com/get/g78895a1302f58691d9c8c8b944e34287b8a4e5bcd83afbbf5cdb5b8dd7999473232ead0a27db2f4169c98b6337d8fdd0ebaa36ff58ef4b45232a872bc53c2cd2_1280.jpg",
+     "thumb": "https://pixabay.com/get/gea8462bbd1d8facaa4196c1c3de16ef3beb40390dec44982823780bb355a10c83b65a0e4cf07e483a864b89de2a906f50496112a3686c0a3fb4ef89c64dd78fa_640.jpg",
+     "page": "https://pixabay.com/photos/student-school-first-day-1666118/",
+     "tags": "student, school, first day, first steps, primary school, school bag, brown school, school, primary school, school bag, school bag, school bag, school bag, school bag",
+     "duration": 0,
+     "query": "students walking hallway",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5937783,
+     "url": "https://pixabay.com/get/g865bd4187fc3f11c77dda5229f32432e195d8d9efa186d91c85975d05f919a38449cbe222cc2df21490c6770005dcfc5370d4a085f59820ed2b90734dfbe455d_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb619bc15121cd8d77cca8c01bf08da30543a38829020c5b48d64442df1424b3c8fd82d704ecf04b974abc0acddbff5bd760ee94ca8aca856478a8ca9eacdebe0_640.jpg",
+     "page": "https://pixabay.com/photos/school-school-children-students-5937783/",
+     "tags": "school, school children, students, to learn, training, people, childhood, girl, classroom, corridor, presence, school lessons, the school building, class, friendship, school class, covid19, corona",
+     "duration": 0,
+     "query": "students walking hallway",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3982520,
+     "url": "https://pixabay.com/get/gc7215168028222260c817801f7d8aa72fcb45629f597e589ff1cbb5caab07d47d685177de24f550640d579d65297669e49cc03cad8992b4dad8304b29f532580_1280.jpg",
+     "thumb": "https://pixabay.com/get/g04f8f0462f2489bad95b04a274647b7363077eed860efd53c198ff0adce32a0d8ba764ff32876e0a5fb531f111200c20513cd1980ef7822d100a8289507e2557_640.jpg",
+     "page": "https://pixabay.com/photos/students-to-learn-books-walk-3982520/",
+     "tags": "students, to learn, books, walk, running, poster, future, tomorrow, today, mapping, university, pleasure, communication, friends, friendship, fellow student, students, students, today, today, today, today, today, university, university",
+     "duration": 0,
+     "query": "student walking campus",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5632326,
+     "url": "https://pixabay.com/get/g9eef9e5f14b0be8ee2280ff3a19f3a2bf5813aee507a370799abf2f255a90707dc50740e10e622a8664ee8509b23688b29d7a1f12b7860a94698a33cb5fac037_1280.jpg",
+     "thumb": "https://pixabay.com/get/g138a9fd84825a0106cead34b475927d3ec615892993375fd521ed22298df7d21d6bd05ca11c04b618d88712df1e97c4e176bb74f367c90e359c573c39630cced_640.jpg",
+     "page": "https://pixabay.com/photos/graduate-graduation-toga-back-5632326/",
+     "tags": "graduate, graduation, toga, back, college, college graduate, walk, school, education, student, graduate, graduate, graduation, graduation, graduation, graduation, graduation",
+     "duration": 0,
+     "query": "student walking campus",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9621730,
+     "url": "https://pixabay.com/get/geb7d1399c95efd56defe8bad6df4382dd94e459304f3b987d1d3726c573b078a28a289730fe94fd26942e5f2474b6a22f92988b55489e11bad7f385d34836191_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc613f014b30b039ee7f556f13032baa798044d9dff69a4d8c3c3e99835bbe16b61e2b1e84f8f024478c31bb8cbe1a67e04e52f47efd5fd3883fe36d5ba290e55_640.jpg",
+     "page": "https://pixabay.com/photos/girl-casual-phone-book-purse-9621730/",
+     "tags": "girl, casual, phone, book, purse, walking, alley, park, people, recreation, relaxation, lifestyle",
+     "duration": 0,
+     "query": "student walking campus",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 571808,
+     "url": "https://pixabay.com/get/g00a2a370abbfe6800c8211a4321a9813ea25cd03ee66221d22dd674bc253faf89bcb1dad7edb32c56402d5cd86016776ce53ffbec521a69b941da348859ed53f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g489caef885ebc5680924d45cda32b25dee2a85a3c963549134540430e85e59a8f2a247d6ef56b753b82013b8500234c2_640.jpg",
+     "page": "https://pixabay.com/photos/girl-summer-dress-pretty-woman-571808/",
+     "tags": "girl, summer, nature, dress, pretty, woman, travel, vacations, recreation",
+     "duration": 0,
+     "query": "young woman walking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8234787,
+     "url": "https://pixabay.com/get/g8ec0689eca9c766b2ed09405aee291e14fae479fa6dfc058dd827a1962b3202ec06f36c4626ca784ff82d9dba2a2891518f09d8f850dbe4aba265cc795211816_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfc14ed428c345df4ab7b71ab3d2dae78093e72132eb752250ee4b49080a5b04c438e24afbda248902b1050d0e48f7022232ae5e8e93705bddcafe822e9368840_640.jpg",
+     "page": "https://pixabay.com/photos/people-girls-innocent-three-casual-8234787/",
+     "tags": "people, girls, innocent, three, casual, bags, water bottle, ice cream, walking, together, street, urban, promenade, lifestyle",
+     "duration": 0,
+     "query": "young woman walking",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s05 L5",
+   "candidates": [
+    {
+     "pixabay_id": 1853478,
+     "url": "https://pixabay.com/get/gc91584bfb4c04a0f4ac7adbe364675f650f378bb469ffff98a3fb5fd0fcb67f689f001648e213801e1b3c6205a5e180083405ab42c8b4f93e994251a9691effa_1280.jpg",
+     "thumb": "https://pixabay.com/get/g88b6649f765c7b2acb0a6a3a0af8658a4bc1176f16bc12111e7f8041d18d7fee52a9d6f20a69d2f33c6ec8da8a2abfd1e8ced5ba0c52f47f3727de64caa6d8d9_640.jpg",
+     "page": "https://pixabay.com/photos/cake-dessert-hands-iphone-man-1853478/",
+     "tags": "cake, dessert, hands, iphone, man, mobile phone, plate, smartphone, sweets, wristwatch",
+     "duration": 0,
+     "query": "eating chocolate cake",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2618714,
+     "url": "https://pixabay.com/get/g7f65f79852fe17b6682763542b5ad7c108ca835200872af202ee3b76be988d894ab8bac91d8de34310b54cfa8cb6df1d7cfd6f45bc3317993ec0cdc6852d44eb_1280.jpg",
+     "thumb": "https://pixabay.com/get/g011789cf38584607f885091e679b9da12169fe2f066443d2ce81338795ff490b1bc4024081625db78f5b088314525ddfc856e7ea35ce7f188237d84cfb2297c2_640.jpg",
+     "page": "https://pixabay.com/photos/cake-dessert-sweets-food-plate-2618714/",
+     "tags": "cake, dessert, sweets, food, plate, fork",
+     "duration": 0,
+     "query": "eating chocolate cake",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1746435,
+     "url": "https://pixabay.com/get/g82e0a36db1ccdaddf1abc83be648dbae64c0f6306c766bc6fe2c9706085edb8fb06ebd851939c1105cbdb70b444799fea1c63035895c158e04c0c05eeb5c038b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g68801dc7b234b190cda086af451b99403e8042bb7c13bc38c463e097d2c9cfb221b68faa4dc69fea460691fe783c9b2ea68811761d53ff93fcafda1d27241737_640.jpg",
+     "page": "https://pixabay.com/photos/cake-eat-food-sweet-eating-1746435/",
+     "tags": "cake, eat, food, sweet, eating, dessert, happy, delicious, tasty, tea, gourmet, homemade, yummy, table, plate, chocolate, treat, autumn, blue food, blue happy, blue tea, blue cake, blue table, blue dessert, blue eating, blue chocolate, blue happiness, cake, cake, cake, eating, eating, eating, eating, eating, chocolate, chocolate, chocolate, blue cake",
+     "duration": 0,
+     "query": "eating chocolate cake",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1786311,
+     "url": "https://pixabay.com/get/ge862edc9465a914d9f08ab9eefe981eeff098be4f857d06ec30b3a131124da7c042b4a67f7e42f3fb4c952417ce5f5994ebb4a3f478d272d85c7ff8a9c601326_1280.jpg",
+     "thumb": "https://pixabay.com/get/g166eeb23b2fb647e149507cdfb3af52a2089c4ad97008b70a0fdc89f2c582374717d799b2358e7f05c9aae60e714b91c306aca076cd3536731fa1a482690742c_640.jpg",
+     "page": "https://pixabay.com/photos/dessert-berries-calories-ice-cream-1786311/",
+     "tags": "dessert, berries, calories, ice cream, fruits, frozen dessert, presentation, dessert, dessert, dessert, dessert, ice cream, ice cream, ice cream, ice cream, ice cream",
+     "duration": 0,
+     "query": "chocolate cake slice",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1850011,
+     "url": "https://pixabay.com/get/g945bd8e98cc967979b47ce83a2f1f98e43bcc94a4332bb236cb5fb71208ccefd2329910d98c9f115162319731bac924174eded143e0e04178345100226410736_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf2cf0c931031214b7c17a42a5c13ae93078fcffc7a4187f0b830e2667540fc593e7e6ce5349f7e567f2096b2ef36f554ed2ace4606ea7a1113360dd7029a8920_640.jpg",
+     "page": "https://pixabay.com/photos/cake-chocolate-chocolate-cake-1850011/",
+     "tags": "cake, chocolate, chocolate cake, sliced cake, cake slice, dessert, sweet, food, eat, food photography, delicious, indulgence, pastry, plate, sinful cake, slice, cake, cake, cake, cake, cake, chocolate cake",
+     "duration": 0,
+     "query": "chocolate cake slice",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 398966,
+     "url": "https://pixabay.com/get/ga228e7b7cdd7aa7e42200584ebf27c31312b91b53bbce62b09f53954d4a6427c572249e718f972530dbedaf9f2ac60fe729bafad83072bf8632f123f4d501053_1280.jpg",
+     "thumb": "https://pixabay.com/get/g94283ec909270e067ef8a2442d01494e2cba6837469d1c29c377ea6868267243bb38cc272c0f4247cce7a62784a73028_640.jpg",
+     "page": "https://pixabay.com/photos/orange-cake-dessert-pastry-food-398966/",
+     "tags": "orange cake, dessert, pastry, food, baked, cake, sweets, treat, tasty, delicious, food photography, cake, cake, cake, cake, cake",
+     "duration": 0,
+     "query": "chocolate cake slice",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8274419,
+     "url": "https://pixabay.com/get/g69412ab6c64102a29727500606b3daad9e4d641d22179709b178f628c6b44d0e6655227bb1c6258e3ef313d01bb58761b585c9aa15bd4f5fdd51052c7a1f2faf_1280.jpg",
+     "thumb": "https://pixabay.com/get/g65b0cecc630820062e643436bf17d1b824b58c0d6349bfc48d85ce9ddbbb3235c7c1462b054e0899dba363b2de7bad6d9d02af15a7b15cedd5274adb6d3f0152_640.jpg",
+     "page": "https://pixabay.com/photos/lemon-cake-cake-dessert-lemon-8274419/",
+     "tags": "lemon cake, cake, dessert, lemon, bakery, sweet, food, bread, baking",
+     "duration": 0,
+     "query": "cake fork",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8152717,
+     "url": "https://pixabay.com/get/g0e80ce7c4efdd7646086e25f96f0cfcd247558dd0b2a30036923a854e8e040eb7fd4e09433f077ff8e6d306df12097e2b0b823dfff9c7f5cb2dfad00d987e7e1_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga4afa28f8a30607142044e12466fb5a3e65b57e59d231ce90827abb2a2140324b4775188aa2c3fc978ce4fb5a8b259779280adf0528d9c206263ba7f8d7272ff_640.jpg",
+     "page": "https://pixabay.com/photos/cherry-cake-cake-sour-cherry-cake-8152717/",
+     "tags": "cherry cake, cake, sour cherry cake, food, meal, snack, cherries, baked, recipe, top view, flat lay, cake, cake, cake, cake, cake, recipe, recipe",
+     "duration": 0,
+     "query": "cake fork",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s05 L6",
+   "candidates": [
+    {
+     "pixabay_id": 9216455,
+     "url": "https://pixabay.com/get/g0b746a0c8c9ba8f95e4e485a85d5174cbf30a45fd6bad57186b9e1134b65b48121eec2f8e88cef7f5fac89ff5a3908d43fdff400c1ee771ada5817f7773db01c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc10514c7a190caa13711ec8a0d509360275ef338fe0e7c4e6bf7d2b2efd2808cef408c249dabd6eed9abda5804d56588f123cee35a769ed657e39948ed723ff3_640.jpg",
+     "page": "https://pixabay.com/photos/man-desk-computer-adult-blond-pc-9216455/",
+     "tags": "man, desk, computer, adult, blond, pc, desktop, studio, study, studying, learning, typing, working, office, work, business, online, technology, handsome, male, internet",
+     "duration": 0,
+     "query": "office worker eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 849804,
+     "url": "https://pixabay.com/get/gd16d8840e27db0bf24fe1db19d84352dbbd0f7c90b7385a3d0ac1f42aa7105a6645568df9be9912d850dc3ea8c20172c3fa98ad0dab2ef78a91c118b086c0436_1280.jpg",
+     "thumb": "https://pixabay.com/get/gcd52712c27a9e8b7f912df602733b80462f0ad5ee69596bce3aa746da278d7644e0223c75af1aa6579ab22de4f3cb340_640.jpg",
+     "page": "https://pixabay.com/photos/startup-business-people-students-849804/",
+     "tags": "startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, business, business, business, office, office, office, office, office, work, work, work, technology, technology, marketing, marketing, marketing, computer, computer, computer, computer, laptop",
+     "duration": 0,
+     "query": "office worker eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2539844,
+     "url": "https://pixabay.com/get/g21079b107d84a7e8eab30bee402d357ed3c4580f2cfd7a364066b23fbc07b05bdc26d857915edcff81c1bc9fab7c9afb4666192920512eaf8d16bbaef0954ad7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g66e793fc8902e75fd0e5fb4ba335538259a8f20196f79bd239461fb0a1c7916d0a12a5d0a8097dd8067d23a70490dd658e6ab7d77c93b5ce819e72729c2aaa2b_640.jpg",
+     "page": "https://pixabay.com/photos/lego-star-wars-toys-stormtroopers-2539844/",
+     "tags": "lego, star wars, toys, stormtroopers, office, people, accused, accusing, bullying, crowd, group, job, staff, aggressive, customer, frustration, despaired, employee, despair, idea, concept, lego pieces, lego, lego, lego, lego, star wars, star wars, star wars, star wars, toys, toys, office, bullying, crowd, group, job, job, job, job, job, staff, customer, customer, customer, employee, employee",
+     "duration": 0,
+     "query": "office worker eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2838921,
+     "url": "https://pixabay.com/get/g5ec76720da2d22c27c13d43675730364803ae1e2554d3336587b0e68ebbdd609e232228cf7c82cad2e9c32565c2bf09880ebb3b6c4c0a693ca9b227ede92962e_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga5f5eb29eb03e8fd9308905aff014e17a15b02f40213b7b2ae44c5ac02ee37d86c0833d7c853e441b82a9bf84a6ed7af865b91cb6ea1fb87d96e06c7b2536c16_640.jpg",
+     "page": "https://pixabay.com/photos/laptop-mockup-graphics-tablet-2838921/",
+     "tags": "laptop, mockup, graphics tablet, tablet, graphic design, designer, macbook, work, workplace, home office, apple, webdesign, computer, office, monitor, business, keyboard, graphic tablet, office work, internet, independent, freelancer, notebook, creative, wooden table, blogger, laptop, laptop, laptop, laptop, graphic design, graphic design, graphic design, designer, work, work, computer, computer, computer, computer, computer, office, office, business, business, blogger",
+     "duration": 0,
+     "query": "eating at desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10377109,
+     "url": "https://pixabay.com/get/g180e972e710b47533a9d9156f5746db45b80471ed2eaaa7ba9a91f7a8a10d43f8f3630523c6ba4e6d5a9c5eae1de59b79b2a0093cbaee88f07ce10c3eabbc018_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbf5aa14ac16ee3d67eded48ecd275e97ef879e9ad246b3f87eea3c7bc720090712a1d2373a170db37552fdbd1cfc70570f7764a1d6612fefc8e6870061de065e_640.jpg",
+     "page": "https://pixabay.com/photos/girl-portrait-school-student-10377109/",
+     "tags": "girl, portrait, school, student, headphones, lighting, shadows, silhouette, window, interior, vietnam, couple, classmates, low lighting, casual, youth, asian, sitting, back to camera, angle",
+     "duration": 0,
+     "query": "eating at desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 614213,
+     "url": "https://pixabay.com/get/gca6884e3f07e983b101114fe522b8206b4b39f5f8bdf22fe68238b7ae7edd6b0857e22f3e8d80f48c01655fbebaa2ea8c8969bc83fcbfe4248ea3be5519f10ee_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd0daabbf82b7ea06c0b913906d83b01b651ad87af03b66a70655be5ef65d1113d4325a7999fdaecc3b23018292673478_640.jpg",
+     "page": "https://pixabay.com/photos/laptop-iphone-workspace-hands-614213/",
+     "tags": "laptop, iphone, workspace, hands, coffee, binders, facebook, social media, social networking, working, notebook, desk, work, office, business, macbook, connection, networking, technology, wireless, facebook, facebook, social media, social media, social media, social media, social media",
+     "duration": 0,
+     "query": "eating at desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2929390,
+     "url": "https://pixabay.com/get/gb6a159b9fb62d125c44b943b9d91223e34f9848ea125f1614f6d750ded0b4ba7c71742c51ebd5a868a91a4e2a28a70aa3dc453428b663089baf759880a20d657_1280.jpg",
+     "thumb": "https://pixabay.com/get/gde6df9147297883b4117939e7c80fb8a944844302485a5712d11421ec040c285de8baa6dc2643c8727ad8c2e90e1fb51cde37a6e33b0c3f5f6dd9106e581a8ef_640.jpg",
+     "page": "https://pixabay.com/photos/young-woman-care-youth-beauty-2929390/",
+     "tags": "young woman, beautiful flowers, care, youth, beauty, beautiful girl, flower wallpaper, flower background, nature, plants, flowers",
+     "duration": 0,
+     "query": "woman snack laptop",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 849825,
+     "url": "https://pixabay.com/get/gb72df0c278bff073a167ded862de93968155d162e2da3d593d9e521cbd275d9db00d225f7f1270800b03e3337b3d8a186d1987e0e3f9ff9d78accff725f5b860_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4bf655a75258490915903ead748c7c3f36144defa5e8987caaf6f78569a60785e00773fc22e9dabfd5dd3ae82c69a638_640.jpg",
+     "page": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
+     "tags": "student, typing, keyboard, text, startup, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, office, work, work, work, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
+     "duration": 0,
+     "query": "woman snack laptop",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s05 L7",
+   "candidates": [
+    {
+     "pixabay_id": 2562646,
+     "url": "https://pixabay.com/get/g8def5f8ced45113443f3799224064ae504e40282093c5259977df813c985ce9ed1084780a5fb65cbfda78765d462e5400e8795a0433b8afd01ab3d96b4ed2d56_1280.jpg",
+     "thumb": "https://pixabay.com/get/gcaeac1e64e2d865cc7b6233bc219c54989884901000eddbf9c78aff9316ef25a11ec962146cec3d7c24e7f9e7a7d3f70063b310c01c7b9ec4ab04bd3d3b4f06a_640.jpg",
+     "page": "https://pixabay.com/photos/beanie-guy-man-beard-jacket-grey-2562646/",
+     "tags": "beanie, guy, man, beard, jacket, grey, looking, people, window, sad, longing, alone, remembering, man, man, man, man, man, people, people, people, sad, sad, sad, alone",
+     "duration": 0,
+     "query": "thoughtful man",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2590616,
+     "url": "https://pixabay.com/get/gcfc94fa739ddf722509d473b1ef83eb40101d2ffe4e43d00225b45dfa99c3822a5ff5b2e6e3a9da726bae95bbbbb92d66b9f792ddd610092864ac7bb727f24b6_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4a8222d57197bd8a10473cc7ef12e9920cf6a8b6f9b32fa8accda4196dceee2e0b42796f507ac4ddac28f6b93f7aa92f1e0cc635e86a4b4a602cc07b37f2cd95_640.jpg",
+     "page": "https://pixabay.com/photos/people-man-urban-city-model-2590616/",
+     "tags": "people, man, urban, city, model, fashion, establishment, building, windows, glass, alone, thinking, people, people, people, people, man, alone, alone, alone, alone, thinking, thinking, thinking, thinking, thinking",
+     "duration": 0,
+     "query": "thoughtful man",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9413772,
+     "url": "https://pixabay.com/get/gf30fdcdbc8a06c9aadcf4cfb5d4c45c1ae0c80b9ac8e6730fcf93583ef60af764db3fbee4fc5ec2edbbabee0246fd1652d58858bef21ef24d74bf1db4428a4c5_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2c1ed72535a2458c952b9f22369d63ae21dae9b017e7cd140f0796404fd3e26ba7dc9a5cb771b267548c8184d851e22ccfbc7c4f87453ffc3ae240bf4ea9671e_640.jpg",
+     "page": "https://pixabay.com/photos/mysterious-backlight-enlightenment-9413772/",
+     "tags": "mysterious, backlight, enlightenment, silhouette, shadow, conceptual, meditation, introspective, divine light, mysticism, halo effect, mindfulness, expressive, emotional, soft glow, light rays, meditative pose, tranquility, hidden identity, enigmatic, dark atmosphere, solitude, backlit, moody portrait, light and shadow",
+     "duration": 0,
+     "query": "thoughtful man",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1868728,
+     "url": "https://pixabay.com/get/gc86e996657bc58b0eb60fd6903681b9cccc0e7362fb8f5799efb4027492aff5509c6a8c7527acc502c32c91b9eb883ad37e25f071195418655e1ca7dea7655fd_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfe6b63b36886360511ca0206f565f24e00ec60668e8e9f875d46d4c41efaec89f192c84e3c1df2ba7a5c8da5a341963c42343204db72f4b3dfdfb4a99bbc6b07_640.jpg",
+     "page": "https://pixabay.com/photos/concept-man-papers-person-plan-1868728/",
+     "tags": "concept, man, papers, person, plan, planning, research, thinking, whiteboard, blue paper, blue thinking, blue research, blue plan, blue planning, blue think, plan, plan, planning, planning, research, research, research, research, research, thinking, thinking, thinking, thinking",
+     "duration": 0,
+     "query": "man thinking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1042480,
+     "url": "https://pixabay.com/get/gafd4c74581f5dda67ad4d9d14a1561d28b0a2b6cbcf15b26a39bc29f77e12b7b0c410e2cfb728d5fa5bd0702faf00d00fd82b0dab4827f6f1f47c10c863b1175_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge2bc3f5ed9115eefa385e5801652baa06df1ef41ccd07901170914f3dcda20f0d3993b3549e1a7ea31d2ee6d9624e2af90bae69543ef70f09a9f0f36d68952c0_640.jpg",
+     "page": "https://pixabay.com/photos/light-bulb-man-surrealism-current-1042480/",
+     "tags": "light bulb, man, surrealism, current, light, glow, lamp, filament, energy, glow wire, electric light, human, body, fit, muscular, brawny, thinking, think, idea, pose, portrait, energy, thinking, thinking, thinking, thinking, thinking, think, think, idea",
+     "duration": 0,
+     "query": "man thinking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1867800,
+     "url": "https://pixabay.com/get/g76f3881f3eb1d3d23a64d941bbd97a0f263c8820c69f92ca3e796780254898452247a6a8ee6b1666d37f937742b7df6090a9f7fcc2cca770043e875715d3a5d5_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge0dbad2568bbe59492bbcfde861f3a8f91f6523c500aae0990e6d8a677d4c2afb01f63a54ec353b695d3a36ce3c98f7e3ad78faca5c3713c76b955dfeaac0e05_640.jpg",
+     "page": "https://pixabay.com/photos/man-grass-lying-resting-relaxing-1867800/",
+     "tags": "man, grass, lying, resting, relaxing, boy, thinking, dreaming, clouds, countryside, field, gray sky, landscape, nature, outdoors, pasture, relaxation, lying down, man, relaxing, relaxing, relaxing, thinking, thinking, thinking, thinking, thinking",
+     "duration": 0,
+     "query": "man thinking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7582123,
+     "url": "https://pixabay.com/get/g1658617a8d425ac576cef137c2bac7b1f25429a5e1c1795de0cf26ce325eaa30e76e859c0c1a5fa44032d495c1645fed57743e9114bd3a5f06b114095e66bacb_1280.jpg",
+     "thumb": "https://pixabay.com/get/gccdcb28db2228b49c6c4433340845f8e93c1444bf61efaf8e0d5f9ba1de1fa8114bf1f8bc0af3a444a1ffc093ef631b38c082c2f5667a5f0e3c0ed03a5f1b9a0_640.jpg",
+     "page": "https://pixabay.com/photos/portrait-woman-beauty-girl-7582123/",
+     "tags": "portrait, woman, beauty, girl, thinking, pose, model, creative, light",
+     "duration": 0,
+     "query": "woman thinking",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1064658,
+     "url": "https://pixabay.com/get/g98c5f4f129f2fbc5b601de88b838719c5fb0e2391ef5de71551cef3034993a406efdf5e7ca94cfb225b030c8542bf5c00f0a08ac50c21b9dc58434f2a3414524_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9f111681183edd8d719013b64fc125b6198262fbac4da68abded7e30b6d61cbc07f9cefcc327ebd3061a5a99867437308956f98e27c031366f633f8996ec1db8_640.jpg",
+     "page": "https://pixabay.com/photos/young-woman-computer-work-fatigue-1064658/",
+     "tags": "young woman, computer, work, fatigue, office, woman, isolated, computer girl, computer, computer, computer, work, fatigue, fatigue, fatigue, fatigue, fatigue, office, office",
+     "duration": 0,
+     "query": "woman thinking",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}

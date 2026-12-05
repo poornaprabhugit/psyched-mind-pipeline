@@ -1,0 +1,521 @@
+{
+ "id": "p_s06",
+ "lines": [
+  {
+   "n": 1,
+   "text": "s06 L1",
+   "candidates": [
+    {
+     "pixabay_id": 8594571,
+     "url": "https://pixabay.com/get/gc8ac9c5fe42ee611d6342c52dd819147dc3aedaa04794a1506e9051df2254910597b1453a992013aa6bb6fe83cfe6abc40b92cb1eb828ecaa33bc551c9e125e0_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge8bb9bfa3c88f7ace3c541b0524e78ea6f494ccffdaaa53c08e31ec59074b99b53626e5e72ee226248a88e004e11504e6f7fde76e17b9e4f1cc317d133cd723f_640.jpg",
+     "page": "https://pixabay.com/photos/phone-iphone-mobile-green-8594571/",
+     "tags": "phone, iphone, mobile, green, smartphone",
+     "duration": 0,
+     "query": "phone on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5190643,
+     "url": "https://pixabay.com/get/ge9aca7f0e6d95b623b0fbbe7d5c43ef158f830f70a52dd092215ea72966670376bf20098bb90f6663fb68319a298e8222a65001a707c8617cc9b0b7d15ca2274_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8e127ff2e9392c746817864562d472c336748a92697446a7c3d51b43a5694047a3e7e3ddf52bcba1fdd14c5edc45a58ad30e47d00949978d383439f103d7e668_640.jpg",
+     "page": "https://pixabay.com/photos/make-a-phone-call-mobile-phone-5190643/",
+     "tags": "make a phone call, mobile, phone, smartphone, communication, contact, iphone, community, accessible, at home, home, friendship, woman, female, home office, web, reception, talk, talking, chat, phone, communication, communication, communication, community, home office, talk, talk, talk, talking, talking, talking, talking, talking, chat",
+     "duration": 0,
+     "query": "phone on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3076954,
+     "url": "https://pixabay.com/get/ga149fd341a101f881764cf85172c137867e757fe1d2865c7ec8e9df543661727b8bda79907a08b450d8559722e906ed331ab9daaa88ee92e957ce78dd8440cb4_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8b623d8af48887afd5e7fc227670841b2229ae97d48684dd200a4120994f0de61ab8c5c2087bccf35437b567f7932c615ab9516fcdbc5c7b7736ed3bd3ab5474_640.jpg",
+     "page": "https://pixabay.com/photos/desk-smartphone-iphone-notebook-3076954/",
+     "tags": "desk, smartphone, iphone, notebook, pen, office, modern, white, telephone, write, journal, diary, desk, office, office, office, office, office",
+     "duration": 0,
+     "query": "phone on table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1171625,
+     "url": "https://pixabay.com/get/g0b02295000498539808ded198356eb4c3a309b7825dc4f9075cb407bdc671a089ed071c845c09e24981f2db3d2d6168e21b966eb89b13556613d52dc9693ae9e_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf0027958b7964eff487c1dc560f11128ff954314ab0f69af87dc2eab38b61c919681cf3805fdce2217f397d9ceb88a99fc2eb42e4ab7c118defa04c7126545af_640.jpg",
+     "page": "https://pixabay.com/photos/hooded-man-green-cool-person-1171625/",
+     "tags": "hooded, man, green, cool, person, human, masculine, hip hop, masculinity, bodyguard, man, man, man, cool, cool, person, human, human, human, human, human, hip hop, hip hop",
+     "duration": 0,
+     "query": "man puts phone down",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1868730,
+     "url": "https://pixabay.com/get/g7397ec7ab4ca7b1ca3484be2857b9e10a1e59077a8b280041f7c872e9b6257af46c3f296c8ba9708b49cf3a0c475b15f9de5abc8adbb47b78aa632f0852ba061_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb352d4850a4804dce63be8750e7fb085c07fa8cc0468aaad86d7d0c2d4c20473e917dfc856cb2921524feb954b064dfa2dd48cc70907da944a09c235f5928683_640.jpg",
+     "page": "https://pixabay.com/photos/man-black-man-mobile-phone-person-1868730/",
+     "tags": "man, black man, mobile phone, person, smartphone, afro-american, african american, using the phone, portrait, communication, technology, wireless, black man, black man, black man, black man, black man, mobile phone, smartphone, smartphone",
+     "duration": 0,
+     "query": "man puts phone down",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5207984,
+     "url": "https://pixabay.com/get/gb0d6b87ab4cd6e1d68ab85fdec08b1eb03783b92a44e0bbda21732ce99742572f44cb1f6be0758605f70a0ba9572c01ba11be6cc46e01a56a534236de9236f65_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb5c9ce39f46c43a85003aed9e9c79b4fb863ec0b50a8623ff7ec4d5ac6ba3e3577cdcea22b1e957db0a7b0828c99d08ac32efdbf46a1a552710001f7153e2483_640.jpg",
+     "page": "https://pixabay.com/photos/boy-young-phone-relaxation-spring-5207984/",
+     "tags": "boy, young, phone, relaxation, spring, park, lakeshore, recreation, person, listening, music, headphones, smartphone, ears, nature, water, snapshot, free time",
+     "duration": 0,
+     "query": "man puts phone down",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7595796,
+     "url": "https://pixabay.com/get/gcdda62af76c8e7c389c9d4ba40f01ce8e8e7607dcb7c870e69a1004b774427714a38cb33a17de7c909c7ab249914451e4cdb0a059f747e10dbd7858a1d60d625_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4e67aa2e86808de7f1bc66f969a3e1b96d976a10cd51ca7e3bd6bdbdcc79faf9fa6dad63f90139ac65fa9effd7af31a0ccfcb64eb9f1fc9fe2a7083102ef9441_640.jpg",
+     "page": "https://pixabay.com/photos/lg-lg-k41-phone-cellular-7595796/",
+     "tags": "lg, lg k41, phone, cellular, technology, black phone, camera, style, green, blur, cuba, lg black, black cell, screen, black screen, touch screen, tactile, pictures of lg phones, pictures of lg k41s phone, mid-range, mid-range phone, mid-range cell phone, spectrum, smartphone, mobile phone",
+     "duration": 0,
+     "query": "smartphone screen off",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5687735,
+     "url": "https://pixabay.com/get/g73b30913e76415c519c53e1dc315dd678fc5928d69d942bac6b8fb2224e6a27a71827ec7e884049247ede5a1790b488e31765e0219e738b6b1072833cc9156ab_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4bc990b5f0cb1da82ac0b71fd976110df35fdd5a85f2488cfc73a011965222ef334fa0fb9f769ec39152f4d55b1e25b0c41bd731004b2f51cf5d59edb95bf8c2_640.jpg",
+     "page": "https://pixabay.com/photos/bike-motocross-extreme-sport-5687735/",
+     "tags": "bike, motocross, extreme, sport, riding, dirt, cross, motorcycle, motorcycle rider, motorbike, jump, track, action, flying, sand, speed, rider, motor, stunt, smartphone, screen, motocross, motorcycle, motorcycle, motorcycle rider, motorcycle rider, motorcycle rider, motorcycle rider, motorcycle rider, motorbike, rider, stunt",
+     "duration": 0,
+     "query": "smartphone screen off",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "s06 L2",
+   "candidates": [
+    {
+     "pixabay_id": 1875813,
+     "url": "https://pixabay.com/get/g8619dc31b58f6d5f2b5e7a3c3845ed5246ebe8e3d4955f32b222a4dff31145a1d7f8d62c57a9a16a9b9bbcaf2054b7538de4b7455400d8d61fab4ea2dab8315b_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfa3e9d33c69b894f14b6391c64157b9c967e90ae7fc06a5534f4512541b5b4543a04876095d49b901ec2c91cb3c629e8a28a304c55200dff28ce40a5cf975a5c_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-smartphone-1875813/",
+     "tags": "mobile phone, metaverse, smartphone, hohenzollern castle, castle, virtual reality",
+     "duration": 0,
+     "query": "turning off smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8544672,
+     "url": "https://pixabay.com/get/gb32c74677b752c1b1642e42b425e5b8bc8f74280a4d6ccdde6073a067c21595885918c55269880244e806057e1eb9b66db851cd6d75797f2298f1e638ebc062a_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge78532d06738cb0833136e6ecb97714fed00735bfc9daf9a66384bd8bc873625d018a4228d6c35190d85c92f4967c86ea9f8d1cfb547b5cb4301660ce275ebf6_640.jpg",
+     "page": "https://pixabay.com/photos/sunset-phone-capture-view-scenery-8544672/",
+     "tags": "sunset, phone, capture, view, scenery, photography, netherlands, magical, nature, sea, nature, nature, nature, nature, nature",
+     "duration": 0,
+     "query": "turning off smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 763731,
+     "url": "https://pixabay.com/get/g0fcfc3170aad1bbfebe2aac55edc188ebc1716383c655f816f5489e03c442e1b1eba5bcf20932f3db687acef7f29d188330082db488c7f75970366a558ce49d0_1280.jpg",
+     "thumb": "https://pixabay.com/get/g376778df8f2b4a0a61980b76295443661c982540f5a72beeb1ebcf8f2a0de113f97777c959ff39fe4b76dbf3b6ca47dc_640.jpg",
+     "page": "https://pixabay.com/photos/social-media-facebook-smartphone-763731/",
+     "tags": "social media, facebook, smartphone, iphone, mobile, media, web, internet, social network, social networking, multimedia, social media, social media, social media, facebook, facebook, facebook, facebook, facebook",
+     "duration": 0,
+     "query": "turning off smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 431230,
+     "url": "https://pixabay.com/get/g0d87102e678de1eae7bd37ea4d4916bedde52762e122f317ede34210797fb27b18ec775e0936a9a86d8496daea47d049e29b52f0fbe657666ebcab2a3c05db96_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb37359182a51dda526d446efc6b7a47206274899288e41393f3f2da1de1cec66579a3f5547738ccc9ea2a397e3471fc6_640.jpg",
+     "page": "https://pixabay.com/photos/smartphone-phone-typing-key-in-431230/",
+     "tags": "smartphone, phone, typing, key in, telephone set, mobile, cell phone, screen, text message, send, call up, contact, gadget, digital, finger, technology, connection, conversation, message, errand, electronics, communication, to send, enter, dates, data, internet, information, input, smartphone, phone, cell phone, cell phone, cell phone, cell phone, cell phone, text message",
+     "duration": 0,
+     "query": "finger tapping phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4411519,
+     "url": "https://pixabay.com/get/ga0bbc5749edd0ed46d524b6613bb03413fa41a27b5f8822ac0ad86e5fd0dbd43b2267cd6f98ab23e5156ae11f4a7c95c04cf1d38ee78ee2573a7b0454a7247e8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1b31c3225b79af79092c9ae130530460224d420d1d61e7ff610b45dc15cf0916f1094dd2a2772ffceb1f229d36c0352897e2ba343b3562be1ba6264b567c7b06_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-technology-internet-4411519/",
+     "tags": "mobile, phone, technology, internet, wireless, hand, smartphone, cellphone, business, online, app, touchscreen, entertainment, network, digital, media, touch, messaging, mobile phone, digital device, social, dialing, multimedia, holding",
+     "duration": 0,
+     "query": "finger tapping phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4357662,
+     "url": "https://pixabay.com/get/g8927e206b40634c4d04f86876e7925629d8d5badaa13d7d1becd8af2e675a57143acb5656da09e099089e25f44acb6014572a6807860ed32fa39c5c54d5e5da9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g47c5924e1391ee648c8b3b0ee7f921409e520cc6952afe8558ff59e79f676c6f12820e317bedba5727ec3a4d10bb225db85b27b1d2babe2c63be5814329afe0a_640.jpg",
+     "page": "https://pixabay.com/photos/smartphone-finger-tap-mobile-phone-4357662/",
+     "tags": "smartphone, finger, tap, mobile, phone, hand, contact, communication, internet, technology, success, business, planning, digital, touch screen, touch, screen, equipment, communicate, modern, android, phone, internet, android, android, android, android, android",
+     "duration": 0,
+     "query": "finger tapping phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3595520,
+     "url": "https://pixabay.com/get/gd20ec608e8e08f20cb115e9c8261fda92eda0fa5828789f8080535eba0eace310ebdf31b2614dda271820e6297d637c2118531f4b92c4ab80862267e8cb471b9_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd0b2ebe4ab9a095cc5e8d9a98c4e0c7bacaacd6a94c986d7c2a8843b157294103cea2a430c5962e906fd60603fa2f09cb794067b6158a2026b4156121f281328_640.jpg",
+     "page": "https://pixabay.com/photos/apple-iphone-technology-mobile-3595520/",
+     "tags": "apple, iphone, technology, mobile, cell, cellular, phone, smartphone, office, communication, business, screen, usb, cable, home button, touchscreen, connection, connector, device, electronic, electricity, charge, recharge, battery, red, brown business, brown office, brown technology, brown phone, brown apple, brown mobile, brown community, brown communication, brown smartphone, brown telephone, brown iphone, recharge, recharge, recharge, recharge, recharge, battery, battery, battery, battery, battery",
+     "duration": 0,
+     "query": "phone power button",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7595822,
+     "url": "https://pixabay.com/get/g9b5bb202fa1dd13e0d811b49a6845d63a0f5ffdfbcac61a8bafae73e39cc317a12512f6749f939c90134bc066a3cbd7775639111377c9214d22fdbf6dac58785_1280.jpg",
+     "thumb": "https://pixabay.com/get/g85dcfb22d2cf8bea1c775d92d408a9f1538b2f1346edf00d1d9ee81a87b05dd72a06f968268b19987f72cd9035220f5ca25d7c4cf83217638ad15fcdfe3b8019_640.jpg",
+     "page": "https://pixabay.com/photos/cellular-technology-phone-lg-7595822/",
+     "tags": "cellular, technology, phone, lg, lg k41s, k41s, lgk41s phone, lg phone, lg k41s phone, lg technology, screen, touch screen, tactile, smartphone, mid-range, mid-range phone, mid-range cell phone, spectrum, mobile phone, mobile, touchphone",
+     "duration": 0,
+     "query": "phone power button",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s06 L4",
+   "candidates": [
+    {
+     "pixabay_id": 9849104,
+     "url": "https://pixabay.com/get/ga8dde40fba7eaa710a4bba6c1a2e2a6b7066a28054a9cdbd2751ec4fb3344616c6c8e59f75b2997be5577de7ea5e38d4869c8479a9fb9fce5a06b92754bcbcd0_1280.jpg",
+     "thumb": "https://pixabay.com/get/g706e03189a11f051a183a83a1afad8a2f2250a15855a3bd59abfe776b75b905be49e2c26c3784fc7cd2406a28c6ac296643a907f6339b615c8740789349990be_640.jpg",
+     "page": "https://pixabay.com/photos/vietnam-people-girl-portrait-9849104/",
+     "tags": "vietnam, people, girl, portrait, langson, happy, smile, love, dance",
+     "duration": 0,
+     "query": "woman smiling window",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1845578,
+     "url": "https://pixabay.com/get/g6f84ea5f68734ac1ff9b2a7ba9532d75935c845586a487619a429523f06367bb14f6009912f828bd06b9c703b3757fca458cb0fdc3421e3aeb246bf70ea03ab9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2b88ac8eec258f1e503862fe7123b3637cdee9e56e60da99f61d95cdaafc0ea8c44391098eec6d143bedd973c5fbc96900242615e238494e124f2043fa29e2e7_640.jpg",
+     "page": "https://pixabay.com/photos/beautiful-face-fashion-female-girl-1845578/",
+     "tags": "beautiful, face, fashion, female, girl, glass, headphones, listen, listening music, model, person, pretty, smiling, woman, young, happy, wallpaper for girls, iphone wallpaper, fashion, headphones, headphones, headphones, headphones, headphones, listen, listen, listening music, person, wallpaper for girls, wallpaper for girls, iphone wallpaper, iphone wallpaper, iphone wallpaper",
+     "duration": 0,
+     "query": "woman smiling window",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4325416,
+     "url": "https://pixabay.com/get/g185e12cb994aa935075a4934e737e0c2266a1da425940c909c4dea26c703494a3218e1b82e0f1e74d6015734bcea88591b341107131154df2da0ea0d08001137_1280.jpg",
+     "thumb": "https://pixabay.com/get/g502efee6aef57c6536c5fe3af06bcb72ef566448cab5e0f162f1c6ec2cf8b8c76a2e31942bbcb6c6aa97885afa237e28167ad98f4f7f1f4ea7e9908d3e325656_640.jpg",
+     "page": "https://pixabay.com/photos/couple-pair-relationship-love-girl-4325416/",
+     "tags": "couple, pair, relationship, love, girl, boy, two, romantic, hug, dance, bw, happiness, hands, embrace, shadow, day, sunlight, smile, sight, look, jump, room, happyvalentine's, couple, hug, dance, dance, dance, dance, dance, shadow",
+     "duration": 0,
+     "query": "woman smiling window",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3803551,
+     "url": "https://pixabay.com/get/g88f1e1e627f39bb4b82985623aaaa746f9ad8956effb141a47e48d4a631a1e31785cb6d50bef31b14b6998e3eb87385705f217e1f8c6ea5634c314bd5c259b57_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga7eb1c9323b021207ed5124a63293120a97ee7c2631a0771c21eb96b6a132c6b479b6feb8174cbff10d1909849c37f9481aab9169c608dc30f0765731f2636e4_640.jpg",
+     "page": "https://pixabay.com/photos/man-coffee-outdoors-lake-lakeside-3803551/",
+     "tags": "man, coffee, outdoors, lake, lakeside, drink, portrait, relaxation, smile, laugh, nature, pond, man, man, man, man, man",
+     "duration": 0,
+     "query": "happy man coffee",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2604836,
+     "url": "https://pixabay.com/get/gcad5e250eaaf3120ce9dc86766569b45c9b5e7da85e9848918c490b79a085636fd1df695ca213f8198bf2ce94925cfd5f7d9fdada7292e271f9350cff687c0e5_1280.jpg",
+     "thumb": "https://pixabay.com/get/gad9e3fadc9f765cfe02b11095015d41edaff83ad89c80d2fff239c74868a33b3ddaed1dc52e113019ebaa2fdefcfbef6b50793b80ef683b1444321cc76d6bf12_640.jpg",
+     "page": "https://pixabay.com/photos/people-man-coffee-cup-sitting-2604836/",
+     "tags": "people, man, coffee, cup, coffee cup, sitting, smile, happy, coffeeshop",
+     "duration": 0,
+     "query": "happy man coffee",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2243594,
+     "url": "https://pixabay.com/get/g18b8302e07926f24a25312897955654ba56c85df88992c257d92b970829046a2264c6c593761fd76777c0f0535ba0b4a0bb507ebb2898d0151f9849046004445_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6230d4d2e5e749148d3d8f10a71fb5915cdee0cfbec64462c552a0f7a9c425ae0e3c199317817c2eb57ef7ca3ca16fea1bdf7aad216d958c650db3dddae69453_640.jpg",
+     "page": "https://pixabay.com/photos/cafe-puerto-rico-coffee-travel-2243594/",
+     "tags": "cafe, puerto rico, coffee, travel, latin, lunch, vacation, person, puerto rico, puerto rico, puerto rico, puerto rico, puerto rico",
+     "duration": 0,
+     "query": "happy man coffee",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10187349,
+     "url": "https://pixabay.com/get/g7aec59f76de59ada776013e85d5d122601c61d83577481bc497e8b069c3fb1772e3d66943c24c2c408cf3a1b88e81b4e65162227988bbfd4cc3ebe0ea9b0ad9a_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc260b688dbb2995773a8044a10262d6dc6fba9e4c29f90664b2f66f635c77495311b2abf7e5bb446e5e813879ae99d9f4a12261ca3fd23538bc92e10248735ed_640.jpg",
+     "page": "https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/",
+     "tags": "spring, rabbit, lady, girl, portrait, model, pet, pose, female, nature, charming",
+     "duration": 0,
+     "query": "smiling woman home",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3046494,
+     "url": "https://pixabay.com/get/gfb9c10cd82749b8cfb9c332c0844a895996a2a5d80d8db6a6c391705fd656424f3282a2133bc69899ce8a47c6c5fbdd9b9ccab8ea8ea43e892211a90810799bf_1280.jpg",
+     "thumb": "https://pixabay.com/get/g529ec31040b2beabc7454e5970533a6ba7ec575ffd4a563b8a002a8f0ff138cbb9c17950689347839699b83c82a879f14205205180043815283c2b1e02b7d6fe_640.jpg",
+     "page": "https://pixabay.com/photos/merry-christmas-child-game-family-3046494/",
+     "tags": "merry christmas, child, game, family, love, play, darling, luck, to lie, reading, for children, for the baby, joy, maternity, childhood, daughter, mother",
+     "duration": 0,
+     "query": "smiling woman home",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s06 L5",
+   "candidates": [
+    {
+     "pixabay_id": 2432972,
+     "url": "https://pixabay.com/get/gebe39364f50b0b9e48dc3ab43ea43e3a4195f4b87c689c95fbfea37c65d82e6531efeb7073982df52b0985a9275abfe820aab43413c2d4eec700902da955301c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g68104e30f225ea394a3dcc321f23678cc9a01a3619dc7ffe2de1e4151da96e06147316b139ddfa3b9a6de4cb0bce7d7fc4382980c2eb0a0b5773e2f12f2c0f51_640.jpg",
+     "page": "https://pixabay.com/photos/picking-flowers-daisies-child-2432972/",
+     "tags": "picking flowers, daisies, child, nature, childhood, happy, outdoor, summer, meadow, field, playing, freedom, happiness, joy, child, happy, happy, happy, happy, happy, happiness, joy",
+     "duration": 0,
+     "query": "picking up phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5197826,
+     "url": "https://pixabay.com/get/g3d46a225afe323950ed6ba9cbd7f6adbd8e4167730b767781b6a40e6a1b22f8625267d36909d10b9c52eb6c740a4d9fb43ba726e9cc6d4ea2c0951ae9f4a84b3_1280.jpg",
+     "thumb": "https://pixabay.com/get/gec040743fc9d8ecefc6740841985fef182f74eb62a63a588883138d86143bd6b0ec5ba40969cdfbe6d62fa50ce1e58d6a7ff17c97276f00eade0760bfcd49016_640.jpg",
+     "page": "https://pixabay.com/photos/dandelion-dandelions-5197826/",
+     "tags": "dandelion, dandelions, sonchus oleraceus, nature, meadow, flower wallpaper, nuns, plant, spring, flower background, closeup, down, the delicacy, common, summer, yellow, medical, child, flowers, the little girl, beautiful flowers, young, children, girl, childhood, a smile",
+     "duration": 0,
+     "query": "picking up phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 586266,
+     "url": "https://pixabay.com/get/ga0a3b82bf91d7c236717fa84d8b3d92fa47b34c96ea0ebbf2fc31a25cc86e907c5e8c73c58010636a8ca4ef7eccce586f559fbcaa8fb01cad5efba5266f68dc1_1280.jpg",
+     "thumb": "https://pixabay.com/get/g15af8559809850981954d7951b32abc14ff92a928d7eb5a82967f13abc24f592eab8b65eff04a8f834d9260d6e45685a_640.jpg",
+     "page": "https://pixabay.com/photos/telephone-mobile-call-samsung-586266/",
+     "tags": "telephone, mobile, call, samsung, iphone, sms, post, send, wireless, screen, job, work, man, male, contact, business, phone, digital, typing, technology, equipment, lifestyle, manager, smartphone, device, appliance, message, communication, connection, gray business, gray technology, gray work, gray phone, gray mobile, gray email, gray community, gray digital, gray communication, gray job, gray company, gray smartphone, gray telephone, gray iphone, gray management, mobile, mobile, mobile, call, iphone, job, business, phone, phone, phone, phone, phone, smartphone, smartphone",
+     "duration": 0,
+     "query": "picking up phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4602489,
+     "url": "https://pixabay.com/get/g731f8df527f266187a7039e750ab363da66249a860562a410427ed725a9cada6668017c8d02d0f2315090fbfa6ce3576c5eee0592747acb926294a9f77d3f980_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8a94fe5cebf51abce047701bda5d63209b5f995ff4740aa3ee38c0af6f58d90bdd1b332949360072291ff9e389ef7ba7ea63ae4597c38c0a80b3e025339dcd8e_640.jpg",
+     "page": "https://pixabay.com/photos/cellular-phone-camera-4602489/",
+     "tags": "cellular, phone, camera, nature, street photography, smartphone, mobile, technology, screen, electronics, hand, photography, rain",
+     "duration": 0,
+     "query": "phone screen lights",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4125832,
+     "url": "https://pixabay.com/get/gb03b51bf1d8a762bfbcfe5f18a2565f36e36651cfd005bcb97f628c8d256e4deb468f6379f8523b1038e8f156df6a72d6084749a301e6645f6e374fa42b4d054_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf54e22dc2fb4c89866157c3eeb9865f3085520afd6b21b0e42fe0e1e758dc0b300cf10b5fa7495f68cf7e88286c85d3f61fc9d856cd9639e910bac3f9917d899_640.jpg",
+     "page": "https://pixabay.com/photos/concert-rock-band-singing-cellphone-4125832/",
+     "tags": "concert, rock band, singing, cellphone, crowd, lights, stage, dark, show, event, music, picture, photography, hand, band, smartphone, live, concert, concert, rock band, singing, singing, singing, stage, show, show, event, event, event, event, event, music, music, band, band, band, smartphone, live, live",
+     "duration": 0,
+     "query": "phone screen lights",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1845233,
+     "url": "https://pixabay.com/get/g959522945ba73ccc375167eb0e808408d3294ee34ed5768548d00d616951b76ca24e22e87c32ba94f3b2357c78e8faa2be0ee987eeccf98f812ad85febdab3dc_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf4a8dba5501534e58e11a512d5ba5eaac1c689ecb9442e3394fb441cc1b2e4a49c403885242782d33a9035f3f6d11fe379eb072b8d6e836ecaad4efd39d52810_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-concert-record-video-1845233/",
+     "tags": "mobile phone, concert, record, video, recording, video recording, stage, festival, lights, party, people, smartphone, stage lights, audience, crowd, video, video, video, video, video",
+     "duration": 0,
+     "query": "phone screen lights",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1419275,
+     "url": "https://pixabay.com/get/g56e10f9578bc4df4b22013540ad88a851267f7aa85380502c10250a2cc630c437b6f6a2711a7926eb27bf3e91883b33a6642bdb141a1c2676a8987f4f55596fd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g45def7946f0ff0ce66e9e0093d8f8d36971972bce5708d030be0b4c327df7c3dfb7765f554454b4cdcfa4202cb2697d6401a85d385510e0afab3d426171d5f7f_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-smartphone-hand-1419275/",
+     "tags": "mobile phone, smartphone, hand, particles, waves, colorful, lines, pattern, abstract, design, interference, lights, banner, communication, mobile phone, smartphone, abstract, abstract, design, banner, banner, banner, banner, banner, communication",
+     "duration": 0,
+     "query": "hand grabs smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 586268,
+     "url": "https://pixabay.com/get/g1b2da849910374f0d2d262a492169c34f7838bf25367c9082f8d46b89db37e47072c4b62c3446dbc77bc8efbb89c779157d0d22cac373668202e3072225aeb6e_1280.jpg",
+     "thumb": "https://pixabay.com/get/g53cbe23a052c57c7922d003eefba435ed80adb1e55cd0f6052152777edaa6c55d1d994839b8f734b37abfa565c4acd93_640.jpg",
+     "page": "https://pixabay.com/photos/telephone-mobile-call-samsung-586268/",
+     "tags": "telephone, mobile, call, samsung, iphone, sms, wireless, job, work, man, businessman, male, contact, business, phone, digital, typing, technology, smartphone, device, message, communication, connection, mobile, mobile, call, call, iphone, job, businessman, business, phone, phone, phone, phone, phone, smartphone, message",
+     "duration": 0,
+     "query": "hand grabs smartphone",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s06 L6",
+   "candidates": [
+    {
+     "pixabay_id": 3476015,
+     "url": "https://pixabay.com/get/g9b3c5075dec34406b09f7e541420679960dd52f9c1d891dbb7a1d35a66ab53eedebc40b8764b2b761da66bbfa0bbc28e945f6b969a6a8d6632e8a75f639173fd_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge807e0f8d13d0c2b2ab5c8a35b66f1d3a7af2ffbe1c4a1072712784ea866f4417f91414140c44486697d365cbabd0b6a4ca0091e82c54f806e77c052663440df_640.jpg",
+     "page": "https://pixabay.com/photos/meeting-conference-business-3476015/",
+     "tags": "meeting, conference, business, using phone, corporate, seminar, communication, businesswoman, conference meeting, person, table, work, using phone, using phone, using phone, using phone, using phone",
+     "duration": 0,
+     "query": "woman scrolling phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4542275,
+     "url": "https://pixabay.com/get/g7cbb45c894f533e9c7dd4948b887dc125d5a559b71ca0fe83f6ccc75e818d55c84640ed68b49ac030965b12f00fa501a09f5f56d7ba20a149b1f591b495220b6_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6da18e88864ff751d690ce6a1f925801e38b01c9d0e8c452d11a68a2aebd9318a0a8afc0161949ef0af7335518de0c1432951ece7dea107a0de12186b82eb3e8_640.jpg",
+     "page": "https://pixabay.com/photos/instagram-technology-smartphone-4542275/",
+     "tags": "instagram, technology, smartphone, vice, cellular, woman, instagram, instagram, instagram, instagram, instagram, vice",
+     "duration": 0,
+     "query": "woman scrolling phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3170280,
+     "url": "https://pixabay.com/get/g099b9bbe936212b1b8a998f8de1e01fafc762e33023cd4309625ffb67cb8014a6a02d3ec415748ca7c11d19d37067465bd0c0d90ac223e725960a4a9580a4a71_1280.jpg",
+     "thumb": "https://pixabay.com/get/gaa0e88fabffaab78500b73eaddeea345b9d2ff669a6cd72871b48352fdf0cba5c2d539aaee73cbe8073cae03333d52172829c87af1eb5e40375e891270f2e48e_640.jpg",
+     "page": "https://pixabay.com/photos/people-hand-phone-technology-3170280/",
+     "tags": "people, hand, phone, technology, woman mobile, smart phone, communication, young woman, girl, tool",
+     "duration": 0,
+     "query": "woman scrolling phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9623323,
+     "url": "https://pixabay.com/get/g49095d56840069da69aac217bcc9d98f3f613b1b56f9cc775ded7a56bd1f08eb5628e21da16d9157ad2737dd76e7caa4498cfb109e40bb86246f31c9a3b88de7_1280.jpg",
+     "thumb": "https://pixabay.com/get/g50bcf59dc20ed1f7f5d84e66683faf91948ef1b8f8f83ad328585c5c796081ecfbfbdabd919d78e36bf0f98b4ef40c123215795966541a16bdaf752983903eee_640.jpg",
+     "page": "https://pixabay.com/photos/man-young-casual-sunglasses-9623323/",
+     "tags": "man, young, casual, sunglasses, looking, smartphone, waiting, street, urban, lifestyle",
+     "duration": 0,
+     "query": "man checks phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6972706,
+     "url": "https://pixabay.com/get/g3dfb62268cf0e34aace7863f124aa63a9388f8a1f5d0592f84fdc36038447987f9053503d81e3f325c368fb6bc2b2038a6322cc8566b7f999212d928892eefd8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g98c762f74e2b9820b41549e6aede229a9470463da62c65bf7e61fa492d6d316cf56a92d5b6975a58afbb7c0b5152e048b56fa3443edbc5da2d0f383f1204867a_640.jpg",
+     "page": "https://pixabay.com/photos/bike-activity-man-teenager-6972706/",
+     "tags": "bike, activity, man, teenager, smartphone, alley, park, natural, relaxation",
+     "duration": 0,
+     "query": "man checks phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7015351,
+     "url": "https://pixabay.com/get/gc7ff68e186a82aefc1c2165e3737afa4bf715da6896a5b73dccb14876643f12873909b41a417aa5a45aea0dba2aec52d9768078e78cd96a8fecacb495762c651_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2718d16acb8d54e662115df7b4eb480cac588185907970ca82a98f9dbde0dba403332d11a8109ffa2b95478595d5d74caf801ec164db71be8741a2209abe650c_640.jpg",
+     "page": "https://pixabay.com/photos/man-walk-park-path-outdoors-adult-7015351/",
+     "tags": "man, walk, park, path, outdoors, adult, winter, nature",
+     "duration": 0,
+     "query": "man checks phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4490048,
+     "url": "https://pixabay.com/get/ga8cdc7226d3959929d7b65f24fe52a4545329dd48d8c9274630efcbd7eef3451e8c535e76f477c4367fd463754872393db0ad520ee8d34bee0dce3cd0a2dc3b8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5f8e96f9ddec123396f48b6b23a37f3da867f31518898d7997d87e800bafbdefddf085f03e72ffa91ae40673d603a1df2bf9cd336681305f782c11f84d41fbaa_640.jpg",
+     "page": "https://pixabay.com/photos/jeans-mobile-smartphone-clothing-4490048/",
+     "tags": "jeans, mobile, smartphone, clothing, trousers, iphone, stud, internet, pocket, communication, fashion, material, washed out, style, work pants, textiles, internet, pocket, pocket, pocket, pocket, pocket",
+     "duration": 0,
+     "query": "phone into pocket",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1637396,
+     "url": "https://pixabay.com/get/g0b0050a144cc74c8dc67837b9f98eb7fe3f333937940926e55ec1c2414f1b53c7f40485e56e6063fa90a791b6f3594f0c382eb06c948af529ae7ba6259e4a406_1280.jpg",
+     "thumb": "https://pixabay.com/get/g33b025a1ebdb9c65f6473ee6afef7c52c3d13fb02e3d3de0e71b270b21cf72a326fb6eab126272547127549cc8dd868936bf58a44565a281e22413c424e3e225_640.jpg",
+     "page": "https://pixabay.com/photos/pocket-watch-sand-time-clock-dial-1637396/",
+     "tags": "pocket watch, sand, time, clock, dial, pointer, nostalgia, antique, old, hours, minutes, timepiece, time indication, header, head picture, banner, time, time, time, time, time, clock, clock, banner, banner, banner",
+     "duration": 0,
+     "query": "phone into pocket",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s06 L7",
+   "candidates": [
+    {
+     "pixabay_id": 620822,
+     "url": "https://pixabay.com/get/ge00e718e5b03eda104c5064d3312f6677de87c7c3af7b59628c25f9491bf0874cd42066e98e8959f1c45af6e7fe5c87c784d2019f1e6161c011aec597d051eaf_1280.jpg",
+     "thumb": "https://pixabay.com/get/g2e09fe130756ee76370c8e31ef73f43ccb99114acf42f3a8b28b5bb4c633f7f9b771b6f6b4cc85591d8d936c1027213e_640.jpg",
+     "page": "https://pixabay.com/photos/office-business-accountant-620822/",
+     "tags": "office, business, accountant, accounting, notebook, mobile phone, smart phone, keyboard, woman, laptop, technology, office, office, business, business, business, business, business, accounting, mobile phone, laptop, laptop, laptop, technology, technology, technology",
+     "duration": 0,
+     "query": "smartphone on desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 849822,
+     "url": "https://pixabay.com/get/gd3df6ecc63792c3dc988d107064e03969ca763973981d15d6f3be3c1253971740e9d4d1bc67caaa12bcea121ae82d9c1c917619c2a8b4ce769c00a68eb5d89e8_1280.jpg",
+     "thumb": "https://pixabay.com/get/gbe67f5453115cf3f45c89ee04c13e4fa807edcc0ca31239cfb72f48576a8c7fac6798ab51f490d642e7782a689557298_640.jpg",
+     "page": "https://pixabay.com/photos/student-typing-keyboard-text-woman-849822/",
+     "tags": "student, typing, keyboard, text, woman, startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, women, girls, screen, digital, electronic, pc, modern, student, business, business, business, business, students, office, work, work, work, work, marketing, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
+     "duration": 0,
+     "query": "smartphone on desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5537230,
+     "url": "https://pixabay.com/get/g9239fbd4d84b04a1393ea3a44a0650194a156e6b7e1b404b9f50315a0befe418209a2d633b214e590130688d9a95241d029b963fff169b0fa07e8bc51d49430c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd4c6e1c52b751dead9b60b86080dfd0517fb471906eeef9bd4afbcdec39589c3225f4a3115cc317f89ce4c51433c2d16796a81d49861d64bf246f38edceb53bc_640.jpg",
+     "page": "https://pixabay.com/photos/iphone-hand-phone-mobile-phone-5537230/",
+     "tags": "iphone, hand, phone, mobile phone, smart phone, technology, hand holding a phone, notify, notifications, updates, messages, iphone, iphone, phone, phone, phone, phone, phone, mobile phone, smart phone, smart phone, notifications",
+     "duration": 0,
+     "query": "smartphone on desk",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1023150,
+     "url": "https://pixabay.com/get/gd6d3b7eb12aa608caa2e7662ac4da49ba9d7156dd195990f0e3a93f9ca706c4a1491fc602151d320bbbce4c217670ca1482161f756b10631bb2aaa1162e5eacd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g66b3373090d2b5259bab77f5b6a0654bb65bc7680174a7fa40578efab72b99a8222ff38b7680c86c8a4ce9cb0dd4908e4b25953722f8760014613c90c1bfbca3_640.jpg",
+     "page": "https://pixabay.com/photos/woman-loneliness-love-sadness-1023150/",
+     "tags": "woman, loneliness, love, sadness, darling, loneliness, loneliness, love, sadness, sadness, sadness, sadness, sadness",
+     "duration": 0,
+     "query": "phone lying table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 459196,
+     "url": "https://pixabay.com/get/g07eb73b2b23288e4233d5275d5b28da2c3f5aae8879ed093d0a44ac78da621f472a55dcab52f63a8666c400bf3fb458faf5a0a798ebb77cf4f65f22a85675156_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfcd2bb692ca9f8fa5d97bca9b32a1843248849c71ef25a630f456dc50ea5713959e53a2b015d803be6bdb413940488b9_640.jpg",
+     "page": "https://pixabay.com/photos/macbook-laptop-google-display-459196/",
+     "tags": "macbook, laptop, google, display, screen, work, internet, browser, macbook pro, technology, freelancer, macintosh, computer, iphone, workplace, self-employed, blogger, seo, laptop, laptop, laptop, laptop, laptop, google, google, google, internet, computer, computer, computer, seo",
+     "duration": 0,
+     "query": "phone lying table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 792162,
+     "url": "https://pixabay.com/get/g01ce83a367ebd0d1536f479b12a4f6d5d81acb18077a6b39a8bd514919d16565fec9166b8eb9ed00798bbeab136e2510bd63649e8e5815196936bb52501446b3_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd6ac00584b367ba853e305a785cd4947ce1b3da6545d7b62e670828b786735f084d56668ab7bad0f988e6d696f1d383b_640.jpg",
+     "page": "https://pixabay.com/photos/woman-write-notepad-girl-female-792162/",
+     "tags": "woman, write, notepad, girl, female, hand, note, business, notebook, desk, work, working, table, pen, student, young, write, note, business, business, business, business, work, work, work, working, pen, pen, student, student, student, student, student",
+     "duration": 0,
+     "query": "phone lying table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7042835,
+     "url": "https://pixabay.com/get/g7407d1a9fa7024ca4317c6563024fae00c2bbc5f6af3feb054f79d3ca436ff4814b224a32d9b21d81309536118cb9c75fd1b1eaf328d7734aff2b42856acc06b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g02ea9881a261ae0b8d81e4d7a0633a1e005f1445dec9eb79bc993529d32a19809902d2b103d439ada4a00a2505a39704be7fa8f6af73d29d6db4c9f82bd195d1_640.jpg",
+     "page": "https://pixabay.com/photos/mask-woman-smartphone-walk-7042835/",
+     "tags": "mask, woman, smartphone, walk, outdoors, urban, pandemic, covid",
+     "duration": 0,
+     "query": "phone face down",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2578540,
+     "url": "https://pixabay.com/get/g19a1731c2319faec153af8e6cd90dab49529c9490fdb317a936d44a27ce1b99b5a8e02fdae96ae476d910061bbaf41022a9d362ef6ee33e885638a778fe1b39b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g64ba05815224180d555a8f2a3ae2367b6bc36746c1eea1ad53391a695980aff9126ffa254664d95c317f937855d0efeeae85e7fcc9f58905eae15679ce2f35a8_640.jpg",
+     "page": "https://pixabay.com/photos/girl-face-car-sms-smile-hair-long-2578540/",
+     "tags": "girl, car wallpapers, face, car, sms, smile, hair long",
+     "duration": 0,
+     "query": "phone face down",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}

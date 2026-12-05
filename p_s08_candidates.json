@@ -1,0 +1,521 @@
+{
+ "id": "p_s08",
+ "lines": [
+  {
+   "n": 2,
+   "text": "s08 L2",
+   "candidates": [
+    {
+     "pixabay_id": 3365274,
+     "url": "https://pixabay.com/get/gac55e2996cf920b09f4ff78aa2b7f2ba0c31d7ac3b83332a6a76370b1a3589ba4c416b1a6cc1b410c49d0c3cdf6ec63f26c4bd417d3276b623e7e29079c22de6_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb5223fd46e142bc2492e04a7c7913ea1cae424cb5b25bf164032a1ed9b70db06739b1282177a3f525721ec9d36be2b3c4d05bd549c8008ff7ab1250c9757d272_640.jpg",
+     "page": "https://pixabay.com/photos/male-friends-dining-out-3365274/",
+     "tags": "male, friends, dining out",
+     "duration": 0,
+     "query": "friends eating restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8643770,
+     "url": "https://pixabay.com/get/g857874993ff79ba9fc9a4a7fd8e1db268ce804b82034aab6906699b0a56a76cbf05e03ff996dd7350acb120cc8a15b0627f244eb50be6f34167623d2151de7ad_1280.jpg",
+     "thumb": "https://pixabay.com/get/g309a49f76db91dc414d386b2158e727d673d6498de3067dddfd96b6c1b1656e15a8d1b2e90138b86e4432ce7668b79f87dccca76287a444b84acf972c5a07a5d_640.jpg",
+     "page": "https://pixabay.com/photos/men-young-relaxing-window-8643770/",
+     "tags": "men, young, relaxing, window, restaurant, leaning, wall, lifestyle, urban",
+     "duration": 0,
+     "query": "friends eating restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3029539,
+     "url": "https://pixabay.com/get/g58e178f6887a5ed8a42b3367db6aac177929dc4519c0c5b547f21d2bcf60154e274b5bf4d6bb833f8853d7055f3af276c5d0b6ece081af00e38ff59baaadfd0c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5477bb87d50c7013b9b365e892683eb33e4e6193b7bf535d99543d672d9f1719e1a2b0b4816561e87e513e92a1dbbc9a7adc1792a78de63a9d59b2dbcce09c05_640.jpg",
+     "page": "https://pixabay.com/photos/food-restaurant-amritsar-kulcha-3029539/",
+     "tags": "food, restaurant, amritsar, kulcha, cooking, amritsar, amritsar, amritsar, amritsar, kulcha, kulcha, kulcha, kulcha, kulcha",
+     "duration": 0,
+     "query": "friends eating restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2295052,
+     "url": "https://pixabay.com/get/g57f350af31dfa4f21c1c7036884462a4a3e57bab4dfbfa4f979b6525ba76a774108e2653070a528a6e39869a29cbb24ca98843c9b6240ccd0de4951baa70ce2c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g46f9fdb2e22f3ca322e38019d3368e6cbaa9507888658bcccd00d0ed1ce9619d9c205966a2aae99ad86a17c7420eb27200ba6433c9c82881453c4bfe527bef41_640.jpg",
+     "page": "https://pixabay.com/photos/people-joy-smile-holiday-friends-2295052/",
+     "tags": "people, joy, smile, holiday, friends, bright, wine glasses, celebration, men, girls, nature, food, yummy, congratulations, summer, heat, friendship, friendship day",
+     "duration": 0,
+     "query": "family dinner table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7677696,
+     "url": "https://pixabay.com/get/ga3391a8003f3cb69f8091e3fe2162d3064008e0ae02fba1c5adc21653dc99811a5e6248d994c141f536d7e755cecd38d96dde6e06dd1c3427b3ec32fa59141f9_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1901cf296c2e6f62a54b7d5ba4b338be61533905feeed0d907737e4f28895627138dfca4238ead830fa4f9414c03b8938d4b3dc3f3cfa14f201a1003046e9f0b_640.jpg",
+     "page": "https://pixabay.com/photos/xmas-christmas-fondue-eating-7677696/",
+     "tags": "xmas, christmas, fondue, eating, together, family, party, home, food, pot, soup, bowl, glass, plates, tradition, fondue, fondue, fondue, fondue, fondue, family, party, party, party, party, food, food, pot, soup",
+     "duration": 0,
+     "query": "family dinner table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4658414,
+     "url": "https://pixabay.com/get/g07a655f05489d8c18f00708d38d8b7c472d3f5850ffc43a3e8efaf138e06647ddb111d6cdd469d42d4a11cd77621fe47228a28783ede7d8b85d7b3664e85e8cd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g45651abd4dbc94fb1080078e06e26ce03f3eb2cb707746c59cfad0d9dc55f9f72cb0f8d65ea19a9d9e1cc52a3b4548609ea205a381ba84dc5f5bc86794a61cbc_640.jpg",
+     "page": "https://pixabay.com/photos/cranberries-thanksgiving-wine-salad-4658414/",
+     "tags": "cranberries, thanksgiving, wine, salad, turkey, dinner table, plates, dishes, food, cranberry, good, stuffing, dinner, delicious, gravy, sauce, brown wine, brown dinner, thanksgiving, thanksgiving, thanksgiving, thanksgiving, thanksgiving, dinner table, dinner table",
+     "duration": 0,
+     "query": "family dinner table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7727035,
+     "url": "https://pixabay.com/get/g5970901af11071158bebdd54751f23f57eff3b6e2ea7099a1d4c2de167d67a48839598f33c9c39b83af73d1e8105246334c1c8cca1f56e682c164bdc41055b36_1280.jpg",
+     "thumb": "https://pixabay.com/get/g072cb24cfdbf613d4f642b2dc88b5efe05a3d7689601723263ca8661ef2d59224a934506ab57f507565dfff80bb1ce68828ee1ead8f7a12d53b3ea8d81d496fd_640.jpg",
+     "page": "https://pixabay.com/photos/family-love-heart-reunion-winter-7727035/",
+     "tags": "family, love, heart, reunion, winter, party, music, celebration, party, party, party, party, party",
+     "duration": 0,
+     "query": "friends dinner laughing",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2567915,
+     "url": "https://pixabay.com/get/gf401a6ed9af7aa61e4adb298275cedb69be6550212ab1ac3f8746759eb429ea34f3f64756e48652a441520b2d395fb05de11d70810dc4e942905bbed083fce32_1280.jpg",
+     "thumb": "https://pixabay.com/get/g51a3fcf3e528d1a513d041e7f4ea90b3a24b5241b5711e3325275713bd784d33a7f1e93343562ae5730f87e94273923627c0a4d1e52320d04ff3cad5e4d9dd4c_640.jpg",
+     "page": "https://pixabay.com/photos/happy-holidays-women-talking-laugh-2567915/",
+     "tags": "happy holidays, women, talking, laugh, happy, friends, casual, outdoors, people",
+     "duration": 0,
+     "query": "friends dinner laughing",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "s08 L3",
+   "candidates": [
+    {
+     "pixabay_id": 8509637,
+     "url": "https://pixabay.com/get/g55543121674f8c229289be955396ad3f6c002fdcc0a5fd5525c701be606a89c70cb603adeb4296eb719504a6e48a233d7f06fdca267588201b18fb87818585aa_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8ce40be6ddd33b0e32f4774ae06f7d5035b34473ac17ad0d948efa3a72f32d99ef34f4506ff1d95724c517347c5b4ada6fe08d2529c63bb0ff3c4115694b7638_640.jpg",
+     "page": "https://pixabay.com/photos/women-beauty-outdoors-casual-8509637/",
+     "tags": "women, beauty, outdoors, casual, looking, smartphone, sidewalk, winter, urban, lifestyle, portrait, friends, girls, together, happy, happinesss, street, snapshot, street photography",
+     "duration": 0,
+     "query": "friends looking at phones",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1274056,
+     "url": "https://pixabay.com/get/gc8011efb137ea01ddac6508d4d0fe529eacfbfbc4a2606637c43a7a0b2c9e186d37e17ceb5ec8f1c85a90539850c606f7a1f304816159ad2e5a875fc5b9284c3_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5ae22f5f1de11cc31bff03d7fe5381b44e9db43b36f914e48d3d8f4f6d5b3f24ef91487bdd7630bf61787de097e287c1a0fc523059797034a426399820f3a53b_640.jpg",
+     "page": "https://pixabay.com/photos/woman-fashion-beauty-glamour-1274056/",
+     "tags": "woman, fashion, beauty, glamour, beautiful, pretty, attractive, girl, female, lady, young woman, pose, model, caucasian, blond, expression, outdoors, portrait, woman, woman, woman, girl, girl, girl, girl, girl, portrait",
+     "duration": 0,
+     "query": "friends looking at phones",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2072907,
+     "url": "https://pixabay.com/get/gd47db3a1d6f4974c72c11cb85e0edb09bb5be9d54cb34322be4d96c4ea88cca942f4a5556c853e4f78809381c32af428deac5aa1e49f80c26aa7af163638e89d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1a3ef736aabb31ee3869ba3e37694d77d197bebf3b0129f07d49a592b1a53997cc1e7fae347010a10b3d053f5c581e6941c6ad807248d8328c907f95ee888238_640.jpg",
+     "page": "https://pixabay.com/photos/smile-happy-people-fun-young-2072907/",
+     "tags": "smile, happy, people, fun, young, woman, happiness, girl, smiling, portrait, female, person, cheerful, face, summer, lifestyle, looking, black woman, fashion, nature, attractive, model, glamour, african, posing, black people",
+     "duration": 0,
+     "query": "friends looking at phones",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2776955,
+     "url": "https://pixabay.com/get/gb8dcffd06aa32af25f471ec568b93e8df2c6a2420e695451d775ff5c9b415dbd93914347de401cb575f85f05d42e3228bec52cc8681d73175a5a2cf368320a4c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g29ec9880ce8986c58665bfbab8bc3ab5f5ce54f2e9ee96591979def607993a3b2847494b273066c312fba5c61e44f805f14c5b9a816d760ede3022a8ae0f63b6_640.jpg",
+     "page": "https://pixabay.com/photos/moon-space-night-astronomy-sky-2776955/",
+     "tags": "moon, space, night, astronomy, sky, star, planet, cosmos, dark, galaxy, light, blue, cosmic, science, orbit, universe, earth, shine, nature, way, milky, clouds, outer, sparkle, astrology, nebula, world, full, astro, dust, horizon, atmosphere, lunar, black, solar, geography, couples, loving, tree, glow, glowing, fantasy, environment, exploration, galactic, sphere, globe, ocean, global, travel, continent, weather, technology, country, climate, daily, forecast, meteorology, overcast, outdoor, people, digital device, adult, person, communication, browsing, mobile phone, woman, man, texting, hand, holding, lifestyle, holding hands, love, couple holding hands, young, together, female, happy, relationship, togetherness, wife, husband, blue sky, girl, romantic, romance, family, girlfriend, lovers, boyfriend, happiness, affectionate, fun, affection, joy, smile, summer, portrait, embracing, black love, black sky, black technology, black happy, black earth, black travel, black phone, black tree, black sea, black light, black moon, black science, black clouds, black fantasy, black mobile, black summer, black community, night sky, black stars, black ocean, black smile, black portrait, black galaxy, black night, black digital, black communication, black universe, black dark, black globe, black global, black smartphone, black telephone, black happiness, black planet, black fun, black together, black lights",
+     "duration": 0,
+     "query": "people phones dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 569515,
+     "url": "https://pixabay.com/get/gc121547816a2316c1abe2060f85bf4d47c6aaa569b9b2e0f68c36536c2a9d27b0adc88d5562f9c815dd709beb55b5950cfd8c124b33e42af1ab508e1623a4297_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc7e80eafa34df93c7addf5b42f667417ef92ad8529a6dd68814fe3eb8393b98c244eb16ae361605c3bc127546443b380_640.jpg",
+     "page": "https://pixabay.com/photos/screen-smartphone-mobile-phone-569515/",
+     "tags": "screen, smartphone, mobile phone, cell phone, touch screen, electronic device, app, applications, android, mobile phone, mobile phone, mobile phone, mobile phone, cell phone, cell phone, cell phone, cell phone, cell phone, android",
+     "duration": 0,
+     "query": "people phones dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3594206,
+     "url": "https://pixabay.com/get/g87210c5499eb1f82e1264f65a60d360524937b66597a1144f31471c1115576cf087d394c2a2b5c00cbbd8855e01bd448e3bceea942116dbc72dc0da932609f43_1280.jpg",
+     "thumb": "https://pixabay.com/get/g753516e9c0a97e77fc987536283de7958afe96adcf1eb7fef4d75db6d24688424a32a410ffc0153f9ae1ea9647b0b5a8995df03eaf95c59340a6b2c36e1bdeff_640.jpg",
+     "page": "https://pixabay.com/photos/telephone-vintage-monochrome-phone-3594206/",
+     "tags": "telephone, vintage, monochrome, phone, dial, chat, communication, retro, connection, telephone, telephone, telephone, telephone, telephone, phone, phone, phone, phone",
+     "duration": 0,
+     "query": "people phones dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4241792,
+     "url": "https://pixabay.com/get/g8aa9c7e31c4e5d6a44a676a1821e9c489566919e54c56add4f7b5f2d32e405c58bf5e9d05beec6a42079276b4f9291c421b58b422320655c6038871674cb263a_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5e750d1a7c000cba4a907c78a2d1a7f01a3567f47a485f234715041d53bd9334c696c379a620ffce9e15ab0273324f092d4958724d749b54e3d7554892c43ef9_640.jpg",
+     "page": "https://pixabay.com/photos/business-the-next-step-next-success-4241792/",
+     "tags": "business, the next step, next, success, stairs, board, drawing, determination, career, succeed, ambition, rise, progress, concept, skills, training, writing, knowledge, next, next, next, next, next, career, career, progress",
+     "duration": 0,
+     "query": "phone next to food",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4056456,
+     "url": "https://pixabay.com/get/gaf95dd1ad2ee260fba5d05cf2e5c1b7b5a42a8011eb54eeccc41aaed9acbf6feefc8785e3d2269e980c2b61a763674d8c4e06724d54e08ad90b8712edbc44bdb_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4a35e7d9c57cb9ac2a3ff46d89e21a568ccca55f34f93041abe96acfd8eee1ef18748442c7104e3118750215a248c0268aa2cad15343680d4ce5f64b654a70c5_640.jpg",
+     "page": "https://pixabay.com/photos/banner-header-man-question-write-4056456/",
+     "tags": "banner, header, man, question, write, soon, equal, future, within a short time, these days, in the near future, shortly, next, happen, new, next, next, next, next, next",
+     "duration": 0,
+     "query": "phone next to food",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "s08 L4",
+   "candidates": [
+    {
+     "pixabay_id": 1853958,
+     "url": "https://pixabay.com/get/gfa462c08316c3033c9e597928910860aeffc251f9eedcc8311eda6b7872f2365dc7fd75a0dfc68440e60224bd4e09ce53c96e309d2d64f942c65df1e19c89313_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6b87202aec376f59a4630feb25f87ad362b87921b809e0f623f2d8d044affb2d701ae478e68eb11b9f514aa310706845119e5c6580812ea1af2096079befa593_640.jpg",
+     "page": "https://pixabay.com/photos/girls-bench-laugh-laughing-friends-1853958/",
+     "tags": "girls, bench, laugh, laughing, friends, girl friends, happy, happy girls, hats, dresses, sitting, fashion, friendship, fun, happiness, leisure, outdoors, people, women, laugh, laughing, laughing, friends, friends, friends, friends, friends, friendship, women, women, women, women",
+     "duration": 0,
+     "query": "friends talking dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 581753,
+     "url": "https://pixabay.com/get/g270a9b8010f4bf7139555da2e02e7894796d8113eab22849081628b95e41157286b12069298d7579533fe4d9a1668057c9eb7a20f1c92fbf27fde76a86863371_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga94360d6340c9da8873c65fee1d96fea7873195b6d8f5aa33c5c6d9e77726fbcac0cfabd7d9cb332282275f8f22c46f9_640.jpg",
+     "page": "https://pixabay.com/photos/friends-celebration-dinner-table-581753/",
+     "tags": "friends, celebration, dinner, table, meal, food, white, plate, lunch, decoration, eating, eat, glass, beer, holiday, silverware, dine, napkin, tablecloth, setting, dining, party, dinner, dinner, dinner, dinner, dinner, lunch, lunch, beer, dining, party, party",
+     "duration": 0,
+     "query": "friends talking dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7555799,
+     "url": "https://pixabay.com/get/ge58de6bc3936fbcbd8d99cd017a0ae459ed1ffa244b29c16b25ee2a8bc689a8fdc3d8683ed4d5ca327ee6312e3608a5fdfac56a7c60cf7d66a5efc60f755781f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g46770a4a7672cd1015c6d61e9c268c67bcf2bfdb128a566aedb310349083f8e13ea4bcb9c16b337eb7808f0c4a0d5fa278a543680821a3e1819141969963ab58_640.jpg",
+     "page": "https://pixabay.com/photos/women-conversation-girls-happy-7555799/",
+     "tags": "women, conversation, girls, happy, relaxing, talking, outdoors, sitting, bench, park, autumn, lifestyle, young, snapshot, together, happyness, street photography, sneakers",
+     "duration": 0,
+     "query": "friends talking dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4734176,
+     "url": "https://pixabay.com/get/g0b1f939b3a11a71311f5449ecb49725e79ef435f3d7320aa32378ac02b87df825624966c446689e37d18a24dfb7d6fc060e170f8e97c369393b60ea3effbc82d_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb29c29405736ac546eeac7d1ea5c8b79ce86c75537f6d2898948ab22387f34a2c6ac742dc3d536c3b82b053f0cd5e301797048823fe9fa869456c224d83e8a47_640.jpg",
+     "page": "https://pixabay.com/photos/new-years-eve-champagne-sparklers-4734176/",
+     "tags": "new year's eve, champagne, sparklers, cork, happy birthday, sparkling wine, bottle, champagne bottle, champagne cork, glow, glowing, sparkling, bottle of sparkling wine, celebration, sparkle, light",
+     "duration": 0,
+     "query": "people toasting dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 8949009,
+     "url": "https://pixabay.com/get/gdb0f98dedb2734b53e2e77b997ad25366a5e42b6ddd685ba412e11c81703824c0104d756eb5f10d252b818f826134be6f03c13c66e231d8af4e3f4178771b15b_1280.jpg",
+     "thumb": "https://pixabay.com/get/gea7cb0859a7b63e4543905438f713b8c2c7969a0bd2c6789fee1ecc332389b6dc3e6627441ab99255e405dd23730b1db7ad363ec519b20c824029ee50f721517_640.jpg",
+     "page": "https://pixabay.com/photos/wine-wedding-party-vinery-8949009/",
+     "tags": "wine, wedding, party, vinery, white wine, long table, table, dinner, glass, pouring, drinks, people",
+     "duration": 0,
+     "query": "people toasting dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6174460,
+     "url": "https://pixabay.com/get/g43786148f89bd21e2dd628e3671593efb9404058ae7bacda1533b5433f039d616f0e11abc6d2d22c32dc7f53d8f7859602728b7885901c727ef5068b9178039f_1280.jpg",
+     "thumb": "https://pixabay.com/get/g970eff3be1a4d743ff63e51aa730882e88861500f932e8a9d094ad1db91fdb2c1c501b6d4053b0cf0e0c9f6c790bdd9ba6e82d0c09c06a4775cf2654be078c9d_640.jpg",
+     "page": "https://pixabay.com/photos/wine-wine-glasses-vino-party-happy-6174460/",
+     "tags": "wine, wine glasses, vino, party, happy, winery, dinner, wine, wine, party, party, party, party, party, dinner, dinner, dinner",
+     "duration": 0,
+     "query": "people toasting dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6981760,
+     "url": "https://pixabay.com/get/gacf53980d50cd68d64494bc8aa485084d73a48a4c95b156d9e7a70784695722867ebc1f58833dfc9694bbe3a233415a244a14dc0dd793f30530916709cfbc9fe_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8668d77d3dbaef0171e2d8c04ce4e1360339ec0f37922067451b478f029133551b906835e7a165abdd08f7d8927c2262adebecda943e0c1072941afa885210a7_640.jpg",
+     "page": "https://pixabay.com/photos/breakfast-mother-boy-son-family-6981760/",
+     "tags": "breakfast, mother, boy, son, family, child, morning, food, healthy, mom, meal, together, woman, kid, childhood, lunch, dining",
+     "duration": 0,
+     "query": "family eating together",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7063095,
+     "url": "https://pixabay.com/get/g0b782c8bdb14d996c7d9327f3a7144cfce649ecba6365b1c1d3373e866d86ea4b36407148c38a2e3f6edb4536a0435bd980e997d9939aef1dba1aa80f624895c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb678bbc9fb3bfa61f8efb049545829a3a9847907a866c23a62777a22fde88c9927f89fc1212f688ea00deccfb851508fe122a48c6e44606572f3f3d852e27591_640.jpg",
+     "page": "https://pixabay.com/photos/mom-daughter-dinner-soup-pizza-7063095/",
+     "tags": "mom, daughter, dinner, soup, pizza, dining, restaurant, eating, pizza, pizza, pizza, pizza, pizza, dining, dining",
+     "duration": 0,
+     "query": "family eating together",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "s08 L5",
+   "candidates": [
+    {
+     "pixabay_id": 2015337,
+     "url": "https://pixabay.com/get/g48546bdd9cdf986a4ea30fc12099c51ecf29a2c495501840929476671b6d0dd7f947759917812e49df2504c67cda3fff227e279f81d582fbea73f6d567e114f8_1280.jpg",
+     "thumb": "https://pixabay.com/get/gcc94b838315114bf4cead8f65c291aa0bcf601b1dbc155d39d4b7475e405b360cd4b721073108a1bc8bf293e0a74f6ba7c8d987bf9d8f80f9f3721b77cd23ded_640.jpg",
+     "page": "https://pixabay.com/photos/woman-portrait-sms-dinner-face-2015337/",
+     "tags": "woman, portrait, sms, dinner, face, female, young, girl, attractive, adult, model, face woman, makeup, healthy, natural, person, glamour, skincare, beautiful woman face, women face, hair",
+     "duration": 0,
+     "query": "woman texting restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7258605,
+     "url": "https://pixabay.com/get/gb94140bb5f217e51f082343cbf1b5ca8708b579f7c69626945b4291030a1dcbf8e59525d23c73de68ad4271f1956e0b953f350af72aafef65fb2cdf1350fe29b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g7677a83f45d2d41ed4f8cbff688ac30cec32a4dba53f882b8610cfb368f55154e428f3f6029c5377bed46cb7196512e0ed370113b9cc3116b955d616c13eb02b_640.jpg",
+     "page": "https://pixabay.com/photos/woman-restaurant-outdoors-fashion-7258605/",
+     "tags": "woman, restaurant, outdoors, fashion, hat, smartphone, sitting, terrace, foods, drinks",
+     "duration": 0,
+     "query": "woman texting restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7381823,
+     "url": "https://pixabay.com/get/g5ce716859006646763a40b475af25913302bc544b1a673ba51823d2f8a31e10546979e06b97e5594f49f097dda5141684f8e7d4fa743d210d603f5b9753eab6c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6cea973f0ec0671ccb3c69f7a018f3a1e886490e960a8680c4676736cc2eca4e57fede249d210336bd0104355961ec9cc1043690049cf6374a3d027c6eccadb4_640.jpg",
+     "page": "https://pixabay.com/photos/women-dining-friends-smartphone-7381823/",
+     "tags": "women, dining, friends, smartphone, girls, sitting, lifestyle",
+     "duration": 0,
+     "query": "woman texting restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2442565,
+     "url": "https://pixabay.com/get/ge771fc4b9267e0195b471caac623e2bd24e1137f0da62456af8aa2e7c9d809ac9685eff7ff907a5ca1ef8941ac8f6d64f67f558ffc9ec9e4495336d4e8badf5c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g38e3057339355cdf194dbf0a43528849eb01d9a2cd7eb806c490661f3ec209f2704f3fe559b47f35e190aadde4cda2fb2198b1de737ee578982d816058f1b2b5_640.jpg",
+     "page": "https://pixabay.com/photos/man-black-portrait-male-black-man-2442565/",
+     "tags": "man, black, portrait, male, black man, african man, bearded man, old, elderly, smiling, happy, adult, face, cheerful, monochrome, black and white, grandfather, grandparents, grandpa, man, man, man, black, portrait, portrait, portrait, portrait, portrait, black man, black man, black man, black and white, black and white",
+     "duration": 0,
+     "query": "man phone at table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1283235,
+     "url": "https://pixabay.com/get/ge07153102b76284cc62fa4216a4c22113cff4bbf7303cdab6b2a480c9a4e31012cf119253f6dcc324d147a2d2712d5a32888487c61bf37f5bcddd69b421acee0_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb23ff128bf319bf5d11d659fec40282a8e1e1ff351f2407547a467164e9acafe91c4382034ae3fa2d6a12a28b0b11cc811479841a108bdbf401a91b29eaa3fcf_640.jpg",
+     "page": "https://pixabay.com/photos/man-portrait-old-elderly-1283235/",
+     "tags": "man, portrait, old, elderly, elderly man, gray hair, beard, bearded man, eyeglasses, spectacles, glasses, professor, teacher, old man, professor, professor, teacher, teacher, teacher, teacher, old man, old man, old man, old man, old man",
+     "duration": 0,
+     "query": "man phone at table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5089394,
+     "url": "https://pixabay.com/get/g1c11a32fd4f9783f2f5c5f83bd5f1a9987a141fda2ab5d1fa5525bb42a3020246c49487cca10dd4ed606ab1f686992587548c6aa381f05f89866dc6db0d4c52d_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4a072d2174f36f6629c65b3b4550f1e212de10498dcb84dff462496f0229e4bb8d0699331fb05f3ed37a14716489dbef5c3cc36e6b03774144454173566337d2_640.jpg",
+     "page": "https://pixabay.com/photos/indian-sadhu-indian-monk-monk-human-5089394/",
+     "tags": "indian sadhu, indian monk, monk, human, guru, india, yogi, religion, hinduism, hindu, varanasi, beard, culture, spirituality, asia, male, face, person, man, hermit, holy, religious, travel, people, portrait, brown travel, brown portrait, brown human, brown culture, monk, india, india, india, hinduism, hindu, hindu, hindu, hindu, hindu, varanasi",
+     "duration": 0,
+     "query": "man phone at table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7294148,
+     "url": "https://pixabay.com/get/g2e354204a3afec57c4f7c6a69d27877f70a4c46b2d34a9e7c01ba7abac2785b03ed5027329d98106534fe5a2ca887f2d300b10a48645aa8a0172c8fa12812dde_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9f5dfe30df923e84fd720476bf0654928695634af900c15fd0a013310bf0467244c51f04f155654119024bf51e892114d6cac39205c7d88d71253d4e9521091e_640.jpg",
+     "page": "https://pixabay.com/photos/woman-smartphone-telephone-internet-7294148/",
+     "tags": "woman, smartphone, telephone, internet, communication, information, network, connection, beauty, studio, model, girl, natalie",
+     "duration": 0,
+     "query": "using phone while eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 203492,
+     "url": "https://pixabay.com/get/g713192c10b641fb5a4f7f4659542b77f93f38e2b876a64de189fc73926852799119c5b69b276218ddb2343a2b9f5c6242780af12c1b9dee1b4d6711842e23dfc_1280.jpg",
+     "thumb": "https://pixabay.com/get/g13be133f22568a27ff63149328d8db581ff64a978517637856c1470674f1c6af5c4d543bbce468801b5f7d356018a713_640.jpg",
+     "page": "https://pixabay.com/photos/phone-booth-telephone-public-phone-203492/",
+     "tags": "phone booth, telephone, public, phone, booth, red, logo, london, england, telephone, phone, logo, logo, london, london, london, london, london, england",
+     "duration": 0,
+     "query": "using phone while eating",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "s08 L6",
+   "candidates": [
+    {
+     "pixabay_id": 2590564,
+     "url": "https://pixabay.com/get/g4188fdf538557cc7b4b818f5cf9f4a838567b750a36432d2d6695684e12770ae62cffd36083510c387d190f0edb57369f3293638a91e91382cccc7e1d7ee153b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9b84d8f325016fada5d120c17601597be542e65c96a94f8b0999a4e7e4a75127cd20fe9bcafd4b99455f2575941f971c86924584ec201b38aff0e56a00961988_640.jpg",
+     "page": "https://pixabay.com/photos/people-woman-stripes-sweatshirt-2590564/",
+     "tags": "people, woman, stripes, sweatshirt, blonde, beauty, laundry, machine, shop, laundry, laundry, laundry, laundry, laundry",
+     "duration": 0,
+     "query": "bored woman restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1064664,
+     "url": "https://pixabay.com/get/g068bbc92e196da924634daa63536c2c47f94504fe0dccff1bdb2124b650df7dfa2d576d322897725e1ce22aa7107d0a636dbc4eb5ebd05dde2f84dc7c7e9f950_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9fcfdf6c6a705923e9e056f4247b633d88b32f37f934cf1a4fdc2daabb646d3e73b745f5986c1b5e50bb4399f400a340c22a51badd18a375515ba5c3011be66d_640.jpg",
+     "page": "https://pixabay.com/photos/woman-model-cocktail-drink-wine-1064664/",
+     "tags": "woman, model, cocktail, drink, wine, alcohol, bottles, restaurant, bar, young, hairstyle, beauty, drink, drink, wine, wine, wine, wine, alcohol, alcohol, alcohol, alcohol, alcohol, restaurant, restaurant, bar, bar, bar",
+     "duration": 0,
+     "query": "bored woman restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 15584,
+     "url": "https://pixabay.com/get/g6dec29e4458368795ed15b3616301d8c07890bfbe6d7dba3a6473b8e46fca1d9cb8360ebdce9e61115d08442cd955167_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc4162d85308dcd8e713a84758eac52afe8b41ea1356904de0d7c2f6ea0286315c571b924bd41d308122841e5a3395ff5_640.jpg",
+     "page": "https://pixabay.com/photos/book-bored-college-education-15584/",
+     "tags": "book, bored, college, education, female, girl, learn, people, school, student, study, table, tired, white, woman, young, youth, bored, bored, bored, school, student, student, student, student, student, tired, tired, tired",
+     "duration": 0,
+     "query": "bored woman restaurant",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5522892,
+     "url": "https://pixabay.com/get/g09cac412a62a9ca5bd5eb7a7cc47130ad42aaae7e4a990035922ee969ddf327d47e881ff32f089d4b602f923f700024de41124fd472103b02f9f7d475154359e_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb99813202a072db3c4e43bb5ed27af2347e348a364edc46ea7cff77cd664df66adbe0f3480b05225c7431a187ab4e2ca5112dcbead8de5903b9b2d5d3c7567e6_640.jpg",
+     "page": "https://pixabay.com/photos/man-guy-tired-lazy-morning-5522892/",
+     "tags": "man, guy, tired, lazy, morning, waking up, work, funny, face, yawning, yawn, sleepy, sleeping, energy, bed, monday, hangover, insomnia, ignorant, alarm, bored, tired, tired, tired, lazy, lazy, yawning, yawn, yawn, sleepy, sleepy, insomnia, insomnia, insomnia, insomnia, insomnia, bored",
+     "duration": 0,
+     "query": "bored man dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 272675,
+     "url": "https://pixabay.com/get/gbaa3b219d2a82bd99c8d09159b19eb6d8867f78c648c6ea5d3ce02871e932cff17d5289c48be756983b236db08826a3e8c71702896f44d46ef644e7149a798b7_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga83b42b8bcc81f40f7c55c2b66c33b89843647b886f59386390d9f903accf638115fe60c52354b5aafcf15e8f42b6cd7_640.jpg",
+     "page": "https://pixabay.com/photos/man-face-look-watch-boredom-bored-272675/",
+     "tags": "man, face, look, watch, boredom, bored, directly, t-shirt, eyes, nose, mouth, hair, hand, prop up, jaw, old, early retirement, prematurely, uniformity, boring, monotony, the old lyre, gray everyday life, empty hours, unfulfilled hours, no matter, boredom, boredom, bored, bored, bored, bored, bored, boring, boring, boring",
+     "duration": 0,
+     "query": "bored man dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 712665,
+     "url": "https://pixabay.com/get/gaba5b71547beb37f2c8dfc97f74b37593410db7a345af29c75de5f3c865f376093656b4f490b25e8dccc41468ef1771bda1531f4967dbead5d61df2ba6f1571e_1280.jpg",
+     "thumb": "https://pixabay.com/get/gdd2ffacb257a1ca7b39cd72369a35883f95e1c8605d04a5fe33bdfa9bee0d0567ea16890adefa6582e6517de794787f5_640.jpg",
+     "page": "https://pixabay.com/photos/food-salmon-teriyaki-fish-eat-712665/",
+     "tags": "food, salmon, teriyaki, fish, eat, dish, restaurant, nature, meal, healthy, healthy meal, savory, food photography",
+     "duration": 0,
+     "query": "bored man dinner",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6302304,
+     "url": "https://pixabay.com/get/g36a85367c1e8a4203c3e6b91483165a0fac14ea98abd0dbb2b8d16a291ba2d756b0614bfeeb90191efeef279336c17f3e132755e2eff36c4fa623020f0a9fefb_1280.jpg",
+     "thumb": "https://pixabay.com/get/g25db5b421342048cfa70c66eedb095f3a834fa069225aa6b6d9003f6723d6acce1efb22943cc99901a571cb1b7f5b31540326ac9f783dc97ff01669cfd45a9bc_640.jpg",
+     "page": "https://pixabay.com/photos/mother-daughter-eating-sad-mom-6302304/",
+     "tags": "mother, daughter, eating, sad, mom, child, girl, woman, kid, sad girl, pasta, portrait",
+     "duration": 0,
+     "query": "sad woman eating",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1822702,
+     "url": "https://pixabay.com/get/g0b8ea47d0d7b8798aca752ef104651d63ba076b413622c830ce4fcea6b3e52745e6aca19d7fb22f62fad39f6350b10d954d1cd865226edc09650aef083673b6e_1280.jpg",
+     "thumb": "https://pixabay.com/get/g453c298d533f6ba65bf193c227a07efb0af1bf11d399a11c5481f57a8a92ff18da15398a7e062add10e32c96197f0ddb65ab64415e02d65f6cda2a6df0b964a5_640.jpg",
+     "page": "https://pixabay.com/photos/girl-sitting-jetty-docks-boardwalk-1822702/",
+     "tags": "girl, sitting, jetty, docks, sad girl, boardwalk, young woman, female, sad, alone, lonely, solitude, solitary, outdoors, sea, peaceful, silhouette, sunrise, sunset, teenager, water, nature, woman",
+     "duration": 0,
+     "query": "sad woman eating",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "s08 L7",
+   "candidates": [
+    {
+     "pixabay_id": 5487593,
+     "url": "https://pixabay.com/get/g5752dfafc081026d829b8b9aadb1c28c9b103809e7063b96fb8d79b9eca26d2c66701c04dd52d94acf6cb0c995d7a2c2d77a50bc2b3b389878e2e0887445e58b_1280.jpg",
+     "thumb": "https://pixabay.com/get/gae1d01a3d7509346d6b967501ab485702c1c954d14ef06d00902ecbf3431fe3fec738969eb701354714bed02cd713bcbdb14be51489c2d15d3888df289c4b6de_640.jpg",
+     "page": "https://pixabay.com/photos/notes-pen-hand-cafe-document-5487593/",
+     "tags": "notes, pen, hand, cafe, document, diary, student, job, journal, table, plan, writing, notepad, desk, job interview, thinking, planning, project, idea, office, business, job interview, job interview, job interview, job interview, job interview",
+     "duration": 0,
+     "query": "hand takes phone table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 238488,
+     "url": "https://pixabay.com/get/g0f81cffe2770a07fbf5c565f576e7df378b550a5e956c40bc33449e689ab6c7f5ea40abad86ae26f61a6c9afd697ffb20d6cc3c5db609af9c5616d847f16177c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gef9760bd4fa4fcb388915c20d0066a804daceca1ed0a10c3597aad37120ce2569957789a15253719b0db51b9b48f4d27_640.jpg",
+     "page": "https://pixabay.com/photos/tin-can-speak-talk-microphone-can-238488/",
+     "tags": "tin can, speak, talk, microphone, can, tin, mouth, say, communicate, string, yell, hand, teeth, man, guy, speak, speak, speak, talk, talk, talk, talk, talk, microphone, microphone, mouth, say, communicate, communicate",
+     "duration": 0,
+     "query": "hand takes phone table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10318482,
+     "url": "https://pixabay.com/get/g5619db5431cd55b9c18301506e53d2eeee444d57b168e7cb5b2e87896b33d4dbd91f1cd889019481f69bc05cc9d9074762acb86858faef15c52e7266d506fabc_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc178d63f729f73102caff2bba6326e1f9b5f1b8ed70bd61fe272e46d5093c223a6e003555985accc5452e43c46a6351a47079f95bd58e72bc2a66594533377b7_640.jpg",
+     "page": "https://pixabay.com/photos/sunset-nature-twilight-landscape-10318482/",
+     "tags": "sunset, nature, twilight, landscape, photography, mobile phone, hand, taking a photo, details, digital, outdoor, in hand, capturing, water, golden hour, viewing, evening, panoramic, technology",
+     "duration": 0,
+     "query": "hand takes phone table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1283938,
+     "url": "https://pixabay.com/get/g589511770364714e9326ec3191fb7e82b1ff3b3968498e39c6606697406101a558e01d2d7ba560711ac34894845c4c4b9e359282a4f4f38d3cf2c19fda04bf94_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9a584155e640a85a601867c6b172b67475096a3e0774d6772074733293220030bc647bdb4ce27199525726a3993a425ddc27f593c1203b8db25b4c4ed85c7fec_640.jpg",
+     "page": "https://pixabay.com/photos/samsung-smartphone-hand-holding-1283938/",
+     "tags": "samsung, smartphone, hand, holding, wireless, display, phone screen, mobile apps, technology, apps, mobile phone, screen, touchscreen, applications, samsung galaxy s6 edge plus, samsung, samsung, smartphone, smartphone, smartphone, smartphone, smartphone, technology, apps, apps, mobile phone, mobile phone, mobile phone, mobile phone",
+     "duration": 0,
+     "query": "picking up smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1842202,
+     "url": "https://pixabay.com/get/g7386e5d6d92fe2f43c1863c2270ec1bb2a23c66f3d007f10c9427bb1d4a6f08aeb8a528611de8071abfb84b255d6ac6b9cc6b81df3bbcc9b464fe757be077eac_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfee5dec394132bc2fc30bacc6837929daa1197548a600ef6d00a8d4735ff86a9fa432ade3bd73eed7226a8659f084d1f6eeca18bc7b25cf05e633b63b79ec339_640.jpg",
+     "page": "https://pixabay.com/photos/camera-phone-picture-capture-1842202/",
+     "tags": "camera, phone, picture, capture, taking picture, taking photos, phone photography, iphone, hand, mobile phone, photo, photography, smartphone, take a picture, camera, phone, phone, phone, iphone, iphone, iphone, iphone, iphone, mobile phone, smartphone",
+     "duration": 0,
+     "query": "picking up smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5431597,
+     "url": "https://pixabay.com/get/ge6116f12d851789aa0ec44f99dbf036b3c683e7ac1455b22cc205360426152773dc680ea014f03a720a4c1abfd743923b1a35e966f8b336d04bd4586334f65cd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9f2ce493c827e39cbea4720fb8e2d58e187078fbb1a6ae02888c97590c217fc4470ec769d4bda6aec2e4a0fc91ae39069b05be2daa0e1f2a2e8e3b7d8cb0acef_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-video-smartphone-pair-5431597/",
+     "tags": "mobile phone, video, smartphone, pair, park, youtube, video film, media, internet, hand, video, video, video, video, video, youtube, youtube, youtube, youtube",
+     "duration": 0,
+     "query": "picking up smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 595478,
+     "url": "https://pixabay.com/get/g5114afc0b67385c19ff2df096c312595d4767d34f9c624a90d0422a30737200cb84badeb08ea555ea77aa4b2fe660836ea89fdc3b2cc43c2638d895a05d1e171_1280.jpg",
+     "thumb": "https://pixabay.com/get/g193d03ffb3efbfa162535491089f1bdae57caf5427ce9a3a26cd4ef1b37f35142e7806e19004fc3a0bc37d53bf14b291_640.jpg",
+     "page": "https://pixabay.com/photos/newspaper-coffee-vintage-retro-595478/",
+     "tags": "newspaper, coffee, vintage, retro, table, tumblr wallpaper, brown coffee, brown table, brown wallpaper, brown vintage, brown retro, brown newspaper, newspaper, newspaper, newspaper, newspaper, newspaper",
+     "duration": 0,
+     "query": "phone on wooden table",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 605422,
+     "url": "https://pixabay.com/get/ga663e6ce0bdfcec79e3285bac674cd7ba4b67ff7f4f02944822d77c0bd0af0bdd974d306a8d997d7eb06e43fc50540824fe3f34c1b78ea77c81a695d93b23355_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc794f39d3bfb5d5abfea9976cc0abe695a16b65e78ed5ecbf6b3d4bb10ac3700f69ccb22f2fb8430ef2484b9aa50a9e4_640.jpg",
+     "page": "https://pixabay.com/photos/mobile-phone-samsung-music-605422/",
+     "tags": "mobile, phone, samsung, music, technology, communication, telephone, digital, cell, business, smartphone, electronic, android, google, cell phone, headphones, gray business, gray technology, gray music, gray phone, gray mobile, gray community, gray google, gray digital, gray communication, gray company, gray smartphone, gray telephone, gray headphones, music, music, music, music, music, headphones",
+     "duration": 0,
+     "query": "phone on wooden table",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}
