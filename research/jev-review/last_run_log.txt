@@ -1,232 +1,40 @@
-pixabay 149478 HTTP Error 403: Forbidden
-pixabay 293083 HTTP Error 403: Forbidden
-pixabay 136415 HTTP Error 403: Forbidden
-pixabay 34499 HTTP Error 403: Forbidden
-pixabay 72025 HTTP Error 403: Forbidden
-pixabay 71119 HTTP Error 403: Forbidden
-pixabay 127737 HTTP Error 403: Forbidden
-pixabay 186709 HTTP Error 403: Forbidden
-pixabay 20857 HTTP Error 403: Forbidden
-pixabay 153458 HTTP Error 403: Forbidden
-pixabay 50628 HTTP Error 403: Forbidden
-pixabay 50622 HTTP Error 403: Forbidden
-pixabay 35590 HTTP Error 403: Forbidden
-pixabay 172891 HTTP Error 403: Forbidden
-pixabay 272238 HTTP Error 403: Forbidden
-pixabay 42470 HTTP Error 403: Forbidden
-pixabay 2165 HTTP Error 403: Forbidden
-pixabay 140595 HTTP Error 403: Forbidden
-pixabay 1735 HTTP Error 403: Forbidden
-pixabay 209855 HTTP Error 403: Forbidden
-pixabay 83865 HTTP Error 403: Forbidden
-pixabay 126557 HTTP Error 403: Forbidden
-pixabay 138315 HTTP Error 403: Forbidden
-pixabay 12564 HTTP Error 403: Forbidden
-pixabay 3576 HTTP Error 403: Forbidden
-pixabay 127 HTTP Error 403: Forbidden
-pixabay 27095 HTTP Error 403: Forbidden
-pixabay 174009 HTTP Error 403: Forbidden
-pixabay 388472 HTTP Error 403: Forbidden
-pixabay 1006 HTTP Error 403: Forbidden
-pixabay 115918 HTTP Error 403: Forbidden
-pixabay 993 HTTP Error 403: Forbidden
-pixabay 154829 HTTP Error 403: Forbidden
-pixabay 100344 HTTP Error 403: Forbidden
-pixabay 41146 HTTP Error 403: Forbidden
-pixabay 130645 HTTP Error 403: Forbidden
-pixabay 185096 HTTP Error 403: Forbidden
-pixabay 129420 HTTP Error 403: Forbidden
-pixabay 126560 HTTP Error 403: Forbidden
-pixabay 174005 HTTP Error 403: Forbidden
-pixabay 45132 HTTP Error 403: Forbidden
-pixabay 203251 HTTP Error 403: Forbidden
-pixabay 137186 HTTP Error 403: Forbidden
-pixabay 276047 HTTP Error 403: Forbidden
-pixabay 199623 HTTP Error 403: Forbidden
-pixabay 140828 HTTP Error 403: Forbidden
-pixabay 78220 HTTP Error 403: Forbidden
-pixabay 142641 HTTP Error 403: Forbidden
-pixabay 130720 HTTP Error 403: Forbidden
-pixabay 735 HTTP Error 403: Forbidden
-pixabay 23803 HTTP Error 403: Forbidden
-pixabay 135162 HTTP Error 403: Forbidden
-pixabay 95818 HTTP Error 403: Forbidden
-pixabay 50623 HTTP Error 403: Forbidden
-pixabay 135160 HTTP Error 403: Forbidden
-pixabay 8294 HTTP Error 403: Forbidden
-pixabay 27087 HTTP Error 403: Forbidden
-pixabay 148196 HTTP Error 403: Forbidden
-pixabay 293079 HTTP Error 403: Forbidden
-pixabay 149935 HTTP Error 403: Forbidden
-pixabay 1015 HTTP Error 403: Forbidden
-pixabay 82787 HTTP Error 403: Forbidden
-pixabay 82786 HTTP Error 403: Forbidden
-pixabay 209418 HTTP Error 403: Forbidden
-pixabay 207992 HTTP Error 403: Forbidden
-pixabay 159028 HTTP Error 403: Forbidden
-pixabay 149479 HTTP Error 403: Forbidden
-pixabay 1019 HTTP Error 403: Forbidden
-pixabay 33711 HTTP Error 403: Forbidden
-pixabay 369787 HTTP Error 403: Forbidden
-pixabay 205216 HTTP Error 403: Forbidden
-pixabay 39836 HTTP Error 403: Forbidden
-pixabay 86242 HTTP Error 403: Forbidden
-pixabay 185023 HTTP Error 403: Forbidden
-pixabay 49395 HTTP Error 403: Forbidden
-pixabay 47743 HTTP Error 403: Forbidden
-pixabay 209896 HTTP Error 403: Forbidden
-pixabay 1016 HTTP Error 403: Forbidden
-pixabay 156 HTTP Error 403: Forbidden
-pixabay 137250 HTTP Error 403: Forbidden
-pixabay 31392 HTTP Error 403: Forbidden
-pixabay 96 HTTP Error 403: Forbidden
-pixabay 137253 HTTP Error 403: Forbidden
-pixabay 10031 HTTP Error 403: Forbidden
-pixabay 27710 HTTP Error 403: Forbidden
-pixabay 144490 HTTP Error 403: Forbidden
-pixabay 57315 HTTP Error 403: Forbidden
-pixabay 288893 HTTP Error 403: Forbidden
-pixabay 177254 HTTP Error 403: Forbidden
-pixabay 214736 HTTP Error 403: Forbidden
-pixabay 6015 HTTP Error 403: Forbidden
-pixabay 140809 HTTP Error 403: Forbidden
-pixabay 169446 HTTP Error 403: Forbidden
-pixabay 348444 HTTP Error 403: Forbidden
-pixabay 154830 HTTP Error 403: Forbidden
-pixabay 233390 HTTP Error 403: Forbidden
-pixabay 9490 HTTP Error 403: Forbidden
-pixabay 90 HTTP Error 403: Forbidden
-pixabay 34855 HTTP Error 403: Forbidden
-pixabay 8257 HTTP Error 403: Forbidden
-pixabay 83871 HTTP Error 403: Forbidden
-pixabay 103 HTTP Error 403: Forbidden
-pixabay 131161 HTTP Error 403: Forbidden
-pixabay 204526 HTTP Error 403: Forbidden
-pixabay 202368 HTTP Error 403: Forbidden
-pixabay 130652 HTTP Error 403: Forbidden
-pixabay 211636 HTTP Error 403: Forbidden
-pixabay 168343 HTTP Error 403: Forbidden
-pixabay 148493 HTTP Error 403: Forbidden
-pixabay 44645 HTTP Error 403: Forbidden
-pixabay 216597 HTTP Error 403: Forbidden
-pixabay 3188 HTTP Error 403: Forbidden
-pixabay 25033 HTTP Error 403: Forbidden
-pixabay 8247 HTTP Error 403: Forbidden
-pixabay 12794 HTTP Error 403: Forbidden
-pixabay 1656 HTTP Error 403: Forbidden
-pixabay 1655 HTTP Error 403: Forbidden
-pixabay 24527 HTTP Error 403: Forbidden
-pixabay 130650 HTTP Error 403: Forbidden
-pixabay 1110 HTTP Error 403: Forbidden
-pixabay 262464 HTTP Error 403: Forbidden
-pixabay 6281 HTTP Error 403: Forbidden
-pixabay 139660 HTTP Error 403: Forbidden
-pixabay 130213 HTTP Error 403: Forbidden
-pixabay 115465 HTTP Error 403: Forbidden
-pixabay 44859 HTTP Error 403: Forbidden
-pixabay 123168 HTTP Error 403: Forbidden
-pixabay 201386 HTTP Error 403: Forbidden
-pixabay 107425 HTTP Error 403: Forbidden
-pixabay 215751 HTTP Error 403: Forbidden
-pixabay 233387 HTTP Error 403: Forbidden
-pixabay 3135 HTTP Error 403: Forbidden
-pixabay 64594 HTTP Error 403: Forbidden
-pixabay 186535 HTTP Error 403: Forbidden
-pixabay 130647 HTTP Error 403: Forbidden
-pixabay 296169 HTTP Error 403: Forbidden
-pixabay 51326 HTTP Error 403: Forbidden
-pixabay 8667 HTTP Error 403: Forbidden
-pixabay 111280 HTTP Error 403: Forbidden
-pixabay 79087 HTTP Error 403: Forbidden
-pixabay 15483 HTTP Error 403: Forbidden
-pixabay 15484 HTTP Error 403: Forbidden
-pixabay 10839 HTTP Error 403: Forbidden
-pixabay 78736 HTTP Error 403: Forbidden
-pixabay 32999 HTTP Error 403: Forbidden
-pixabay 74254 HTTP Error 403: Forbidden
-pixabay 1288 HTTP Error 403: Forbidden
-pixabay 139658 HTTP Error 403: Forbidden
-pixabay 368790 HTTP Error 403: Forbidden
-pixabay 212474 HTTP Error 403: Forbidden
-pixabay 26386 HTTP Error 403: Forbidden
-pixabay 22693 HTTP Error 403: Forbidden
-pixabay 10874 HTTP Error 403: Forbidden
-pixabay 120450 HTTP Error 403: Forbidden
-pixabay 139362 HTTP Error 403: Forbidden
-pixabay 119140 HTTP Error 403: Forbidden
-pixabay 61702 HTTP Error 403: Forbidden
-pixabay 61706 HTTP Error 403: Forbidden
-pixabay 12040 HTTP Error 403: Forbidden
-pixabay 19258 HTTP Error 403: Forbidden
-pixabay 131989 HTTP Error 403: Forbidden
-pixabay 184538 HTTP Error 403: Forbidden
-pixabay 140805 HTTP Error 403: Forbidden
-pixabay 90933 HTTP Error 403: Forbidden
-pixabay 17715 HTTP Error 403: Forbidden
-pixabay 81455 HTTP Error 403: Forbidden
-pixabay 35266 HTTP Error 403: Forbidden
-pixabay 155023 HTTP Error 403: Forbidden
-pixabay 389742 HTTP Error 403: Forbidden
-pixabay 1038 HTTP Error 403: Forbidden
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-forward: 14 rows in 1s
-backtest: 45 rows in 2s
-longs: 7 rows in 0s
-titles: 147 rows in 4s
-clips: 0 rows in 124s
+clips: 171 rows in 136s
 # Jev review – 2026-12-05
 
 Generated by scripts/jev_review.py. Numbers computed in code; Jev only answered typed questions.
 
-## Backtest – released Shorts
-- Shorts with a known day-1 band: 41
-- Our hit rate: 9/38 · Jev hit rate: 15/41 (chance ≈ 1/3)
-- 'high' calls: ours 1/10 · Jev 0/0
-- Spearman(jev_beats_median, day-1 views) = 0.31 (n=41)
-- Spearman(jev_hook_strength, day-1 views) = 0.29 (n=41)
-- Spearman(jev_action_open, day-1 views) = 0.1 (n=41)
-- Spearman(jev_everyday_moment, day-1 views) = -0.13 (n=41)
-- Spearman(jev_number_contrast, day-1 views) = -0.19 (n=41)
-- Spearman(jev_concrete_not_lab, day-1 views) = 0.07 (n=41)
-
-## Forward test – Shorts 7–13 Dec (locked before release)
-| id | title | ours | Jev band | P(>50 day-1) |
-|---|---|---|---|---|
-| s01 | How many times do you really check your phone? 📱 | high | medium | 0.58 |
-| s02 | Can getting paid to work out make you keep going? 🏋️ | medium | medium | 0.6 |
-| s03 | Why do you eat more when there's more variety? 🥪 | medium | medium | 0.65 |
-| s04 | Why do you enjoy chocolate more after a break? 🍫 | medium | medium | 0.6 |
-| s05 | Why do you grab cake when your mind is busy? 🍰 | high | medium | 0.61 |
-| s06 | What happens when you quit Facebook for 4 weeks? 📵 | medium | medium | 0.6 |
-| s07 | Can a prize make your kid like drawing less? 🎨 | medium | medium | 0.59 |
-| s08 | Does a phone on the table make your dinner less fun? 🍽️ | medium | medium | 0.65 |
-| s09 | Why do you want to buy more when you're hungry? 🛍️ | high | medium | 0.58 |
-| s10 | Would checking email less make you less stressed? 📧 | medium | medium | 0.62 |
-| s11 | Why do you take less food with tongs than a spoon? 🥗 | medium | medium | 0.62 |
-| s12 | Why does talking about yourself feel so good? 🗣️ | medium | medium | 0.6 |
-| s13 | Would you rather get a kiss now or in 3 days? 💋 | medium | medium | 0.66 |
-| s14 | Would a gray phone screen make you use it less? ⚫ | medium | medium | 0.58 |
-
-## Long videos – structure checklist
-| long | opening_situation | opening_promise | one_story | tied_to_viewer | open_loops | try_today | clarity | title_delivered | words |
-|---|---|---|---|---|---|---|---|---|---|
-| long04 | 0.95 | 0.82 | 0.9 | 3.31 | 0.94 | 0.27 | 3.71 | 0.94 | 1641 |
-| long05 | 0.96 | 0.61 | 0.9 | 3.3 | 0.96 | 0.77 | 3.54 | 0.91 | 899 |
-| long06 | 0.95 | 0.77 | 0.81 | 2.72 | 0.96 | 0.59 | 3.3 | 0.94 | 1419 |
-| long07 | 0.97 | 0.76 | 0.9 | 3.52 | 0.96 | 0.97 | 3.12 | 0.93 | 980 |
-| long08 | 0.96 | 0.84 | 0.84 | 3.1 | 0.96 | 0.96 | 3.26 | 0.93 | 933 |
-| long09 | 0.97 | 0.77 | 0.79 | 3.22 | 0.96 | 0.97 | 3.26 | 0.91 | 893 |
-| long10 | 0.94 | 0.73 | 0.82 | 3.22 | 0.96 | 0.96 | 3.17 | 0.91 | 943 |
-
-## Titles – ours vs top long-form channels (top 5 vs bottom 5 per channel)
-| group | n | search_phrase_first | concrete_words | curiosity_gap | fear_shock | you_framing | click_appeal |
-|---|---|---|---|---|---|---|---|
-| ours | 7 | 0.72 | 0.9 | 0.86 | 0.11 | 0.74 | 3.12 |
-| top | 70 | 0.65 | 0.88 | 0.76 | 0.21 | 0.47 | 2.57 |
-| bottom | 70 | 0.62 | 0.86 | 0.76 | 0.23 | 0.38 | 2.53 |
+## Clip relevance (Pixabay tags vs line)
+- Clip-line pairs checked: 171 · mean P(literal) 0.22
+| video | pairs | mean P(literal) | share < 0.3 |
+|---|---|---|---|
+| 2026-11-28/q02 | 8 | 0.19 | 0.88 |
+| 2026-11-28/q03 | 8 | 0.17 | 1.0 |
+| 2026-11-28/q05 | 8 | 0.19 | 0.88 |
+| 2026-11-28/q07 | 4 | 0.08 | 1.0 |
+| 2026-11-28/q10 | 5 | 0.15 | 1.0 |
+| 2026-11-28/q11 | 8 | 0.15 | 1.0 |
+| 2026-11-28/q14 | 6 | 0.08 | 1.0 |
+| 2026-12-05/s01 | 4 | 0.22 | 1.0 |
+| 2026-12-05/s02 | 8 | 0.19 | 1.0 |
+| 2026-12-05/s03 | 6 | 0.34 | 0.17 |
+| 2026-12-05/s04 | 2 | 0.15 | 1.0 |
+| 2026-12-05/s05 | 4 | 0.12 | 1.0 |
+| 2026-12-05/s06 | 1 | 0.05 | 1.0 |
+| 2026-12-05/s07 | 3 | 0.33 | 0.33 |
+| 2026-12-05/s08 | 1 | 0.38 | 0.0 |
+| 2026-12-05/s09 | 2 | 0.2 | 1.0 |
+| 2026-12-05/s10 | 5 | 0.15 | 1.0 |
+| 2026-12-05/s11 | 1 | 0.36 | 0.0 |
+| 2026-12-05/s12 | 3 | 0.15 | 1.0 |
+| 2026-12-05/s13 | 2 | 0.1 | 1.0 |
+| 2026-12-05/s14 | 6 | 0.17 | 1.0 |
+| long07 | 42 | 0.3 | 0.5 |
+| long08 | 20 | 0.23 | 0.65 |
+| long09 | 14 | 0.25 | 0.71 |
 
