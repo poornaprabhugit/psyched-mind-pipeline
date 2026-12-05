@@ -24,18 +24,24 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install SDK
-        run: pip install -q "typesafe-sdk==0.7.1" || pip install -q typesafe-sdk
+        run: pip install -q "typesafe-sdk==0.7.6" || pip install -q "typesafe-sdk>=0.7.5"
       - name: Run Jev review
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           JEV_MODEL: ${{ vars.JEV_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           PARTS="${{ github.event.inputs.parts }}"
           [ -z "$PARTS" ] && PARTS="$(grep -m1 '^parts=' jobs/jev-now | cut -d= -f2)"
           [ -z "$PARTS" ] && PARTS="forward,backtest,longs,titles,clips"
-          python scripts/jev_review.py --parts "$PARTS" 2>&1 | tee jev_log.txt
+          SCRIPT="$(grep -m1 '^script=' jobs/jev-now | cut -d= -f2)"
+          if [ "$SCRIPT" = "tests" ]; then
+            JEV_IMAGES=1 python scripts/jev_tests.py --parts "$PARTS" 2>&1 | tee jev_log.txt
+          else
+            python scripts/jev_review.py --parts "$PARTS" 2>&1 | tee jev_log.txt
+          fi
       - name: Commit results
         if: always()
         run: |

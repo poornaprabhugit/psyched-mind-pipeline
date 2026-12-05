@@ -234,6 +234,8 @@ class JevClient:
             kw = {"api_key": os.environ["OPENROUTER_API_KEY"], "base_url": "https://openrouter.ai/api"}
         elif not os.environ.get("TYPESAFE_API_KEY"):
             sys.exit("No OPENROUTER_API_KEY or TYPESAFE_API_KEY secret")
+        if os.environ.get("JEV_IMAGES"):  # TypeSafe marks image input as an opt-in "danger zone" feature
+            kw["headers"] = {"TypeSafe-Danger-Zone-Images": "true"}
         self._make = lambda m: AsyncTypeSafeClient(model=m, **kw)
         self.client, self.model = None, None
         self.sem = asyncio.Semaphore(6)

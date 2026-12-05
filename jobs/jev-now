@@ -1,2 +1,3 @@
-parts=backtest_ctx,forward_ctx
-requested=2026-12-05T22:57:20Z
+script=tests
+parts=rules,structure,clips,openings
+requested=2026-12-05T23:19:16Z
