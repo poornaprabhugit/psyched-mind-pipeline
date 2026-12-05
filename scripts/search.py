@@ -36,7 +36,7 @@ def used_before():
             s = open(f, encoding="utf-8").read()
         except Exception:
             continue
-        ids.update(int(x) for x in re.findall(r"cdn\.pixabay\.com/video/\d{4}/\d\d/\d\d/(\d+)-", s))
+        ids.update(int(x) for x in re.findall(r"cdn\.pixabay\.com/video/\d{4}/\d\d/\d\d/(\d+)[-_]", s))
     return ids
 TW, TH = 180, 320  # 9:16 thumbnail cell
 
