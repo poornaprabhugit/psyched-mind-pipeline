@@ -1,0 +1,272 @@
+[
+{
+"w": "Guess",
+"start": 0.095,
+"end": 0.368
+},
+{
+"w": "how",
+"start": 0.38,
+"end": 0.505
+},
+{
+"w": "many",
+"start": 0.516,
+"end": 0.72
+},
+{
+"w": "times",
+"start": 0.732,
+"end": 1.073
+},
+{
+"w": "you've",
+"start": 1.084,
+"end": 1.209
+},
+{
+"w": "checked",
+"start": 1.22,
+"end": 1.47
+},
+{
+"w": "your",
+"start": 1.482,
+"end": 1.573
+},
+{
+"w": "phone",
+"start": 1.584,
+"end": 1.811
+},
+{
+"w": "today",
+"start": 1.823,
+"end": 2.232
+},
+{
+"w": "Researchers",
+"start": 3.023,
+"end": 3.682
+},
+{
+"w": "logged",
+"start": 3.693,
+"end": 4.0
+},
+{
+"w": "every",
+"start": 4.011,
+"end": 4.25
+},
+{
+"w": "time",
+"start": 4.261,
+"end": 4.534
+},
+{
+"w": "young",
+"start": 4.545,
+"end": 4.75
+},
+{
+"w": "adults",
+"start": 4.761,
+"end": 5.114
+},
+{
+"w": "used",
+"start": 5.125,
+"end": 5.386
+},
+{
+"w": "their",
+"start": 5.398,
+"end": 5.545
+},
+{
+"w": "phones",
+"start": 5.557,
+"end": 6.102
+},
+{
+"w": "Then",
+"start": 6.886,
+"end": 7.114
+},
+{
+"w": "they",
+"start": 7.125,
+"end": 7.227
+},
+{
+"w": "asked",
+"start": 7.239,
+"end": 7.568
+},
+{
+"w": "them",
+"start": 7.58,
+"end": 7.716
+},
+{
+"w": "to",
+"start": 7.727,
+"end": 7.807
+},
+{
+"w": "guess",
+"start": 7.818,
+"end": 8.273
+},
+{
+"w": "The",
+"start": 9.068,
+"end": 9.227
+},
+{
+"w": "guess",
+"start": 9.239,
+"end": 9.591
+},
+{
+"w": "about",
+"start": 9.727,
+"end": 9.989
+},
+{
+"w": "thirty-seven",
+"start": 10.0,
+"end": 10.545
+},
+{
+"w": "times",
+"start": 10.557,
+"end": 10.852
+},
+{
+"w": "a",
+"start": 10.864,
+"end": 10.92
+},
+{
+"w": "day",
+"start": 10.932,
+"end": 11.273
+},
+{
+"w": "The",
+"start": 12.068,
+"end": 12.227
+},
+{
+"w": "real",
+"start": 12.239,
+"end": 12.477
+},
+{
+"w": "number",
+"start": 12.489,
+"end": 12.784
+},
+{
+"w": "about",
+"start": 12.909,
+"end": 13.205
+},
+{
+"w": "eighty-five",
+"start": 13.216,
+"end": 13.909
+},
+{
+"w": "More",
+"start": 14.693,
+"end": 14.977
+},
+{
+"w": "than",
+"start": 14.989,
+"end": 15.136
+},
+{
+"w": "double",
+"start": 15.148,
+"end": 15.534
+},
+{
+"w": "And",
+"start": 16.318,
+"end": 16.489
+},
+{
+"w": "more",
+"start": 16.5,
+"end": 16.716
+},
+{
+"w": "than",
+"start": 16.727,
+"end": 16.83
+},
+{
+"w": "half",
+"start": 16.841,
+"end": 17.068
+},
+{
+"w": "of",
+"start": 17.08,
+"end": 17.159
+},
+{
+"w": "those",
+"start": 17.17,
+"end": 17.364
+},
+{
+"w": "checks",
+"start": 17.375,
+"end": 17.727
+},
+{
+"w": "lasted",
+"start": 17.739,
+"end": 18.17
+},
+{
+"w": "under",
+"start": 18.182,
+"end": 18.375
+},
+{
+"w": "thirty",
+"start": 18.386,
+"end": 18.659
+},
+{
+"w": "seconds",
+"start": 18.67,
+"end": 19.216
+},
+{
+"w": "So",
+"start": 20.0,
+"end": 20.398
+},
+{
+"w": "one",
+"start": 20.58,
+"end": 20.739
+},
+{
+"w": "more",
+"start": 20.75,
+"end": 20.955
+},
+{
+"w": "time",
+"start": 20.966,
+"end": 21.42
+}
+]
