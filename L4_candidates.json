@@ -1,0 +1,607 @@
+{
+ "id": "L4",
+ "lines": [
+  {
+   "n": 33,
+   "text": "Another team tested it with people's snacking habits. Some made a plan like: if this happens, then I will not eat my usual snack, while others planned something to do instead, or just had the goal.",
+   "candidates": [
+    {
+     "pixabay_id": 39892,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_small.jpg",
+     "page": "https://pixabay.com/videos/id-39892/",
+     "tags": "office, laptop, business, computer, notebook, work, the internet, table, technology, company, launch, student, team, corporate, plan",
+     "duration": 15,
+     "query": "woman writing plan in notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1658,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1658-148614500_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1658-148614500_small.jpg",
+     "page": "https://pixabay.com/videos/id-1658/",
+     "tags": "whiteboard, planning, strategy, writing, plan, teamwork, office, people, business, education, presentation, strategy concept, corporate, person, businessman, display, show, present",
+     "duration": 13,
+     "query": "woman writing plan in notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/117-135736418_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/117-135736418_small.jpg",
+     "page": "https://pixabay.com/videos/id-117/",
+     "tags": "notebook, laptop, blur, home office, typing, writing, programming, developer, programmer, fingers, hands, mobile, electronics, device",
+     "duration": 13,
+     "query": "woman writing plan in notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 49395,
+     "url": "https://cdn.pixabay.com/video/2020/09/08/49395-459436810_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/08/49395-459436810_small.jpg",
+     "page": "https://pixabay.com/videos/id-49395/",
+     "tags": "girl, drawing, colors, paper, table, school, kindergarten, kids, draw",
+     "duration": 18,
+     "query": "person writing on paper at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38919,
+     "url": "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_small.jpg",
+     "page": "https://pixabay.com/videos/id-38919/",
+     "tags": "library, office, books, paper, business, work, to write, annotation",
+     "duration": 11,
+     "query": "person writing on paper at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 115791,
+     "url": "https://cdn.pixabay.com/video/2022/05/02/115791-705553542_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/02/115791-705553542_small.jpg",
+     "page": "https://pixabay.com/videos/id-115791/",
+     "tags": "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, human, employee, shop, person, worker, sewing equipment",
+     "duration": 10,
+     "query": "person writing on paper at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204490,
+     "url": "https://cdn.pixabay.com/video/2024/03/17/204490-924763711_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/17/204490-924763711_small.jpg",
+     "page": "https://pixabay.com/videos/id-204490/",
+     "tags": "strawberries, bowl, table, fruit, food, fresh, decoration, spring",
+     "duration": 7,
+     "query": "bowl of chips on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 237504,
+     "url": "https://cdn.pixabay.com/video/2024/10/21/237504_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/21/237504_small.jpg",
+     "page": "https://pixabay.com/videos/id-237504/",
+     "tags": "cup, drink, biscuits, breakfast, food, coffee, healthy, fruits, restaurant, cereal, table, sheet, bread, cappuccino, dinner, plate, waffles, berries, bowl, grapes, nutrition",
+     "duration": 9,
+     "query": "bowl of chips on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "That \"then not\" plan is your \"not this time\" from the couch, written down.",
+   "candidates": [
+    {
+     "pixabay_id": 101929,
+     "url": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_small.jpg",
+     "page": "https://pixabay.com/videos/id-101929/",
+     "tags": "cigarette, tobacco, hand, holding, lighter, fire, flame, lighting, smoke",
+     "duration": 15,
+     "query": "hand holding tv remote on couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 421,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_small.jpg",
+     "page": "https://pixabay.com/videos/id-421/",
+     "tags": "hands, wedding, bride, touching, wedding ring, marriage, love, couple, romance, romantic, holding hands, together, bound, promise, groom, husband, wife, loving, 133157334",
+     "duration": 5,
+     "query": "hand holding tv remote on couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43630,
+     "url": "https://cdn.pixabay.com/video/2020/07/02/43630-436237633_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/02/43630-436237633_small.jpg",
+     "page": "https://pixabay.com/videos/id-43630/",
+     "tags": "kite, rope, hand, female, girl, nails, hold, nature, happiness, sky",
+     "duration": 7,
+     "query": "hand holding tv remote on couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130209,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_small.jpg",
+     "page": "https://pixabay.com/videos/id-130209/",
+     "tags": "woman, technology, tablet, pen, drawing, notes, communication, young, online, internet, connection, lifestyle, smile, mobile, female, social media, person",
+     "duration": 15,
+     "query": "woman thinking with pen in hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68056,
+     "url": "https://cdn.pixabay.com/video/2021/03/15/68056-524689309_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/15/68056-524689309_small.jpg",
+     "page": "https://pixabay.com/videos/id-68056/",
+     "tags": "hand, woman, model, beach, sea, ocean, water, nature, seascape, travel, sand, vacation, memory",
+     "duration": 11,
+     "query": "woman thinking with pen in hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130210,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_small.jpg",
+     "page": "https://pixabay.com/videos/id-130210/",
+     "tags": "woman, technology, tablet, pen, drawing, notes, communication, young, online, internet, connection, lifestyle, smile, mobile, female, social media, person",
+     "duration": 17,
+     "query": "woman thinking with pen in hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41121,
+     "url": "https://cdn.pixabay.com/video/2020/06/04/41121-427876237_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/04/41121-427876237_small.jpg",
+     "page": "https://pixabay.com/videos/id-41121/",
+     "tags": "book, pencil, notebook, paper, document, education, diary, notes",
+     "duration": 13,
+     "query": "note with handwritten words on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28376,
+     "url": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/28/28376-369325503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28376/",
+     "tags": "foosball table, football, game, sport, action, table football",
+     "duration": 29,
+     "query": "note with handwritten words on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "The \"then not\" plans backfired. Compared with the other groups, they showed an ironic rebound, in their thoughts and in what they did. Most of all for strong habits.",
+   "candidates": [
+    {
+     "pixabay_id": 38079,
+     "url": "https://cdn.pixabay.com/video/2020/05/04/38079-416330694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/04/38079-416330694_small.jpg",
+     "page": "https://pixabay.com/videos/id-38079/",
+     "tags": "hands, hand cream, cream, health, skin, care",
+     "duration": 10,
+     "query": "hand reaching for chips again",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35005,
+     "url": "https://cdn.pixabay.com/video/2020/04/04/35005-405620753_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/04/35005-405620753_small.jpg",
+     "page": "https://pixabay.com/videos/id-35005/",
+     "tags": "hand sanitizer, sanitizer, hygiene, washing, hand",
+     "duration": 23,
+     "query": "hand reaching for chips again",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200941,
+     "url": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_small.jpg",
+     "page": "https://pixabay.com/videos/id-200941/",
+     "tags": "lamp, torch, look for, night, darkness",
+     "duration": 28,
+     "query": "hand reaching for chips again",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11691,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11691-231758938_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11691-231758938_small.jpg",
+     "page": "https://pixabay.com/videos/id-11691/",
+     "tags": "cola, chicken, wings, food, fast, meat, snack, meal, french, fastfood, menu, fried, eating, fries, cup, sauce, restaurant, ketchup, lettuce, set",
+     "duration": 31,
+     "query": "woman eating snack on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 951,
+     "url": "https://cdn.pixabay.com/video/2015/10/12/951-142236639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/12/951-142236639_small.jpg",
+     "page": "https://pixabay.com/videos/id-951/",
+     "tags": "pancakes, breakfast, plate, food, meal, sweet, morning, healthy, homemade, dessert, stack, delicious, tasty, hot, fresh, round, eating, snack, baked, pastry, preparation, 142026319",
+     "duration": 6,
+     "query": "woman eating snack on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11562,
+     "url": "https://cdn.pixabay.com/video/2017/08/25/11562-231234700_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/25/11562-231234700_small.jpg",
+     "page": "https://pixabay.com/videos/id-11562/",
+     "tags": "cooking, rice, dumplings, asian, chinese, recipe, bamboo, parcels, sticky rice, making, preparing, boiling, how to, kitchen, baking, steaming, recipes, people, demonstration, eating, dinning, snack, party, buffet",
+     "duration": 57,
+     "query": "woman eating snack on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245490,
+     "url": "https://cdn.pixabay.com/video/2024/12/07/245490_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/07/245490_small.jpg",
+     "page": "https://pixabay.com/videos/id-245490/",
+     "tags": "pastries, christmas cookies, cookie, biscuit, mail\u00e4nderli, christmas",
+     "duration": 11,
+     "query": "man taking cookie from jar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173315,
+     "url": "https://cdn.pixabay.com/video/2023/07/26/173315-849202482_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/26/173315-849202482_small.jpg",
+     "page": "https://pixabay.com/videos/id-173315/",
+     "tags": "bell jar, ceramic, porcelain, decoration, shrub, nature",
+     "duration": 18,
+     "query": "man taking cookie from jar",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "It's the white bear again. \"Not the snack\" may keep the snack in mind.",
+   "candidates": [
+    {
+     "pixabay_id": 21782,
+     "url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_small.jpg",
+     "page": "https://pixabay.com/videos/id-21782/",
+     "tags": "walking, busy, people, pace, step, bike, way, street, legs, live wallpaper",
+     "duration": 44,
+     "query": "polar bear walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 168896,
+     "url": "https://cdn.pixabay.com/video/2023/06/26/168896-839912975_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/26/168896-839912975_small.jpg",
+     "page": "https://pixabay.com/videos/id-168896/",
+     "tags": "bear, brown bear, furry, predator, mammal, wildlife",
+     "duration": 16,
+     "query": "polar bear walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7795,
+     "url": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_small.jpg",
+     "page": "https://pixabay.com/videos/id-7795/",
+     "tags": "spider, arachnid, insect, octapod, animal, walking spider, wood trunk",
+     "duration": 11,
+     "query": "polar bear walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 214512,
+     "url": "https://cdn.pixabay.com/video/2024/05/30/214512_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/30/214512_small.jpg",
+     "page": "https://pixabay.com/videos/id-214512/",
+     "tags": "fries, food, fried, meal, close up",
+     "duration": 12,
+     "query": "bag of chips on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10953,
+     "url": "https://cdn.pixabay.com/video/2017/07/25/10953-226983371_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/25/10953-226983371_small.jpg",
+     "page": "https://pixabay.com/videos/id-10953/",
+     "tags": "daisy, flower, one, close-up, garden, wildflowers",
+     "duration": 16,
+     "query": "bag of chips on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 372503,
+     "url": "https://cdn.pixabay.com/video/2026/08/25/372503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/25/372503_small.jpg",
+     "page": "https://pixabay.com/videos/id-372503/",
+     "tags": "bumblebee, sunflower, insect, nature, close up",
+     "duration": 18,
+     "query": "bag of chips on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62911,
+     "url": "https://cdn.pixabay.com/video/2021/01/25/62911-505080489_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/25/62911-505080489_small.jpg",
+     "page": "https://pixabay.com/videos/id-62911/",
+     "tags": "wolf, pet, carnivore, canine, predator, dog, staring, stare, wild, wildlife, mammal, looking, scared, wilderness, hunter, fur, head, animal, eyes, netherlands, forest",
+     "duration": 13,
+     "query": "woman staring at snack",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26170,
+     "url": "https://cdn.pixabay.com/video/2019/08/20/26170-357512340_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/20/26170-357512340_small.jpg",
+     "page": "https://pixabay.com/videos/id-26170/",
+     "tags": "wolf, animal, wildlife, predator, wolves, nature, wild, canine, grey, hunter, atmosphere, atmospheric, carnivores, fur, mammal, staring",
+     "duration": 42,
+     "query": "woman staring at snack",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Last week we saw that if-then plans can help people reach their goals.",
+   "candidates": [
+    {
+     "pixabay_id": 118497,
+     "url": "https://cdn.pixabay.com/video/2022/05/28/118497-715426654_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/28/118497-715426654_small.jpg",
+     "page": "https://pixabay.com/videos/id-118497/",
+     "tags": "ethnographic museum, trees on the roof, meadow, grass, city, grass on the roof, curved square, hungary, budapest",
+     "duration": 15,
+     "query": "sticky note on fridge",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253475,
+     "url": "https://cdn.pixabay.com/video/2025/01/19/253475_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/19/253475_small.jpg",
+     "page": "https://pixabay.com/videos/id-253475/",
+     "tags": "sunrise, fog, mist, fog ceiling, nature, landscape, on the wisenberg",
+     "duration": 30,
+     "query": "sticky note on fridge",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123762,
+     "url": "https://cdn.pixabay.com/video/2022/07/11/123762-729019600_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/11/123762-729019600_small.jpg",
+     "page": "https://pixabay.com/videos/id-123762/",
+     "tags": "violin, music, art, musician, artist, concert, scene, show, group, arrow, play, sound, note, composition, song, close, woman, human, beautiful, romantic, classical, talent",
+     "duration": 23,
+     "query": "sticky note on fridge",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9081,
+     "url": "https://cdn.pixabay.com/video/2017/05/10/9081-217264504_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/05/10/9081-217264504_small.jpg",
+     "page": "https://pixabay.com/videos/id-9081/",
+     "tags": "origami, paper, bend, plane, isolated, close up, transport, bent, hand, time lapse",
+     "duration": 30,
+     "query": "hand crossing out word on paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173333,
+     "url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_small.jpg",
+     "page": "https://pixabay.com/videos/id-173333/",
+     "tags": "street, crosswalk, people, walking, crossing street, city",
+     "duration": 19,
+     "query": "hand crossing out word on paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181114,
+     "url": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_small.jpg",
+     "page": "https://pixabay.com/videos/id-181114/",
+     "tags": "traffic, crowd, crossing, crosswalk, japan, tokyo, shibuya, big city, skyscrapers",
+     "duration": 10,
+     "query": "hand crossing out word on paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 268230,
+     "url": "https://cdn.pixabay.com/video/2025/03/28/268230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/28/268230_small.jpg",
+     "page": "https://pixabay.com/videos/id-268230/",
+     "tags": "business, office, computer, man, laptop, company, corporate, meeting, work, marketing, team, technology, people, internet, planning, professional, working, project, web, startup, building, young, students, plan",
+     "duration": 12,
+     "query": "notebook with handwritten plan",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42701,
+     "url": "https://cdn.pixabay.com/video/2020/06/20/42701-432087143_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/20/42701-432087143_small.jpg",
+     "page": "https://pixabay.com/videos/id-42701/",
+     "tags": "the plan of the building, construction, work, building, house, plan, the structure of the, architecture, design, the fa\u00e7ade of the, model, texture, project, wall, template, engineering, home, facades, architect",
+     "duration": 30,
+     "query": "notebook with handwritten plan",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "This is different from last Saturday's video. There, people who caught the moment as it happened and thought \"don't do it\" did best. Here, it's a plan made ahead, with only a \"not\" in it, and nothing to do instead.",
+   "candidates": [
+    {
+     "pixabay_id": 148594,
+     "url": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_small.jpg",
+     "page": "https://pixabay.com/videos/id-148594/",
+     "tags": "fire, evening, nature, forest, autumn, romance, love",
+     "duration": 20,
+     "query": "woman writing at desk in evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6962,
+     "url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_small.jpg",
+     "page": "https://pixabay.com/videos/id-6962/",
+     "tags": "stars, long exposure, starry sky, heaven, evening sky, landscape, mountains, evening atmosphere, universe, nature, alps, switzerland, gurnigel, gantric, timelaps, earth day",
+     "duration": 6,
+     "query": "woman writing at desk in evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106379,
+     "url": "https://cdn.pixabay.com/video/2022/02/02/106379-673007964_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/02/106379-673007964_small.jpg",
+     "page": "https://pixabay.com/videos/id-106379/",
+     "tags": "celebration, surprise, happiness, fun, anniversary, love, relationship, valentine's day, february, romantic, christmas, background, evening, beautiful wallpaper, birthday, coffee, tea, candle, writing, red, woman, women, romance",
+     "duration": 59,
+     "query": "woman writing at desk in evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19454,
+     "url": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/21/19454-302196093_small.jpg",
+     "page": "https://pixabay.com/videos/id-19454/",
+     "tags": "macbook, apple, macbook air, technology, mac, notebook, office, business, desk, computer, laptop",
+     "duration": 20,
+     "query": "calendar and notebook on desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22354,
+     "url": "https://cdn.pixabay.com/video/2019/03/26/22354-326843263_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/26/22354-326843263_small.jpg",
+     "page": "https://pixabay.com/videos/id-22354/",
+     "tags": "notebook, laptop, computer, office, internet, open, oeffnen, monitor, pc, digital, workplace, desk, work, startup, screen, design, modern, marketing, project, business",
+     "duration": 12,
+     "query": "calendar and notebook on desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31806,
+     "url": "https://cdn.pixabay.com/video/2020/01/31/31806-388997519_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/31/31806-388997519_small.jpg",
+     "page": "https://pixabay.com/videos/id-31806/",
+     "tags": "keyboard, computer, laptop, desk, light, blue, lighting, gaming, workplace",
+     "duration": 12,
+     "query": "calendar and notebook on desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 330898,
+     "url": "https://cdn.pixabay.com/video/2026/01/28/330898_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/28/330898_small.jpg",
+     "page": "https://pixabay.com/videos/id-330898/",
+     "tags": "winter, river, forest, landscape, nature, snow, the water, water, trees, rocks, calmed down, decor, flows, calm, wellness",
+     "duration": 16,
+     "query": "hand putting pen down",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 327359,
+     "url": "https://cdn.pixabay.com/video/2026/01/13/327359_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/13/327359_small.jpg",
+     "page": "https://pixabay.com/videos/id-327359/",
+     "tags": "bird, kingfisher, female, down down, wind wind, water surface, winter",
+     "duration": 30,
+     "query": "hand putting pen down",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Now go back to the plan you noticed earlier. If it was only a \"don't\", that may be your white bear, ringing its bell.",
+   "candidates": [
+    {
+     "pixabay_id": 111642,
+     "url": "https://cdn.pixabay.com/video/2022/03/22/111642-691223139_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/22/111642-691223139_small.jpg",
+     "page": "https://pixabay.com/videos/id-111642/",
+     "tags": "remote central, animal, new, stream, married couple, birds",
+     "duration": 27,
+     "query": "woman on couch looking at remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 277108,
+     "url": "https://cdn.pixabay.com/video/2025/05/06/277108_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/06/277108_small.jpg",
+     "page": "https://pixabay.com/videos/id-277108/",
+     "tags": "sea, beach, nature, coastline, water, blue, seascape, cliff, remote, ocean, island, coastal, coast, rocky, horizon over water, wild, extreme terrain",
+     "duration": 19,
+     "query": "hand hesitating over remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 228619,
+     "url": "https://cdn.pixabay.com/video/2024/08/28/228619_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/28/228619_small.jpg",
+     "page": "https://pixabay.com/videos/id-228619/",
+     "tags": "beach, sunset, tranquil scene, coastline, sea, water, seascape, tranquility, island, sunrise, dawn, remote location, rocky coastline, rough, copy space, travel destinations, horizon over water, smooth",
+     "duration": 25,
+     "query": "hand hesitating over remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 56,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/56-135731406_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/56-135731406_small.jpg",
+     "page": "https://pixabay.com/videos/id-56/",
+     "tags": "soft drink, beverage, glass, refreshing, pouring, coca cola, coke, sparkling, fizzy, carbonated, overflow, spill, run over, well over, brim over, refreshment",
+     "duration": 22,
+     "query": "hand hesitating over remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1192,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1192-143842659_small.jpg",
+     "page": "https://pixabay.com/videos/id-1192/",
+     "tags": "restaurant, buffet, cuisine, dinner, lunch, food, dining, meal, delicious, restaurant food, fresh, service, banquet, dish, catering, tasty, gourmet, decorative, luxury, prepared, gourmet food, appetizer, 133411649",
+     "duration": 17,
+     "query": "service bell on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 205682,
+     "url": "https://cdn.pixabay.com/video/2024/03/26/205682-927672615_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/26/205682-927672615_small.jpg",
+     "page": "https://pixabay.com/videos/id-205682/",
+     "tags": "flower, daffodil, easter bell, yellow, garden, spring, nature",
+     "duration": 30,
+     "query": "service bell on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 209762,
+     "url": "https://cdn.pixabay.com/video/2024/04/28/209762_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/28/209762_small.jpg",
+     "page": "https://pixabay.com/videos/id-209762/",
+     "tags": "daffodil, easter bell, yellow, blossom, bloom, spring, nature",
+     "duration": 30,
+     "query": "service bell on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 226539,
+     "url": "https://cdn.pixabay.com/video/2024/08/15/226539_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/15/226539_small.jpg",
+     "page": "https://pixabay.com/videos/id-226539/",
+     "tags": "beach, ocean, sea, island, water, summer, remote, paradise, sand, coastline, seascape, coast, remote location, peaceful, shore, coastal, seacoast, shoreline, exotic",
+     "duration": 71,
+     "query": "woman on couch looking at remote",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

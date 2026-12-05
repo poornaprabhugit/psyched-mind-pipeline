@@ -1,0 +1,693 @@
+{
+ "id": "L2",
+ "lines": [
+  {
+   "n": 18,
+   "text": "Across six studies with over two thousand people, they asked about self-control and about daily habits.",
+   "candidates": [
+    {
+     "pixabay_id": 3068,
+     "url": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_small.jpg",
+     "page": "https://pixabay.com/videos/id-3068/",
+     "tags": "smoke, ascending, haze, blue, step out",
+     "duration": 10,
+     "query": "teenagers filling out survey in classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22761,
+     "url": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_small.jpg",
+     "page": "https://pixabay.com/videos/id-22761/",
+     "tags": "bud, leaf, sprout, rise up, time lapse, leaf bud, eye, set out, branch, spring awakening, drive out, summit bud",
+     "duration": 47,
+     "query": "teenagers filling out survey in classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215475,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215475_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215475_small.jpg",
+     "page": "https://pixabay.com/videos/id-215475/",
+     "tags": "students, class, classroom, education, school, study, knowledge, learn",
+     "duration": 10,
+     "query": "teenagers filling out survey in classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "keyboard, laptop, computer, technology, work, typing, desk, student, workplace, working, work from home, home, office, internet, study, web, pc, notebook, keyboard typing, typing on keyboard, hands on laptop, hands on keyboard",
+     "duration": 18,
+     "query": "adult filling in questionnaire on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 125431,
+     "url": "https://cdn.pixabay.com/video/2022/07/25/125431-733383722_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/25/125431-733383722_small.jpg",
+     "page": "https://pixabay.com/videos/id-125431/",
+     "tags": "man, adult, beard, bench, business, businessman, casual, communication, beautiful wallpaper, computer, connection, face, hipster, keyboard, laptop, lifestyle, male, old, outdoors, background",
+     "duration": 17,
+     "query": "adult filling in questionnaire on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 134,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/134-135736963_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/134-135736963_small.jpg",
+     "page": "https://pixabay.com/videos/id-134/",
+     "tags": "espresso, coffee, ristretto, hot beverage, cup, cappuccino, drink, glass, cafe, relax, brown, machine, filling",
+     "duration": 17,
+     "query": "adult filling in questionnaire on laptop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215471,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215471_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215471_small.jpg",
+     "page": "https://pixabay.com/videos/id-215471/",
+     "tags": "students, classroom, education, school, learning, children, books",
+     "duration": 9,
+     "query": "students writing in classroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215470,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215470_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215470_small.jpg",
+     "page": "https://pixabay.com/videos/id-215470/",
+     "tags": "teacher, students, classroom, teach, school, study, education, knowledge",
+     "duration": 11,
+     "query": "students writing in classroom",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "People with more self-control had stronger good habits. Exercise, sleep, healthy snacks, studying, even meditation.",
+   "candidates": [
+    {
+     "pixabay_id": 10809,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10809-226624946_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10809-226624946_small.jpg",
+     "page": "https://pixabay.com/videos/id-10809/",
+     "tags": "runner, shore, coast, coastline, jogging, run, sports, active, freedom, beach, healthy, lifestyle, person, training, sport, jogger, fitness, sea, exercise, workout, morning, athlete",
+     "duration": 12,
+     "query": "woman jogging in morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22913,
+     "url": "https://cdn.pixabay.com/video/2019/04/20/22913-336128301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/20/22913-336128301_small.jpg",
+     "page": "https://pixabay.com/videos/id-22913/",
+     "tags": "ireland, athletics, sea, running, people, morning, beach, water, ocean, sun, runners, jogging, joggers, workout, tramore, parkrun",
+     "duration": 20,
+     "query": "woman jogging in morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32934,
+     "url": "https://cdn.pixabay.com/video/2020/02/27/32934-395456365_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/27/32934-395456365_small.jpg",
+     "page": "https://pixabay.com/videos/id-32934/",
+     "tags": "exercise, running, fitness, lifestyle, woman, workout, active, jogging, fit, people, sport, sports, health, athletic, runner, training, healthy, marathon, outdoor, race",
+     "duration": 13,
+     "query": "woman jogging in morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35453,
+     "url": "https://cdn.pixabay.com/video/2020/04/08/35453-407130965_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/08/35453-407130965_small.jpg",
+     "page": "https://pixabay.com/videos/id-35453/",
+     "tags": "education, school, library, books, student, children, study, knowledge, book, research, reading, learning, science, studying, read, ink, design, brush",
+     "duration": 18,
+     "query": "student studying at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139802,
+     "url": "https://cdn.pixabay.com/video/2022/11/20/139802-773444492_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/20/139802-773444492_small.jpg",
+     "page": "https://pixabay.com/videos/id-139802/",
+     "tags": "man, student, library, books, shelves, study, read",
+     "duration": 20,
+     "query": "student studying at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 156,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/156-135737598_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/156-135737598_small.jpg",
+     "page": "https://pixabay.com/videos/id-156/",
+     "tags": "internet cafe, library, workstations, computers, notebooks, students, learning, working, studying, people, university, blur",
+     "duration": 12,
+     "query": "student studying at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184538,
+     "url": "https://cdn.pixabay.com/video/2023/10/11/184538-873554743_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/11/184538-873554743_small.jpg",
+     "page": "https://pixabay.com/videos/id-184538/",
+     "tags": "woman, meditation, wellness, positivity, relaxing, person, modern, serene, harmony, tranquility, sunrise, sunset, peaceful, green grass, lifestyle, sitting, breathing, concentration, nature",
+     "duration": 15,
+     "query": "person meditating sitting on floor",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11002,
+     "url": "https://cdn.pixabay.com/video/2017/07/28/11002-227437339_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/28/11002-227437339_small.jpg",
+     "page": "https://pixabay.com/videos/id-11002/",
+     "tags": "on the top floor, breeze, sky garden, flower, swing",
+     "duration": 31,
+     "query": "person meditating sitting on floor",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "And they reported needing less effort to push temptations away while doing those things.",
+   "candidates": [
+    {
+     "pixabay_id": 329307,
+     "url": "https://cdn.pixabay.com/video/2026/01/21/329307_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/21/329307_small.jpg",
+     "page": "https://pixabay.com/videos/id-329307/",
+     "tags": "library, books, study",
+     "duration": 24,
+     "query": "woman calmly closing laptop to study",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212508,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212508_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212508_small.jpg",
+     "page": "https://pixabay.com/videos/id-212508/",
+     "tags": "documents, paper, research, study, education, knowledge",
+     "duration": 36,
+     "query": "woman calmly closing laptop to study",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 277042,
+     "url": "https://cdn.pixabay.com/video/2025/05/06/277042_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/06/277042_small.jpg",
+     "page": "https://pixabay.com/videos/id-277042/",
+     "tags": "spring, book, lilac, garden, literature, education, reading, wisdom, story, study, relax, romantic, paper, novel, nature, comfort, write, writing, writer, author, inspiration, silence, idea, creativity, poetry",
+     "duration": 6,
+     "query": "woman calmly closing laptop to study",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42408,
+     "url": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_small.jpg",
+     "page": "https://pixabay.com/videos/id-42408/",
+     "tags": "mobile phone, man, chat, dating, partner search, smartphone, app, fun, mobile, bed, internet, young, attractive, dialogue, sms, instagram, facebook, twitter, hands, digital",
+     "duration": 23,
+     "query": "man putting phone in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47743,
+     "url": "https://cdn.pixabay.com/video/2020/08/21/47743-452143732_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/21/47743-452143732_small.jpg",
+     "page": "https://pixabay.com/videos/id-47743/",
+     "tags": "phone, hands, screen touch, smart phone, message",
+     "duration": 7,
+     "query": "man putting phone in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 103361,
+     "url": "https://cdn.pixabay.com/video/2022/01/04/103361-662525710_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/01/04/103361-662525710_small.jpg",
+     "page": "https://pixabay.com/videos/id-103361/",
+     "tags": "winter, snow, trees, man, pet, dog, walk, snow landscape, winter landscape, nature, animal, covered in snow",
+     "duration": 12,
+     "query": "man putting phone in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140806,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_small.jpg",
+     "page": "https://pixabay.com/videos/id-140806/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "student focused writing notes",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140805,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140805-776043754_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140805-776043754_small.jpg",
+     "page": "https://pixabay.com/videos/id-140805/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 19,
+     "query": "student focused writing notes",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "When the researchers looked at grades, goals and staying in college, part of the link with self-control ran through those habits.",
+   "candidates": [
+    {
+     "pixabay_id": 296169,
+     "url": "https://cdn.pixabay.com/video/2025/08/08/296169_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/08/296169_small.jpg",
+     "page": "https://pixabay.com/videos/id-296169/",
+     "tags": "student, education, school",
+     "duration": 7,
+     "query": "student receiving graded paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139804,
+     "url": "https://cdn.pixabay.com/video/2022/11/20/139804-773444500_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/20/139804-773444500_small.jpg",
+     "page": "https://pixabay.com/videos/id-139804/",
+     "tags": "man, student, library, books, shelves, study, read",
+     "duration": 16,
+     "query": "student receiving graded paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215474,
+     "url": "https://cdn.pixabay.com/video/2024/06/06/215474_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/06/215474_small.jpg",
+     "page": "https://pixabay.com/videos/id-215474/",
+     "tags": "girl, student, book, read, reading, story, education, educate, learn",
+     "duration": 10,
+     "query": "student receiving graded paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 378586,
+     "url": "https://cdn.pixabay.com/video/2026/09/24/378586_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/24/378586_small.jpg",
+     "page": "https://pixabay.com/videos/id-378586/",
+     "tags": "drone, aerial, mcewan hall, bristo square, city, edinburgh, uk, student, university, campus, cityscape, 4k drone, panning shot, academic building, college, campus life, architecture, castle, edinburgh old town, sky, 4k drone view, wide landscape, dome, blue dome, tourism",
+     "duration": 10,
+     "query": "college students walking on campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 90933,
+     "url": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/05/90933-629483642_small.jpg",
+     "page": "https://pixabay.com/videos/id-90933/",
+     "tags": "hanover, campus, leibniz university hannover, guelph castle, historical, architecture, campus welfengarten, building",
+     "duration": 23,
+     "query": "college students walking on campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 378577,
+     "url": "https://cdn.pixabay.com/video/2026/09/24/378577_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/24/378577_small.jpg",
+     "page": "https://pixabay.com/videos/id-378577/",
+     "tags": "drone, aerial, mcewan hall, bristo square, edinburgh, university, college, city, teviot, castle, aerial cityscape, busy, view, 4k drone view, tracking, camera work, distance view, uk, student, buildings",
+     "duration": 20,
+     "query": "college students walking on campus",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4973,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_small.jpg",
+     "page": "https://pixabay.com/videos/id-4973/",
+     "tags": "jigsaw, board, construction, repair, square, pencil, to nag, saw, sawdust, cut off, close-up, carpenter, work",
+     "duration": 17,
+     "query": "woman checking item off to do list",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27268,
+     "url": "https://cdn.pixabay.com/video/2019/09/27/27268-363287559_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/27/27268-363287559_small.jpg",
+     "page": "https://pixabay.com/videos/id-27268/",
+     "tags": "cycling, do exercise, exercise, bike, morning, street, people",
+     "duration": 30,
+     "query": "woman checking item off to do list",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "These were mostly surveys. So again: linked, not shown to cause it.",
+   "candidates": [
+    {
+     "pixabay_id": 28839,
+     "url": "https://cdn.pixabay.com/video/2019/11/07/28839-372045694_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/07/28839-372045694_small.jpg",
+     "page": "https://pixabay.com/videos/id-28839/",
+     "tags": "ocean, rocks, waves, oregon, guanos, landscape, sea stack, breaking waves",
+     "duration": 23,
+     "query": "stack of paper questionnaires",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 145360,
+     "url": "https://cdn.pixabay.com/video/2023/01/05/145360-786449200_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/05/145360-786449200_small.jpg",
+     "page": "https://pixabay.com/videos/id-145360/",
+     "tags": "flow, bach, riverbank, meadow, paper ship, paper boat, water",
+     "duration": 11,
+     "query": "stack of paper questionnaires",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13053,
+     "url": "https://cdn.pixabay.com/video/2017/11/22/13053-244747066_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/22/13053-244747066_small.jpg",
+     "page": "https://pixabay.com/videos/id-13053/",
+     "tags": "write, writing, calligraphy, letters, paper, lettering, old script, nostalgia, old paper, read, text, font, china, chinese, graphically, art",
+     "duration": 40,
+     "query": "stack of paper questionnaires",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 261814,
+     "url": "https://cdn.pixabay.com/video/2025/03/01/261814_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/01/261814_small.jpg",
+     "page": "https://pixabay.com/videos/id-261814/",
+     "tags": "snowdrop, flower, spring flowers, early bloomer, nature, on the water, wild form, wild plant, wildflower",
+     "duration": 26,
+     "query": "hand ticking boxes on form",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73847,
+     "url": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.jpg",
+     "page": "https://pixabay.com/videos/id-73847/",
+     "tags": "sand, hand, beach, dessert, sea, live wallpaper",
+     "duration": 14,
+     "query": "hand ticking boxes on form",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4975,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4975-181688501_small.jpg",
+     "page": "https://pixabay.com/videos/id-4975/",
+     "tags": "power socket, electricity, fork, wire, turn on, switch off, button, extension, close-up, hands",
+     "duration": 13,
+     "query": "hand ticking boxes on form",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 263961,
+     "url": "https://cdn.pixabay.com/video/2025/03/11/263961_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/11/263961_small.jpg",
+     "page": "https://pixabay.com/videos/id-263961/",
+     "tags": "woman, quran, read, book reading, quranic verse, mosque, verses, truth, islamic, religion, forgiveness, islam, muslim, quran reading, woman reading quran",
+     "duration": 13,
+     "query": "person reading survey results",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 818,
+     "url": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_small.jpg",
+     "page": "https://pixabay.com/videos/id-818/",
+     "tags": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+     "duration": 11,
+     "query": "person reading survey results",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "But it fits the first study. The people who look strong may lean on good habits. When the good habit runs first, the bad one may get less room.",
+   "candidates": [
+    {
+     "pixabay_id": 146345,
+     "url": "https://cdn.pixabay.com/video/2023/01/13/146345-789093902_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/13/146345-789093902_small.jpg",
+     "page": "https://pixabay.com/videos/id-146345/",
+     "tags": "wolf, predator, teeth, dangerous, carnivores, wildlife, slow motion",
+     "duration": 17,
+     "query": "woman brushing teeth at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 353900,
+     "url": "https://cdn.pixabay.com/video/2026/05/20/353900_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/05/20/353900_small.jpg",
+     "page": "https://pixabay.com/videos/id-353900/",
+     "tags": "wolf, animal, nature, grass, teeth, loop, fur",
+     "duration": 8,
+     "query": "woman brushing teeth at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202877,
+     "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_small.jpg",
+     "page": "https://pixabay.com/videos/id-202877/",
+     "tags": "mount fuji, snow, clouds, night",
+     "duration": 12,
+     "query": "woman brushing teeth at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122235,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122235-724743717_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122235-724743717_small.jpg",
+     "page": "https://pixabay.com/videos/id-122235/",
+     "tags": "read a book, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 18,
+     "query": "man setting book on pillow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122234,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_small.jpg",
+     "page": "https://pixabay.com/videos/id-122234/",
+     "tags": "read a book, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "man setting book on pillow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123513,
+     "url": "https://cdn.pixabay.com/video/2022/07/08/123513-728292570_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/08/123513-728292570_small.jpg",
+     "page": "https://pixabay.com/videos/id-123513/",
+     "tags": "library, read a book, book, the student, man, read, learn, youth",
+     "duration": 7,
+     "query": "man setting book on pillow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1651,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_small.jpg",
+     "page": "https://pixabay.com/videos/id-1651/",
+     "tags": "guitarist, music, playing, guitar player, room, studio, musician, life performance, guitar, musical, instrument, play, electric, person, man, young, acoustic, entertainment, musical instrument, player, acoustic guitar, rock music",
+     "duration": 15,
+     "query": "person turning off living room lights",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30222,
+     "url": "https://cdn.pixabay.com/video/2019/12/15/30222-380473795_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/15/30222-380473795_small.jpg",
+     "page": "https://pixabay.com/videos/id-30222/",
+     "tags": "trees, light, forest, landscape, nature, mood, sunlight, mystical, lighting, fog, sunbeam, tree, autumn, shadow, sun, romantic, scotland, live wallpaper",
+     "duration": 13,
+     "query": "person turning off living room lights",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Pause for a second. Think of one evening habit you'd like to break. When you plan ahead for it, what do you tell yourself? Is it: don't?",
+   "candidates": [
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eye shadows, eyelashes, makeup, woman, face, beauty, skin, women, appearance",
+     "duration": 6,
+     "query": "woman pausing eyes closed thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216597,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216597_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216597_small.jpg",
+     "page": "https://pixabay.com/videos/id-216597/",
+     "tags": "man, coffee, think, pause, relaxation",
+     "duration": 10,
+     "query": "woman pausing eyes closed thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 176207,
+     "url": "https://cdn.pixabay.com/video/2023/08/15/176207-855196216_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/15/176207-855196216_small.jpg",
+     "page": "https://pixabay.com/videos/id-176207/",
+     "tags": "bird, pelican, eye, beak, animal, close up",
+     "duration": 9,
+     "query": "woman pausing eyes closed thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20557,
+     "url": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/08/20557-310205000_small.jpg",
+     "page": "https://pixabay.com/videos/id-20557/",
+     "tags": "man, nature, viewpoint, viewing, male, emotions, thinking, adventure, freedom, landscape, outdoor, lake, nature background, relaxing",
+     "duration": 19,
+     "query": "man looking up thinking on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15304,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_small.jpg",
+     "page": "https://pixabay.com/videos/id-15304/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, brown, looking, look, posing, adorable, portrait, cleaned up, licking, tense, calm",
+     "duration": 16,
+     "query": "man looking up thinking on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106340,
+     "url": "https://cdn.pixabay.com/video/2022/02/01/106340-672600365_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/01/106340-672600365_small.jpg",
+     "page": "https://pixabay.com/videos/id-106340/",
+     "tags": "building, architecture, modern, high street, skyscraper, tall, clouds, sky, looking up, perspective, city, cityscape, contemporary architecture, modern architecture",
+     "duration": 20,
+     "query": "man looking up thinking on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 144700,
+     "url": "https://cdn.pixabay.com/video/2022/12/29/144700-785264967_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/29/144700-785264967_small.jpg",
+     "page": "https://pixabay.com/videos/id-144700/",
+     "tags": "glitter, light, rays, sand, dim light, new year",
+     "duration": 15,
+     "query": "person sitting still in dim room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 18244,
+     "url": "https://cdn.pixabay.com/video/2018/09/15/18244-290348856_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/09/15/18244-290348856_small.jpg",
+     "page": "https://pixabay.com/videos/id-18244/",
+     "tags": "owl, animal, bird, nature, feather, head, eagle owl, raptor, sitting, eyes, bill, animal world",
+     "duration": 20,
+     "query": "person sitting still in dim room",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Hold on to that word. The next study shows what \"don't\" can do inside your head.",
+   "candidates": [
+    {
+     "pixabay_id": 3012,
+     "url": "https://cdn.pixabay.com/video/2016/05/04/3012-165457856_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/04/3012-165457856_small.jpg",
+     "page": "https://pixabay.com/videos/id-3012/",
+     "tags": "snail, mollusc, nature, animals, brown, shell, wildlife, exoskeleton, hardshell, life, macro, arthropod, moving, rock, small, movement, slow, slowly, yellow",
+     "duration": 23,
+     "query": "woman nodding slowly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39116,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39116-420985147_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39116-420985147_small.jpg",
+     "page": "https://pixabay.com/videos/id-39116/",
+     "tags": "bee, honey, insect, beehive, nature, hive, close-up, honey bee, beeswax, macro, summer, flying, slowly, garden, world bee day, bee keeper, honeycomb, bee video, bee farming",
+     "duration": 12,
+     "query": "woman nodding slowly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39120,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39120-421020144_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39120-421020144_small.jpg",
+     "page": "https://pixabay.com/videos/id-39120/",
+     "tags": "bee, beehive, insect, honey, nature, hive, close-up, honey bee, beeswax, macro, summer, animal world, flying, slowly, epic, animal, garden, honeycomb, dangerous, wild, world bee day, bee video, bee keeping",
+     "duration": 16,
+     "query": "woman nodding slowly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19600,
+     "url": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_small.jpg",
+     "page": "https://pixabay.com/videos/id-19600/",
+     "tags": "chess, chess board, strategy, play, board game, chess pieces, think, challenge, game board, chess game, king, springer, tower, runners, leadership, decisions, people, hands",
+     "duration": 6,
+     "query": "hand on chin thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3616,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3616-172490378_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3616-172490378_small.jpg",
+     "page": "https://pixabay.com/videos/id-3616/",
+     "tags": "public transport, subway, train, metro, holding on, hands, grip, people, commuters, commuting, transportation, underground, commute, departure, passengers",
+     "duration": 11,
+     "query": "hand on chin thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15283,
+     "url": "https://cdn.pixabay.com/video/2018/03/30/15283-262921822_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/30/15283-262921822_small.jpg",
+     "page": "https://pixabay.com/videos/id-15283/",
+     "tags": "curious, curiosity, observing, netherlands, the netherlands, beach, sea, holland, north sea, thinking, think, prospects, prospect, zeeland, benelux",
+     "duration": 7,
+     "query": "hand on chin thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39183,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_small.jpg",
+     "page": "https://pixabay.com/videos/id-39183/",
+     "tags": "cycling, man, bike, helmet, road, cyclist, safety, sports, fitness",
+     "duration": 6,
+     "query": "man touching forehead thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man touching forehead thinking",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

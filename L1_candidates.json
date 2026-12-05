@@ -1,0 +1,779 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 9,
+   "text": "First: how often do we even feel tempted?",
+   "candidates": [
+    {
+     "pixabay_id": 46230,
+     "url": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/02/46230-447422850_small.jpg",
+     "page": "https://pixabay.com/videos/id-46230/",
+     "tags": "cat, pet, animal, window, waiting, looking, white cat",
+     "duration": 7,
+     "query": "woman looking at cake in cafe window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 205216,
+     "url": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_small.jpg",
+     "page": "https://pixabay.com/videos/id-205216/",
+     "tags": "woman, child, girl, cake, love, people, family, together",
+     "duration": 7,
+     "query": "woman looking at cake in cafe window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40166,
+     "url": "https://cdn.pixabay.com/video/2020/05/25/40166-424912123_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/25/40166-424912123_small.jpg",
+     "page": "https://pixabay.com/videos/id-40166/",
+     "tags": "coffee, coffee beans, aroma, caffeine, seeds, cafe, minimalism, fresh, brown, in the morning, taste",
+     "duration": 10,
+     "query": "woman looking at cake in cafe window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213945,
+     "url": "https://cdn.pixabay.com/video/2024/05/27/213945_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/27/213945_small.jpg",
+     "page": "https://pixabay.com/videos/id-213945/",
+     "tags": "man, statue, sculpture, looking, gaze, gazing, binoculars, viewpoint, scene, sky",
+     "duration": 18,
+     "query": "man looking into open fridge",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253997,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_small.jpg",
+     "page": "https://pixabay.com/videos/id-253997/",
+     "tags": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look",
+     "duration": 8,
+     "query": "man looking into open fridge",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32443,
+     "url": "https://cdn.pixabay.com/video/2020/02/16/32443-392248971_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/16/32443-392248971_small.jpg",
+     "page": "https://pixabay.com/videos/id-32443/",
+     "tags": "cpu, cpu socket, putting a cpu into a socket, hand, technology",
+     "duration": 10,
+     "query": "man looking into open fridge",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6970,
+     "url": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_small.jpg",
+     "page": "https://pixabay.com/videos/id-6970/",
+     "tags": "lion, hagenbeck, yawning, big cat, to sunbathe, panthera leo, rock, majestic, zoo, awake",
+     "duration": 21,
+     "query": "person yawning at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117749,
+     "url": "https://cdn.pixabay.com/video/2022/05/22/117749-713017125_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/22/117749-713017125_small.jpg",
+     "page": "https://pixabay.com/videos/id-117749/",
+     "tags": "ape, barbary macaque, furry, construction pole, animal, weary, yawning, wildlife",
+     "duration": 21,
+     "query": "person yawning at desk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "In Germany, two hundred and five adults carried a small handheld device for a week. Seven times a day, it beeped and asked: do you want something right now?",
+   "candidates": [
+    {
+     "pixabay_id": 16166,
+     "url": "https://cdn.pixabay.com/video/2018/05/12/16166-269541539_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/12/16166-269541539_small.jpg",
+     "page": "https://pixabay.com/videos/id-16166/",
+     "tags": "fishes, small, aquarium, small fish, sea creatures, underwater, hover, weightlessness",
+     "duration": 8,
+     "query": "person checking small handheld device",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111253,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111253-690743074_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111253-690743074_small.jpg",
+     "page": "https://pixabay.com/videos/id-111253/",
+     "tags": "animal, dog, pet, play, home, house, jumping, labrador, friendship, pedigree, person, puppy, playing, cute, running, small, together, training, boy, funny, caucasian, feeding",
+     "duration": 18,
+     "query": "person checking small handheld device",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111252,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111252-690770644_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111252-690770644_small.jpg",
+     "page": "https://pixabay.com/videos/id-111252/",
+     "tags": "animal, dog, pet, play, home, house, jumping, labrador, friendship, pedigree, person, puppy, playing, cute, running, small, together, training, boy, funny, caucasian, feeding",
+     "duration": 23,
+     "query": "person checking small handheld device",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 275498,
+     "url": "https://cdn.pixabay.com/video/2025/04/29/275498_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/29/275498_small.jpg",
+     "page": "https://pixabay.com/videos/id-275498/",
+     "tags": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, lifestyle, urban, extreme, skateboarder, board",
+     "duration": 13,
+     "query": "woman looking at phone on street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 88686,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_small.jpg",
+     "page": "https://pixabay.com/videos/id-88686/",
+     "tags": "phone, scrolling phone, woman, picnic, hands, girl, summer, nature",
+     "duration": 5,
+     "query": "woman looking at phone on street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 208770,
+     "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/20/208770_small.jpg",
+     "page": "https://pixabay.com/videos/id-208770/",
+     "tags": "woman, curly hair, phone, text, mobile, internet, technology",
+     "duration": 9,
+     "query": "woman looking at phone on street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38590,
+     "url": "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_small.jpg",
+     "page": "https://pixabay.com/videos/id-38590/",
+     "tags": "street, bus, village bus, stop, city, road, people, transportation, travel, car",
+     "duration": 49,
+     "query": "man reading message at bus stop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122229,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_small.jpg",
+     "page": "https://pixabay.com/videos/id-122229/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "man reading message at bus stop",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "In about half of the beeps, people were feeling a desire right then. Most often to eat, then to sleep, to drink, or to watch something.",
+   "candidates": [
+    {
+     "pixabay_id": 120739,
+     "url": "https://cdn.pixabay.com/video/2022/06/19/120739-724673230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/19/120739-724673230_small.jpg",
+     "page": "https://pixabay.com/videos/id-120739/",
+     "tags": "lamb, farm animal, sheep, wool, animals, eating, nature, landscape, livestock, countryside",
+     "duration": 19,
+     "query": "woman eating sandwich at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2104,
+     "url": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_small.jpg",
+     "page": "https://pixabay.com/videos/id-2104/",
+     "tags": "caterpillar, insect, danaus, gilippus, butterfly, calotropis, gigantea, pest, leaf, eating, animal, lilac",
+     "duration": 22,
+     "query": "woman eating sandwich at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 227128,
+     "url": "https://cdn.pixabay.com/video/2024/08/18/227128_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/18/227128_small.jpg",
+     "page": "https://pixabay.com/videos/id-227128/",
+     "tags": "lunch, food, dinner, meal, cooking, restaurant, breakfast, sandwich, delicious, dish",
+     "duration": 6,
+     "query": "woman eating sandwich at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3608,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_small.jpg",
+     "page": "https://pixabay.com/videos/id-3608/",
+     "tags": "reading, comics, subway, subway station, train, passenger, waiting, asian, man, male, standing, urban, terminal, commuter, transportation, public transport",
+     "duration": 9,
+     "query": "man yawning on train",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 367164,
+     "url": "https://cdn.pixabay.com/video/2026/07/29/367164_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/29/367164_small.jpg",
+     "page": "https://pixabay.com/videos/id-367164/",
+     "tags": "landscape, evening, river, railway bridge, osaka suburbs, train, bats, japan",
+     "duration": 19,
+     "query": "man yawning on train",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 183271,
+     "url": "https://cdn.pixabay.com/video/2023/10/02/183271-870457542_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/02/183271-870457542_small.jpg",
+     "page": "https://pixabay.com/videos/id-183271/",
+     "tags": "train, mountains, rhb, switzerland, unesco, bernina, forest, historic, architecture, tourism, landscape",
+     "duration": 11,
+     "query": "man yawning on train",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19258,
+     "url": "https://cdn.pixabay.com/video/2018/11/10/19258-300109082_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/10/19258-300109082_small.jpg",
+     "page": "https://pixabay.com/videos/id-19258/",
+     "tags": "water, young, bottle, woman, person, drink, beautiful, portrait, sed",
+     "duration": 9,
+     "query": "person drinking water from bottle",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33014,
+     "url": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_small.jpg",
+     "page": "https://pixabay.com/videos/id-33014/",
+     "tags": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, ships, sailing, summer, travel, drone, with drone, from above",
+     "duration": 18,
+     "query": "person drinking water from bottle",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Almost half of those desires clashed with something else they wanted. That's a temptation.",
+   "candidates": [
+    {
+     "pixabay_id": 122230,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122230-724743694_small.jpg",
+     "page": "https://pixabay.com/videos/id-122230/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 11,
+     "query": "student looking up from books at window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140808,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140808-776043763_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140808-776043763_small.jpg",
+     "page": "https://pixabay.com/videos/id-140808/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "student looking up from books at window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140804,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_small.jpg",
+     "page": "https://pixabay.com/videos/id-140804/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 12,
+     "query": "student looking up from books at window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 58193,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58193-487176852_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58193-487176852_small.jpg",
+     "page": "https://pixabay.com/videos/id-58193/",
+     "tags": "ink, colors, that, underwater, torn, smoke, background, macro, abstract, colour, paint, beautiful wallpaper, watercolor, art, tissue, painting, color, design, pattern, blend, messy, drop, flow, wave, form, artistic, live wallpaper",
+     "duration": 43,
+     "query": "woman torn between laptop and sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38098,
+     "url": "https://cdn.pixabay.com/video/2020/05/04/38098-415263650_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/04/38098-415263650_small.jpg",
+     "page": "https://pixabay.com/videos/id-38098/",
+     "tags": "drink, glass, fill, liquid, torn, laptop, work, table, wooden, internet, house, pine, redbull, energy, morning, wake, caffeine, fresh, cold, coolness, food, aroma, awake, yellow",
+     "duration": 38,
+     "query": "woman torn between laptop and sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129543,
+     "url": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_small.jpg",
+     "page": "https://pixabay.com/videos/id-129543/",
+     "tags": "cat, pet, house, home, sofa, cute, adorable, animal",
+     "duration": 15,
+     "query": "woman torn between laptop and sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257182,
+     "url": "https://cdn.pixabay.com/video/2025/02/08/257182_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/08/257182_small.jpg",
+     "page": "https://pixabay.com/videos/id-257182/",
+     "tags": "moon, clouds, at noon, sky",
+     "duration": 12,
+     "query": "man at desk looking at phone instead of work",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 142641,
+     "url": "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/12/142641-780599369_small.jpg",
+     "page": "https://pixabay.com/videos/id-142641/",
+     "tags": "man, phone, smartphone, mobile",
+     "duration": 8,
+     "query": "man at desk looking at phone instead of work",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Here's the strange part. People who scored high on self-control said they resisted their desires less often, not more.",
+   "candidates": [
+    {
+     "pixabay_id": 28042,
+     "url": "https://cdn.pixabay.com/video/2019/10/18/28042-367222503_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/18/28042-367222503_small.jpg",
+     "page": "https://pixabay.com/videos/id-28042/",
+     "tags": "person, red hair, woman, taking a walk, a walk in the park, walking, forest, tree, path, bridge, exercise, motion, activity, umbrella, knapsack, lifestyle",
+     "duration": 19,
+     "query": "relaxed woman walking in park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 84973,
+     "url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_small.jpg",
+     "page": "https://pixabay.com/videos/id-84973/",
+     "tags": "people, sunset, stroll, moscow, glare, sky, culture park, evening, walk, park of culture, live wallpaper",
+     "duration": 10,
+     "query": "relaxed woman walking in park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, flowers, plants, field, garden, nature, gardening, petals, floral, flora, blossom, blooming, fresh, spring, park, outdoors",
+     "duration": 13,
+     "query": "relaxed woman walking in park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 377601,
+     "url": "https://cdn.pixabay.com/video/2026/09/19/377601_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/19/377601_small.jpg",
+     "page": "https://pixabay.com/videos/id-377601/",
+     "tags": "women, vietnam, feminism, friends, nature, computer, business, office, laptop, work, working, writing, man, study, technology, desk, typing, coffee, meeting",
+     "duration": 20,
+     "query": "man smiling calmly at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6096,
+     "url": "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_small.jpg",
+     "page": "https://pixabay.com/videos/id-6096/",
+     "tags": "park, old people, people, old, senior, elderly, happy, woman, retired, smiling, man, together, outdoors, grandmother, happy old people, looking, aged, lifestyle, pensioner, grandpa",
+     "duration": 29,
+     "query": "man smiling calmly at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33631,
+     "url": "https://cdn.pixabay.com/video/2020/03/13/33631-398856295_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/13/33631-398856295_small.jpg",
+     "page": "https://pixabay.com/videos/id-33631/",
+     "tags": "child, child smiling, baby, kid, happy, smile, childhood, person, little, children, cheerful, girl, happiness, female, cute, family, smiling, laugh, playing",
+     "duration": 30,
+     "query": "man smiling calmly at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1632,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1632-148614391_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1632-148614391_small.jpg",
+     "page": "https://pixabay.com/videos/id-1632/",
+     "tags": "country girl, gate, countryside, farm, girl, woman, walking, legs, country, fence, rural, wooden, young, caucasian, exit, leaving, walking away",
+     "duration": 15,
+     "query": "woman closing laptop and leaving",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 273921,
+     "url": "https://cdn.pixabay.com/video/2025/04/23/273921_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/23/273921_small.jpg",
+     "page": "https://pixabay.com/videos/id-273921/",
+     "tags": "education, laptop, technology, work, office, keyboard",
+     "duration": 8,
+     "query": "woman closing laptop and leaving",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Their desires were a bit weaker, and clashed less with their other goals.",
+   "candidates": [
+    {
+     "pixabay_id": 134510,
+     "url": "https://cdn.pixabay.com/video/2022/10/12/134510-759723645_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/12/134510-759723645_small.jpg",
+     "page": "https://pixabay.com/videos/id-134510/",
+     "tags": "clouds, sun, passing clouds, sunbeam, sunlight",
+     "duration": 36,
+     "query": "woman calmly passing a bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 222601,
+     "url": "https://cdn.pixabay.com/video/2024/07/23/222601_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/23/222601_small.jpg",
+     "page": "https://pixabay.com/videos/id-222601/",
+     "tags": "mountain, rock, clouds, weather, passing clouds, dense clouds, nature",
+     "duration": 34,
+     "query": "woman calmly passing a bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 221948,
+     "url": "https://cdn.pixabay.com/video/2024/07/19/221948_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/19/221948_small.jpg",
+     "page": "https://pixabay.com/videos/id-221948/",
+     "tags": "clouds, mountain, weather, passing clouds, dense clouds, nature",
+     "duration": 33,
+     "query": "woman calmly passing a bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "man walking past shop window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202753,
+     "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_small.jpg",
+     "page": "https://pixabay.com/videos/id-202753/",
+     "tags": "man, path, walking, sunrise, netherlands, drenthe, alone",
+     "duration": 26,
+     "query": "man walking past shop window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149452,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_small.jpg",
+     "page": "https://pixabay.com/videos/id-149452/",
+     "tags": "man, walking, hiking, lonely, nature, landscape, green, daylight",
+     "duration": 48,
+     "query": "man walking past shop window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130212,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130212-748134203_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130212-748134203_small.jpg",
+     "page": "https://pixabay.com/videos/id-130212/",
+     "tags": "woman, young, walking, happy, lifestyle, smile, female, adult, girl, person, communication, technology, online, internet, chatting, phone, connection, home, smartphone, mobile, social media, chat, conversation",
+     "duration": 14,
+     "query": "person ignoring phone on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 115790,
+     "url": "https://cdn.pixabay.com/video/2022/05/02/115790-705553537_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/02/115790-705553537_small.jpg",
+     "page": "https://pixabay.com/videos/id-115790/",
+     "tags": "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, person, worker, shop, sewing equipment, human, employee",
+     "duration": 10,
+     "query": "person ignoring phone on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "This study tracked daily life, so it can't show cause. But the researchers suggest that people with good self-control may avoid temptations, rather than resist them.",
+   "candidates": [
+    {
+     "pixabay_id": 20459,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20459-309694545_small.jpg",
+     "page": "https://pixabay.com/videos/id-20459/",
+     "tags": "door, lock, old",
+     "duration": 11,
+     "query": "woman leaving room and closing door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20263,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20263-308335545_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20263-308335545_small.jpg",
+     "page": "https://pixabay.com/videos/id-20263/",
+     "tags": "ruins, house, burnt, burned, building, door, windows",
+     "duration": 19,
+     "query": "woman leaving room and closing door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20458,
+     "url": "https://cdn.pixabay.com/video/2019/01/04/20458-309694541_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/01/04/20458-309694541_small.jpg",
+     "page": "https://pixabay.com/videos/id-20458/",
+     "tags": "door, wood, shed, old",
+     "duration": 5,
+     "query": "woman leaving room and closing door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107635,
+     "url": "https://cdn.pixabay.com/video/2022/02/13/107635-678971100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/13/107635-678971100_small.jpg",
+     "page": "https://pixabay.com/videos/id-107635/",
+     "tags": "rain, man, enjoy, man in rain, love, man raises his arms, heavy rain",
+     "duration": 32,
+     "query": "man putting cookies in cupboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36702,
+     "url": "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_small.jpg",
+     "page": "https://pixabay.com/videos/id-36702/",
+     "tags": "handsome, man, male, emotional, heartbroken, in thought, feelings, thinking, attractive",
+     "duration": 8,
+     "query": "man putting cookies in cupboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245639,
+     "url": "https://cdn.pixabay.com/video/2024/12/08/245639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/08/245639_small.jpg",
+     "page": "https://pixabay.com/videos/id-245639/",
+     "tags": "anise, aniseed rolls, christmas cookies, christmas, before christmas, christmas time, to bake, pastries, aniseed cookies",
+     "duration": 12,
+     "query": "man putting cookies in cupboard",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2302,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2302-157183630_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2302-157183630_small.jpg",
+     "page": "https://pixabay.com/videos/id-2302/",
+     "tags": "walking away, feet, legs, walk, rain, pavement, going, raindrops",
+     "duration": 12,
+     "query": "person turning off tv and walking away",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45711,
+     "url": "https://cdn.pixabay.com/video/2020/07/27/45711-446485467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/27/45711-446485467_small.jpg",
+     "page": "https://pixabay.com/videos/id-45711/",
+     "tags": "run, field, man, person, run away, wind",
+     "duration": 9,
+     "query": "person turning off tv and walking away",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Now think of your couch. You may be fighting the same fight every night. They may not be having the fight at all.",
+   "candidates": [
+    {
+     "pixabay_id": 223363,
+     "url": "https://cdn.pixabay.com/video/2024/07/26/223363_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/26/223363_small.jpg",
+     "page": "https://pixabay.com/videos/id-223363/",
+     "tags": "woman, beach, relaxation, water, travel, alone, holiday, outdoors, nature",
+     "duration": 11,
+     "query": "woman alone on couch at night with remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26793,
+     "url": "https://cdn.pixabay.com/video/2019/09/12/26793-361092020_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/12/26793-361092020_small.jpg",
+     "page": "https://pixabay.com/videos/id-26793/",
+     "tags": "man, night, riverbank, flow, light, silhouette, dark, alone, masculine, person, boy, mystical, people, blue",
+     "duration": 6,
+     "query": "woman alone on couch at night with remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2629,
+     "url": "https://cdn.pixabay.com/video/2016/04/01/2629-161232168_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/04/01/2629-161232168_small.jpg",
+     "page": "https://pixabay.com/videos/id-2629/",
+     "tags": "pigeon, bird, feeding, alone, one, dove, grey",
+     "duration": 32,
+     "query": "woman alone on couch at night with remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 215751,
+     "url": "https://cdn.pixabay.com/video/2024/06/07/215751_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/07/215751_small.jpg",
+     "page": "https://pixabay.com/videos/id-215751/",
+     "tags": "man, office work, business, payroll, payroll management, working late night, computer, digital, tired",
+     "duration": 18,
+     "query": "man staring at tv late at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 108365,
+     "url": "https://cdn.pixabay.com/video/2022/02/20/108365-680178192_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/20/108365-680178192_small.jpg",
+     "page": "https://pixabay.com/videos/id-108365/",
+     "tags": "aquarium, fishes, water, freshwater, multicoloured, beautiful, at home",
+     "duration": 18,
+     "query": "man staring at tv late at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 108694,
+     "url": "https://cdn.pixabay.com/video/2022/02/23/108694-681705382_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/23/108694-681705382_small.jpg",
+     "page": "https://pixabay.com/videos/id-108694/",
+     "tags": "flower, snowdrop, bach, early bloomer, flowers at the creek, water, spring",
+     "duration": 21,
+     "query": "man staring at tv late at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20267,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_small.jpg",
+     "page": "https://pixabay.com/videos/id-20267/",
+     "tags": "ruins, house, burnt, burned, building, living room, structure",
+     "duration": 18,
+     "query": "empty living room at night tv on",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21116,
+     "url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_small.jpg",
+     "page": "https://pixabay.com/videos/id-21116/",
+     "tags": "seoul, street, night, neon, traffic, lights, road, cars, vehicles, people, movement, live wallpaper",
+     "duration": 7,
+     "query": "empty living room at night tv on",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "But how do you skip a fight you walk into every night? Another team found a clue in people's everyday routines.",
+   "candidates": [
+    {
+     "pixabay_id": 26386,
+     "url": "https://cdn.pixabay.com/video/2019/08/30/26386-357512473_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/08/30/26386-357512473_small.jpg",
+     "page": "https://pixabay.com/videos/id-26386/",
+     "tags": "walk, running, move, shoes, step, quick step, gehbewgung",
+     "duration": 12,
+     "query": "man putting on running shoes at door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 206294,
+     "url": "https://cdn.pixabay.com/video/2024/03/31/206294_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/31/206294_small.jpg",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "tags": "horses, animals, wildlife, running, ice, nature",
+     "duration": 15,
+     "query": "man putting on running shoes at door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29331,
+     "url": "https://cdn.pixabay.com/video/2019/11/21/29331-374868343_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/21/29331-374868343_small.jpg",
+     "page": "https://pixabay.com/videos/id-29331/",
+     "tags": "sports, run, running, man, morning, sea, beach",
+     "duration": 7,
+     "query": "man putting on running shoes at door",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_small.jpg",
+     "page": "https://pixabay.com/videos/id-139/",
+     "tags": "guitarist, acoustic guitar, musical instrument, music, melody, strumming, string instrument, strings, harmony, guitar playing, making music, sitting, relaxing",
+     "duration": 14,
+     "query": "woman making bed in morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27111,
+     "url": "https://cdn.pixabay.com/video/2019/09/21/27111-361827499_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/21/27111-361827499_small.jpg",
+     "page": "https://pixabay.com/videos/id-27111/",
+     "tags": "morning mist, fog, nature, morning hour, south-tirol, italy, hill, mountains, time lapse, timelapse",
+     "duration": 41,
+     "query": "woman making bed in morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173522,
+     "url": "https://cdn.pixabay.com/video/2023/07/27/173522-849651812_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/27/173522-849651812_small.jpg",
+     "page": "https://pixabay.com/videos/id-173522/",
+     "tags": "mount fuji, morning, clouds, japan, landscape",
+     "duration": 10,
+     "query": "woman making bed in morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111280,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_small.jpg",
+     "page": "https://pixabay.com/videos/id-111280/",
+     "tags": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+     "duration": 12,
+     "query": "student opening books at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131989,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_small.jpg",
+     "page": "https://pixabay.com/videos/id-131989/",
+     "tags": "to write, to study, work, desk, office, feel, men, task, issue, student, school",
+     "duration": 19,
+     "query": "student opening books at desk",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

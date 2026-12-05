@@ -1,0 +1,693 @@
+{
+ "id": "L0",
+ "lines": [
+  {
+   "n": 1,
+   "text": "It's ten thirty at night. You told yourself: one episode, then bed.",
+   "candidates": [
+    {
+     "pixabay_id": 61702,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_small.jpg",
+     "page": "https://pixabay.com/videos/id-61702/",
+     "tags": "woman, television, watch, quarantine, home, human, portrait, epidemic, disease, relax, covid-19, virus, health, corona, at home, comfortable, screen, night, winter, cold, flu",
+     "duration": 22,
+     "query": "woman watching tv on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61706,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61706-500316063_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61706-500316063_small.jpg",
+     "page": "https://pixabay.com/videos/id-61706/",
+     "tags": "woman, television, watch, quarantine, home, human, girl, portrait, epidemic, disease, relax, covid-19, virus, health, corona, at home, comfortable, screen, night, winter, cold, flu, depression, stress",
+     "duration": 27,
+     "query": "woman watching tv on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 283431,
+     "url": "https://cdn.pixabay.com/video/2025/06/03/283431_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/03/283431_small.jpg",
+     "page": "https://pixabay.com/videos/id-283431/",
+     "tags": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky way, reflection on the water surface, japan",
+     "duration": 8,
+     "query": "woman watching tv on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27539,
+     "url": "https://cdn.pixabay.com/video/2019/10/04/27539-364430966_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/04/27539-364430966_small.jpg",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "tags": "running, bridge, mountains, men running, running in morning, running in winters, running on old bridge, drone view running, running aerial view, men running in morning, monsoon running, men running in hills",
+     "duration": 8,
+     "query": "man on sofa with remote in dark living room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123441,
+     "url": "https://cdn.pixabay.com/video/2022/07/07/123441-727986669_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/07/123441-727986669_small.jpg",
+     "page": "https://pixabay.com/videos/id-123441/",
+     "tags": "cat, pet, home, house, comfort, fluffy, soft, sofa, living room, interior, couch, relax, relaxation, lazy, animal",
+     "duration": 32,
+     "query": "man on sofa with remote in dark living room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20269,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_small.jpg",
+     "page": "https://pixabay.com/videos/id-20269/",
+     "tags": "ruins, house, burnt, burned, building, living room",
+     "duration": 13,
+     "query": "man on sofa with remote in dark living room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212404,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212404_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212404_small.jpg",
+     "page": "https://pixabay.com/videos/id-212404/",
+     "tags": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+     "duration": 12,
+     "query": "face lit by tv light at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13441,
+     "url": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_small.jpg",
+     "page": "https://pixabay.com/videos/id-13441/",
+     "tags": "lights, houses, streets, sissach, sissacher flue, snow, snow landscape, night, time lapse, timelapse, daybreak, move, vehicles, night shot, light traces, landscape, wintry, winter landscape, outlook, new zealand, traffic, strassem traffic, blue hour",
+     "duration": 27,
+     "query": "face lit by tv light at night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "The episode ends. And the next one is about to start on its own.",
+   "candidates": [
+    {
+     "pixabay_id": 29552,
+     "url": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_small.jpg",
+     "page": "https://pixabay.com/videos/id-29552/",
+     "tags": "tv, television, broadcasting, artistic, screen, house, fun, media, technology, electronic, retro, digital, movie, design, equipment, monitor, device, contact, news, image, corrupted, bad, fear, dark",
+     "duration": 18,
+     "query": "tv screen glowing in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29483,
+     "url": "https://cdn.pixabay.com/video/2019/11/26/29483-376565549_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/26/29483-376565549_small.jpg",
+     "page": "https://pixabay.com/videos/id-29483/",
+     "tags": "television, broadcasting, satellite, antenna, corrupted, screen, retro, contact, telecommunications, transmission, radio, transmitter, technology, signal, radar, network, forwarding, frequency, buyer, tv, tower, information, media, art, symbol",
+     "duration": 30,
+     "query": "tv screen glowing in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6395,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6395-191712337_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6395-191712337_small.jpg",
+     "page": "https://pixabay.com/videos/id-6395/",
+     "tags": "office, desk, computer, work, bokeh, blur, background, business, table, room, screen, technology, laptop, workplace, notebook, beautiful wallpaper, desktop",
+     "duration": 14,
+     "query": "tv screen glowing in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 345244,
+     "url": "https://cdn.pixabay.com/video/2026/04/08/345244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/08/345244_small.jpg",
+     "page": "https://pixabay.com/videos/id-345244/",
+     "tags": "kingfisher, bird, fauna, river, plugged, at the water's edge, colorful, beak, plumage",
+     "duration": 10,
+     "query": "woman looking at tv screen at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12127,
+     "url": "https://cdn.pixabay.com/video/2017/09/20/12127-235051444_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/09/20/12127-235051444_small.jpg",
+     "page": "https://pixabay.com/videos/id-12127/",
+     "tags": "footage, dawn, city, sunrise, sun, beach, sky, river, nature, water, early morning, clouds, landscape, morning, at dawn",
+     "duration": 7,
+     "query": "woman looking at tv screen at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, home fitness, intense workout, woman training, high intensity, living room workout, fitness at home, active lifestyle, strength training, cardio routine, home gym, female athlete, health and fitness, energy boost, body workout, personal training, young woman, sweat session, full body workout, workout motivation, indoor training, daily exercise, strong woman",
+     "duration": 23,
+     "query": "woman looking at tv screen at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, lovers, hands, love, street, walking",
+     "duration": 27,
+     "query": "couple on sofa watching tv dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 67009,
+     "url": "https://cdn.pixabay.com/video/2021/03/05/67009-521230907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/05/67009-521230907_small.jpg",
+     "page": "https://pixabay.com/videos/id-67009/",
+     "tags": "swans, couple, on the water, animals, birds, fauna, plumage, white, beak",
+     "duration": 20,
+     "query": "couple on sofa watching tv dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "You hold the remote. You tell yourself: not this time. Be strong.",
+   "candidates": [
+    {
+     "pixabay_id": 189018,
+     "url": "https://cdn.pixabay.com/video/2023/11/13/189018-884234917_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/13/189018-884234917_small.jpg",
+     "page": "https://pixabay.com/videos/id-189018/",
+     "tags": "lipstick, make up, bride, woman, fashion, wedding, close up, texture",
+     "duration": 14,
+     "query": "hand gripping tv remote close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30470,
+     "url": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_small.jpg",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "tags": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "duration": 6,
+     "query": "hand gripping tv remote close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 240531,
+     "url": "https://cdn.pixabay.com/video/2024/11/09/240531_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_small.jpg",
+     "page": "https://pixabay.com/videos/id-240531/",
+     "tags": "bacon, pan, hot, belly bacon, meal, food, close up",
+     "duration": 7,
+     "query": "hand gripping tv remote close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 364184,
+     "url": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/15/364184_small.jpg",
+     "page": "https://pixabay.com/videos/id-364184/",
+     "tags": "dirt road, mountain path, steep slope, terraced hills, farming, highlands, remote, rural, adventure, landscape, ha giang, vietnam, drone, aerial, 4k",
+     "duration": 8,
+     "query": "woman frowning holding remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 552,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_small.jpg",
+     "page": "https://pixabay.com/videos/id-552/",
+     "tags": "hands, support, marriage, love, romance, together, romantic, touch, fingers, husband, wife, man, woman, couple, gentle, holding hands, 124022428",
+     "duration": 4,
+     "query": "woman frowning holding remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 101795,
+     "url": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_small.jpg",
+     "page": "https://pixabay.com/videos/id-101795/",
+     "tags": "cigarette, tobacco, smoke, smoking, hand, addiction, burning, holding",
+     "duration": 9,
+     "query": "woman frowning holding remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15305,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_small.jpg",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, brown, looking, look, posing, adorable, portrait, tense, calm",
+     "duration": 15,
+     "query": "man sitting tense on sofa at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 191159,
+     "url": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_small.jpg",
+     "page": "https://pixabay.com/videos/id-191159/",
+     "tags": "gull, bird, snow, plumage, sitting, winter, wildlife",
+     "duration": 10,
+     "query": "man sitting tense on sofa at night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Then it's one in the morning.",
+   "candidates": [
+    {
+     "pixabay_id": 19044,
+     "url": "https://cdn.pixabay.com/video/2018/11/01/19044-298313350_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/01/19044-298313350_small.jpg",
+     "page": "https://pixabay.com/videos/id-19044/",
+     "tags": "alarm clock, wake up, awakening, watch, hours, morning, alarm, minute, sleep, retro, old one, vintage, time",
+     "duration": 7,
+     "query": "alarm clock at night close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28860,
+     "url": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_small.jpg",
+     "page": "https://pixabay.com/videos/id-28860/",
+     "tags": "night, city, city lights, lights, blurry, blur, background, backdrop, colorful, traffic, cars, red, close up, macro, detail, outside, bokeh, circles, road, midnight, beautiful wallpaper, black, cinematic, dark",
+     "duration": 14,
+     "query": "alarm clock at night close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122810,
+     "url": "https://cdn.pixabay.com/video/2022/07/01/122810-726391893_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/01/122810-726391893_small.jpg",
+     "page": "https://pixabay.com/videos/id-122810/",
+     "tags": "clock, time, minutes, second, gold, clock face, numbers, division, frame, alarm, macro",
+     "duration": 13,
+     "query": "alarm clock at night close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 236256,
+     "url": "https://cdn.pixabay.com/video/2024/10/13/236256_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/13/236256_small.jpg",
+     "page": "https://pixabay.com/videos/id-236256/",
+     "tags": "coffee, cup, cafe, caffeine, colombia, drink, smell, breakfast, clock, hot, cappuccino, magazine, roast, beans, process",
+     "duration": 7,
+     "query": "clock on nightstand dark bedroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186195,
+     "url": "https://cdn.pixabay.com/video/2023/10/23/186195-877323695_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/23/186195-877323695_small.jpg",
+     "page": "https://pixabay.com/videos/id-186195/",
+     "tags": "cow, ruminant, pasture, meadow, nature, animals on the farm, dairy cows, group, landscape",
+     "duration": 15,
+     "query": "clock on nightstand dark bedroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 179207,
+     "url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_small.jpg",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "tags": "cow, meadow, pasture, animals on the farm, lying, grass, group, beef, dairy cows, wildlife",
+     "duration": 14,
+     "query": "clock on nightstand dark bedroom",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3742,
+     "url": "https://cdn.pixabay.com/video/2016/07/08/3742-174173818_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/08/3742-174173818_small.jpg",
+     "page": "https://pixabay.com/videos/id-3742/",
+     "tags": "fire, calls, wood fire, hot, lena, burning, burn down, light, turn on, red, combustion",
+     "duration": 58,
+     "query": "man asleep on couch tv on",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7922,
+     "url": "https://cdn.pixabay.com/video/2017/02/23/7922-205529267_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/23/7922-205529267_small.jpg",
+     "page": "https://pixabay.com/videos/id-7922/",
+     "tags": "reflecting on the water, mirror lights, light on water, night, river, running",
+     "duration": 13,
+     "query": "man asleep on couch tv on",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "So what actually breaks a habit like this, if fighting harder doesn't?",
+   "candidates": [
+    {
+     "pixabay_id": 233390,
+     "url": "https://cdn.pixabay.com/video/2024/09/26/233390_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/26/233390_small.jpg",
+     "page": "https://pixabay.com/videos/id-233390/",
+     "tags": "woman, female, room, phone, candle, pose, modeling, bed, tired, relax, resting, night",
+     "duration": 13,
+     "query": "tired woman rubbing face on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 210574,
+     "url": "https://cdn.pixabay.com/video/2024/05/03/210574_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/03/210574_small.jpg",
+     "page": "https://pixabay.com/videos/id-210574/",
+     "tags": "woman, face cream, cosmetics, beauty, model, face, female, lips",
+     "duration": 7,
+     "query": "tired woman rubbing face on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63241,
+     "url": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_small.jpg",
+     "page": "https://pixabay.com/videos/id-63241/",
+     "tags": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protection, medical, quarantine, coronavirus, concept, care, protective, person, sick, happiness, young adult, protect, covid-19",
+     "duration": 21,
+     "query": "tired woman rubbing face on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "alone, person, man, people, guitar, sing, lonely, child, love, guy, happy, young, river, life, freedom, streets, night, light, sky, outdoor",
+     "duration": 24,
+     "query": "man sighing on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 267473,
+     "url": "https://cdn.pixabay.com/video/2025/03/25/267473_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/25/267473_small.jpg",
+     "page": "https://pixabay.com/videos/id-267473/",
+     "tags": "snowdrop, flower, spring, nature, at the river, on the watercourse, blossoms, harbinger of spring, early bloomer, m\u00e4rzenbecher",
+     "duration": 39,
+     "query": "man sighing on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7686,
+     "url": "https://cdn.pixabay.com/video/2017/02/06/7686-202893456_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/06/7686-202893456_small.jpg",
+     "page": "https://pixabay.com/videos/id-7686/",
+     "tags": "man, sahara, desert, adventure, laughed at, storm dune, sand",
+     "duration": 35,
+     "query": "man sighing on couch at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 175588,
+     "url": "https://cdn.pixabay.com/video/2023/08/11/175588-853887901_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/11/175588-853887901_small.jpg",
+     "page": "https://pixabay.com/videos/id-175588/",
+     "tags": "stone herb, flower, violet, cushion flowers, flora, blossoms, bloom, nature",
+     "duration": 18,
+     "query": "remote control on sofa cushion in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38459,
+     "url": "https://cdn.pixabay.com/video/2020/05/07/38459-416330807_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/07/38459-416330807_small.jpg",
+     "page": "https://pixabay.com/videos/id-38459/",
+     "tags": "pincushion flower, plant, pin cushion, stamens, blossom, bloom, time lapse, timelapse",
+     "duration": 40,
+     "query": "remote control on sofa cushion in dark room",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Here's something strange. Research found that people with good self-control seem to fight temptation less, not more.",
+   "candidates": [
+    {
+     "pixabay_id": 185092,
+     "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_small.jpg",
+     "page": "https://pixabay.com/videos/id-185092/",
+     "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+     "duration": 19,
+     "query": "calm woman reading book in bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 261978,
+     "url": "https://cdn.pixabay.com/video/2025/03/02/261978_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/02/261978_small.jpg",
+     "page": "https://pixabay.com/videos/id-261978/",
+     "tags": "holy quran reading, mosque, quran, islamic, book reading, muslim, islam, girl, woman, arabic book, book arabic, islamic book, islamic quran book",
+     "duration": 27,
+     "query": "calm woman reading book in bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34474,
+     "url": "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_small.jpg",
+     "page": "https://pixabay.com/videos/id-34474/",
+     "tags": "stay at home, reading, bed, book, isolation, quarantine, covid-19, social distancing",
+     "duration": 20,
+     "query": "calm woman reading book in bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 318540,
+     "url": "https://cdn.pixabay.com/video/2025/11/28/318540_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/11/28/318540_small.jpg",
+     "page": "https://pixabay.com/videos/id-318540/",
+     "tags": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+     "duration": 18,
+     "query": "man relaxing on sofa evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 153976,
+     "url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_small.jpg",
+     "page": "https://pixabay.com/videos/id-153976/",
+     "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+     "duration": 21,
+     "query": "man relaxing on sofa evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 210786,
+     "url": "https://cdn.pixabay.com/video/2024/05/05/210786_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/05/210786_small.jpg",
+     "page": "https://pixabay.com/videos/id-210786/",
+     "tags": "trees, evening, clouds, sunset, sky, nature, man, walking, alone, landscape",
+     "duration": 20,
+     "query": "man relaxing on sofa evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11186,
+     "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_small.jpg",
+     "page": "https://pixabay.com/videos/id-11186/",
+     "tags": "lamp, kerosene, flashlight, fire, old, antiques",
+     "duration": 11,
+     "query": "woman turning off lamp going to sleep",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39009,
+     "url": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_small.jpg",
+     "page": "https://pixabay.com/videos/id-39009/",
+     "tags": "cat, sleep, pet, animal, cozyness, white cat, domestic cat",
+     "duration": 11,
+     "query": "woman turning off lamp going to sleep",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "So it may not be willpower. Then what are they doing instead?",
+   "candidates": [
+    {
+     "pixabay_id": 14869,
+     "url": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_small.jpg",
+     "page": "https://pixabay.com/videos/id-14869/",
+     "tags": "dog, pet, animal, small, furry, cute, fur, outdoors, brown, looking, look, posing",
+     "duration": 19,
+     "query": "woman looking at remote thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 119283,
+     "url": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_small.jpg",
+     "page": "https://pixabay.com/videos/id-119283/",
+     "tags": "turtle, wild, jungle, lake, look back, sunbathing, green, looking at me, watching, rotten tree, hungary",
+     "duration": 11,
+     "query": "woman looking at remote thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 397,
+     "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_small.jpg",
+     "page": "https://pixabay.com/videos/id-397/",
+     "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+     "duration": 7,
+     "query": "woman looking at remote thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 142300,
+     "url": "https://cdn.pixabay.com/video/2022/12/09/142300-779684895_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/09/142300-779684895_small.jpg",
+     "page": "https://pixabay.com/videos/id-142300/",
+     "tags": "bird, kingfisher, scalpel, down, reflection on the water surface, morning, japan",
+     "duration": 15,
+     "query": "man putting remote down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11254,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_small.jpg",
+     "page": "https://pixabay.com/videos/id-11254/",
+     "tags": "bookshelf, book, library, education, knowledge, literature, shelf, textbook, bookstore, read, bookcase, studying, row, hand, male, man, setting, putting back",
+     "duration": 8,
+     "query": "man putting remote down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41471,
+     "url": "https://cdn.pixabay.com/video/2020/06/08/41471-429661224_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/08/41471-429661224_small.jpg",
+     "page": "https://pixabay.com/videos/id-41471/",
+     "tags": "golfer, golf, ball, putt, putter, bogey, clubs, golfing, green, hit, hole, man, par, player, playing, putting, shot, sport",
+     "duration": 10,
+     "query": "man putting remote down on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25613,
+     "url": "https://cdn.pixabay.com/video/2019/07/29/25613-351374234_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/29/25613-351374234_small.jpg",
+     "page": "https://pixabay.com/videos/id-25613/",
+     "tags": "lunar eclipse, moon, night, partial lunar eclipse, at night, clouds, heaven, mystical, time lapse, timelapse",
+     "duration": 30,
+     "query": "woman sitting on couch at night thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1049,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1049-142623920_small.jpg",
+     "page": "https://pixabay.com/videos/id-1049/",
+     "tags": "relaxing, sitting, lake, shore, outdoors, beach, people, young, person, lifestyle, relaxation, relax, leisure",
+     "duration": 10,
+     "query": "woman sitting on couch at night thinking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Four studies answer it. And the last one points to one small plan you can try tonight, where changing one word may matter.",
+   "candidates": [
+    {
+     "pixabay_id": 12040,
+     "url": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_small.jpg",
+     "page": "https://pixabay.com/videos/id-12040/",
+     "tags": "on the table lies a thick textbook, homework, textbook, tutorial, pen, notebook, write, writing, create, record, enter, student, hand",
+     "duration": 10,
+     "query": "hand writing on sticky note",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107242,
+     "url": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_small.jpg",
+     "page": "https://pixabay.com/videos/id-107242/",
+     "tags": "ink, pen, retro, nostalgia, typewriter, book, paris, antique, hand writing",
+     "duration": 9,
+     "query": "hand writing on sticky note",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 232538,
+     "url": "https://cdn.pixabay.com/video/2024/09/21/232538_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/21/232538_small.jpg",
+     "page": "https://pixabay.com/videos/id-232538/",
+     "tags": "keyboard, writing, digital, technology, desk, hardware, job, electronics, computing",
+     "duration": 12,
+     "query": "hand writing on sticky note",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 278421,
+     "url": "https://cdn.pixabay.com/video/2025/05/12/278421_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/12/278421_small.jpg",
+     "page": "https://pixabay.com/videos/id-278421/",
+     "tags": "eagle, bird, peak, animal, pen, close up",
+     "duration": 15,
+     "query": "pen writing in notebook close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107240,
+     "url": "https://cdn.pixabay.com/video/2022/02/09/107240-678130070_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/09/107240-678130070_small.jpg",
+     "page": "https://pixabay.com/videos/id-107240/",
+     "tags": "writing, stale, ink, pen, poem, retro, calligraphy, inkwell",
+     "duration": 20,
+     "query": "pen writing in notebook close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4948,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_small.jpg",
+     "page": "https://pixabay.com/videos/id-4948/",
+     "tags": "coffee, grains, black, pour, close-up, coffee beans, fried, dark",
+     "duration": 12,
+     "query": "pen writing in notebook close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11606,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_small.jpg",
+     "page": "https://pixabay.com/videos/id-11606/",
+     "tags": "chopping, cutting, ingredients, mortar, garlic, prepare, grind, add, food, kitchen, cooking, adding, cook, making, fresh, table, healthy, preparing, homemade, chef, preparation, hand, organic, vegetarian, vegan",
+     "duration": 38,
+     "query": "woman writing note at kitchen table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11638,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11638-231758689_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11638-231758689_small.jpg",
+     "page": "https://pixabay.com/videos/id-11638/",
+     "tags": "chop, vegetables, food, cooking, kitchen, meal, dinner, healthy, cuisine, chopping, vegetarian, preparation, knife, fresh, cutting, meat, cook, board, recipe, diet, nutrition, table, pepper, restaurant, ingredient, eating, rustic, woman, green",
+     "duration": 60,
+     "query": "woman writing note at kitchen table",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

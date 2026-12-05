@@ -1,0 +1,607 @@
+{
+ "id": "L3",
+ "lines": [
+  {
+   "n": 26,
+   "text": "In a classic study, students sat alone for five minutes and said every thought out loud. One rule: don't think of a white bear, and if you do, ring a bell.",
+   "candidates": [
+    {
+     "pixabay_id": 1191,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_small.jpg",
+     "page": "https://pixabay.com/videos/id-1191/",
+     "tags": "conference room, furniture, modern, equipment, conference, business, chair, table, interior, boardroom, workplace, board, contemporary, elegant, meetings, place, room, empty, 133411649",
+     "duration": 17,
+     "query": "student sitting alone talking in empty room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 49338,
+     "url": "https://cdn.pixabay.com/video/2020/09/07/49338-459186605_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/07/49338-459186605_small.jpg",
+     "page": "https://pixabay.com/videos/id-49338/",
+     "tags": "abandoned, shed, alone, decay, old, broken, building, daylight, empty, weathered, urban creepy dark, horror, scary, lapsed, dirty, brick, wooden, forest, wood, bridge, nature, trees",
+     "duration": 19,
+     "query": "student sitting alone talking in empty room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 65438,
+     "url": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_small.jpg",
+     "page": "https://pixabay.com/videos/id-65438/",
+     "tags": "cat, feline, animal, mammal, kitten, eyes, young, hairy, muzzle, pet, sitting, cute, live wallpaper",
+     "duration": 10,
+     "query": "student sitting alone talking in empty room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 329674,
+     "url": "https://cdn.pixabay.com/video/2026/01/23/329674_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/23/329674_small.jpg",
+     "page": "https://pixabay.com/videos/id-329674/",
+     "tags": "snow, winter, nature, river, wharf, dock, girl, walking, snowy, cold, landscape",
+     "duration": 10,
+     "query": "polar bear walking in snow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6643,
+     "url": "https://cdn.pixabay.com/video/2016/12/03/6643-194317668_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/12/03/6643-194317668_small.jpg",
+     "page": "https://pixabay.com/videos/id-6643/",
+     "tags": "icebear, polar bear, bear, predator, zoo, ursus maritimus, white bear, bear enclosure, mammal, trot",
+     "duration": 22,
+     "query": "polar bear walking in snow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17715,
+     "url": "https://cdn.pixabay.com/video/2018/08/09/17715-284467858_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/08/09/17715-284467858_small.jpg",
+     "page": "https://pixabay.com/videos/id-17715/",
+     "tags": "icebear, weary, sleep, zoo, white, portrait, dormant, polar bear, climate change, north pole",
+     "duration": 28,
+     "query": "polar bear walking in snow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34826,
+     "url": "https://cdn.pixabay.com/video/2020/04/02/34826-403777550_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/02/34826-403777550_small.jpg",
+     "page": "https://pixabay.com/videos/id-34826/",
+     "tags": "easter bell, daffodil, easter, spring, spring flowers, yellow, beginning of spring, harbinger of spring, spring awakening, to flourish, bloom, time lapse, timelapse, live wallpaper",
+     "duration": 59,
+     "query": "hand ringing small desk bell",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4954,
+     "url": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_small.jpg",
+     "page": "https://pixabay.com/videos/id-4954/",
+     "tags": "mouse, computer, hand, ring, technology, female hands, the internet, table, keyboard",
+     "duration": 13,
+     "query": "hand ringing small desk bell",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "text": "They rang it about once a minute.",
+   "candidates": [
+    {
+     "pixabay_id": 44857,
+     "url": "https://cdn.pixabay.com/video/2020/07/16/44857-440261056_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/16/44857-440261056_small.jpg",
+     "page": "https://pixabay.com/videos/id-44857/",
+     "tags": "keyboard, hits, hand",
+     "duration": 12,
+     "query": "hand hits service bell",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1048,
+     "url": "https://cdn.pixabay.com/video/2015/10/16/1048-142621393_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1048-142621393_small.jpg",
+     "page": "https://pixabay.com/videos/id-1048/",
+     "tags": "keyboard, button, press, push, keypress, keys, computer, hand, finger, key, pc, click, selective, technology, communication, network, service, information",
+     "duration": 15,
+     "query": "hand hits service bell",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 370570,
+     "url": "https://cdn.pixabay.com/video/2026/08/14/370570_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/14/370570_small.jpg",
+     "page": "https://pixabay.com/videos/id-370570/",
+     "tags": "man, call, service",
+     "duration": 11,
+     "query": "hand hits service bell",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13100,
+     "url": "https://cdn.pixabay.com/video/2017/11/28/13100-245530611_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/11/28/13100-245530611_small.jpg",
+     "page": "https://pixabay.com/videos/id-13100/",
+     "tags": "universe, jar, colourful, experiment, close-up, particles, oil, ink, water, abstract, galaxy, pouring",
+     "duration": 53,
+     "query": "close up desk bell ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 199545,
+     "url": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_small.jpg",
+     "page": "https://pixabay.com/videos/id-199545/",
+     "tags": "beef, patty, hamburger, burger, grill, electric grill, meal, flesh, tasty, close up, food",
+     "duration": 7,
+     "query": "close up desk bell ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212453,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212453_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212453_small.jpg",
+     "page": "https://pixabay.com/videos/id-212453/",
+     "tags": "flowers, tulips, petals, yellow, golden, close up, springtime, season, green, gold, blossom, grass, field, garden, beauty, summer, bloom, spring",
+     "duration": 20,
+     "query": "close up desk bell ringing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68367,
+     "url": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/19/68367-865432244_small.jpg",
+     "page": "https://pixabay.com/videos/id-68367/",
+     "tags": "flowers, finger, petals, cherry flower, sakura, spring, bloom, nature, blossom, leaves, cherry, flora, season, blossoming, wind",
+     "duration": 7,
+     "query": "finger pressing bell on counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11289,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_small.jpg",
+     "page": "https://pixabay.com/videos/id-11289/",
+     "tags": "jewelry, ring, trying, finger, put on, gold, gem, blue, sapphire, engagement, wedding, present, luxury, expensive, gift, gemstone, precious, shiny, stone, crystal, romance, rich, marriage",
+     "duration": 8,
+     "query": "finger pressing bell on counter",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Then they were told: now you may think of the bear. And it came back even more, more than for people who had been allowed to think of it from the start.",
+   "candidates": [
+    {
+     "pixabay_id": 236893,
+     "url": "https://cdn.pixabay.com/video/2024/10/18/236893_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/18/236893_small.jpg",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "tags": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "duration": 23,
+     "query": "polar bear close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 17285,
+     "url": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/07/14/17285-280038627_small.jpg",
+     "page": "https://pixabay.com/videos/id-17285/",
+     "tags": "wheat, wheat field, nature, agriculture, field, summer, grain, cereals, cornfield, spike, plant, close up, staple food, wheat grains, yellow, wind, wind blowing through wheat",
+     "duration": 28,
+     "query": "polar bear close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151629,
+     "url": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_small.jpg",
+     "page": "https://pixabay.com/videos/id-151629/",
+     "tags": "rain, raindrops, close-up, spring, heavy rain",
+     "duration": 30,
+     "query": "polar bear close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212477,
+     "url": "https://cdn.pixabay.com/video/2024/05/18/212477_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/18/212477_small.jpg",
+     "page": "https://pixabay.com/videos/id-212477/",
+     "tags": "man, walking, trees, forest, alone, nature, netherlands, landscape",
+     "duration": 15,
+     "query": "student laughing while talking alone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245583,
+     "url": "https://cdn.pixabay.com/video/2024/12/08/245583_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/08/245583_small.jpg",
+     "page": "https://pixabay.com/videos/id-245583/",
+     "tags": "man, kefalonia, greece, island, walking, alone, landscape",
+     "duration": 22,
+     "query": "student laughing while talking alone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180819,
+     "url": "https://cdn.pixabay.com/video/2023/09/16/180819-865216782_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/16/180819-865216782_small.jpg",
+     "page": "https://pixabay.com/videos/id-180819/",
+     "tags": "bear, black bear, alone, forest, nature",
+     "duration": 14,
+     "query": "student laughing while talking alone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44223,
+     "url": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_small.jpg",
+     "page": "https://pixabay.com/videos/id-44223/",
+     "tags": "happy, child, childhood, portrait, fun, happiness, kid, cute, cheerful, joy, face, young, little, smiling, smile, caucasian, boy",
+     "duration": 11,
+     "query": "woman covering face smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 178472,
+     "url": "https://cdn.pixabay.com/video/2023/08/31/178472-859955927_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/31/178472-859955927_small.jpg",
+     "page": "https://pixabay.com/videos/id-178472/",
+     "tags": "woman, model, face, eyes, look, hat, fashion, style, natural look",
+     "duration": 8,
+     "query": "woman covering face smiling",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "But in a second study, one group got a small change. Each time the bear came up, they thought of something else: a red car.",
+   "candidates": [
+    {
+     "pixabay_id": 184734,
+     "url": "https://cdn.pixabay.com/video/2023/10/12/184734-873923034_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/12/184734-873923034_small.jpg",
+     "page": "https://pixabay.com/videos/id-184734/",
+     "tags": "car, desert, driving, drone, sand, arial, tajikistan",
+     "duration": 10,
+     "query": "red car driving on road",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1906,
+     "url": "https://cdn.pixabay.com/video/2016/01/12/1906-151662326_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/01/12/1906-151662326_small.jpg",
+     "page": "https://pixabay.com/videos/id-1906/",
+     "tags": "car, road, auto, transportation, car on road, drive, transport, automobile, highway, speed, car driving, driving, fast, motion, sky, driving car, wheel, fast car, landscape, journey, time lapse, time, lapse",
+     "duration": 47,
+     "query": "red car driving on road",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11490,
+     "url": "https://cdn.pixabay.com/video/2017/08/20/11490-230853032_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/20/11490-230853032_small.jpg",
+     "page": "https://pixabay.com/videos/id-11490/",
+     "tags": "car, driving, sunset, sunlight, lens, flare, drone, aerial, above, top view, travel, croatia, island, forest, road, street, transportation, vehicle, drive, journey, cinematic, smooth, motion, lifestyle, freedom, countryside, adventure, summer, trip, vacation, landscape",
+     "duration": 11,
+     "query": "red car driving on road",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28544,
+     "url": "https://cdn.pixabay.com/video/2019/10/31/28544-370332703_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/31/28544-370332703_small.jpg",
+     "page": "https://pixabay.com/videos/id-28544/",
+     "tags": "porsche, vintage speedster, speedster, classic, classic cars",
+     "duration": 50,
+     "query": "red vintage car parked on street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21115,
+     "url": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_small.jpg",
+     "page": "https://pixabay.com/videos/id-21115/",
+     "tags": "seoul, street, traffic, cars, speed, motorcycle, people, movement",
+     "duration": 6,
+     "query": "red vintage car parked on street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132058,
+     "url": "https://cdn.pixabay.com/video/2022/09/21/132058-752303202_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/21/132058-752303202_small.jpg",
+     "page": "https://pixabay.com/videos/id-132058/",
+     "tags": "buildings, street, car, automobile, lights, city, night",
+     "duration": 5,
+     "query": "red vintage car parked on street",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28862,
+     "url": "https://cdn.pixabay.com/video/2019/11/08/28862-372055470_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/08/28862-372055470_small.jpg",
+     "page": "https://pixabay.com/videos/id-28862/",
+     "tags": "night, city, city lights, lights, blurry, blur, background, backdrop, colorful, traffic, cars, red, close up, macro, detail, outside, bokeh, circles, road, midnight, black, cinematic, dark, contrast, look",
+     "duration": 39,
+     "query": "red car close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3654,
+     "url": "https://cdn.pixabay.com/video/2016/06/29/3654-173062443_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/29/3654-173062443_small.jpg",
+     "page": "https://pixabay.com/videos/id-3654/",
+     "tags": "rose, red rose, flower, blossom, bloom, rose blooms, garden rose, nature, rose red, red, to flourish, rose blossom, blooming flowers, beauty, plants, close up, garden, romantic, fragrance, rose flower, environment, inspiration, artwork, amazing, natural",
+     "duration": 13,
+     "query": "red car close up",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Later, the bear came back far less: about twenty-one times, instead of thirty-four.",
+   "candidates": [
+    {
+     "pixabay_id": 35266,
+     "url": "https://cdn.pixabay.com/video/2020/04/07/35266-407130741_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/07/35266-407130741_small.jpg",
+     "page": "https://pixabay.com/videos/id-35266/",
+     "tags": "corvette, car, racing car, red car, driving, countryside, drone, aerial, drone footage, drone video, drone clip, aerial footage, aerial video, co",
+     "duration": 7,
+     "query": "red car driving away",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2269,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2269-157183423_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2269-157183423_small.jpg",
+     "page": "https://pixabay.com/videos/id-2269/",
+     "tags": "cars, traffic, street, road, movement, bokeh, blur, vehicles, transport, drive, car driving, driving car, insurance, automobile",
+     "duration": 18,
+     "query": "red car driving away",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133698,
+     "url": "https://cdn.pixabay.com/video/2022/10/05/133698-757782420_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/05/133698-757782420_small.jpg",
+     "page": "https://pixabay.com/videos/id-133698/",
+     "tags": "driver, car, transportation, chauffeur, hands, woman, driving, road",
+     "duration": 13,
+     "query": "red car driving away",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25477,
+     "url": "https://cdn.pixabay.com/video/2019/07/24/25477-350507890_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/24/25477-350507890_small.jpg",
+     "page": "https://pixabay.com/videos/id-25477/",
+     "tags": "vosges, france, snow, nature, landscape, mountain, forest, cold, mountains, winter, trees, tree, white, snowy, wintry, ice",
+     "duration": 19,
+     "query": "snowy landscape empty",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7328,
+     "url": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_small.jpg",
+     "page": "https://pixabay.com/videos/id-7328/",
+     "tags": "snowy trees, above, winter, landscape, forest, aerial, snow, revealing, nature, sunset, cold, natural, trees, environment, frost, sky, weather, white, scene, scenic, wilderness, outdoors, snowfall, aerial view",
+     "duration": 28,
+     "query": "snowy landscape empty",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 336603,
+     "url": "https://cdn.pixabay.com/video/2026/02/25/336603_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/02/25/336603_small.jpg",
+     "page": "https://pixabay.com/videos/id-336603/",
+     "tags": "winter, snow, nature, cold, frost, trees, snowy, tree, white, icy, frozen, wintry",
+     "duration": 18,
+     "query": "snowy landscape empty",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40289,
+     "url": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_small.jpg",
+     "page": "https://pixabay.com/videos/id-40289/",
+     "tags": "pool, infinity pool, relax, woman, turquoise, vacations, happy, smiling, luxury holiday, swim, the pool area, asia, thailand, fun, fun activity, joy, summer time, dream life, beautiful view",
+     "duration": 39,
+     "query": "woman relaxed smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293083,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293083_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293083_small.jpg",
+     "page": "https://pixabay.com/videos/id-293083/",
+     "tags": "asian woman, coffee break, working from home, remote work, happy moment, cozy living room, home office, woman with mug, work and relax, peaceful break, smiling woman, casual work, laptop at home, coffee time, digital lifestyle, modern home, relaxed worker, productivity break, online work, casual style, personal workspace, indoor lifestyle, happy freelancer, comfortable home, morning routine",
+     "duration": 20,
+     "query": "woman relaxed smiling",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "That study was about thoughts, not habits. But it may sound familiar. \"Don't watch another episode\" may keep the episode on your mind.",
+   "candidates": [
+    {
+     "pixabay_id": 44438,
+     "url": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_small.jpg",
+     "page": "https://pixabay.com/videos/id-44438/",
+     "tags": "emotions, men staring, human, person, facial expressions, head, adult, people, young man, brown man, expression, men, one, facial",
+     "duration": 12,
+     "query": "woman staring at tv remote on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61705,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_small.jpg",
+     "page": "https://pixabay.com/videos/id-61705/",
+     "tags": "woman, nutella, model, pose, quarantine, food, sweet, weight, calories, diet, obesity, tv, television, watch, stress, coronavirus, relax, portrait",
+     "duration": 24,
+     "query": "woman staring at tv remote on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62595,
+     "url": "https://cdn.pixabay.com/video/2021/01/21/62595-504654720_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/21/62595-504654720_small.jpg",
+     "page": "https://pixabay.com/videos/id-62595/",
+     "tags": "wolf, tongue, licking, predator, canine, zoo, outdoor, forest, wolves, pack, yellow eyes, staring, cautious",
+     "duration": 27,
+     "query": "woman staring at tv remote on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11721,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11721-231759067_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11721-231759067_small.jpg",
+     "page": "https://pixabay.com/videos/id-11721/",
+     "tags": "full moon, night, spooky, woods, forest, moon, moonlight, dark, darkness, ghosts",
+     "duration": 29,
+     "query": "tv screen paused in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 88738,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88738-608445717_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88738-608445717_small.jpg",
+     "page": "https://pixabay.com/videos/id-88738/",
+     "tags": "television, fear, spooky, noise, dark, old, malfunction, signal, raw, vintage, nostalgia, stress, equipment",
+     "duration": 10,
+     "query": "tv screen paused in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 203449,
+     "url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_small.jpg",
+     "page": "https://pixabay.com/videos/id-203449/",
+     "tags": "forest, trees, sunlight, old forest, dark, woods, moss, pacific northwest, light, shine, rays, old, dark forest, green, beautiful, 4k video, sun, morning, nature",
+     "duration": 15,
+     "query": "tv screen paused in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 9741,
+     "url": "https://cdn.pixabay.com/video/2017/06/09/9741-221158551_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/09/9741-221158551_small.jpg",
+     "page": "https://pixabay.com/videos/id-9741/",
+     "tags": "clouds, home from a bar, house",
+     "duration": 12,
+     "query": "man looking at tv from bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198979,
+     "url": "https://cdn.pixabay.com/video/2024/02/02/198979-909251560_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198979-909251560_small.jpg",
+     "page": "https://pixabay.com/videos/id-198979/",
+     "tags": "buildings, skyscrapers, tv tower, city, aerial, drone, urban, sunshine, park, river, water, pudong, shanghai tv tower, pearl tower, shanghai, china",
+     "duration": 13,
+     "query": "man looking at tv from bed",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "So does the same thing happen with habits, not just thoughts?",
+   "candidates": [
+    {
+     "pixabay_id": 129422,
+     "url": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_small.jpg",
+     "page": "https://pixabay.com/videos/id-129422/",
+     "tags": "hand, help, company partner, modern style, offer friendship, partnership agreement, peace negotiations, beautiful wallpaper, polite reaching, positive, professional respect, society occupation, staff acquaintance, student hire, success arrangement, successful business, support representative, team communication, trust gesture, background, support, kindness",
+     "duration": 8,
+     "query": "hand reaching into snack bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11659,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11659-231758756_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11659-231758756_small.jpg",
+     "page": "https://pixabay.com/videos/id-11659/",
+     "tags": "prawn, salad, food, seafood, meal, dinner, shrimp, fresh, healthy, lunch, cuisine, vegetable, dish, appetizer, cooking, delicious, lettuce, gourmet, restaurant, diet, green, nutrition, snack, natural, eat, bowl",
+     "duration": 42,
+     "query": "hand reaching into snack bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133587,
+     "url": "https://cdn.pixabay.com/video/2022/10/04/133587-757253054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/04/133587-757253054_small.jpg",
+     "page": "https://pixabay.com/videos/id-133587/",
+     "tags": "kitten, feed, bowl, sweet, siblings, cute",
+     "duration": 12,
+     "query": "hand reaching into snack bowl",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148542,
+     "url": "https://cdn.pixabay.com/video/2023/01/30/148542-794355635_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/30/148542-794355635_small.jpg",
+     "page": "https://pixabay.com/videos/id-148542/",
+     "tags": "woman, cook, kitchen, traditional, java, indonesia, rural, village, poverty",
+     "duration": 14,
+     "query": "woman opening kitchen cupboard at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257593,
+     "url": "https://cdn.pixabay.com/video/2025/02/10/257593_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/10/257593_small.jpg",
+     "page": "https://pixabay.com/videos/id-257593/",
+     "tags": "campfire, flames, night, fire, camp, burn, burning, wood, outdoors, bonfire, wind, sparks, orange, night time, dark, consume, firewood",
+     "duration": 14,
+     "query": "woman opening kitchen cupboard at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 132932,
+     "url": "https://cdn.pixabay.com/video/2022/09/29/132932-755272963_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/29/132932-755272963_small.jpg",
+     "page": "https://pixabay.com/videos/id-132932/",
+     "tags": "sunset, sea, boat, sun, evening, nature, night",
+     "duration": 17,
+     "query": "woman opening kitchen cupboard at night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 110618,
+     "url": "https://cdn.pixabay.com/video/2022/03/13/110618-689925321_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/13/110618-689925321_small.jpg",
+     "page": "https://pixabay.com/videos/id-110618/",
+     "tags": "waterfall, cliff, stream, flight, drone, remote, fly, 4k, technology",
+     "duration": 11,
+     "query": "man reaching for remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293788,
+     "url": "https://cdn.pixabay.com/video/2025/07/27/293788_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/27/293788_small.jpg",
+     "page": "https://pixabay.com/videos/id-293788/",
+     "tags": "ocean, sea, water, coastline, beach, shoreline, turquoise water, blue sea, aerial view, drone, drone shot, 4k drone, cinematic drone, drone footage, drone over ocean, remote island, clear water, ocean view, peaceful, relaxing, natural beauty, calm, travel, vacation, bali",
+     "duration": 13,
+     "query": "man reaching for remote",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
