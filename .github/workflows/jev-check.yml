@@ -1,0 +1,42 @@
+name: jev-check
+# Jev pre-check (user approved 6 Dec 2026). Push jobs/jev-check containing ONE line:
+#   batch=batches/<date>              -> writes batches/<date>/jev-check.md
+#   clips=jobs/<job>/render.json      -> writes jobs/<job>/jev-clips.md
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/jev-check"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jev-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -q "typesafe-sdk==0.7.6" || pip install -q "typesafe-sdk>=0.7.5"
+          if grep -q '^clips=' jobs/jev-check; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; fi
+      - name: Run Jev check
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          B="$(grep -m1 '^batch=' jobs/jev-check | cut -d= -f2)"
+          C="$(grep -m1 '^clips=' jobs/jev-check | cut -d= -f2)"
+          if [ -n "$C" ]; then python scripts/jev_check.py --clips "$C" 2>&1 | tee jev_log.txt
+          else python scripts/jev_check.py "$B" 2>&1 | tee jev_log.txt; fi
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "pipeline-bot"; git config user.email "pipeline@users.noreply.github.com"
+          git add batches/*/jev-check.md jobs/*/jev-clips.md 2>/dev/null || true
+          git commit -qm "jev check $(date -u +%F' '%H:%M)" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main

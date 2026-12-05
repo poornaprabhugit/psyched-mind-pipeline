@@ -1,0 +1,42 @@
+batch,id,title,our_band,day1_views,actual_band,n_examples,jev_ctx_band,jev_ctx_band_conf,jev_like_breakouts,jev_similarity,jev_similarity_conf,jev_model,jev_ctx_band_lmh
+2026-11-14,r1,Walking through a doorway makes you forget,,720,high,40,typical,0.34,0.59,2.91,0.47,typesafe/jev-1.14-20261014,medium
+2026-11-14,r2,They liked you more than you think,,37,low,40,typical,0.44,0.45,2.3,0.37,typesafe/jev-1.14-20261014,medium
+2026-11-14,r3,Nobody noticed your embarrassing moment,,2,low,40,typical,0.42,0.51,2.92,0.44,typesafe/jev-1.14-20261014,medium
+2026-11-14,s01,Lottery winners weren't happier,medium,25,low,40,typical,0.18,0.36,2.3,0.34,typesafe/jev-1.14-20261014,medium
+2026-11-14,s02,Why you'd pick the worse holiday,high,91,medium,40,flop,0.33,0.44,2.68,0.42,typesafe/jev-1.14-20261014,low
+2026-11-14,s03,You'd defend a choice you never made,medium,180,medium,40,breakout,0.26,0.64,3.22,0.49,typesafe/jev-1.14-20261014,high
+2026-11-14,s04,Why loyalty cards come with free stamps,medium,25,low,40,breakout,0.26,0.66,3.22,0.47,typesafe/jev-1.14-20261014,high
+2026-11-14,s05,Why you snap after a sleepless night,medium,59,medium,40,typical,0.56,0.54,2.49,0.38,typesafe/jev-1.14-20261014,medium
+2026-11-14,s06,Why you hear your name in a noisy room,medium,13,low,40,typical,0.46,0.62,3.07,0.49,typesafe/jev-1.14-20261014,medium
+2026-11-14,s07,The happiest way to spend $40,high,139,medium,40,typical,0.25,0.44,2.5,0.38,typesafe/jev-1.14-20261014,medium
+2026-11-14-c,n01,Walking gives you more ideas,medium,12,low,40,typical,0.52,0.59,2.65,0.42,typesafe/jev-1.14-20261014,medium
+2026-11-14-c,n02,The word that makes people say yes,medium,243,high,40,breakout,0.53,0.71,3.43,0.55,typesafe/jev-1.14-20261014,high
+2026-11-14-c,n03,Why a higher price can sell more,high,31,low,40,typical,0.2,0.59,2.79,0.43,typesafe/jev-1.14-20261014,medium
+2026-11-14-c,n04,Why free makes you choose worse,high,748,high,40,typical,0.02,0.53,2.91,0.45,typesafe/jev-1.14-20261014,medium
+2026-11-14-c,n05,You'd miss a gorilla in plain sight,medium,515,high,40,breakout,0.38,0.68,3.11,0.44,typesafe/jev-1.14-20261014,high
+2026-11-14-c,n06,Why coins disappear faster than bills,medium,221,high,40,typical,0.14,0.55,3.04,0.46,typesafe/jev-1.14-20261014,medium
+2026-11-14-c,n07,"Money keeps buying happiness, for most",high,39,low,40,typical,0.35,0.5,2.18,0.4,typesafe/jev-1.14-20261014,medium
+2026-11-21,p01,Why you feel your phone buzz when it didn't 📳,high,181,medium,40,typical,0.5,0.52,2.8,0.43,typesafe/jev-1.14-20261014,medium
+2026-11-21,p02,Why losing a ticket feels worse than losing cash 🎟️,medium,659,high,40,typical,0.13,0.53,2.99,0.45,typesafe/jev-1.14-20261014,medium
+2026-11-21,p03,Why you yawn when someone else yawns 🥱,high,76,medium,40,typical,0.49,0.61,3.03,0.45,typesafe/jev-1.14-20261014,medium
+2026-11-21,p04,Why a FREE chocolate with the bill makes you tip more 🍬,medium,13,low,40,breakout,0.68,0.74,3.39,0.51,typesafe/jev-1.14-20261014,high
+2026-11-21,p05,Why taking a photo makes you forget it 📸,medium,92,medium,40,typical,0.37,0.6,3.04,0.51,typesafe/jev-1.14-20261014,medium
+2026-11-21,p06,Why sitting alone with your thoughts feels so hard 🧠,low,85,medium,40,breakout,0.35,0.6,3.01,0.46,typesafe/jev-1.14-20261014,high
+2026-11-21,p07,Why you price your old stuff too high 🏷️,medium,26,low,40,typical,0.18,0.57,3.24,0.37,typesafe/jev-1.14-20261014,medium
+2026-11-21,p08,How to get a song out of your head 🎵,medium,1150,high,40,typical,0.43,0.58,2.64,0.38,typesafe/jev-1.14-20261014,medium
+2026-11-21,p09,Why 20 minutes in nature lowers your stress 🌳,low,189,medium,40,typical,0.55,0.52,2.3,0.42,typesafe/jev-1.14-20261014,medium
+2026-11-21,p10,Why a smell brings back memories you forgot 👃,low,81,medium,40,typical,0.49,0.53,2.64,0.4,typesafe/jev-1.14-20261014,medium
+2026-11-21,p11,Why you can't tickle yourself 🪶,high,53,medium,40,typical,0.34,0.66,3.09,0.46,typesafe/jev-1.14-20261014,medium
+2026-11-21,p12,Why a word sounds weird when you repeat it 🔁,medium,1298,high,40,typical,0.49,0.52,2.78,0.43,typesafe/jev-1.14-20261014,medium
+2026-11-21,p13,Why losing money hurts twice as much 💸,medium,47,low,40,breakout,0.37,0.67,3.13,0.48,typesafe/jev-1.14-20261014,high
+2026-11-21,p14,Why your mind wanders so much 💭,medium,111,medium,40,typical,0.58,0.45,2.32,0.38,typesafe/jev-1.14-20261014,medium
+2026-11-28,q01,Would you return a lost wallet with money in it? 👛,high,34,low,40,typical,0.38,0.49,2.47,0.34,typesafe/jev-1.14-20261014,medium
+2026-11-28,q02,"Why you choose healthy food for later, but not now 🍎",medium,17,low,40,typical,0.5,0.53,2.66,0.43,typesafe/jev-1.14-20261014,medium
+2026-11-28,q03,Why you'd turn down free money 💵,medium,58,medium,40,typical,0.14,0.56,2.9,0.44,typesafe/jev-1.14-20261014,medium
+2026-11-28,q04,Why everything takes longer than you planned ⏳,medium,99,medium,40,typical,0.49,0.4,2.23,0.39,typesafe/jev-1.14-20261014,medium
+2026-11-28,q05,Would you drive 20 minutes to save $5? 🧮,high,45,low,40,breakout,0.22,0.62,3.15,0.3,typesafe/jev-1.14-20261014,high
+2026-11-28,q06,Is talking to strangers on the train worth it? 🚆,medium,101,medium,40,typical,0.46,0.5,2.42,0.31,typesafe/jev-1.14-20261014,medium
+2026-11-28,q07,Why you stick with the box that's already checked ☑️,low,21,low,40,breakout,0.18,0.6,3.18,0.49,typesafe/jev-1.14-20261014,high
+2026-11-28,q08,Should you text an old friend after years? 📱,medium,14,low,40,typical,0.33,0.39,2.17,0.4,typesafe/jev-1.14-20261014,medium
+2026-11-28,q09,Do experiences make you happier than things? 🎟️,medium,45,low,40,typical,0.58,0.46,2.07,0.45,typesafe/jev-1.14-20261014,medium
+2026-11-28,q10,Why a cheaper gift can seem more generous 🎁,medium,727,high,40,typical,0.26,0.55,2.76,0.43,typesafe/jev-1.14-20261014,medium

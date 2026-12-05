@@ -1,0 +1,13 @@
+matched Shorts with stayed %: 26 of 45
+sanity: Spearman(stayed, day-1 views) = 0.09
+high-stayed (>=35%): 7  low-stayed (<22%): 6
+Jev answer               Spearman vs stayed  AUC hi vs lo  (vs day-1 views)
+jev_beats_median                       0.26           0.7              0.33
+jev_hook_strength                      0.01          0.67              0.21
+jev_action_open                        0.05          0.54               0.1
+jev_everyday_moment                    0.13          0.55              0.07
+jev_number_contrast                   -0.15          0.43             -0.27
+jev_concrete_not_lab                   -0.2          0.44               0.1
+jev_clear_payoff                       0.06          0.45              0.06
+ctx_like                               0.22          0.48             -0.28
+ctx_sim                                0.22          0.55             -0.31
