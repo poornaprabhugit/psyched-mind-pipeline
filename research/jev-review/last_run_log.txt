@@ -4,36 +4,130 @@ Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
 Jev model id that works: jev-latest -> answered by typesafe/jev-1.14-20261014
-backtest_ctx: 41 rows in 3s
-forward_ctx: 14 rows in 1s
-# Jev review – 2026-12-05
+rules: 84 rows in 3s
+structure: 28 rows in 1s
+pixabay frame 233390 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 9490 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 34855 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 8257 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 83871 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 131161 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 202368 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 130652 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 168343 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 148493 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 216597 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 3188 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 25033 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 12794 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 1656 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 1655 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 130650 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 262464 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 6281 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 139660 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 130213 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 115465 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 123168 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 201386 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 293083 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 107425 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 233387 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 3135 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 186535 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 130647 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 296169 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 51326 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 8667 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 111280 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 79087 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 15483 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 15484 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 10839 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 78736 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 32999 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 74254 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 1288 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 139658 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 368790 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 212474 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 26386 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 10874 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 120450 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 139362 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 119140 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 61702 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 19258 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 131989 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 184538 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 140805 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 90933 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 17715 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 35266 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 155023 [Errno 2] No such file or directory: 'ffmpeg'
+pixabay frame 389742 [Errno 2] No such file or directory: 'ffmpeg'
+clips: 0 rows in 58s
+frame failed 2026-11-14/s06 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-14/s07 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-14-c/n07 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p01 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p02 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p03 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p04 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p05 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p06 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p07 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p08 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p09 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p10 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p11 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p12 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p13 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-21/p14 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-28/q03 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-28/q05 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-28/q07 [Errno 2] No such file or directory: 'ffmpeg'
+frame failed 2026-11-28/q10 [Errno 2] No such file or directory: 'ffmpeg'
+openings: 0 rows in 11s
+# Jev capability tests – 2026-12-05
 
-Generated by scripts/jev_review.py. Numbers computed in code; Jev only answered typed questions.
+Generated by scripts/jev_tests.py. Every number below is computed in code from Jev's typed answers.
 
-## Context test – leave-one-out backtest (Jev sees all other Shorts with their real day-1 views)
-- Shorts: 41 (breakouts 9, typical 15, flops 17)
-- Band hit rate: Jev with context 14/41 · ours 9/38 (chance ≈ 1/3)
-- Jev band calls: flop 1, typical 31, breakout 9
-- 'breakout' calls that were breakouts: 2/9
-- Spearman(P like breakouts, day-1 views) = -0.02 · Spearman(similarity, day-1) = -0.01
-- AUC breakouts vs flops (0.5 = coin flip, 1 = perfect): P like breakouts 0.58 · similarity 0.58
-- Same AUC for tonight's no-context run (P > 50 views): 0.76
+## 2 · Script rules – 14 real scripts, clean vs one planted break each
 
-## Context test – forward 7–13 Dec (locked before release)
-| id | title | Jev band | P like breakouts | similarity |
+| rule | caught (P>0.5 on planted) | false alarms (P>0.5 on clean) | AUC planted vs clean | flagged on other planted rules |
 |---|---|---|---|---|
-| s03 | Why do you eat more when there's more variety? 🥪 | typical | 0.62 | 3.09 |
-| s05 | Why do you grab cake when your mind is busy? 🍰 | typical | 0.61 | 2.93 |
-| s12 | Why does talking about yourself feel so good? 🗣️ | typical | 0.57 | 2.64 |
-| s04 | Why do you enjoy chocolate more after a break? 🍫 | typical | 0.55 | 2.76 |
-| s13 | Would you rather get a kiss now or in 3 days? 💋 | typical | 0.54 | 2.53 |
-| s11 | Why do you take less food with tongs than a spoon? 🥗 | typical | 0.51 | 2.68 |
-| s02 | Can getting paid to work out make you keep going? 🏋️ | typical | 0.5 | 2.39 |
-| s07 | Can a prize make your kid like drawing less? 🎨 | typical | 0.5 | 2.69 |
-| s10 | Would checking email less make you less stressed? 📧 | typical | 0.5 | 2.35 |
-| s14 | Would a gray phone screen make you use it less? ⚫ | typical | 0.49 | 2.48 |
-| s09 | Why do you want to buy more when you're hungry? 🛍️ | typical | 0.47 | 2.54 |
-| s01 | How many times do you really check your phone? 📱 | typical | 0.46 | 2.52 |
-| s06 | What happens when you quit Facebook for 4 weeks? 📵 | typical | 0.45 | 2.0 |
-| s08 | Does a phone on the table make your dinner less fun? 🍽️ | typical | 0.44 | 2.18 |
+| currency | 14/14 | 0/14 | 1.0 | 1/56 |
+| british_spelling | 14/14 | 1/14 | 1.0 | 4/56 |
+| overclaim | 14/14 | 0/14 | 1.0 | 0/56 |
+| advice | 14/14 | 1/14 | 1.0 | 4/56 |
+| fear_shock | 14/14 | 0/14 | 1.0 | 0/56 |
+
+Clean scripts Jev flags (check by hand): s04 british_spelling, s10 advice
+
+## 3 · Long-video structure – originals vs planted defects (7 scripts)
+
+| defect | checklist answer that should drop | original (mean) | with defect (mean) | dropped in |
+|---|---|---|---|---|
+| opening_cut | opening_situation | 0.96 | 0.55 | 7/7 |
+| opening_cut | opening_promise | 0.76 | 0.65 | 4/7 |
+| ending_cut | try_today | 0.78 | 0.36 | 7/7 |
+| ending_cut | title_delivered | 0.92 | 0.69 | 7/7 |
+| middle_shuffled | one_story | 0.86 | 0.8 | 7/7 |
+| middle_shuffled | clarity | 3.33 | 2.55 | 7/7 |
+| middle_shuffled | open_loops | 0.96 | 0.95 | 3/7 |
+
+## 4 · Clip vs line – a frame of each picked clip, real line vs another line from the same video
+
+Pairs: 0 real, 0 mismatched
+
+| Jev answer | mean real | mean mismatched | AUC real vs mismatched |
+|---|---|---|---|
+| shows_line | None | None | None |
+| fits_line | None | None | None |
+| fit_score | None | None | None |
+
+Weakest real pairs (check by eye):
+
+## 1 · Openings (first frame + hook card as an image) vs Studio stayed-to-watch
 
