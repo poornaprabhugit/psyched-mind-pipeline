@@ -1,0 +1,433 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "You have a coffee card. Ten stamps, and the next coffee is free.",
+     "queries": [
+      "barista hands coffee to customer",
+      "paper card on cafe counter close up",
+      "woman holding coffee cup in cafe"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "For weeks, it sits in your wallet.",
+     "queries": [
+      "man opens wallet close up",
+      "wallet with cards on table",
+      "woman puts card in wallet"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Then the cashier stamps number eight. And suddenly you're back the next day. And the day after.",
+     "queries": [
+      "hand stamping paper card",
+      "customer at cafe counter ordering coffee",
+      "man walking into coffee shop morning"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Same with the last episode of a show. Near the end, something pulls harder.",
+     "queries": [
+      "woman watching tv on couch at night",
+      "man watching laptop in bed at night",
+      "remote control pointed at tv"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "So why does almost done pull harder than halfway? And what is dopamine doing in those last few steps?",
+     "queries": [
+      "woman leaning toward laptop screen focused",
+      "man staring at screen at night",
+      "close up eyes reflecting screen light"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Last Tuesday, we saw that dopamine is the pull of wanting something, not the feeling of enjoying it.",
+     "queries": [
+      "phone lights up on table",
+      "woman looking at dessert in shop window",
+      "child looking at toy in store"
+     ]
+    },
+    {
+     "n": 7,
+     "text": "Tonight, we watch that pull grow, step by step, as a reward gets closer.",
+     "queries": [
+      "person walking toward camera on path",
+      "footsteps on stairs close up",
+      "runner crossing finish line"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "Three studies answer it: coffee cards and a music website, rats with tiny sensors in their brains, and people looking at their own progress. And the last one points to one small thing you can try today, on any goal you're working on.",
+     "queries": [
+      "coffee cup on table close up",
+      "woman wearing headphones listening to music at laptop",
+      "white lab rat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Start with an old idea.",
+     "queries": [
+      "old books on library shelf",
+      "old black and white photo album pages",
+      "dusty book opened"
+     ]
+    },
+    {
+     "n": 10,
+     "text": "Almost a hundred years ago, a psychologist wrote that animals move faster and faster as they get closer to a goal. He called it the goal gradient.",
+     "queries": [
+      "dog running toward owner",
+      "horse galloping toward camera",
+      "dog running to food bowl"
+     ]
+    },
+    {
+     "n": 11,
+     "text": "Many years later, a team of marketing researchers checked the idea on people. With a coffee card.",
+     "queries": [
+      "researchers looking at spreadsheet on laptop",
+      "people in meeting room with charts",
+      "coffee shop counter morning"
+     ]
+    },
+    {
+     "n": 12,
+     "text": "At a café on a university campus, members got a free coffee after ten stamps. The researchers studied 949 finished cards, about ten thousand coffees.",
+     "queries": [
+      "students in campus cafe",
+      "barista making coffee",
+      "line of coffee cups on counter"
+     ]
+    },
+    {
+     "n": 13,
+     "text": "As the cards filled up, people came back sooner. By the last stamps, the time between coffees was about twenty percent shorter than at the start.",
+     "queries": [
+      "customer walks into cafe",
+      "woman paying for coffee at counter",
+      "man picks up takeaway coffee"
+     ]
+    },
+    {
+     "n": 14,
+     "text": "Same coffee. Same price. But the closer the free one got, the faster people came back.",
+     "queries": [
+      "two identical coffee cups on table",
+      "hand stamping card at cafe",
+      "barista smiling handing coffee"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "That may be you on stamp eight.",
+     "queries": [
+      "woman smiles looking at card",
+      "man walking fast on street with coffee",
+      "person entering cafe door"
+     ]
+    },
+    {
+     "n": 16,
+     "text": "And it wasn't just coffee. The same paper looked at a music website, where people rated songs to earn a twenty-five dollar gift card after fifty-one songs.",
+     "queries": [
+      "woman with headphones using laptop",
+      "man listening to music on laptop",
+      "finger clicking mouse"
+     ]
+    },
+    {
+     "n": 17,
+     "text": "As members got closer to the gift card, they visited the site more often and rated more songs each visit.",
+     "queries": [
+      "fast typing on laptop keyboard",
+      "young man nodding to music with headphones",
+      "woman at desk with headphones clicking"
+     ]
+    },
+    {
+     "n": 18,
+     "text": "Then they got the reward. And something changed.",
+     "queries": [
+      "barista hands free coffee to customer",
+      "woman receives coffee cup smiling",
+      "hands holding coffee cup close up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Right after the free coffee, people slowed down again. At the start of a new card, the gaps between coffees were about three days. At the end of the old card, they had been about two.",
+     "queries": [
+      "empty cafe chairs morning",
+      "man walking past cafe",
+      "calendar pages turning"
+     ]
+    },
+    {
+     "n": 20,
+     "text": "The music site showed the same thing. After the first gift card, people rated fewer songs.",
+     "queries": [
+      "woman closes laptop",
+      "headphones lying on desk",
+      "man leaves desk"
+     ]
+    },
+    {
+     "n": 21,
+     "text": "Pause for a second. Think of something you rushed to finish. A course, a project, a game. What happened the day after you finished it?",
+     "queries": [
+      "woman pausing thinking eyes closed",
+      "man looking up thinking at desk",
+      "student closing notebook"
+     ]
+    },
+    {
+     "n": 22,
+     "text": "For many of us, the pull is just gone. Back to stamp one. Hold on to that, we'll come back to it.",
+     "queries": [
+      "person lying on couch bored",
+      "unfinished puzzle on table",
+      "woman staring out of window"
+     ]
+    },
+    {
+     "n": 23,
+     "text": "So the pull grows as a reward gets closer, and drops right after. But is that just something people decide? Or is something in the brain actually rising?",
+     "queries": [
+      "scientist in lab coat at microscope",
+      "researcher looking at data on computer in lab",
+      "lab with monitors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 24,
+     "text": "To find out, a team at MIT put tiny sensors in the brains of nine rats, sensors that measure dopamine as it changes. The rats ran a maze shaped like a T to reach a few drops of chocolate milk at the end.",
+     "queries": [
+      "white lab rat",
+      "rat in maze",
+      "glass of chocolate milk"
+     ]
+    },
+    {
+     "n": 25,
+     "text": "It's the same lab as the maze rats in Saturday's video.",
+     "queries": [
+      "laboratory rat running",
+      "rat close up whiskers",
+      "lab rat sniffing"
+     ]
+    },
+    {
+     "n": 26,
+     "text": "You might expect one quick burst of dopamine at the start, or at the chocolate.",
+     "queries": [
+      "camera flash burst",
+      "light switch turned on",
+      "spark close up"
+     ]
+    },
+    {
+     "n": 27,
+     "text": "Instead, in most recordings, dopamine rose slowly, the whole way down the maze, and was highest when the rats reached the goal.",
+     "queries": [
+      "rat running in maze",
+      "mouse running fast",
+      "rat reaches food"
+     ]
+    },
+    {
+     "n": 28,
+     "text": "And it wasn't about time. Fast runs and slow runs peaked at about the same level. The signal followed how close the rat was.",
+     "queries": [
+      "stopwatch close up",
+      "rat walking slowly",
+      "rat running fast"
+     ]
+    },
+    {
+     "n": 29,
+     "text": "In a longer maze, the rise simply stretched out over the longer distance. And the size of the reward mattered too.",
+     "queries": [
+      "long corridor walking",
+      "rat in tunnel",
+      "small and large glass of milk"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "So the rat's brain wasn't asking, how long have I been running? It was closer to, how close am I?",
+     "queries": [
+      "rat looking ahead close up",
+      "finish line ribbon",
+      "person running toward finish line"
+     ]
+    },
+    {
+     "n": 31,
+     "text": "This study measured dopamine in rats, not in people. No one measured the coffee drinkers' brains. But your brain may do something similar near stamp nine.",
+     "queries": [
+      "woman walking into cafe smiling",
+      "hand holding stamp card close up",
+      "barista stamping card"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 32,
+     "text": "But that raises a problem. If the pull only gets strong near the end, what about the middle? What pulls you on stamp four?",
+     "queries": [
+      "man walking alone on long road",
+      "woman bored at desk",
+      "long empty road"
+     ]
+    },
+    {
+     "n": 33,
+     "text": "That's where the last study comes in. Two researchers ran a series of studies, some with reward cards. People saw their progress in one of two ways: how much they had already done, or how much was left.",
+     "queries": [
+      "person looking at paper card",
+      "woman reading checklist",
+      "hand holding small card close up"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "Early on, people were more motivated when they looked at what they had done. Near the end, it flipped. They were more motivated when they looked at what was left.",
+     "queries": [
+      "woman ticking off checklist",
+      "man crossing items off list",
+      "hand writing check marks"
+     ]
+    },
+    {
+     "n": 35,
+     "text": "The researchers' idea: look at whichever part is smaller. Then each new step looks like big progress.",
+     "queries": [
+      "person climbing stairs one step",
+      "foot stepping on stair",
+      "hand placing puzzle piece"
+     ]
+    },
+    {
+     "n": 36,
+     "text": "Two stamps done feels like real progress when you count the two. Eight left feels like forever.",
+     "queries": [
+      "two coffee cups on counter",
+      "long line of people waiting",
+      "woman sighing at desk"
+     ]
+    },
+    {
+     "n": 37,
+     "text": "And near the end, two left feels like almost nothing. So you rush.",
+     "queries": [
+      "man hurrying on street with coffee",
+      "woman walking fast into cafe",
+      "runner sprinting final meters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 38,
+     "text": "So, back to our question. Why does almost done pull harder than halfway?",
+     "queries": [
+      "woman leaning toward laptop at night",
+      "hand holding stamp card",
+      "remote control pointed at tv"
+     ]
+    },
+    {
+     "n": 39,
+     "text": "In people, the coffee drinkers and the music fans came back faster as the reward got closer. In rats, dopamine rose step by step as the goal got closer.",
+     "queries": [
+      "customer walks into cafe",
+      "man with headphones at laptop",
+      "white lab rat"
+     ]
+    },
+    {
+     "n": 40,
+     "text": "Your brain may keep a running sense of how close the reward is. The closer it gets, the harder it may pull.",
+     "queries": [
+      "person walking toward finish line",
+      "hand reaching for coffee cup",
+      "woman walking toward door"
+     ]
+    },
+    {
+     "n": 41,
+     "text": "That may also be why the middle can feel flat. And why the pull drops right after you finish, like that thing you rushed to finish and then left alone.",
+     "queries": [
+      "closed laptop on table",
+      "finished puzzle on table",
+      "empty coffee cup on table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 42,
+     "text": "In that last study, people were more motivated when they looked at the smaller part. To try what they found: pick one goal. Near the start, count what you've done. Past halfway, count what's left. Then notice how the next step feels.",
+     "queries": [
+      "woman writing in notebook",
+      "hand drawing check marks on paper",
+      "man looking at to do list on desk"
+     ]
+    },
+    {
+     "n": 43,
+     "text": "And if your goal is a new habit, our video on how long a habit really takes is on the screen now. It's not twenty-one days.",
+     "queries": [
+      "calendar on wall",
+      "woman tying running shoes",
+      "person crossing days off calendar"
+     ]
+    }
+   ]
+  }
+ ]
+}
