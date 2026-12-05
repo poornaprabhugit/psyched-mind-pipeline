@@ -81,3 +81,11 @@ Doc: https://claude.ai/artifact/D5T761tdtjDStuY8mu3KYw
 - Dropped: pen-color (Kim & Markus 1999). The original is 74% vs 24%, but a 2022 replication (N=729) found 62.5% vs 50% (r .12 vs .50).
 - Dropped: deadlines (exact numbers appear only in a working paper).
 - Spare held back, not verified: jelly-bean ratio bias (Denes-Raj & Epstein 1994).
+
+## 2026-12-05 – weekly check (batch 2026-12-05)
+**What changed (28 Nov – 5 Dec): nothing new found in the window.**
+- YouTube Help "Creator updates" (https://support.google.com/youtube/answer/9072033): newest dated entry still May 2026.
+- Inauthentic-content / AI-slop policy: unchanged since the July 2026 update (https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/, https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/). AI labels: May 2026 change only (https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/).
+- **Missing from our notes (Aug 2026, not new):** from 1 Feb 2027 Shorts Creator Pool earnings need 10M qualified Shorts views per rolling 90 days; below that the channel keeps long-form earnings (https://www.searchenginejournal.com/youtube-updates-partner-program-terms-shorts-payout-rules/585331/, https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/). Proposed as a §3 line in batches/2026-12-05/playbook-diff.md.
+**Upload compliance: OK.** Manual Studio uploads; real-look stock with every clip used once + own scripts/cards fits the inauthentic-content policy; "Altered content: No" stays right. Data API revision history not opened this run (permission prompt timed out); last checked 28 Nov (newest entry 16 Nov) – not needed while uploads are manual.
+

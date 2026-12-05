@@ -25,6 +25,12 @@ _Created 2026-11-15 (user asked for #6). Read before writing any title, script, 
 - Hook card: 8 words max, a contrast where the study has numbers ("$34 dress vs $39 dress?").
 - First clip literally shows what the first line says.
 
+### Action opening – test arm for 7–13 Dec (user approved 29 Nov 2026)
+- In the **ACT** arm (7 of the 14 Shorts of the 5 Dec batch) the hook card + line 1 ask the viewer to **do something right now**, in under ~3 s, that the rest of the Short pays off ("Pick up your phone. Feel the urge to unlock it?", "Think of the last snack you grabbed without deciding").
+- The action must be safe, doable anywhere (sitting, on a phone), no medical claims, no body tests that could hurt.
+- The **CUR** arm keeps the current format (choice/contrast hook card + result-first line 1). Same stock style, length, loop ending and end card in both arms – the opening is the only variable.
+- Evidence: our only two Shorts over 1,000 views (stuck song 1,173 / 54.5% stayed; say one word 1,382 / 50.6% stayed) both open on a do-it-now action; every other Short stayed 7–25%. n=2 → a test, not a rule. Judge ~20 Dec on stayed-to-watch %, avg % viewed, day-7 views per arm.
+
 ## Script
 - 15–25 seconds (under test – top channels run ~55–60 s, see scoreboard).
 - No researcher names, universities or years in the voiceover – they go in the description.
