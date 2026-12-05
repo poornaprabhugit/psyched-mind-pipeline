@@ -1,0 +1,422 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "Why almost done pulls harder",
+   "chapter": "Why almost done pulls harder",
+   "lines": [
+    {
+     "text": "You have a coffee card. Ten stamps, and the next coffee is free.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/10/01/51326-464052047_large.mp4"
+     ]
+    },
+    {
+     "text": "For weeks, it sits in your wallet.",
+     "clips": [
+      "https://pixabay.com/get/gd4452dc44e94b9b4fc6f74dafb3ab52c290854375858efc98a49fc2ee8e24adfee79c9777163b18bfa665bc11bf792cdc5bcc55ba60cc86787cd1d3498aa2bdf_1280.jpg"
+     ]
+    },
+    {
+     "text": "Then the cashier stamps number eight. And suddenly you're back the next day. And the day after.",
+     "clips": [
+      "https://pixabay.com/get/gc0d0605e1b7cd74c9a0b4dd619842a47292506994cb80e6c3c763c5b5295dbf973b89acc06c142328b287a4314af7045607de3e17c26c74deb3f8361a127e12a_1280.jpg",
+      "repo:assets/2026-12-05-long08/c03_card.mp4"
+     ]
+    },
+    {
+     "text": "Same with the last episode of a show. Near the end, something pulls harder.",
+     "clips": [
+      "https://pixabay.com/get/g27e6e860e9e9221960f23cd12f05701b67d8f6509930c1e30135e13bd6c7c6e2238357b2f9869cdc73a8c777418ed1738c7af0c3341f50d290d2a5144045c261_1280.jpg"
+     ]
+    },
+    {
+     "text": "So why does almost done pull harder than halfway? And what is dopamine doing in those last few steps?",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c05_question.mp4"
+     ]
+    },
+    {
+     "text": "Last Tuesday, we saw that dopamine is the pull of wanting something, not the feeling of enjoying it.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c06_tuesday.mp4"
+     ]
+    },
+    {
+     "text": "Tonight, we watch that pull grow, step by step, as a reward gets closer.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/04/13/8667-213122451_large.mp4"
+     ]
+    },
+    {
+     "text": "Three studies answer it: coffee cards and a music website, rats with tiny sensors in their brains, and people looking at their own progress. And the last one points to one small thing you can try today, on any goal you're working on.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c08_three.mp4",
+      "https://cdn.pixabay.com/video/2016/08/31/4854-180863259_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "The coffee card",
+   "chapter": "The coffee card",
+   "lines": [
+    {
+     "text": "Start with an old idea.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4"
+     ]
+    },
+    {
+     "text": "Almost a hundred years ago, a psychologist wrote that animals move faster and faster as they get closer to a goal. He called it the goal gradient.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/06/26/79087-568265389_large.mp4",
+      "repo:assets/2026-12-05-long08/c10_gradient.mp4"
+     ]
+    },
+    {
+     "text": "Many years later, a team of marketing researchers checked the idea on people. With a coffee card.",
+     "clips": [
+      "https://pixabay.com/get/g9d30a4a083f73e156954e91874d0f3ecc1de47f12da1131f0998c49126df1c9be12a796df30e68083a68906ba7f23f670c996a444110d1199c53a6d1349daaca_1280.jpg"
+     ]
+    },
+    {
+     "text": "At a café on a university campus, members got a free coffee after ten stamps. The researchers studied 949 finished cards, about ten thousand coffees.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2018/04/08/15483-264671695_large.mp4",
+      "repo:assets/2026-12-05-long08/c12_cafe.mp4"
+     ]
+    },
+    {
+     "text": "As the cards filled up, people came back sooner. By the last stamps, the time between coffees was about twenty percent shorter than at the start.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d13_gaps.mp4"
+     ]
+    },
+    {
+     "text": "Same coffee. Same price. But the closer the free one got, the faster people came back.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2018/04/08/15484-264671701_large.mp4"
+     ]
+    },
+    {
+     "text": "That may be you on stamp eight.",
+     "clips": [
+      "https://pixabay.com/get/gd831078f21a6d845f424a025dd1bd0be0e1288dd7d291c24c72babe00938a638b9d52af15643d31fb9c535493f9067257c5092e456c79ac07f65bd7309f4cfa5_1280.jpg"
+     ]
+    },
+    {
+     "text": "And it wasn't just coffee. The same paper looked at a music website, where people rated songs to earn a twenty-five dollar gift card after fifty-one songs.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c16_music.mp4"
+     ]
+    },
+    {
+     "text": "As members got closer to the gift card, they visited the site more often and rated more songs each visit.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/07/23/10839-226625003_large.mp4",
+      "https://pixabay.com/get/g4e730848f5024be2fb617cc8182c5c749816024dde1554e5a530142a7578fb112565e020e7c01b32f4c3af81ce84f6250f2093a3b4172352e1f3b453cdc67c46_1280.jpg"
+     ]
+    },
+    {
+     "text": "Then they got the reward. And something changed.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/06/24/78736-567321521_medium.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "The coffee card"
+  },
+  {
+   "id": "L2",
+   "subject": "Right after the reward",
+   "chapter": "Right after the reward",
+   "lines": [
+    {
+     "text": "Right after the free coffee, people slowed down again. At the start of a new card, the gaps between coffees were about three days. At the end of the old card, they had been about two.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d19_reset.mp4"
+     ]
+    },
+    {
+     "text": "The music site showed the same thing. After the first gift card, people rated fewer songs.",
+     "clips": [
+      "https://pixabay.com/get/g97781c6d77054fe8e653eb0fcac75ea9be11383ee9242929b2f7d618c97405134a9008e7fde6597bbd25c06d146982b392f5f649adcb69df7335999d10299cc6_1280.jpg"
+     ]
+    },
+    {
+     "text": "Pause for a second. Think of something you rushed to finish. A course, a project, a game. What happened the day after you finished it?",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c21_pause.mp4"
+     ]
+    },
+    {
+     "text": "For many of us, the pull is just gone. Back to stamp one. Hold on to that, we'll come back to it.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/02/28/32999-394514054_large.mp4",
+      "https://pixabay.com/get/gb11166830ecf345924efb2249406e77d8c3d3ea09d1a69c3fdfc95d5e8286fadf329aef3c2971f18c9cb39f68400c7617324bd2bd7dbd5beadf71bab3d060b92_1280.jpg"
+     ]
+    },
+    {
+     "text": "So the pull grows as a reward gets closer, and drops right after. But is that just something people decide? Or is something in the brain actually rising?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/01/20/197485-905015019_large.mp4",
+      "https://cdn.pixabay.com/video/2021/05/16/74254-551669383_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "Right after the reward"
+  },
+  {
+   "id": "L3",
+   "subject": "Inside the brain",
+   "chapter": "Inside the brain",
+   "lines": [
+    {
+     "text": "To find out, a team at MIT put tiny sensors in the brains of nine rats, sensors that measure dopamine as it changes. The rats ran a maze shaped like a T to reach a few drops of chocolate milk at the end.",
+     "clips": [
+      "https://pixabay.com/get/gdcd675b4f2c9d269978cb867b35176734398067b0d18b307567155f0b4abee0181e4e2edda1620d9963ae146cfe2ec3542dc7ec4d4ba85a16ad9745bfa2fa34b_1280.jpg",
+      "repo:assets/2026-12-05-long08/c24_rats.mp4"
+     ]
+    },
+    {
+     "text": "It's the same lab as the maze rats in Saturday's video.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/11/09/1288-145117189_large.mp4"
+     ]
+    },
+    {
+     "text": "You might expect one quick burst of dopamine at the start, or at the chocolate.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d26_expected.mp4"
+     ]
+    },
+    {
+     "text": "Instead, in most recordings, dopamine rose slowly, the whole way down the maze, and was highest when the rats reached the goal.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/11/19/139658-773417997_large.mp4",
+      "repo:assets/2026-12-05-long08/d27_ramp.mp4"
+     ]
+    },
+    {
+     "text": "And it wasn't about time. Fast runs and slow runs peaked at about the same level. The signal followed how close the rat was.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d28_fastslow.mp4"
+     ]
+    },
+    {
+     "text": "In a longer maze, the rise simply stretched out over the longer distance. And the size of the reward mattered too.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d29_longer.mp4"
+     ]
+    },
+    {
+     "text": "So the rat's brain wasn't asking, how long have I been running? It was closer to, how close am I?",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c30_close.mp4"
+     ]
+    },
+    {
+     "text": "This study measured dopamine in rats, not in people. No one measured the coffee drinkers' brains. But your brain may do something similar near stamp nine.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2026/08/05/368790_medium.mp4",
+      "https://pixabay.com/get/g4c2a2cdecd1777dd1e401a112346670726aa5e6fc651f6e94377a0981f664241071f9447864f3790e3b126758ef1f5ceb1fb8793f432fb0820c8c064a0d3e83f_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "Inside the brain"
+  },
+  {
+   "id": "L4",
+   "subject": "The slow middle",
+   "chapter": "The slow middle",
+   "lines": [
+    {
+     "text": "But that raises a problem. If the pull only gets strong near the end, what about the middle? What pulls you on stamp four?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/05/18/212474_medium.mp4",
+      "repo:assets/2026-12-05-long08/c32_stamp4.mp4"
+     ]
+    },
+    {
+     "text": "That's where the last study comes in. Two researchers ran a series of studies, some with reward cards. People saw their progress in one of two ways: how much they had already done, or how much was left.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c33_progress.mp4"
+     ]
+    },
+    {
+     "text": "Early on, people were more motivated when they looked at what they had done. Near the end, it flipped. They were more motivated when they looked at what was left.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d34_smaller.mp4"
+     ]
+    },
+    {
+     "text": "The researchers' idea: look at whichever part is smaller. Then each new step looks like big progress.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/08/30/26386-357512473_large.mp4",
+      "https://cdn.pixabay.com/video/2019/04/09/22693-329952748_large.mp4"
+     ]
+    },
+    {
+     "text": "Two stamps done feels like real progress when you count the two. Eight left feels like forever.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/07/23/10874-226635348_large.mp4"
+     ]
+    },
+    {
+     "text": "And near the end, two left feels like almost nothing. So you rush.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/06/15/120450-720880556_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "The slow middle"
+  },
+  {
+   "id": "L5",
+   "subject": "The answer",
+   "chapter": "The answer",
+   "lines": [
+    {
+     "text": "So, back to our question. Why does almost done pull harder than halfway?",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c38_question.mp4"
+     ]
+    },
+    {
+     "text": "In people, the coffee drinkers and the music fans came back faster as the reward got closer. In rats, dopamine rose step by step as the goal got closer.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/d39_recap.mp4"
+     ]
+    },
+    {
+     "text": "Your brain may keep a running sense of how close the reward is. The closer it gets, the harder it may pull.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/11/16/139362-772278342_large.mp4",
+      "repo:assets/2026-12-05-long08/c40_closer.mp4"
+     ]
+    },
+    {
+     "text": "That may also be why the middle can feel flat. And why the pull drops right after you finish, like that thing you rushed to finish and then left alone.",
+     "clips": [
+      "https://pixabay.com/get/g98e812ec12a503e42c5b537d94a462a6c1a6064cdf2843b46de65093ae7aac1d98fb6cdb1bf1edb63d5ea168c768bc1946f8c9d7b3dbe4abbca27f20638e5924_1280.jpg",
+      "https://pixabay.com/get/g00768db1a439e767c249bd3962c9c21d036ed13e56a507fc30002d79078e0d4329c4348d66194902323c32f1488a119be300ca7ca5a0003722cd3638cc6dcef9_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "The answer"
+  },
+  {
+   "id": "L6",
+   "subject": "One thing to try today",
+   "chapter": "One thing to try today",
+   "lines": [
+    {
+     "text": "In that last study, people were more motivated when they looked at the smaller part. To try what they found: pick one goal. Near the start, count what you've done. Past halfway, count what's left. Then notice how the next step feels.",
+     "clips": [
+      "repo:assets/2026-12-05-long08/c42_try.mp4"
+     ]
+    },
+    {
+     "text": "And if your goal is a new habit, our video on how long a habit really takes is on the screen now. It's not twenty-one days.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/06/03/119140-716960472_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   },
+   "title_card": "One thing to try today"
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "long": {
+  "id": "long08",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6"
+  ]
+ }
+}
