@@ -1,0 +1,423 @@
+{
+ "videos": [
+  {
+   "id": "long08d",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "You put your phone in a drawer. No videos. No music. No snacks.",
+     "queries": [
+      "hand puts phone in drawer",
+      "closing kitchen drawer close up",
+      "phone on wooden table close up"
+     ],
+     "label": "L1"
+    },
+    {
+     "n": 2,
+     "text": "A whole day of \"dopamine detox.\" By the end of this video, you'll know if it actually works – and the one part that research says does help.",
+     "queries": [
+      "man sitting on couch doing nothing",
+      "woman sitting by window bored",
+      "person staring at wall"
+     ],
+     "label": "L2"
+    },
+    {
+     "n": 3,
+     "text": "Videos of people trying it for a hundred hours get hundreds of thousands of views.",
+     "queries": [
+      "man scrolling videos on phone",
+      "phone screen video feed close up",
+      "woman watching phone in bed"
+     ],
+     "label": "L3"
+    },
+    {
+     "n": 4,
+     "text": "The idea sounds simple. Too much fun drains your brain. So you stop everything, and it resets.",
+     "queries": [
+      "battery low phone screen",
+      "tired woman rubbing eyes at laptop",
+      "man turning off tv with remote"
+     ],
+     "label": "L4"
+    },
+    {
+     "n": 5,
+     "text": "But here's the strange part.",
+     "queries": [
+      "man looking up surprised",
+      "woman raising eyebrows"
+     ],
+     "label": "L5"
+    },
+    {
+     "n": 6,
+     "text": "The man who gave it that name says it was never really about dopamine.",
+     "queries": [
+      "man reading on laptop serious",
+      "close up of person reading article"
+     ],
+     "label": "L6"
+    },
+    {
+     "n": 7,
+     "text": "In 2019, a California psychologist wrote a post called \"Dopamine Fasting 2.0.\"",
+     "queries": [
+      "man typing on laptop in office",
+      "hands typing keyboard close up"
+     ],
+     "label": "L7"
+    },
+    {
+     "n": 8,
+     "text": "His plan was an old idea with a catchy name: notice what pulls you, and cut back on it for a set time.",
+     "queries": [
+      "notebook with handwritten list",
+      "person writing in planner",
+      "woman checking list at desk"
+     ],
+     "label": "L8"
+    },
+    {
+     "n": 9,
+     "text": "He later said the name shouldn't be taken literally. The internet took it literally anyway.",
+     "queries": [
+      "phone screen social media scrolling",
+      "many people looking at phones"
+     ],
+     "label": "L9"
+    },
+    {
+     "n": 10,
+     "text": "Here's the problem. Dopamine isn't a tank you empty and refill. Your brain makes it all day, every day.",
+     "queries": [
+      "water tank filling",
+      "glass being filled with water close up",
+      "sunrise city timelapse"
+     ],
+     "label": "L10"
+    },
+    {
+     "n": 11,
+     "text": "As a Harvard doctor put it, sitting in a quiet room isn't actually lowering your dopamine.",
+     "queries": [
+      "empty quiet room with chair",
+      "person sitting alone in quiet room"
+     ],
+     "label": "L11"
+    },
+    {
+     "n": 12,
+     "text": "And remember from our dopamine video: dopamine is the pull of wanting, not the feeling of fun. So \"too much fun drains it\" was never the right picture.",
+     "queries": [
+      "hand reaching for phone on table",
+      "woman reaching for snack",
+      "man reaching for remote"
+     ],
+     "label": "L12"
+    },
+    {
+     "n": 13,
+     "text": "So if the name is wrong, why do so many people say they feel better after? Three studies help answer that.",
+     "queries": [
+      "woman smiling outdoors relaxed",
+      "man stretching in morning sun"
+     ],
+     "label": "L12b"
+    },
+    {
+     "n": 14,
+     "text": "First, try this. Put your phone face down for five seconds. Feel that small itch to pick it back up? Hold on to that.",
+     "queries": [
+      "phone face down on table",
+      "hand hovering over phone",
+      "man staring at phone on table"
+     ],
+     "label": "L13"
+    },
+    {
+     "n": 15,
+     "text": "Study one. Researchers asked people to sit alone in a plain room for fifteen minutes. No phone. No book. Just their thoughts.",
+     "queries": [
+      "person sitting alone at empty table",
+      "empty white room chair",
+      "man sitting still eyes open"
+     ],
+     "label": "L14"
+    },
+    {
+     "n": 16,
+     "text": "There was one thing they could do: press a button that gave them a mild electric shock.",
+     "queries": [
+      "finger pressing button close up",
+      "hand on desk button"
+     ],
+     "label": "L15"
+    },
+    {
+     "n": 17,
+     "text": "Earlier, every one of them had said they would pay money to avoid that shock.",
+     "queries": [
+      "hand holding dollar bills",
+      "person shaking head no"
+     ],
+     "label": "L16"
+    },
+    {
+     "n": 18,
+     "text": "Then the fifteen minutes started.",
+     "queries": [
+      "wall clock ticking",
+      "clock second hand close up"
+     ],
+     "label": "L17"
+    },
+    {
+     "n": 19,
+     "text": "Twelve of the eighteen men pressed it at least once. So did six of the twenty-four women.",
+     "queries": [
+      "finger pressing button",
+      "man pressing button close up"
+     ],
+     "label": "L18"
+    },
+    {
+     "n": 20,
+     "text": "They chose a shock over doing nothing. That itch you felt a moment ago? This is how strong it can get.",
+     "queries": [
+      "man restless on couch",
+      "woman fidgeting with hands"
+     ],
+     "label": "L19"
+    },
+    {
+     "n": 21,
+     "text": "And that's what a strict dopamine detox runs into. It isn't resetting anything. It's asking you to sit with that itch – for hours.",
+     "queries": [
+      "bored man lying on bed staring at ceiling",
+      "woman sitting alone bored at home"
+     ],
+     "label": "L20"
+    },
+    {
+     "n": 22,
+     "text": "No wonder so many people quit by lunch. So the strict version is miserable. But what happens when people take away just one app – for a few weeks?",
+     "queries": [
+      "woman deleting app on phone",
+      "finger holding app icon on phone screen"
+     ],
+     "label": "L21"
+    },
+    {
+     "n": 23,
+     "text": "Study two. Before the 2018 US elections, researchers paid people to switch off Facebook for four weeks.",
+     "queries": [
+      "person logging out on laptop",
+      "laptop closing",
+      "american flag street"
+     ],
+     "label": "L22"
+    },
+    {
+     "n": 24,
+     "text": "Chance decided who switched off. The rest kept using it as normal, so the two groups could be compared fairly.",
+     "queries": [
+      "dice rolling on table",
+      "two groups of people"
+     ],
+     "label": "L23"
+    },
+    {
+     "n": 25,
+     "text": "The people who switched off got back about an hour a day.",
+     "queries": [
+      "watch on wrist close up",
+      "hourglass"
+     ],
+     "label": "L24"
+    },
+    {
+     "n": 26,
+     "text": "They didn't spend it on other apps. They spent more time offline – with family and friends, and yes, watching TV alone too.",
+     "queries": [
+      "family eating dinner together laughing",
+      "friends talking at cafe",
+      "man watching tv alone"
+     ],
+     "label": "L25"
+    },
+    {
+     "n": 27,
+     "text": "They also said they felt a little better. A small change – but a real one.",
+     "queries": [
+      "woman smiling looking out window",
+      "man relaxed on balcony"
+     ],
+     "label": "L26"
+    },
+    {
+     "n": 28,
+     "text": "Here's the part nobody expects. After the four weeks were over, they could go back. And they did. But less.",
+     "queries": [
+      "man opens app on phone",
+      "phone unlock close up"
+     ],
+     "label": "L27"
+    },
+    {
+     "n": 29,
+     "text": "In the weeks after, they still used Facebook on their phones about twelve minutes a day less than the other group.",
+     "queries": [
+      "phone screen time settings",
+      "calendar pages turning"
+     ],
+     "label": "L28"
+    },
+    {
+     "n": 30,
+     "text": "The break didn't reset anyone's brain. More likely, it interrupted a routine – and part of that routine stayed gone.",
+     "queries": [
+      "morning routine coffee no phone",
+      "man reading newspaper at breakfast"
+     ],
+     "label": "L29"
+    },
+    {
+     "n": 31,
+     "text": "But four weeks off is a lot. Do you really need to quit completely?",
+     "queries": [
+      "woman thinking holding phone",
+      "man looking at phone doubtful"
+     ],
+     "label": "L30"
+    },
+    {
+     "n": 32,
+     "text": "Study three. A hundred and forty-three college students. For three weeks, half of them got a limit: ten minutes a day on each of three apps.",
+     "queries": [
+      "college students on campus",
+      "student using phone in library"
+     ],
+     "label": "L31"
+    },
+    {
+     "n": 33,
+     "text": "The other half used their phones as normal. Both groups sent screenshots of their screen time every week.",
+     "queries": [
+      "phone screenshot close up",
+      "student checking phone screen"
+     ],
+     "label": "L32"
+    },
+    {
+     "n": 34,
+     "text": "The limited group felt less lonely. And on the mood scales, they felt less down than the other group.",
+     "queries": [
+      "friends laughing together outdoors",
+      "young woman smiling on campus"
+     ],
+     "label": "L33"
+    },
+    {
+     "n": 35,
+     "text": "No drawer. No hundred hours. Just ten minutes per app.",
+     "queries": [
+      "kitchen timer close up",
+      "phone timer screen"
+     ],
+     "label": "L34"
+    },
+    {
+     "n": 36,
+     "text": "And here's the twist. Even the group that changed nothing felt less anxious, and less afraid of missing out.",
+     "queries": [
+      "woman relieved exhaling",
+      "man calm sitting by window"
+     ],
+     "label": "L35"
+    },
+    {
+     "n": 37,
+     "text": "The researchers think just checking their screen time every week may have helped. Seeing it was enough to change something.",
+     "queries": [
+      "phone screen time report",
+      "person looking at phone surprised"
+     ],
+     "label": "L36"
+    },
+    {
+     "n": 38,
+     "text": "So, does a dopamine detox actually work?",
+     "queries": [
+      "phone in drawer close up"
+     ],
+     "label": "L37"
+    },
+    {
+     "n": 39,
+     "text": "The dopamine part – no. You can't drain it or reset it by sitting in a quiet room. And sitting with nothing is so hard that some people would rather take a shock.",
+     "queries": [
+      "empty room chair",
+      "person sitting alone"
+     ],
+     "label": "L38"
+    },
+    {
+     "n": 40,
+     "text": "The break part – yes, it can help. In these studies, less of one app gave people back time, a little more time with others, and a smaller habit afterward.",
+     "queries": [
+      "friends walking together outdoors",
+      "family playing board game"
+     ],
+     "label": "L39"
+    },
+    {
+     "n": 41,
+     "text": "That itch you felt when you put your phone down? A strict detox fights it all day. A small limit just makes it quieter – one app at a time.",
+     "queries": [
+      "phone face down on table",
+      "hand moves away from phone"
+     ],
+     "label": "L40"
+    },
+    {
+     "n": 42,
+     "text": "It's not a reset. It's a smaller routine.",
+     "queries": [
+      "morning coffee by window calm"
+     ],
+     "label": "L41"
+    },
+    {
+     "n": 43,
+     "text": "One thing to try today, from the third study. Pick the one app you open most. Give it ten minutes today – and check your screen time tonight.",
+     "queries": [
+      "phone app icons close up",
+      "woman checking phone at night in bed"
+     ],
+     "label": "L42"
+    },
+    {
+     "n": 44,
+     "text": "The students who did that for three weeks felt less lonely. Tell us in the comments what you notice after one day.",
+     "queries": [
+      "young man smiling at phone",
+      "people talking at cafe"
+     ],
+     "label": "L43"
+    },
+    {
+     "n": 45,
+     "text": "And if you want to know why some habits stick for months, the next video is right here.",
+     "queries": [
+      "person walking into sunset"
+     ],
+     "label": "L44"
+    }
+   ]
+  }
+ ]
+}
