@@ -1,0 +1,360 @@
+{
+ "videos": [
+  {
+   "id": "long10s",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "label": "L1",
+     "text": "It's past midnight. You're tired. Your eyes hurt. And you're still scrolling.",
+     "queries": [
+      "woman in bed using phone at night",
+      "phone light on face dark room",
+      "man in bed scrolling phone night"
+     ]
+    },
+    {
+     "n": 2,
+     "label": "L2",
+     "text": "This is the psychology of people who stay up late – even when they're tired. Four reasons it happens, and the one plan that closed the gap in two experiments.",
+     "queries": [
+      "alarm clock at night close up",
+      "dark bedroom clock"
+     ]
+    },
+    {
+     "n": 3,
+     "label": "L3",
+     "text": "Nothing is keeping you up. No work. No baby. No emergency.",
+     "queries": [
+      "quiet dark living room night",
+      "empty kitchen at night"
+     ]
+    },
+    {
+     "n": 4,
+     "label": "L4",
+     "text": "You just… don't go to bed.",
+     "queries": [
+      "man sitting on couch at night tv glow",
+      "woman on sofa night lamp"
+     ]
+    },
+    {
+     "n": 5,
+     "label": "L5",
+     "text": "So if you're tired, and you know you should sleep – what keeps you up?",
+     "queries": [
+      "tired woman yawning in bed",
+      "man rubbing eyes at night"
+     ]
+    },
+    {
+     "n": 6,
+     "label": "L6",
+     "text": "Number one. There's no reason – and that's exactly what makes it a habit worth studying.",
+     "queries": [
+      "person staring at phone in bed",
+      "night city window"
+     ]
+    },
+    {
+     "n": 7,
+     "label": "L7",
+     "text": "Researchers in the Netherlands gave it a name: bedtime procrastination. Going to bed later than you meant to, when nothing is stopping you.",
+     "queries": [
+      "woman checking clock at night",
+      "man looking at watch late"
+     ]
+    },
+    {
+     "n": 8,
+     "label": "L8",
+     "text": "In their survey of a hundred and seventy-seven adults, people who put off bedtime more also reported getting too little sleep and feeling more tired during the day.",
+     "queries": [
+      "tired man at office desk yawning",
+      "woman sleepy on train"
+     ]
+    },
+    {
+     "n": 9,
+     "label": "L9",
+     "text": "And it went with self-control in general. People who found it harder to stick to plans also put off bed more. Bedtime is just one more plan.",
+     "queries": [
+      "to do list crossed out",
+      "person writing plan in notebook"
+     ]
+    },
+    {
+     "n": 10,
+     "label": "L9b",
+     "text": "Online, people have a sharper name for it: \"revenge bedtime procrastination.\" It started on Chinese social media.",
+     "queries": [
+      "office workers late night city",
+      "busy city commuters night"
+     ]
+    },
+    {
+     "n": 11,
+     "label": "L10",
+     "text": "Quick check. What time did you plan to sleep last night? And what time did you actually sleep? Hold on to that gap.",
+     "queries": [
+      "bedside clock close up",
+      "woman lying awake in bed"
+     ]
+    },
+    {
+     "n": 12,
+     "label": "L11",
+     "text": "Number two. Some people really are night owls. It's partly in your genes.",
+     "queries": [
+      "owl at night",
+      "lab scientist pipette DNA sample",
+      "man working happily at night"
+     ]
+    },
+    {
+     "n": 13,
+     "label": "L12",
+     "text": "One study looked at the genes of almost seven hundred thousand people and found three hundred and fifty-one places in our DNA linked to being a morning person.",
+     "queries": [
+      "dna sample lab",
+      "scientist looking at data screen"
+     ]
+    },
+    {
+     "n": 14,
+     "label": "L13",
+     "text": "So yes – your body clock is partly yours from birth.",
+     "queries": [
+      "baby sleeping peacefully",
+      "sunrise over city"
+     ]
+    },
+    {
+     "n": 15,
+     "label": "L14",
+     "text": "But here's the size of it. Even the people carrying the most of these \"morning\" variants slept only about twenty-five minutes earlier than the people carrying the fewest.",
+     "queries": [
+      "wrist watch close up",
+      "clock hands moving"
+     ]
+    },
+    {
+     "n": 16,
+     "label": "L15",
+     "text": "Twenty-five minutes. Not two hours.",
+     "queries": [
+      "clock at 2 am",
+      "phone clock late night"
+     ]
+    },
+    {
+     "n": 17,
+     "label": "L16",
+     "text": "So these genes nudge your night a little later. They don't explain the gap between the bedtime you planned and the one you got. That gap is something else.",
+     "queries": [
+      "person turning off bedside lamp",
+      "woman putting phone away"
+     ]
+    },
+    {
+     "n": 18,
+     "label": "L17",
+     "text": "Number three. This one doesn't come from a lab. It comes from the people who gave it a name. The night is the only time that feels like theirs.",
+     "queries": [
+      "woman relaxing alone at night with tea",
+      "man gaming at night happy"
+     ]
+    },
+    {
+     "n": 19,
+     "label": "L18",
+     "text": "Work, school, family, messages – the day belongs to everyone else. At eleven at night, nobody needs you.",
+     "queries": [
+      "busy office day",
+      "parent with kids busy kitchen",
+      "quiet night apartment"
+     ]
+    },
+    {
+     "n": 20,
+     "label": "L19",
+     "text": "So going to bed feels like giving that time up. Staying up feels like taking it back.",
+     "queries": [
+      "person smiling watching show at night",
+      "woman reading in bed night lamp"
+     ]
+    },
+    {
+     "n": 21,
+     "label": "L20",
+     "text": "That's the \"revenge\" part. Not revenge on anyone – a way to get some of your day back.",
+     "queries": [
+      "man stretching on couch at night",
+      "woman laughing at phone late"
+     ]
+    },
+    {
+     "n": 22,
+     "label": "L21",
+     "text": "And the next episode is one click away. A rested morning is hours away.",
+     "queries": [
+      "tv remote in hand close up",
+      "sunrise blurry far"
+     ]
+    },
+    {
+     "n": 23,
+     "label": "L22",
+     "text": "Number four. It may not be the TV itself. It may be the way you watch it.",
+     "queries": [
+      "person watching tv on couch at night",
+      "laptop on bed showing video"
+     ]
+    },
+    {
+     "n": 24,
+     "label": "L23",
+     "text": "Researchers surveyed four hundred and twenty-three young adults. About eight in ten called themselves binge-watchers – several episodes in one sitting.",
+     "queries": [
+      "young people watching series together",
+      "woman watching laptop under blanket"
+     ]
+    },
+    {
+     "n": 25,
+     "label": "L24",
+     "text": "The more often people binge-watched, the worse they said they slept – more tired, more trouble sleeping. Regular TV watching wasn't linked to that.",
+     "queries": [
+      "tired woman in morning coffee",
+      "man lying awake in bed"
+     ]
+    },
+    {
+     "n": 26,
+     "label": "L25",
+     "text": "The link ran through one thing: how switched on their mind was at bedtime. A story with a cliffhanger can keep you thinking – even after the screen goes dark.",
+     "queries": [
+      "person lying in dark eyes open",
+      "woman thinking in bed at night"
+     ]
+    },
+    {
+     "n": 27,
+     "label": "L26",
+     "text": "This was a survey at one point in time, so it can't prove the binge-watching came first. But it fits the night you probably know.",
+     "queries": [
+      "tv screen off dark room",
+      "person sitting up in bed at night"
+     ]
+    },
+    {
+     "n": 28,
+     "label": "L26b",
+     "text": "Quick thing: if this is useful, tap subscribe. Every week we take one everyday habit and check it against the research. And a like helps more people find it.",
+     "queries": [
+      "man smiling at phone on couch",
+      "finger tapping phone screen"
+     ]
+    },
+    {
+     "n": 29,
+     "label": "L27",
+     "text": "So if the problem is a habit, can a simple plan help? Two experiments tested exactly that.",
+     "queries": [
+      "person writing in notebook at desk",
+      "hand writing plan on paper"
+     ]
+    },
+    {
+     "n": 30,
+     "label": "L28",
+     "text": "Hundreds of college students did a short writing exercise. Their wish: get to bed on time. The best part of that: waking up rested.",
+     "queries": [
+      "student writing at desk evening",
+      "college students in classroom"
+     ]
+    },
+    {
+     "n": 31,
+     "label": "L29",
+     "text": "Then the obstacle – like the urge to keep watching videos. And a plan: \"If it's eleven o'clock, then I stop what I'm doing and get ready for bed.\"",
+     "queries": [
+      "clock showing 11 pm",
+      "person closing laptop at night"
+     ]
+    },
+    {
+     "n": 32,
+     "label": "L30",
+     "text": "In the first experiment, the gap between their planned bedtime and their real one shrank by about thirty-three minutes a night, versus fourteen for the other group. In the second, it ended up more than half an hour smaller than the other group's.",
+     "queries": [
+      "woman turning off light going to bed",
+      "man setting phone aside in bed"
+     ]
+    },
+    {
+     "n": 33,
+     "label": "L30b",
+     "text": "But here's the honest part. They didn't go to bed much earlier. The gap shrank mostly because they picked a bedtime they could actually keep.",
+     "queries": [
+      "person looking at clock deciding",
+      "woman nodding thoughtful"
+     ]
+    },
+    {
+     "n": 34,
+     "label": "L31",
+     "text": "So what keeps you up when you're tired? Not one thing.",
+     "queries": [
+      "night city lights from window"
+     ]
+    },
+    {
+     "n": 35,
+     "label": "L32",
+     "text": "No real reason – just a plan you keep putting off. A night that feels like the only time that's yours. And \"one more episode\" that keeps your mind switched on. Your genes can move your night a little later. But the gap you noticed a minute ago? That's the part a plan can change.",
+     "queries": [
+      "woman in bed with phone then putting it down",
+      "dark bedroom calm"
+     ]
+    },
+    {
+     "n": 36,
+     "label": "L33",
+     "text": "The plan that helped wasn't \"try harder.\" It was a bedtime people chose on purpose, and an if-then plan for the moment they'd usually stay up. It closed the gap – even though they didn't sleep longer.",
+     "queries": [
+      "person writing on sticky note",
+      "note on bedside table"
+     ]
+    },
+    {
+     "n": 37,
+     "label": "L34",
+     "text": "One thing to try today, from those experiments. Pick a bedtime for tonight that you'll really keep. Name the one thing most likely to keep you up. Then finish this sentence: \"If it's that time, then I will…\" – and put it where you'll see it.",
+     "queries": [
+      "hand writing note at night",
+      "sticky note on phone"
+     ]
+    },
+    {
+     "n": 38,
+     "label": "L35",
+     "text": "Tell us in the comments: what's your gap – and what keeps you up? And send this to the night owl in your life.",
+     "queries": [
+      "people typing comments on phone",
+      "woman smiling at phone"
+     ]
+    },
+    {
+     "n": 39,
+     "label": "L36",
+     "text": "And if you put off more than just bedtime, this video on people who always wait until the last minute is for you.",
+     "queries": []
+    }
+   ]
+  }
+ ]
+}
