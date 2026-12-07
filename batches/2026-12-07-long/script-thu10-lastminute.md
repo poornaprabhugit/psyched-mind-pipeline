@@ -2,7 +2,7 @@
 
 **Proven format:** "Psychology of People Who [everyday behavior]" – Sleep With the TV On 1,740,851 views on a 14,200-sub channel (123×), Keep Their House Clean 515,783 on 5,200 (99×) and 1,541,198 on 37,500 (41×), Always Stay Up Late 767,715 on 56,000 (14×) – research/ideamine-2026-12-07.json. **First test of this format on our channel.** Same format idea; our own studies, story and packaging; nothing copied.
 **Why this slot:** user, 7 Dec 21:38–21:42 ("try new forms Tue/Thu/Sat… test learnings ASAP"). The rendered long 09 ("How to Break a Bad Habit (It's Not Willpower)") moves to Thu 17 Dec.
-**Status: SCRIPT ONLY – waiting for approval.** Fresh review 7 Dec: FIX → all 6 required fixes + 4 suggestions applied.
+**Status: SCRIPT ONLY – waiting for approval.** Viewer asks (user, 7 Dec 22:01): ONE subscribe/like ask after the biggest twist (~60% point, ≤ 8 s, gives a reason) + ONE share ask naming a person at the end; end screen unchanged. No emoji in the title (user). Fresh review 7 Dec: FIX → all 6 required fixes + 4 suggestions applied.
 
 **Learnings tested:** proven format · ~20 title variants first · promise ≤ 10 s · re-hook ≤ 30 s · numbered list of 4 (lists < 10, our long 04 list = best retention) · re-hooks every 60–90 s · try-today ending.
 
@@ -179,6 +179,10 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L27** `3:25` The good feeling came first. The cost came later – and it was bigger. This study can't show that waiting caused it. But the pattern is hard to ignore.
 &nbsp;&nbsp;🔎 "man sitting alone thinking at night" · "rain on window"
 
+**L27b** `3:34` Quick thing: if this is useful, tap subscribe. Every week we take one everyday habit and check it against the research. And a like helps more people find it.  [ASK – subscribe/like, after the biggest twist, ≤ 8 s]
+&nbsp;&nbsp;🔎 "young woman smiling at phone" · "hand tapping phone screen"
+&nbsp;&nbsp;🟨 **SUBSCRIBE CARD (small, lower third, 6 s): Subscribe – one habit, checked against research, every week**
+
 **L28** `3:36` So if it's about mood, what helps people do it less? Not the thing most of us try first.  [RE-HOOK 3:36 – question]
 &nbsp;&nbsp;🔎 "woman frustrated with herself" · "man shaking head at himself"
 
@@ -220,7 +224,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **CARD: Try today: admit the last delay → forgive it**
 &nbsp;&nbsp;🔎 "person opening laptop smiling" · "hand opening notebook"
 
-**L37** `5:08` The study didn't test this as an exercise. It found that students who forgave themselves for putting off the first exam tended to put things off less before the next one. Tell us in the comments what you've been putting off.
+**L37** `5:08` The study didn't test this as an exercise. It found that students who forgave themselves for putting off the first exam tended to put things off less before the next one. Tell us in the comments what you've been putting off. And send this to the friend who always does everything at the last minute.  [ASK – share, named person]
 &nbsp;&nbsp;🔎 "student smiling studying" · "people writing in notebook"
 
 **L38** `5:17` And if you've ever tried a "dopamine detox" to stop putting things off, watch this one next.

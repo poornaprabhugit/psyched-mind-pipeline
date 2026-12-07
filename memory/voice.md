@@ -15,7 +15,7 @@ _Created 2026-11-15 (user asked for #6). Read before writing any title, script, 
 - British-only spellings and words: centre, favour, colour, behaviour, levelled, whilst, mum, queue (use "line").
 
 ## Titles
-- The question the viewer would type, with "you", plus one emoji at the end. Under ~60 characters.
+- The question the viewer would type, with "you", plus one emoji at the end (SHORTS only – long-video titles: no emoji, user 7 Dec). Under ~60 characters.
 - Good (our data): "Why you forget why you walked into a room 🚪" – 607 views and 10 likes on day 1, our best Short so far (14 Nov 2026).
 - Good pattern: "Why you hear your name in a noisy room 👂", "Why prices end in 9 – and why it works on you 🏷️".
 - Avoid: clever wordplay the viewer wouldn't search ("You don't like it. You've just seen it a lot"), study names in titles, slang ("Why you snap after...").

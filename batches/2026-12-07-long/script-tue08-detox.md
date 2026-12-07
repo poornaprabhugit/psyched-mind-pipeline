@@ -2,7 +2,7 @@
 
 **Proven idea:** "100 hour dopamine detox" videos – 486,541 views on a 13,300-sub channel (37×) and 490,604 on 13,800 (36×); "Dopamine Menu" 338,188 on 12,400 (27×) – research/ideamine-2026-12-07.json. Same viewer question, our own studies, story and packaging; nothing copied.
 **Why this slot:** user, 7 Dec 21:38–21:42: "try new forms for this Tuesday, Thursday and Saturday… test any learnings ASAP". **Fallback:** the rendered long 08 ("Why You Speed Up When You're Almost Done") stays scheduled until this one is approved, rendered and reviewed by ~15:00 Tue; if not, long 08 airs and this moves to Sun 13 Dec 18:00. Long 08 → Tue 15 otherwise.
-**Status: SCRIPT ONLY – waiting for approval.** Fresh review 7 Dec: FIX → all 9 required fixes applied (overclaims, misquote, try-today framing), plus voice rule (no years/universities in VO) and title 1b.
+**Status: SCRIPT ONLY – waiting for approval.** Viewer asks (user, 7 Dec 22:01): ONE subscribe/like ask after the biggest twist (~60% point, ≤ 8 s, gives a reason) + ONE share ask naming a person at the end; end screen unchanged. No emoji in the title (user). Fresh review 7 Dec: FIX → all 9 required fixes applied (overclaims, misquote, try-today framing), plus voice rule (no years/universities in VO) and title 1b.
 
 **New learnings tested here (playbook 7 Dec):** proven idea · ~20 title variants first · promise ≤ 10 s · first re-hook ≤ 30 s · numbered structure ("3 studies") · re-hooks every 60–90 s · try-today ending.
 
@@ -184,6 +184,10 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L29** `3:41` The study didn't measure brains. But it suggests the break interrupted a routine – and part of that routine stayed gone.
 &nbsp;&nbsp;🔎 "morning routine coffee no phone" · "man reading newspaper at breakfast"
 
+**L29b** `3:48` Quick thing: if this is useful, tap subscribe. Every week we take one everyday habit and check it against the research. And a like helps more people find it.  [ASK – subscribe/like, after the biggest twist, ≤ 8 s]
+&nbsp;&nbsp;🔎 "person smiling at phone screen" · "thumb tapping phone screen close up"
+&nbsp;&nbsp;🟨 **SUBSCRIBE CARD (small, lower third, 6 s): Subscribe – one habit, checked against research, every week**
+
 **L30** `3:50` But four weeks off is a lot. Do you really need to quit completely?  [RE-HOOK 3:56 – question]
 &nbsp;&nbsp;🔎 "woman thinking holding phone" · "man looking at phone doubtful"
 
@@ -234,7 +238,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🔎 "phone app icons close up" · "woman checking phone at night in bed"
 &nbsp;&nbsp;🟨 **CARD: Try today: 1 app · 10 minutes · check tonight**
 
-**L43** `5:44` In the study, three weeks of limits went with less loneliness – and just checking screen time went with less anxiety. Tell us in the comments what you notice after one day.
+**L43** `5:44` In the study, three weeks of limits went with less loneliness – and just checking screen time went with less anxiety. Tell us in the comments what you notice after one day. And if you know someone trying a dopamine detox right now, send them this.  [ASK – share, named person]
 &nbsp;&nbsp;🔎 "young man smiling at phone" · "people talking at cafe"
 
 **L44** `5:51` And if you want to know why some habits stick for months, the next video is right here.

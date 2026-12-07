@@ -2,7 +2,7 @@
 
 **Proven format + idea:** "Psychology of People Who Always Stay Up Late" – 767,715 views on a 56,000-sub channel (14×); format peers: Sleep With the TV On 123×, Keep Their House Clean 99× / 41× – research/ideamine-2026-12-07.json. **Second test of the format** (Thu 10 = first). Our own studies, story and packaging; nothing copied.
 **Why this slot:** user, 7 Dec 21:38–21:42 ("try new forms Tue/Thu/Sat… test learnings ASAP"). The approved repetition-test long 10 ("Why Songs Get Stuck in Your Head…", script ready, not rendered) moves to Sat 19 Dec – the repetition test still runs, one week later.
-**Status: SCRIPT ONLY – waiting for approval.** Fresh review 7 Dec: FIX → all 8 required fixes + suggestions applied (title no longer copies the source video).
+**Status: SCRIPT ONLY – waiting for approval.** Viewer asks (user, 7 Dec 22:01): ONE subscribe/like ask after the biggest twist (~60% point, ≤ 8 s, gives a reason) + ONE share ask naming a person at the end; end screen unchanged. No emoji in the title (user). Fresh review 7 Dec: FIX → all 8 required fixes + suggestions applied (title no longer copies the source video).
 
 **Learnings tested:** proven format/idea · ~20 title variants first · promise ≤ 10 s · re-hook ≤ 30 s · numbered list of 4 · re-hooks every 60–90 s · honest try-today.
 
@@ -175,6 +175,10 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L26** `3:30` This was a survey at one point in time, so it can't prove the binge-watching came first. But it fits the night you probably know.
 &nbsp;&nbsp;🔎 "tv screen off dark room" · "person sitting up in bed at night"
 
+**L26b** `3:36` Quick thing: if this is useful, tap subscribe. Every week we take one everyday habit and check it against the research. And a like helps more people find it.  [ASK – subscribe/like, after the biggest twist, ≤ 8 s]
+&nbsp;&nbsp;🔎 "man smiling at phone on couch" · "finger tapping phone screen"
+&nbsp;&nbsp;🟨 **SUBSCRIBE CARD (small, lower third, 6 s): Subscribe – one habit, checked against research, every week**
+
 **L27** `3:38` So if the problem is a habit, can a simple plan help? Two experiments tested exactly that.  [RE-HOOK 3:38 – question]
 &nbsp;&nbsp;🔎 "person writing in notebook at desk" · "hand writing plan on paper"
 
@@ -213,7 +217,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **CARD: Try today: a bedtime you'll keep + your obstacle + "If it's __, then I will __"**
 &nbsp;&nbsp;🔎 "hand writing note at night" · "sticky note on phone"
 
-**L35** `5:05` Tell us in the comments: what's your gap – and what keeps you up?
+**L35** `5:05` Tell us in the comments: what's your gap – and what keeps you up? And send this to the night owl in your life.  [ASK – share, named person]
 &nbsp;&nbsp;🔎 "people typing comments on phone" · "woman smiling at phone"
 
 **L36** `5:09` And if you put off more than just bedtime, this video on people who always wait until the last minute is for you.
