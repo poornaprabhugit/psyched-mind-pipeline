@@ -1,0 +1,11 @@
+874 clips used in earlier videos are skipped
+G10s L1: 8 candidates
+G10s L101: 8 candidates
+G10s L4: 8 candidates
+G10s L104: 8 candidates
+G10s L17: 8 candidates
+G10s L117: 8 candidates
+G10s L19: 8 candidates
+G10s L119: 8 candidates
+G10s L24: 8 candidates
+G10s L124: 8 candidates
