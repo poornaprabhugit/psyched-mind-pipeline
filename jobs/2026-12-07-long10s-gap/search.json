@@ -1,0 +1,105 @@
+{
+ "videos": [
+  {
+   "id": "G10s",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "It's past midnight. You're tired. And you're still scrolling.",
+     "queries": [
+      "woman phone bed night",
+      "phone light face dark",
+      "man scrolling phone night"
+     ]
+    },
+    {
+     "n": 101,
+     "text": "It's past midnight. You're tired. And you're still scrolling. (photos)",
+     "queries": [
+      "woman phone bed night",
+      "phone light face dark",
+      "man scrolling phone night"
+     ],
+     "photos": true
+    },
+    {
+     "n": 4,
+     "text": "You just\u2026 don't go to bed.",
+     "queries": [
+      "man couch night tv",
+      "woman sofa night",
+      "person awake night living room"
+     ]
+    },
+    {
+     "n": 104,
+     "text": "You just\u2026 don't go to bed. (photos)",
+     "queries": [
+      "man couch night tv",
+      "woman sofa night",
+      "person awake night living room"
+     ],
+     "photos": true
+    },
+    {
+     "n": 17,
+     "text": "They don't explain the gap between the bedtime you planned and the one you got.",
+     "queries": [
+      "person turning off lamp",
+      "bedside lamp",
+      "going to bed"
+     ]
+    },
+    {
+     "n": 117,
+     "text": "They don't explain the gap between the bedtime you planned and the one you got. (photos)",
+     "queries": [
+      "person turning off lamp",
+      "bedside lamp",
+      "going to bed"
+     ],
+     "photos": true
+    },
+    {
+     "n": 19,
+     "text": "Work, school, family, messages \u2013 the day belongs to everyone else.",
+     "queries": [
+      "busy office",
+      "busy family kitchen",
+      "commuters rush hour"
+     ]
+    },
+    {
+     "n": 119,
+     "text": "Work, school, family, messages \u2013 the day belongs to everyone else. (photos)",
+     "queries": [
+      "busy office",
+      "busy family kitchen",
+      "commuters rush hour"
+     ],
+     "photos": true
+    },
+    {
+     "n": 24,
+     "text": "About eight in ten called themselves binge-watchers.",
+     "queries": [
+      "watching tv series",
+      "young people watching tv",
+      "woman watching laptop blanket"
+     ]
+    },
+    {
+     "n": 124,
+     "text": "About eight in ten called themselves binge-watchers. (photos)",
+     "queries": [
+      "watching tv series",
+      "young people watching tv",
+      "woman watching laptop blanket"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
