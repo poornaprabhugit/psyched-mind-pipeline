@@ -296,3 +296,16 @@ Evidence: Shorts-feed viewers average 7 s on ~30 s Shorts; only 8 of 34 views we
 - Jev pre-check proposal: batches/2026-12-06-proposals/jev-prereview-diff.md.
 
 - **6 Dec 2026 decisions (user):** Jev pre-check approved (playbook 6 Dec); Shorts test 14–20 Dec = LENGTH, LEN20 vs LEN40 (playbook 6 Dec).
+
+## Long-video PACKAGE TEST 8–12 Dec – evaluation plan (written BEFORE launch, user 7 Dec 22:07)
+Videos: Tue 8 "Does a Dopamine Detox Actually Work? (3 Studies)" · Thu 10 "Psychology of People Who Always Wait Until the Last Minute" · Sat 12 "Psychology of People Who Stay Up Late (Even When Tired)". Changes bundled: proven idea/format, 20-title pick + Test & compare, promise ≤ 0:05, re-hook ≤ 0:30, numbered list, re-hooks ≤ 90 s, ONE mid subscribe ask (~3:40), ONE end share ask naming a person. Baseline = long 04–07 (impressions 77–253, CTR 1.2–3.9%, avg viewed 4.2–61%, 0 subs).
+Each change maps to ONE funnel stage – a failure points to its stage; fix only that stage next week (one variable at a time):
+| Stage | Metric (day 7, FINAL) | Tied to | Pass bar (set now) |
+|---|---|---|---|
+| Reach | impressions | proven idea | ≥ 300 (above our best 253) |
+| Click | CTR + Test & compare winner | packaging | ≥ 4% (above best 3.9%) |
+| Opening | % still watching at 0:30 (API audienceWatchRatio or Studio "Intro") | promise 0:05 + re-hook 0:30 | ≥ 60% |
+| Middle | avg % viewed; biggest drops vs [RE-HOOK] marks | list + re-hooks | ≥ 40% avg viewed; no single drop > 10 pts between marks |
+| Mid ask | drop at the ask timestamp vs the 20 s before | subscribe ask | ≤ 3 pts extra drop |
+| Conversion | subs per 1,000 engaged views; shares per 1,000 | asks + value | > 0 subs per video; any shares |
+Rules: < 300 views = "too early" (report, don't conclude). Daily summary reports these per video from day 1 (EARLY) to day 7 (FINAL); the Fri 18 Dec batch writes the verdict per stage. If a stage passes on 2 of 3 videos → keep; fails on 2 of 3 → change only that element in the next long videos.
