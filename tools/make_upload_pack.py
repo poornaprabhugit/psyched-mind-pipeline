@@ -61,5 +61,10 @@ json.dump({"render_branch": branch, "videos": videos}, open(f"{outdir}/upload.js
 json.dump(meta, open(f"{outdir}/meta-captions.json", "w"), ensure_ascii=False, indent=1)
 helpers = open(__file__.rsplit("/", 1)[0] + "/studio_helpers.js", encoding="utf-8").read()
 open(f"{outdir}/studio-pack.js", "w", encoding="utf-8").write("window.__D=" + json.dumps(studio, ensure_ascii=False) + ";\n" + helpers)
-print(f"{len(videos)} Shorts → upload.json, studio-pack.js, meta-captions.json")
+# Per-Short checklist: the session ticks EVERY box before it says "done" (5 Dec miss: thumbnails skipped)
+cols = ["title", "description", "playlist", "AI: No", "paid promo: No", "schedule", "custom thumbnail", "Related video", "FB", "IG"]
+rows = ["| Short | " + " | ".join(cols) + " |", "|" + "---|" * (len(cols) + 1)]
+rows += [f"| {v['key']} |" + " ☐ |" * len(cols) for v in videos]
+open(f"{outdir}/upload-checklist.md", "w").write("# Upload checklist – tick every box before reporting done\n\n" + "\n".join(rows) + "\n")
+print(f"{len(videos)} Shorts → upload.json, studio-pack.js, meta-captions.json, upload-checklist.md")
 print("\n".join(problems) or "checks OK")
