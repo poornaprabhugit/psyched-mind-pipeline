@@ -2,7 +2,7 @@
 
 **Proven format + idea:** "Psychology of People Who Always Stay Up Late" – 767,715 views on a 56,000-sub channel (14×); format peers: Sleep With the TV On 123×, Keep Their House Clean 99× / 41× – research/ideamine-2026-12-07.json. **Second test of the format** (Thu 10 = first). Our own studies, story and packaging; nothing copied.
 **Why this slot:** user, 7 Dec 21:38–21:42 ("try new forms Tue/Thu/Sat… test learnings ASAP"). The approved repetition-test long 10 ("Why Songs Get Stuck in Your Head…", script ready, not rendered) moves to Sat 19 Dec – the repetition test still runs, one week later.
-**Status: SCRIPT ONLY – waiting for approval.**
+**Status: SCRIPT ONLY – waiting for approval.** Fresh review 7 Dec: FIX → all 8 required fixes + suggestions applied (title no longer copies the source video).
 
 **Learnings tested:** proven format/idea · ~20 title variants first · promise ≤ 10 s · re-hook ≤ 30 s · numbered list of 4 · re-hooks every 60–90 s · honest try-today.
 
@@ -17,7 +17,8 @@
 
 **Title variants (20)**
 1. Psychology of People Who Stay Up Late (Even When They're Tired) – 63 ✗ (3 over)
-2. Psychology of People Who Always Stay Up Late – 44 · **RECOMMENDED** (proven title shape + search phrase)
+2. Psychology of People Who Always Stay Up Late – 44 ✗ (word for word the proven video's title – never copy; reviewer 7 Dec)
+2b. Psychology of People Who Stay Up Late (Even When Tired) – 55 · **RECOMMENDED** (search phrase + the "tired" moment from L1)
 3. Why You Stay Up Late Even When You're Tired – 43 · option B
 4. Revenge Bedtime Procrastination: Why You Stay Up Late – 52 · option C (search term people use)
 5. Why You Can't Go to Bed on Time (It's Not Your Phone) – 52 ✗ (the phone is part of it)
@@ -36,7 +37,7 @@
 18. The Bedtime Gap: Why You Don't Go to Sleep – 42
 19. Staying Up Late Isn't About Sleep – 33
 20. Why You Stay Up Late (4 Things Research Found) – 46
-**Test & compare (title):** #2 vs #4.
+**Test & compare (title):** #2b vs #4. **Lead thumbnail: B "JUST ONE MORE"** (A's "TIRED. STILL UP." repeats title 2b).
 
 **Thumbnails (real-photo look, ≤ 4 words)**
 - **A – the glow:** a person in bed in a dark room, face lit by a phone, eyes heavy but open; clock on the nightstand reads 1:47. Text: **"TIRED. STILL UP."**
@@ -44,7 +45,7 @@
 
 **Open question (asked 0:24, answered 4:28–4:52):** *If you're tired and you know you should sleep, what keeps you up?*
 
-## 2 · Re-hook check
+## 2 · Re-hook check (times estimated – reset from the render)
 | Mark | Time | Type | Paid off at |
 |---|---|---|---|
 | [PROMISE 0:05] | 0:05 | promise in the title's words | ch 1–4 + 4:28 |
@@ -59,7 +60,7 @@ Gaps after the opening: 24 → 56 → 60 → 45 → 40 → 43 → 28 s – none 
 
 ## 3 · Chapters (estimated – reset from the render)
 0:00 People who always stay up late
-0:32 1 · There's no reason – that's the point
+0:32 1 · It's procrastination – with bedtime
 1:20 2 · Some are wired late (a little)
 2:20 3 · The night feels like yours
 3:05 4 · "One more episode" keeps you switched on
@@ -75,8 +76,8 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L1** `0:00` It's past midnight. You're tired. Your eyes hurt. And you're still scrolling.
 &nbsp;&nbsp;🔎 "woman in bed using phone at night" · "phone light on face dark room" · "man in bed scrolling phone night"
 
-**L2** `0:05` This is the psychology of people who always stay up late – four things research found, and the one plan that closed the gap in two experiments.  [PROMISE 0:05]
-&nbsp;&nbsp;🟨 **TITLE CARD: Psychology of people who always stay up late**
+**L2** `0:05` This is the psychology of people who stay up late – even when they're tired. Four reasons it happens, and the one plan that closed the gap in two experiments.  [PROMISE 0:05]
+&nbsp;&nbsp;🟨 **TITLE CARD: Psychology of people who stay up late (even when tired)**
 &nbsp;&nbsp;🔎 "alarm clock at night close up" · "dark bedroom clock"
 
 **L3** `0:14` Nothing is keeping you up. No work. No baby. No emergency.
@@ -89,7 +90,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **QUESTION CARD: Tired. Know you should sleep. What keeps you up?**
 &nbsp;&nbsp;🔎 "tired woman yawning in bed" · "man rubbing eyes at night"
 
-### 1 · There's no reason – that's the point (0:32)
+### 1 · It's procrastination – with bedtime (0:32)
 
 **L6** `0:30` Number one. There's no reason – and that's exactly what makes it a habit worth studying.
 &nbsp;&nbsp;🟨 **CARD: 1 · No reason to stay up – and you do anyway**
@@ -105,7 +106,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L9** `0:58` And it went with self-control in general. People who found it harder to stick to plans also put off bed more. Bedtime is just one more plan.
 &nbsp;&nbsp;🔎 "to do list crossed out" · "person writing plan in notebook"
 
-**L9b** `1:07` That's why online, people now call it "revenge bedtime procrastination." The idea took off on Chinese social media, among people working very long days.
+**L9b** `1:07` Online, people have a sharper name for it: "revenge bedtime procrastination." It started on Chinese social media.
 &nbsp;&nbsp;🔎 "office workers late night city" · "busy city commuters night"
 
 **L10** `1:16` Quick check. What time did you plan to sleep last night? And what time did you actually sleep? Hold on to that gap.  [RE-HOOK 1:20 – do-it-now]
@@ -116,28 +117,28 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 
 **L11** `1:26` Number two. Some people really are night owls. It's partly in your genes.
 &nbsp;&nbsp;🟨 **CARD: 2 · Some are wired late – a little**
-&nbsp;&nbsp;🔎 "owl at night" · "dna strand animation" · "man working happily at night"
+&nbsp;&nbsp;🔎 "owl at night" · "lab scientist pipette DNA sample" · "man working happily at night"
 
-**L12** `1:33` One study looked at the genes of almost seven hundred thousand people and found three hundred and fifty-one places linked to being a morning person.
+**L12** `1:33` One study looked at the genes of almost seven hundred thousand people and found three hundred and fifty-one places in our DNA linked to being a morning person.
 &nbsp;&nbsp;🟨 **NUMBER CARD: 697,828 people · 351 gene regions linked to "morning person"**
 &nbsp;&nbsp;🔎 "dna sample lab" · "scientist looking at data screen"
 
 **L13** `1:43` So yes – your body clock is partly yours from birth.
 &nbsp;&nbsp;🔎 "baby sleeping peacefully" · "sunrise over city"
 
-**L14** `1:47` But here's the size of it. Even the people with the most "morning" genes slept only about twenty-five minutes earlier than the people with the fewest.
+**L14** `1:47` But here's the size of it. Even the people carrying the most of these "morning" variants slept only about twenty-five minutes earlier than the people carrying the fewest.
 &nbsp;&nbsp;🟨 **DIAGRAM: most "morning" genes vs fewest → ≈ 25 min earlier sleep**
 &nbsp;&nbsp;🔎 "wrist watch close up" · "clock hands moving"
 
 **L15** `1:58` Twenty-five minutes. Not two hours.
 &nbsp;&nbsp;🔎 "clock at 2 am" · "phone clock late night"
 
-**L16** `2:01` So genes can nudge your night a little later. They don't explain the gap between the bedtime you planned and the one you got. That gap is something else.  [RE-HOOK 2:01 – twist]
+**L16** `2:01` So these genes nudge your night a little later. They don't explain the gap between the bedtime you planned and the one you got. That gap is something else.  [RE-HOOK 2:01 – twist]
 &nbsp;&nbsp;🔎 "person turning off bedside lamp" · "woman putting phone away"
 
 ### 3 · The night feels like yours (2:12)
 
-**L17** `2:12` Number three. For a lot of people, the night is the only time that feels like theirs.
+**L17** `2:12` Number three. This one doesn't come from a lab. It comes from the people who gave it a name. The night is the only time that feels like theirs.
 &nbsp;&nbsp;🟨 **CARD: 3 · The night feels like YOUR time**
 &nbsp;&nbsp;🔎 "woman relaxing alone at night with tea" · "man gaming at night happy"
 
@@ -167,7 +168,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L24** `3:08` The more often people binge-watched, the worse they said they slept – more tired, more trouble sleeping. Regular TV watching wasn't linked to that.
 &nbsp;&nbsp;🔎 "tired woman in morning coffee" · "man lying awake in bed"
 
-**L25** `3:18` The link ran through one thing: how switched on their mind was at bedtime. A story with a cliffhanger keeps you thinking – even after the screen goes dark.
+**L25** `3:18` The link ran through one thing: how switched on their mind was at bedtime. A story with a cliffhanger can keep you thinking – even after the screen goes dark.
 &nbsp;&nbsp;🟨 **DIAGRAM: binge-watching → mind still "on" at bedtime → worse sleep**
 &nbsp;&nbsp;🔎 "person lying in dark eyes open" · "woman thinking in bed at night"
 
@@ -187,8 +188,8 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **CARD: "If it's 11:00, then I stop and get ready for bed."**
 &nbsp;&nbsp;🔎 "clock showing 11 pm" · "person closing laptop at night"
 
-**L30** `4:06` In both experiments, the gap between their planned bedtime and their real one shrank – by about half an hour a night, compared with the other groups.
-&nbsp;&nbsp;🟨 **NUMBER CARD: gap shrank ≈ 30+ minutes a night**
+**L30** `4:06` In the first experiment, the gap between their planned bedtime and their real one shrank by about thirty-three minutes a night, versus fourteen for the other group. In the second, it ended up more than half an hour smaller than the other group's.
+&nbsp;&nbsp;🟨 **NUMBER CARD: Study 1: gap −33 min vs −14 · Study 2: ≈ 38 min smaller than control**
 &nbsp;&nbsp;🔎 "woman turning off light going to bed" · "man setting phone aside in bed"
 
 **L30b** `4:15` But here's the honest part. They didn't go to bed much earlier. The gap shrank mostly because they picked a bedtime they could actually keep.
@@ -200,16 +201,16 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **QUESTION CARD: What keeps you up? → recap 1–4**
 &nbsp;&nbsp;🔎 "night city lights from window"
 
-**L32** `4:28` A little bit of your genes. A night that feels like the only time that's yours. And "one more episode" that keeps your mind switched on. Together, they make the gap you noticed a minute ago.
+**L32** `4:28` No real reason – just a plan you keep putting off. A night that feels like the only time that's yours. And "one more episode" that keeps your mind switched on. Your genes can move your night a little later. But the gap you noticed a minute ago? That's the part a plan can change.
 &nbsp;&nbsp;🔎 "woman in bed with phone then putting it down" · "dark bedroom calm"
 
-**L33** `4:42` And a bedtime you won't keep doesn't really help. A bedtime you choose on purpose, with a plan for the moment you'd usually stay up, at least closes that gap.
+**L33** `4:42` The plan that helped wasn't "try harder." It was a bedtime people chose on purpose, and an if-then plan for the moment they'd usually stay up. It closed the gap – even though they didn't sleep longer.
 &nbsp;&nbsp;🔎 "person writing on sticky note" · "note on bedside table"
 
 ### One thing to try today (4:56)
 
-**L34** `4:52` One thing to try today, from those experiments. Pick a bedtime for tonight that you'll really keep. Then finish this sentence: "If it's that time, then I will…" – and put the plan where you'll see it.  [TRY TODAY]
-&nbsp;&nbsp;🟨 **CARD: Try today: a bedtime you'll keep + "If it's __, then I will __"**
+**L34** `4:52` One thing to try today, from those experiments. Pick a bedtime for tonight that you'll really keep. Name the one thing most likely to keep you up. Then finish this sentence: "If it's that time, then I will…" – and put it where you'll see it.  [TRY TODAY]
+&nbsp;&nbsp;🟨 **CARD: Try today: a bedtime you'll keep + your obstacle + "If it's __, then I will __"**
 &nbsp;&nbsp;🔎 "hand writing note at night" · "sticky note on phone"
 
 **L35** `5:05` Tell us in the comments: what's your gap – and what keeps you up?
@@ -221,7 +222,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 ---
 
 ## 5 · Description
-Why do some people always stay up late – even when they're exhausted? Four things research found, and the simple plan that closed the gap in two experiments.
+Why do some people always stay up late – even when they're exhausted? Four reasons it happens, and the simple plan that closed the gap in two experiments.
 
 Chapters: reset from the render.
 
