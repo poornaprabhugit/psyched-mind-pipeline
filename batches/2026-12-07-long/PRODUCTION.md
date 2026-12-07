@@ -4,9 +4,9 @@ All three scripts APPROVED by the user 7 Dec 22:12. Read this first when resumin
 
 | Video | Script | Job (search → render) | Air | Status |
 |---|---|---|---|---|
-| Tue 8 detox | script-tue08-detox.md | jobs/2026-12-07-long08d | Tue 8 Dec 18:00 Amsterdam | search DONE (results/2026-12-07-long08d-search) → next: cards + picks + render |
-| Thu 10 last minute | script-thu10-lastminute.md | jobs/2026-12-07-long09l | Thu 10 Dec 18:00 | search pushed 7 Dec 22:15 |
-| Sat 12 stay up late | script-sat12-staysup.md | jobs/2026-12-07-long10s | Sat 12 Dec 18:00 | search pushed 7 Dec 22:15 |
+| Tue 8 detox | script-tue08-detox.md | jobs/2026-12-07-long08d | Tue 8 Dec 18:00 Amsterdam | cards ✓ · picks ✓ (gap round ✓) · RENDER pushed 7 Dec ~22:50 (jobs/2026-12-07-long08dr) → next: review render |
+| Thu 10 last minute | script-thu10-lastminute.md | jobs/2026-12-07-long09l | Thu 10 Dec 18:00 | cards ✓ · picks ✓ · render job ready (batches/2026-12-07-long/render/long09l-render.json) → push to jobs/2026-12-07-long09lr after Tue render finishes |
+| Sat 12 stay up late | script-sat12-staysup.md | jobs/2026-12-07-long10s | Sat 12 Dec 18:00 | cards ✓ · picks ✓ · render job ready (batches/2026-12-07-long/render/long10s-render.json) → push to jobs/2026-12-07-long10sr after Thu render |
 
 ## Steps per video (same as long 07/08)
 1. Cards/diagrams: tools/diagrams_2026_12_07_<id>.py (copy the look of tools/diagrams_2026_12_08.py) → render mp4s → commit to assets/2026-12-07-<id>/ (repo:assets/... in render.json). Every 🟨 mark in the script = one card/diagram.
@@ -23,3 +23,4 @@ All three scripts APPROVED by the user 7 Dec 22:12. Read this first when resumin
 
 ## Log
 - 7 Dec 22:15 – Tue search done (10 sheets); Thu/Sat searches pushed; resume file written.
+- 7 Dec ~22:50 – all picks done (108 unique clips, deduped across the 3 videos). Tue render pushed. Jev clip check (batches/2026-12-07-long/render/jev-clips.md) still running – apply re-picks after, re-render only the affected chapter. Picks files: batches/2026-12-07-long/picks-<vid>.json; builder: tools/build_long_2026_12_07.py (needs the results branches' candidates JSON in /tmp – re-fetch results/2026-12-07-<vid>-search and -gap-search).
