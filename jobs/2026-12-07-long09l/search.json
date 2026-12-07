@@ -1,0 +1,388 @@
+{
+ "videos": [
+  {
+   "id": "long09l",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "label": "L1",
+     "text": "It's eleven at night. The deadline is tomorrow morning. And you're only starting now. Again.",
+     "queries": [
+      "student working late at night desk lamp",
+      "wall clock late night",
+      "tired man typing laptop night"
+     ]
+    },
+    {
+     "n": 2,
+     "label": "L2",
+     "text": "This is the psychology of people who always wait until the last minute – four things research found, and the one thing linked to doing it less.",
+     "queries": [
+      "calendar with deadline circled",
+      "sticky notes on monitor"
+     ]
+    },
+    {
+     "n": 3,
+     "label": "L3",
+     "text": "Maybe it's taxes. A report. Cleaning the kitchen. Calling someone back.",
+     "queries": [
+      "paperwork pile on desk",
+      "dirty dishes in sink",
+      "phone ringing on table"
+     ]
+    },
+    {
+     "n": 4,
+     "label": "L4",
+     "text": "Most people think it's a time problem. Or a laziness problem.",
+     "queries": [
+      "person lying on couch with phone",
+      "man yawning on sofa"
+     ]
+    },
+    {
+     "n": 5,
+     "label": "L5",
+     "text": "But the research says it's mostly not about laziness. So what are they actually doing?",
+     "queries": [
+      "woman thinking at desk",
+      "man staring at laptop not typing"
+     ]
+    },
+    {
+     "n": 6,
+     "label": "L6",
+     "text": "Number one. Putting things off is mostly about how you feel – not about your schedule.",
+     "queries": [
+      "frustrated woman at laptop",
+      "man rubbing forehead at desk"
+     ]
+    },
+    {
+     "n": 7,
+     "label": "L7",
+     "text": "Two researchers who've studied this for years describe it as short-term mood repair.",
+     "queries": [
+      "person closing laptop and leaving",
+      "woman pushing papers away"
+     ]
+    },
+    {
+     "n": 8,
+     "label": "L8",
+     "text": "The task makes you feel something unpleasant. Bored. Unsure. A little afraid you'll do it badly.",
+     "queries": [
+      "bored student looking at book",
+      "anxious woman biting nails",
+      "man unsure looking at screen"
+     ]
+    },
+    {
+     "n": 9,
+     "label": "L9",
+     "text": "So you do something else – something that feels better right now. A video. A snack. Tidying a drawer.",
+     "queries": [
+      "hand reaching for snack bowl",
+      "woman watching video on phone smiling",
+      "person organizing drawer"
+     ]
+    },
+    {
+     "n": 10,
+     "label": "L10",
+     "text": "It's not that you don't care. You care – and that's exactly what makes the task feel heavy.",
+     "queries": [
+      "worried man looking at document",
+      "woman sighing at desk"
+     ]
+    },
+    {
+     "n": 11,
+     "label": "L10b",
+     "text": "Researchers have a name for it: giving in to feel good.",
+     "queries": [
+      "person relaxing on sofa with tv remote"
+     ]
+    },
+    {
+     "n": 12,
+     "label": "L10c",
+     "text": "The snack is right here. The good feeling of being done is days away.",
+     "queries": [
+      "hand picking cookie from plate",
+      "calendar far away blurred"
+     ]
+    },
+    {
+     "n": 13,
+     "label": "L11",
+     "text": "Try this. Think of one thing you're putting off right now. Just name it in your head. Got it? Hold on to that.",
+     "queries": [
+      "woman closing eyes thinking",
+      "man looking out window thoughtful"
+     ]
+    },
+    {
+     "n": 14,
+     "label": "L12",
+     "text": "Number two. Here's the uncomfortable part: putting it off does make you feel better. For a while.",
+     "queries": [
+      "woman smiling relaxed on couch",
+      "man laughing at phone"
+     ]
+    },
+    {
+     "n": 15,
+     "label": "L13",
+     "text": "The bad feeling from the task goes quiet. The video is fun. Your mood goes up.",
+     "queries": [
+      "person watching funny video",
+      "friends laughing on sofa"
+     ]
+    },
+    {
+     "n": 16,
+     "label": "L14",
+     "text": "That's why it keeps happening. Over time, the habit can stick: when this task shows up, doing something else helps.",
+     "queries": [
+      "opening fridge at night",
+      "scrolling phone in bed"
+     ]
+    },
+    {
+     "n": 17,
+     "label": "L15",
+     "text": "The problem is who pays for it. Not you, right now. The future you – the one at eleven at night.",
+     "queries": [
+      "student stressed late at night",
+      "man rubbing eyes at computer night"
+     ]
+    },
+    {
+     "n": 18,
+     "label": "L16",
+     "text": "So does that trade actually cost anything? Two researchers followed students through a whole semester to find out.",
+     "queries": [
+      "university lecture hall students",
+      "students walking on campus autumn"
+     ]
+    },
+    {
+     "n": 19,
+     "label": "L17",
+     "text": "Early on, they measured who tended to put things off. Then they tracked stress, health, and grades.",
+     "queries": [
+      "student filling out questionnaire",
+      "clipboard survey close up"
+     ]
+    },
+    {
+     "n": 20,
+     "label": "L18",
+     "text": "Number three. Early in the semester, the procrastinators were feeling better.",
+     "queries": [
+      "happy students in park",
+      "young people relaxing outdoors"
+     ]
+    },
+    {
+     "n": 21,
+     "label": "L19",
+     "text": "They reported less stress than the students who got started early. And fewer symptoms of illness.",
+     "queries": [
+      "student relaxed listening to music",
+      "smiling young woman outdoors"
+     ]
+    },
+    {
+     "n": 22,
+     "label": "L20",
+     "text": "Meanwhile, the early starters were already a bit stressed – they were working.",
+     "queries": [
+      "student studying in library focused",
+      "woman taking notes at desk"
+     ]
+    },
+    {
+     "n": 23,
+     "label": "L21",
+     "text": "So for a few weeks, waiting looked like the smart choice.",
+     "queries": [
+      "man lying in hammock",
+      "friends at cafe laughing"
+     ]
+    },
+    {
+     "n": 24,
+     "label": "L22",
+     "text": "If you've ever told yourself \"I work better under pressure,\" this is the part that feels true.",
+     "queries": [
+      "man confident shrugging",
+      "person typing fast at keyboard"
+     ]
+    },
+    {
+     "n": 25,
+     "label": "L23",
+     "text": "But the study didn't stop there. The researchers kept measuring – all the way to the end of the semester.",
+     "queries": [
+      "calendar pages flipping",
+      "autumn leaves falling campus"
+     ]
+    },
+    {
+     "n": 26,
+     "label": "L24",
+     "text": "Number four. Then the bill arrives.",
+     "queries": [
+      "stressed student with books",
+      "clock ticking close up"
+     ]
+    },
+    {
+     "n": 27,
+     "label": "L25",
+     "text": "By the end of the semester, the procrastinators reported more stress and more signs of being sick – and more trips to the campus health center.",
+     "queries": [
+      "student coughing at desk",
+      "tired woman holding head",
+      "clinic waiting room"
+     ]
+    },
+    {
+     "n": 28,
+     "label": "L26",
+     "text": "Their grades were lower too. Overall, they came out worse than the people who started early.",
+     "queries": [
+      "exam paper with grade",
+      "disappointed student looking at paper"
+     ]
+    },
+    {
+     "n": 29,
+     "label": "L27",
+     "text": "The good feeling came first. The cost came later – and it was bigger. This study can't show that waiting caused it. But the pattern is hard to ignore.",
+     "queries": [
+      "man sitting alone thinking at night",
+      "rain on window"
+     ]
+    },
+    {
+     "n": 30,
+     "label": "L27b",
+     "text": "Quick thing: if this is useful, tap subscribe. Every week we take one everyday habit and check it against the research. And a like helps more people find it.",
+     "queries": [
+      "young woman smiling at phone",
+      "hand tapping phone screen"
+     ]
+    },
+    {
+     "n": 31,
+     "label": "L28",
+     "text": "So if it's about mood, what helps people do it less? Not the thing most of us try first.",
+     "queries": [
+      "woman frustrated with herself",
+      "man shaking head at himself"
+     ]
+    },
+    {
+     "n": 32,
+     "label": "L29",
+     "text": "Most of us get angry at ourselves. \"Why do I always do this?\" We think being hard on ourselves will fix it.",
+     "queries": [
+      "man angry at himself",
+      "woman covering face with hands"
+     ]
+    },
+    {
+     "n": 33,
+     "label": "L30",
+     "text": "Another team followed a hundred and nineteen students through two rounds of exams.",
+     "queries": [
+      "students taking exam in hall",
+      "exam desk with pencil"
+     ]
+    },
+    {
+     "n": 34,
+     "label": "L31",
+     "text": "Before the first exam, many put off studying. The researchers asked how much each student had forgiven themselves for it.",
+     "queries": [
+      "student looking at notes worried",
+      "girl reading notes in library"
+     ]
+    },
+    {
+     "n": 35,
+     "label": "L32",
+     "text": "Among the students who had put things off the most, the ones who forgave themselves put off studying less before the second exam.",
+     "queries": [
+      "student studying early morning",
+      "focused woman studying at desk"
+     ]
+    },
+    {
+     "n": 36,
+     "label": "L32b",
+     "text": "This was a link, not an experiment. But it fits number one. If the task feels bad, adding guilt makes it feel worse. And a task that feels worse is easier to put off.",
+     "queries": [
+      "person sighing and starting work",
+      "woman opening laptop to work"
+     ]
+    },
+    {
+     "n": 37,
+     "label": "L33",
+     "text": "So why do so many of us keep waiting until the last minute, even when it makes things worse?",
+     "queries": [
+      "clock at midnight"
+     ]
+    },
+    {
+     "n": 38,
+     "label": "L34",
+     "text": "Because it works – for the next hour. It fixes a bad mood right now, and sends the bill to the person you'll be later.",
+     "queries": [
+      "person on couch smiling then frowning",
+      "night city lights"
+     ]
+    },
+    {
+     "n": 39,
+     "label": "L35",
+     "text": "That task you named a minute ago? It's probably not hard because you're lazy. It's hard because of how it makes you feel. That's the part to work on.",
+     "queries": [
+      "woman deep breath at desk",
+      "man calm opening notebook"
+     ]
+    },
+    {
+     "n": 40,
+     "label": "L36",
+     "text": "One thing to try today, based on that last study. Think of the last time you put something off. Admit it, then let it go: \"I put it off. I forgive myself. I'll do better next time.\"",
+     "queries": [
+      "person opening laptop smiling",
+      "hand opening notebook"
+     ]
+    },
+    {
+     "n": 41,
+     "label": "L37",
+     "text": "The study didn't test this as an exercise. It found that students who forgave themselves for putting off the first exam tended to put things off less before the next one. Tell us in the comments what you've been putting off. And send this to the friend who always does everything at the last minute.",
+     "queries": [
+      "student smiling studying",
+      "people writing in notebook"
+     ]
+    },
+    {
+     "n": 42,
+     "label": "L38",
+     "text": "And if you've ever tried a \"dopamine detox\" to stop putting things off, watch this one next.",
+     "queries": []
+    }
+   ]
+  }
+ ]
+}
