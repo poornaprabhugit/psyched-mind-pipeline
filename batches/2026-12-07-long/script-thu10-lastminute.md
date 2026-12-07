@@ -2,11 +2,11 @@
 
 **Proven format:** "Psychology of People Who [everyday behavior]" – Sleep With the TV On 1,740,851 views on a 14,200-sub channel (123×), Keep Their House Clean 515,783 on 5,200 (99×) and 1,541,198 on 37,500 (41×), Always Stay Up Late 767,715 on 56,000 (14×) – research/ideamine-2026-12-07.json. **First test of this format on our channel.** Same format idea; our own studies, story and packaging; nothing copied.
 **Why this slot:** user, 7 Dec 21:38–21:42 ("try new forms Tue/Thu/Sat… test learnings ASAP"). The rendered long 09 ("How to Break a Bad Habit (It's Not Willpower)") moves to Thu 17 Dec.
-**Status: SCRIPT ONLY – waiting for approval.**
+**Status: SCRIPT ONLY – waiting for approval.** Fresh review 7 Dec: FIX → all 6 required fixes + 4 suggestions applied.
 
 **Learnings tested:** proven format · ~20 title variants first · promise ≤ 10 s · re-hook ≤ 30 s · numbered list of 4 (lists < 10, our long 04 list = best retention) · re-hooks every 60–90 s · try-today ending.
 
-**Studies (all new to the channel):** Tice & Baumeister 1997 (Psychological Science), Sirois & Pychyl 2013 (review), Wohl, Pychyl & Bennett 2010 (Personality and Individual Differences). **Left out on purpose:** Ariely & Wertenbroch 2002 deadlines – its Study 2 failed a replication (Psychological Science, 15 Jul 2026). One-line refer-back: long 05 (dopamine = wanting).
+**Studies (all new to the channel):** Tice & Baumeister 1997 (Psychological Science), Sirois & Pychyl 2013 (review), Wohl, Pychyl & Bennett 2010 (Personality and Individual Differences). **Left out on purpose:** Ariely & Wertenbroch 2002 deadlines – its Study 2 failed a replication (Psychological Science, 15 Jul 2026). No dopamine refer-back (long 08 now airs after this video).
 **Safety:** research findings only; no medical advice; Tice/Wohl are correlational → no causal wording ("went with", "were linked to"); illness = self-reported symptoms and infirmary visits, as measured.
 
 ---
@@ -42,7 +42,7 @@
 - **A – the clock:** a student at a desk late at night, lamp on, wall clock at 11:58, laptop open, face tense. Text: **"NOT LAZY."**
 - **B – the couch:** a relaxed person on a couch with snacks, a calendar on the wall behind with tomorrow's date circled in red. Text: **"FEELS GOOD… FOR NOW"**.
 
-**Open question (asked 0:24, answered 4:30–4:56):** *If waiting until the last minute makes things worse, why do so many of us keep doing it?*
+**Open question (asked 0:24 as "so what are they actually doing?", restated 4:30, answered 4:36–4:56):** *If waiting until the last minute makes things worse, why do so many of us keep doing it?*
 
 **Length:** 787 words ≈ 5.0 min at ~157 wpm.
 
@@ -63,7 +63,7 @@ Gaps after the opening: 24 → 62 → 58 → 39 → 33 → 54 → 26 s – none 
 0:00 People who always wait until the last minute
 0:32 1 · They're not lazy – they're fixing a mood
 1:26 2 · Right now, it really works
-2:24 3 · Early on, they're doing better
+2:24 3 · Early on, they feel better
 3:03 4 · Then the bill arrives
 3:43 What helps: forgiving yourself
 4:30 The answer
@@ -87,7 +87,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L4** `0:19` Most people think it's a time problem. Or a laziness problem.
 &nbsp;&nbsp;🔎 "person lying on couch with phone" · "man yawning on sofa"
 
-**L5** `0:24` But the research points somewhere else. These people aren't lazy. So what are they actually doing?  [RE-HOOK 0:24 – question]
+**L5** `0:24` But the research says it's mostly not about laziness. So what are they actually doing?  [RE-HOOK 0:24 – question]
 &nbsp;&nbsp;🔎 "woman thinking at desk" · "man staring at laptop not typing"
 
 ### 1 · They're not lazy – they're fixing a mood (0:32)
@@ -108,12 +108,12 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L10** `1:00` It's not that you don't care. You care – and that's exactly what makes the task feel heavy.
 &nbsp;&nbsp;🔎 "worried man looking at document" · "woman sighing at desk"
 
-**L10b** `1:07` Researchers sum it up in four words: we give in to feel good.
-&nbsp;&nbsp;🟨 **CARD: "we give in to feel good"** (Tice & Bratslavsky 2000, as quoted by Sirois & Pychyl)
+**L10b** `1:07` Researchers have a name for it: giving in to feel good.
+&nbsp;&nbsp;🟨 **CARD: "GIVING IN TO FEEL GOOD"** (Tice & Bratslavsky 2000)
 &nbsp;&nbsp;🔎 "person relaxing on sofa with tv remote"
 
-**L10c** `1:13` And remember from our dopamine video: the pull of wanting is strongest for what's close. The snack is here. The deadline is far away.
-&nbsp;&nbsp;🟨 **DIAGRAM: "NOW: snack, video" big & close · "LATER: deadline" small & far**
+**L10c** `1:13` The snack is right here. The good feeling of being done is days away.
+&nbsp;&nbsp;🟨 **DIAGRAM: "NOW: snack" big & close · "LATER: done" small & far**
 &nbsp;&nbsp;🔎 "hand picking cookie from plate" · "calendar far away blurred"
 
 ### 2 · Right now, it really works (1:26)
@@ -128,7 +128,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L13** `1:44` The bad feeling from the task goes quiet. The video is fun. Your mood goes up.
 &nbsp;&nbsp;🔎 "person watching funny video" · "friends laughing on sofa"
 
-**L14** `1:50` That's why it keeps happening. Your brain learns: when this task shows up, doing something else helps.
+**L14** `1:50` That's why it keeps happening. Over time, the habit can stick: when this task shows up, doing something else helps.
 &nbsp;&nbsp;🔎 "opening fridge at night" · "scrolling phone in bed"
 
 **L15** `1:58` The problem is who pays for it. Not you, right now. The future you – the one at eleven at night.
@@ -142,13 +142,13 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **CARD: STUDY · students followed for a semester · stress, health, grades**
 &nbsp;&nbsp;🔎 "student filling out questionnaire" · "clipboard survey close up"
 
-### 3 · Early on, they're doing better (2:24)
+### 3 · Early on, they feel better (2:24)
 
-**L18** `2:24` Number three. Early in the semester, the procrastinators were doing better.  [RE-HOOK 2:24 – twist]
+**L18** `2:24` Number three. Early in the semester, the procrastinators were feeling better.  [RE-HOOK 2:24 – twist]
 &nbsp;&nbsp;🟨 **CARD: 3 · Early on, they feel BETTER**
 &nbsp;&nbsp;🔎 "happy students in park" · "young people relaxing outdoors"
 
-**L19** `2:30` They reported less stress than the students who got started early. And fewer signs of feeling sick.
+**L19** `2:30` They reported less stress than the students who got started early. And fewer symptoms of illness.
 &nbsp;&nbsp;🔎 "student relaxed listening to music" · "smiling young woman outdoors"
 
 **L20** `2:37` Meanwhile, the early starters were already a bit stressed – they were working.
@@ -176,7 +176,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🟨 **DIAGRAM: two lines over the semester – procrastinators start lower in stress, end higher**
 &nbsp;&nbsp;🔎 "exam paper with grade" · "disappointed student looking at paper"
 
-**L27** `3:25` The good feeling came first. The cost came later – and it was bigger. This study can't say waiting caused all of it. But the pattern is hard to ignore.
+**L27** `3:25` The good feeling came first. The cost came later – and it was bigger. This study can't show that waiting caused it. But the pattern is hard to ignore.
 &nbsp;&nbsp;🔎 "man sitting alone thinking at night" · "rain on window"
 
 **L28** `3:36` So if it's about mood, what helps people do it less? Not the thing most of us try first.  [RE-HOOK 3:36 – question]
@@ -195,7 +195,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🔎 "student looking at notes worried" · "girl reading notes in library"
 
 **L32** `4:06` Among the students who had put things off the most, the ones who forgave themselves put off studying less before the second exam.
-&nbsp;&nbsp;🟨 **CARD: more self-forgiveness → less putting off next time (among the biggest procrastinators)**
+&nbsp;&nbsp;🟨 **CARD: more self-forgiveness went with less putting off next time (among the biggest procrastinators)**
 &nbsp;&nbsp;🔎 "student studying early morning" · "focused woman studying at desk"
 
 **L32b** `4:17` This was a link, not an experiment. But it fits number one. If the task feels bad, adding guilt makes it feel worse. And a task that feels worse is easier to put off.
@@ -216,14 +216,14 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 
 ### One thing to try today (4:56)
 
-**L36** `4:56` One thing to try today, from the last study. Think of the last time you put something off. Tell yourself, "I put it off. That's okay. I'll start now." Then open it – just for a few minutes.  [TRY TODAY]
-&nbsp;&nbsp;🟨 **CARD: Try today: forgive the last delay → open the task**
+**L36** `4:56` One thing to try today, based on that last study. Think of the last time you put something off. Admit it, then let it go: "I put it off. I forgive myself. I'll do better next time."  [TRY TODAY]
+&nbsp;&nbsp;🟨 **CARD: Try today: admit the last delay → forgive it**
 &nbsp;&nbsp;🔎 "person opening laptop smiling" · "hand opening notebook"
 
-**L37** `5:08` In that study, students who were kinder to themselves after the first exam tended to put things off less before the next one. Tell us in the comments what you've been putting off.
+**L37** `5:08` The study didn't test this as an exercise. It found that students who forgave themselves for putting off the first exam tended to put things off less before the next one. Tell us in the comments what you've been putting off.
 &nbsp;&nbsp;🔎 "student smiling studying" · "people writing in notebook"
 
-**L38** `5:17` And if you want to know why breaking a habit isn't about willpower, watch this one next.
+**L38** `5:17` And if you've ever tried a "dopamine detox" to stop putting things off, watch this one next.
 &nbsp;&nbsp;🟨 **END SCREEN (last ~8 s): Like · Share · Subscribe + next video**
 
 ---
@@ -234,7 +234,7 @@ Why do some people always wait until the last minute? Research says it's not laz
 0:00 People who always wait until the last minute
 0:32 1 · They're not lazy – they're fixing a mood
 1:26 2 · Right now, it really works
-2:24 3 · Early on, they're doing better
+2:24 3 · Early on, they feel better
 3:03 4 · Then the bill arrives
 3:43 What helps: forgiving yourself
 4:30 The answer
