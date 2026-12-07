@@ -2,7 +2,7 @@
 
 **Proven idea:** "100 hour dopamine detox" videos – 486,541 views on a 13,300-sub channel (37×) and 490,604 on 13,800 (36×); "Dopamine Menu" 338,188 on 12,400 (27×) – research/ideamine-2026-12-07.json. Same viewer question, our own studies, story and packaging; nothing copied.
 **Why this slot:** user, 7 Dec 21:38–21:42: "try new forms for this Tuesday, Thursday and Saturday… test any learnings ASAP". **Fallback:** the rendered long 08 ("Why You Speed Up When You're Almost Done") stays scheduled until this one is approved, rendered and reviewed by ~15:00 Tue; if not, long 08 airs and this moves to Sun 13 Dec 18:00. Long 08 → Tue 15 otherwise.
-**Status: SCRIPT ONLY – waiting for approval.**
+**Status: SCRIPT ONLY – waiting for approval.** Fresh review 7 Dec: FIX → all 9 required fixes applied (overclaims, misquote, try-today framing), plus voice rule (no years/universities in VO) and title 1b.
 
 **New learnings tested here (playbook 7 Dec):** proven idea · ~20 title variants first · promise ≤ 10 s · first re-hook ≤ 30 s · numbered structure ("3 studies") · re-hooks every 60–90 s · try-today ending.
 
@@ -17,7 +17,8 @@
 **Promise:** you'll find out whether a "dopamine detox" actually works – what's wrong with the idea, and the one part of it that research says does help.
 
 **Title variants (20, written fast – rubric: search words · curiosity/contrast · deliverable · ≤ 60 chars · no fear words)**
-1. Does a Dopamine Detox Actually Work? (What Research Says) – 54 · **RECOMMENDED** (exact search phrase + our fact-check angle)
+1. Does a Dopamine Detox Actually Work? (What Research Says) – 57
+1b. Does a Dopamine Detox Actually Work? (3 Studies) – 48 · **RECOMMENDED** (exact search phrase + list number, matches the "3 studies" card; reviewer 7 Dec)
 2. Dopamine Detox: What Actually Happens to Your Brain – 50
 3. I Checked the Science of Dopamine Detox – 39 (we never "tried" it – "I" voice off-brand) ✗
 4. Dopamine Detox Doesn't Work Like You Think – 43 · option B
@@ -37,7 +38,7 @@
 18. Does Quitting Your Phone Reset Your Brain? – 42
 19. What Happens When People Quit Facebook for a Month – 51 (study-led, loses the search word)
 20. Dopamine Detox Works – Just Not the Way You Think – 49
-**Pick for Test & compare (title):** #1 vs #20.
+**Pick for Test & compare (title):** #1b vs #20.
 
 **Thumbnails (Test & compare, real-photo look, ≤ 4 words, adds to the title)**
 - **A – the drawer:** a hand sliding a phone into a kitchen drawer, warm light. Text: **"DOESN'T RESET IT"**.
@@ -45,7 +46,7 @@
 
 **Open question (asked 0:04, answered 4:56–5:28):** *Does a dopamine detox actually work – and if the name is wrong, why do some people still feel better after?*
 
-**Length:** 851 words ≈ 5:25 at ~157 wpm (≈ 5:40 rendered). One story: one Saturday with the phone in a drawer, followed through three studies to one answer and one thing to try today.
+**Length:** 857 words ≈ 5:28 at ~157 wpm (timestamps reset from the voice track). One story: one Saturday with the phone in a drawer, followed through three studies to one answer and one thing to try today.
 
 ## 2 · Re-hook check
 | Mark | Time | Type | Paid off at |
@@ -96,7 +97,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 
 ### 1 · The name is wrong (0:30)
 
-**L7** `0:30` In 2019, a California psychologist wrote a post called "Dopamine Fasting 2.0."
+**L7** `0:30` A few years ago, a psychologist in California wrote a post called "Dopamine Fasting 2.0."
 &nbsp;&nbsp;🔎 "man typing on laptop in office" · "hands typing keyboard close up"
 &nbsp;&nbsp;🟨 **CARD: 2019 · "Dopamine Fasting 2.0"**
 
@@ -110,7 +111,7 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🔎 "water tank filling" · "glass being filled with water close up" · "sunrise city timelapse"
 &nbsp;&nbsp;🟨 **DIAGRAM: tank (✗) vs steady signal line (✓)**
 
-**L11** `0:56` As a Harvard doctor put it, sitting in a quiet room isn't actually lowering your dopamine.
+**L11** `0:56` One medical article put it plainly: the dopamine fast has "very little to do with either fasting or dopamine."
 &nbsp;&nbsp;🔎 "empty quiet room with chair" · "person sitting alone in quiet room"
 &nbsp;&nbsp;🟨 **CARD: Harvard Health, 2020 – "very little to do with either fasting or dopamine"** (exact, 9 words)
 
@@ -150,12 +151,12 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L20** `2:16` And that's what a strict dopamine detox runs into. It isn't resetting anything. It's asking you to sit with that itch – for hours.
 &nbsp;&nbsp;🔎 "bored man lying on bed staring at ceiling" · "woman sitting alone bored at home"
 
-**L21** `2:27` No wonder so many people quit by lunch. So the strict version is miserable. But what happens when people take away just one app – for a few weeks?  [RE-HOOK 2:41 – twist]
+**L21** `2:27` So the strict version is hard. But what happens when people take away just one app – for a few weeks?  [RE-HOOK 2:41 – twist]
 &nbsp;&nbsp;🔎 "woman deleting app on phone" · "finger holding app icon on phone screen"
 
 ### 3 · A month without one app (2:48)
 
-**L22** `2:48` Study two. Before the 2018 US elections, researchers paid people to switch off Facebook for four weeks.
+**L22** `2:48` Study two. Before a US election, researchers paid people to switch off Facebook for four weeks.
 &nbsp;&nbsp;🔎 "person logging out on laptop" · "laptop closing" · "american flag street"
 &nbsp;&nbsp;🟨 **CARD: STUDY 2 · 4 weeks without Facebook · random groups**
 
@@ -173,14 +174,14 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 &nbsp;&nbsp;🔎 "woman smiling looking out window" · "man relaxed on balcony"
 &nbsp;&nbsp;🟨 **CARD: well-being: small rise**
 
-**L27** `3:23` Here's the part nobody expects. After the four weeks were over, they could go back. And they did. But less.
+**L27** `3:23` Here's the surprising part. After the four weeks were over, they could go back. And they did. But less.
 &nbsp;&nbsp;🔎 "man opens app on phone" · "phone unlock close up"
 
 **L28** `3:32` In the weeks after, they still used Facebook on their phones about twelve minutes a day less than the other group.
 &nbsp;&nbsp;🟨 **DIAGRAM: daily use, before → break → after (lower line after)**
 &nbsp;&nbsp;🔎 "phone screen time settings" · "calendar pages turning"
 
-**L29** `3:41` The break didn't reset anyone's brain. More likely, it interrupted a routine – and part of that routine stayed gone.
+**L29** `3:41` The study didn't measure brains. But it suggests the break interrupted a routine – and part of that routine stayed gone.
 &nbsp;&nbsp;🔎 "morning routine coffee no phone" · "man reading newspaper at breakfast"
 
 **L30** `3:50` But four weeks off is a lot. Do you really need to quit completely?  [RE-HOOK 3:56 – question]
@@ -188,24 +189,24 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 
 ### 4 · Ten minutes a day (4:02)
 
-**L31** `4:02` Study three. A hundred and forty-three college students. For three weeks, half of them got a limit: ten minutes a day on each of three apps.
+**L31** `4:02` Study three. A hundred and forty-three college students. For three weeks, one group got a limit: ten minutes a day on each of three apps.
 &nbsp;&nbsp;🔎 "college students on campus" · "student using phone in library"
 &nbsp;&nbsp;🟨 **CARD: STUDY 3 · 143 students · 10 min per app per day · 3 weeks**
 
-**L32** `4:13` The other half used their phones as normal. Both groups sent screenshots of their screen time every week.
+**L32** `4:13` The other group used their phones as normal. Both groups sent screenshots of their screen time every week.
 &nbsp;&nbsp;🔎 "phone screenshot close up" · "student checking phone screen"
 
-**L33** `4:20` The limited group felt less lonely. And on the mood scales, they felt less down than the other group.
+**L33** `4:20` The limited group felt less lonely. And their depression scores dropped more than the other group's.
 &nbsp;&nbsp;🔎 "friends laughing together outdoors" · "young woman smiling on campus"
 &nbsp;&nbsp;🟨 **CARD: limited group: less lonely, less down**
 
 **L34** `4:29` No drawer. No hundred hours. Just ten minutes per app.
 &nbsp;&nbsp;🔎 "kitchen timer close up" · "phone timer screen"
 
-**L35** `4:36` And here's the twist. Even the group that changed nothing felt less anxious, and less afraid of missing out.  [RE-HOOK 4:36 – twist]
+**L35** `4:36` And here's the twist. Even the group that changed nothing felt less anxious, and less afraid of missing out, than when they started.  [RE-HOOK 4:36 – twist]
 &nbsp;&nbsp;🔎 "woman relieved exhaling" · "man calm sitting by window"
 
-**L36** `4:44` The researchers think just checking their screen time every week may have helped. Seeing it was enough to change something.
+**L36** `4:44` The researchers think just checking their screen time every week may have helped.
 &nbsp;&nbsp;🔎 "phone screen time report" · "person looking at phone surprised"
 
 ### The answer (4:52)
@@ -217,11 +218,11 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 **L38** `4:56` The dopamine part – no. You can't drain it or reset it by sitting in a quiet room. And sitting with nothing is so hard that some people would rather take a shock.
 &nbsp;&nbsp;🔎 "empty room chair" · "person sitting alone"
 
-**L39** `5:06` The break part – yes, it can help. In these studies, less of one app gave people back time, a little more time with others, and a smaller habit afterward.
+**L39** `5:06` The break part – yes, it can help. In these studies, less social media gave people back time, more time offline with others, and a smaller habit afterward.
 &nbsp;&nbsp;🔎 "friends walking together outdoors" · "family playing board game"
 &nbsp;&nbsp;🟨 **DIAGRAM: "dopamine reset ✗ · less of one app ✓"**
 
-**L40** `5:14` That itch you felt when you put your phone down? A strict detox fights it all day. A small limit just makes it quieter – one app at a time.
+**L40** `5:14` That itch you felt when you put your phone down? A strict detox fights it all day. These studies point to something smaller.
 &nbsp;&nbsp;🔎 "phone face down on table" · "hand moves away from phone"
 
 **L41** `5:24` It's not a reset. It's a smaller routine.
@@ -229,18 +230,18 @@ Legend: **L#** · `m:ss` · 🔎 Pixabay queries · 🟨 our on-screen layer.
 
 ### One thing to try today (5:34)
 
-**L42** `5:34` One thing to try today, from the third study. Pick the one app you open most. Give it ten minutes today – and check your screen time tonight.  [TRY TODAY]
+**L42** `5:34` One thing to try today, from the third study. Students there kept each social app to ten minutes a day. For a small version, pick the app you open most, keep it to ten minutes today – and check your screen time tonight.  [TRY TODAY]
 &nbsp;&nbsp;🔎 "phone app icons close up" · "woman checking phone at night in bed"
 &nbsp;&nbsp;🟨 **CARD: Try today: 1 app · 10 minutes · check tonight**
 
-**L43** `5:44` The students who did that for three weeks felt less lonely. Tell us in the comments what you notice after one day.
+**L43** `5:44` In the study, three weeks of limits went with less loneliness – and just checking screen time went with less anxiety. Tell us in the comments what you notice after one day.
 &nbsp;&nbsp;🔎 "young man smiling at phone" · "people talking at cafe"
 
 **L44** `5:51` And if you want to know why some habits stick for months, the next video is right here.
 &nbsp;&nbsp;🔎 "person walking into sunset" 
 &nbsp;&nbsp;🟨 **END SCREEN (last ~8 s): Like · Share · Subscribe + next video (long 06 habit) **
 
-_Word count (voiceover only): 851._
+_Word count (voiceover only): 857._
 
 ---
 
