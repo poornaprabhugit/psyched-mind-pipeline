@@ -1,0 +1,11 @@
+{
+ "video_queries": ["how to grow on youtube", "how to get your first 1000 subscribers", "youtube algorithm explained", "youtube shorts strategy", "how to get more views on youtube"],
+ "regions": ["US"],
+ "video_duration": "any",
+ "published_after": "2025-01-01T00:00:00Z",
+ "top_results": 25,
+ "handles": ["PaddyGalloway", "vidIQ", "ThinkMediaTV", "FilmBooth", "ColinandSamir", "aliabdaal", "NickNimmin", "jennyhoyos", "ShaneHummus", "CreatorInsider", "YouTubeCreators", "TubeBuddy", "SunnyLenarduzzi", "robertoblake", "ChannelMakers", "TheFutur"],
+ "min_subs": 50000,
+ "max_channels": 10,
+ "uploads": 200
+}

@@ -1,0 +1,14 @@
+{
+ "video_queries": [],
+ "idea_queries": ["dopamine", "how to break a bad habit", "why you procrastinate", "psychology of habits"],
+ "regions": ["US", "IN", "GB"],
+ "idea_duration": "medium",
+ "idea_published_after": "2025-12-01T00:00:00Z",
+ "idea_ratio": 5,
+ "idea_min_subs": 1000,
+ "idea_max_subs": 100000,
+ "handles": [],
+ "min_subs": 100000,
+ "max_channels": 0,
+ "uploads": 0
+}
