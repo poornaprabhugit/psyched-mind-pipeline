@@ -1,0 +1,162 @@
+{
+ "videos": [
+  {
+   "id": "G09l",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "It's eleven at night. The deadline is tomorrow morning.",
+     "queries": [
+      "student studying at night",
+      "desk lamp night laptop",
+      "tired student night"
+     ]
+    },
+    {
+     "n": 101,
+     "text": "It's eleven at night. The deadline is tomorrow morning. (photos)",
+     "queries": [
+      "student studying at night",
+      "desk lamp night laptop",
+      "tired student night"
+     ],
+     "photos": true
+    },
+    {
+     "n": 7,
+     "text": "Short-term mood repair.",
+     "queries": [
+      "woman closing laptop",
+      "person leaving desk",
+      "woman pushing laptop away"
+     ]
+    },
+    {
+     "n": 107,
+     "text": "Short-term mood repair. (photos)",
+     "queries": [
+      "woman closing laptop",
+      "person leaving desk",
+      "woman pushing laptop away"
+     ],
+     "photos": true
+    },
+    {
+     "n": 9,
+     "text": "A video. A snack. Tidying a drawer.",
+     "queries": [
+      "eating snack",
+      "hand taking cookie",
+      "organizing drawer"
+     ]
+    },
+    {
+     "n": 109,
+     "text": "A video. A snack. Tidying a drawer. (photos)",
+     "queries": [
+      "eating snack",
+      "hand taking cookie",
+      "organizing drawer"
+     ],
+     "photos": true
+    },
+    {
+     "n": 10,
+     "text": "You care \u2013 and that's exactly what makes the task feel heavy.",
+     "queries": [
+      "worried man desk",
+      "stressed woman paperwork",
+      "man reading document worried"
+     ]
+    },
+    {
+     "n": 110,
+     "text": "You care \u2013 and that's exactly what makes the task feel heavy. (photos)",
+     "queries": [
+      "worried man desk",
+      "stressed woman paperwork",
+      "man reading document worried"
+     ],
+     "photos": true
+    },
+    {
+     "n": 15,
+     "text": "The bad feeling goes quiet. The video is fun. Your mood goes up.",
+     "queries": [
+      "friends laughing sofa",
+      "woman laughing phone",
+      "watching funny video"
+     ]
+    },
+    {
+     "n": 115,
+     "text": "The bad feeling goes quiet. The video is fun. Your mood goes up. (photos)",
+     "queries": [
+      "friends laughing sofa",
+      "woman laughing phone",
+      "watching funny video"
+     ],
+     "photos": true
+    },
+    {
+     "n": 16,
+     "text": "Over time, the habit can stick.",
+     "queries": [
+      "opening fridge",
+      "scrolling phone bed",
+      "man on couch phone"
+     ]
+    },
+    {
+     "n": 116,
+     "text": "Over time, the habit can stick. (photos)",
+     "queries": [
+      "opening fridge",
+      "scrolling phone bed",
+      "man on couch phone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 23,
+     "text": "So for a few weeks, waiting looked like the smart choice.",
+     "queries": [
+      "man relaxing hammock",
+      "relaxing sofa",
+      "friends cafe laughing"
+     ]
+    },
+    {
+     "n": 123,
+     "text": "So for a few weeks, waiting looked like the smart choice. (photos)",
+     "queries": [
+      "man relaxing hammock",
+      "relaxing sofa",
+      "friends cafe laughing"
+     ],
+     "photos": true
+    },
+    {
+     "n": 31,
+     "text": "Not the thing most of us try first.",
+     "queries": [
+      "frustrated woman",
+      "woman covering face",
+      "man frustrated desk"
+     ]
+    },
+    {
+     "n": 131,
+     "text": "Not the thing most of us try first. (photos)",
+     "queries": [
+      "frustrated woman",
+      "woman covering face",
+      "man frustrated desk"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
