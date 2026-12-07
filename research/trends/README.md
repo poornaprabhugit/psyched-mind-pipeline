@@ -123,3 +123,9 @@ Skeptic gets the candidates pasted into its prompt (not just a file); blind pred
 
 ## Rules (same as the rest of the pipeline)
 Fact-based: every signal has a source link; "no data" beats a guess. No scraping of logged-in platforms. Proposals only – strategy changes wait for the user.
+
+## Fixes 7 Dec 2026 (user: "eliminate the blockers")
+- **Named channels never cut:** scripts/channel_research.py now always keeps the channels in `handles` (outside the `max_channels` cap and `min_subs`) and logs every handle lookup found true/false. Before, they were looked up and then dropped, because only the 20 channels with the most search hits were kept.
+- **No more watch-page fetches needed:** each upload now carries the first 300 characters of its description (`desc`) and its thumbnail URL (`thumb`), so the YouTube scout reads hooks from the data and can open the thumbnail image instead of the refused youtube.com page.
+- **Competition measured:** `query_results` lists the top 10 videos per query and region (title, channel, views, length, date) – the rubric's competition count comes from this instead of "unchecked".
+- **Page refusals:** scouts get every URL from a WebSearch result first (never typed from memory), which is what the unattended run allows.
