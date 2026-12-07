@@ -164,6 +164,10 @@ def main(job, out):
             views = int(st.get("viewCount", 0) or 0)
             if not subs or subs < lo or subs > hi or views < ratio * subs:
                 continue
+            # noise filter (7 Dec): songs/mixes, gaming and non-English audio are not ideas for us
+            lang = (it["snippet"].get("defaultAudioLanguage") or it["snippet"].get("defaultLanguage") or "en").lower()
+            if it["snippet"].get("categoryId") in cfg.get("idea_skip_categories", ["10", "20"]) or not lang.startswith("en"):
+                continue
             ideas.append({"id": it["id"], **pool[it["id"]], "title": it["snippet"]["title"][:120],
                           "channel": ctitle, "channel_id": cid, "subs": subs, "views": views,
                           "ratio": round(views / subs, 1), "likes": int(st.get("likeCount", 0) or 0),
