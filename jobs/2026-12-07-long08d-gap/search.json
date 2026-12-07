@@ -1,0 +1,219 @@
+{
+ "videos": [
+  {
+   "id": "G08d",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "You put your phone in a drawer.",
+     "queries": [
+      "phone in drawer",
+      "opening drawer",
+      "putting phone away"
+     ]
+    },
+    {
+     "n": 101,
+     "text": "You put your phone in a drawer. (photos)",
+     "queries": [
+      "phone in drawer",
+      "opening drawer",
+      "putting phone away"
+     ],
+     "photos": true
+    },
+    {
+     "n": 5,
+     "text": "But here's the strange part.",
+     "queries": [
+      "man surprised face",
+      "woman curious face",
+      "person raising eyebrow"
+     ]
+    },
+    {
+     "n": 105,
+     "text": "But here's the strange part. (photos)",
+     "queries": [
+      "man surprised face",
+      "woman curious face",
+      "person raising eyebrow"
+     ],
+     "photos": true
+    },
+    {
+     "n": 17,
+     "text": "Earlier, every one of them had said they would pay money to avoid that shock.",
+     "queries": [
+      "paying cash hand",
+      "counting money hands",
+      "wallet cash"
+     ]
+    },
+    {
+     "n": 117,
+     "text": "Earlier, every one of them had said they would pay money to avoid that shock. (photos)",
+     "queries": [
+      "paying cash hand",
+      "counting money hands",
+      "wallet cash"
+     ],
+     "photos": true
+    },
+    {
+     "n": 22,
+     "text": "But what happens when people take away just one app \u2013 for a few weeks?",
+     "queries": [
+      "phone screen apps",
+      "woman phone thinking",
+      "finger phone screen"
+     ]
+    },
+    {
+     "n": 122,
+     "text": "But what happens when people take away just one app \u2013 for a few weeks? (photos)",
+     "queries": [
+      "phone screen apps",
+      "woman phone thinking",
+      "finger phone screen"
+     ],
+     "photos": true
+    },
+    {
+     "n": 26,
+     "text": "They spent more time offline \u2013 with family and friends.",
+     "queries": [
+      "family dinner table",
+      "friends talking cafe",
+      "family eating together"
+     ]
+    },
+    {
+     "n": 126,
+     "text": "They spent more time offline \u2013 with family and friends. (photos)",
+     "queries": [
+      "family dinner table",
+      "friends talking cafe",
+      "family eating together"
+     ],
+     "photos": true
+    },
+    {
+     "n": 32,
+     "text": "But four weeks off is a lot. Do you really need to quit completely?",
+     "queries": [
+      "woman holding phone thinking",
+      "man looking phone doubtful",
+      "pensive woman smartphone"
+     ]
+    },
+    {
+     "n": 132,
+     "text": "But four weeks off is a lot. Do you really need to quit completely? (photos)",
+     "queries": [
+      "woman holding phone thinking",
+      "man looking phone doubtful",
+      "pensive woman smartphone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 34,
+     "text": "Both groups sent screenshots of their screen time every week.",
+     "queries": [
+      "smartphone screen",
+      "phone in hand close up",
+      "woman using smartphone"
+     ]
+    },
+    {
+     "n": 134,
+     "text": "Both groups sent screenshots of their screen time every week. (photos)",
+     "queries": [
+      "smartphone screen",
+      "phone in hand close up",
+      "woman using smartphone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 35,
+     "text": "The limited group felt less lonely.",
+     "queries": [
+      "friends laughing",
+      "young people laughing together",
+      "students talking campus"
+     ]
+    },
+    {
+     "n": 135,
+     "text": "The limited group felt less lonely. (photos)",
+     "queries": [
+      "friends laughing",
+      "young people laughing together",
+      "students talking campus"
+     ],
+     "photos": true
+    },
+    {
+     "n": 37,
+     "text": "Even the group that changed nothing felt less anxious.",
+     "queries": [
+      "woman relaxed breathing",
+      "calm woman window",
+      "relaxed man sofa"
+     ]
+    },
+    {
+     "n": 137,
+     "text": "Even the group that changed nothing felt less anxious. (photos)",
+     "queries": [
+      "woman relaxed breathing",
+      "calm woman window",
+      "relaxed man sofa"
+     ],
+     "photos": true
+    },
+    {
+     "n": 38,
+     "text": "The researchers think just checking their screen time every week may have helped.",
+     "queries": [
+      "checking phone",
+      "man reading phone",
+      "woman looking at phone"
+     ]
+    },
+    {
+     "n": 138,
+     "text": "The researchers think just checking their screen time every week may have helped. (photos)",
+     "queries": [
+      "checking phone",
+      "man reading phone",
+      "woman looking at phone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 42,
+     "text": "That itch you felt when you put your phone down?",
+     "queries": [
+      "phone on table",
+      "smartphone on desk",
+      "phone lying on table"
+     ]
+    },
+    {
+     "n": 142,
+     "text": "That itch you felt when you put your phone down? (photos)",
+     "queries": [
+      "phone on table",
+      "smartphone on desk",
+      "phone lying on table"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
