@@ -1,0 +1,25 @@
+# Production status – package-test long videos 8–12 Dec (resume file)
+
+All three scripts APPROVED by the user 7 Dec 22:12. Read this first when resuming after a usage-limit pause.
+
+| Video | Script | Job (search → render) | Air | Status |
+|---|---|---|---|---|
+| Tue 8 detox | script-tue08-detox.md | jobs/2026-12-07-long08d | Tue 8 Dec 18:00 Amsterdam | search DONE (results/2026-12-07-long08d-search) → next: cards + picks + render |
+| Thu 10 last minute | script-thu10-lastminute.md | jobs/2026-12-07-long09l | Thu 10 Dec 18:00 | search pushed 7 Dec 22:15 |
+| Sat 12 stay up late | script-sat12-staysup.md | jobs/2026-12-07-long10s | Sat 12 Dec 18:00 | search pushed 7 Dec 22:15 |
+
+## Steps per video (same as long 07/08)
+1. Cards/diagrams: tools/diagrams_2026_12_07_<id>.py (copy the look of tools/diagrams_2026_12_08.py) → render mp4s → commit to assets/2026-12-07-<id>/ (repo:assets/... in render.json). Every 🟨 mark in the script = one card/diagram.
+2. Picks: look at EVERY contact sheet (results/<job>-search), one literal clip per line (+ card), no AI faces/cartoons/logos/text. Gap search for weak lines (simpler queries, then photos).
+3. render.json like jobs/2026-12-05-long08r/render.json (segments per chapter, settings 16:9, voice_rate 1.1, tighten) → push jobs/<job>r/render.json (never two render pushes back to back).
+4. Jev clip check: write `clips=jobs/<job>r/render.json` to jobs/jev-check, push; re-pick fit_score < 1.5.
+5. Review the render (frames, loudness −14 LUFS, blackdetect, joins, first 30 s) + fresh psyched-mind-review final gate.
+6. Thumbnails (2 per video) + upload sheet (title 2 options for Test & compare, description, tags, pinned comment, Related/end screen notes) → SendUserFile; user uploads/schedules in Studio (or Chrome session).
+
+## Deadlines and fallback
+- Tue detox must be rendered + reviewed by **Tue 8 Dec 15:00 Amsterdam**. Otherwise: rendered long 08 (jobs/2026-12-05-long08r, "Why You Speed Up When You're Almost Done") airs Tue 8 and detox moves to Sun 13 Dec 18:00. Tell the user either way.
+- Rendered long 08 → Tue 15, long 09 → Thu 17; long 10 (repetition test, script only) → Sat 19.
+- Production first: don't run research/radar work while these renders are pending.
+
+## Log
+- 7 Dec 22:15 – Tue search done (10 sheets); Thu/Sat searches pushed; resume file written.
