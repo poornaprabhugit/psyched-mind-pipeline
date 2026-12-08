@@ -12,7 +12,7 @@
 **End screen:** link the Thu 10 Dec video ("Psychology of People Who Always Wait Until the Last Minute") + Subscribe.
 
 **Description, tags, pinned comment:**
-Why do some people always stay up late – even when they're exhausted? Four reasons it happens, and the simple plan that closed the gap in two experiments.
+Why do some people always stay up late – even when they're exhausted? Four things that play a part, and the simple plan that closed the gap in two experiments.
 
 Chapters:
 00:00 People who always stay up late
