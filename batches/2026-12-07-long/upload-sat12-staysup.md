@@ -1,13 +1,13 @@
 # Upload sheet – Sat 12 Dec 2026 18:00 Amsterdam
 
 **Title A (recommended):** Psychology of People Who Stay Up Late (Even When Tired)
-**Title B (Test & compare):** Revenge Bedtime Procrastination: Why You Stay Up Late
+**Title B (Test & compare):** Why You Stay Up Late Even When You're Exhausted (rewrite from external review, 8 Dec)
 **Schedule:** Sat 12 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No, category Education, language English
 **Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v5e FINAL.mp4`**
 
 **Thumbnails (Title + thumbnail A/B test):**
-- **A2 (main, with title A):** `sat12-staysup-A2.jpg` – moon + phone, "TIRED. STILL UP."
-- **B2 (with title B):** `sat12-staysup-B2.jpg` – next-episode play button, "JUST ONE MORE"
+- **A3 (main, with title A):** `sat12-staysup-A3.jpg` – moon + phone, "TIRED. STILL UP."
+- **B3 (with title B):** `sat12-staysup-B3.jpg` – next-episode play button, "JUST ONE MORE"
 
 **End screen:** link the Thu 10 Dec video ("Psychology of People Who Always Wait Until the Last Minute") + Subscribe.
 

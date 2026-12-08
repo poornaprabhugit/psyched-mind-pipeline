@@ -1,7 +1,7 @@
 # Upload sheet – Thu 10 Dec 2026 18:00 Amsterdam
 
 **Title A (recommended):** Psychology of People Who Always Wait Until the Last Minute
-**Title B (Test & compare):** Why You Always Wait Until the Last Minute (Not Laziness)
+**Title B (Test & compare):** Why You Wait Until the Last Minute (Even When You Hate It) (rewrite from external review, 8 Dec)
 **Schedule:** Thu 10 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No (real stock + standard TTS voice), category Education, language English
 **Chapters (from the final v5b render):** · **Video file: `Thu 10 Dec - Last Minute v5e FINAL.mp4`**
 00:00 People who always wait until the last minute
@@ -14,8 +14,8 @@
 03:48 One thing to try today
 
 **Thumbnails (Title + thumbnail A/B test):**
-- **A2 (main, with title A):** `thu10-lastminute-A2.jpg` – clock at 11:58, "NOT LAZY."
-- **B2 (with title B):** `thu10-lastminute-B2.jpg` – mood curve, "FEELS GOOD… FOR NOW"
+- **A3 (main, with title A):** `thu10-lastminute-A3.jpg` – clock at 11:58, "NOT LAZY."
+- **B3 (with title B):** `thu10-lastminute-B3.jpg` – mood curve, "FEELS GOOD… FOR NOW"
 
 **Description, tags, pinned comment:**
 Why do some people always wait until the last minute? Research says it's not laziness. Here are four things research found – and the one thing linked to doing it less.
