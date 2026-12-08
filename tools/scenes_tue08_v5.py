@@ -249,3 +249,27 @@ if __name__ == "__main__":
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", band, "-vf", f"pad=1920:1080:0:0:color=0x{BG[0]:02x}{BG[1]:02x}{BG[2]:02x},vignette=angle=PI/4.5",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", full], check=True)
         os.remove(band); print(name, round(T, 1), flush=True)
+
+
+def comment_prompt(t, T, d, im, c):
+    # a comment bubble types the question; a gold cursor blinks
+    q = back(t / 0.5)
+    x0, y0, x1, y1 = 420, 280, 1500, 560
+    d.rounded_rectangle((x0, y0 + int(40 * (1 - clamp(q))), x1, y1 + int(40 * (1 - clamp(q)))), 40, outline=c.fade(GOLD, clamp(q)), width=5)
+    d.polygon([(560, y1), (620, y1), (540, y1 + 70)], fill=c.fade(GOLD, clamp(q)))
+    s = "Which app are you capping at 10 minutes today?"
+    n = int(len(s) * clamp((t - 0.4) / 2.0))
+    lines = wrap(d, s, 60, 960)
+    k = 0; y = 370
+    for ln in lines:
+        part = ln[:max(0, n - k)]; k += len(ln) + 1
+        if part: d.text((x0 + 60, y), part, font=F(60), fill=c.fade(WHITE, 1), anchor="lm")
+        y += 85
+    if int(t * 2) % 2 == 0: d.rectangle((x0 + 60 + d.textlength(lines[-1][:max(0, n - (k - len(lines[-1]) - 1))], font=F(60)) + 8, y - 85 - 30, x0 + 68 + d.textlength(lines[-1][:max(0, n - (k - len(lines[-1]) - 1))], font=F(60)) + 8, y - 85 + 30), fill=c.fade(GOLD, 1))
+    text(d, (W // 2, 720), "tell us in the comments", 46, c.fade(GREY, ease((t - 2.2) / 0.5)), b=False)
+
+
+L["comment"] = (comment_prompt, "In the study, three weeks of limits went with less loneliness – and just checking screen time went with less anxiety. Comment the one app you're capping at ten minutes today.")
+
+if __name__ == "__main__" and sys.argv[2:] == ["comment"]:
+    pass
