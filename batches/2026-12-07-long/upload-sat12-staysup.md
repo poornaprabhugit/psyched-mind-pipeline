@@ -3,17 +3,27 @@
 **Title A (recommended):** Psychology of People Who Stay Up Late (Even When Tired)
 **Title B (Test & compare):** Revenge Bedtime Procrastination: Why You Stay Up Late
 **Schedule:** Sat 12 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No, category Education, language English
-**Chapters:** reset from the final render, paste into the description
+**Chapters:** final (from the v3 render) – already in the description below
 
-**Thumbnails (real-photo look, ≤ 4 words)**
-- **A – the glow:** a person in bed in a dark room, face lit by a phone, eyes heavy but open; clock on the nightstand reads 1:47. Text: **"TIRED. STILL UP."**
-- **B – the couch:** couch at night, TV glow, "Next episode in 5" style countdown feel (no real app UI/logos), a hand reaching for the remote. Text: **"JUST ONE MORE"**.
+**Thumbnails (made from frames of the final video)**
+- **A – `sat12-staysup-A.jpg`:** man in the dark, face lit by his phone. Text: **"TIRED. STILL UP."**
+- **B – `sat12-staysup-B.jpg` (lead in Test & compare):** glowing old TV in a dark red room. Text: **"JUST ONE MORE"**.
+Upload B as the main thumbnail and add A in Test & compare (Thumbnail + Title test). Studio needs the video uploaded first.
 
+**End screen:** link the Thu 10 Dec video ("Psychology of People Who Always Wait Until the Last Minute") + Subscribe.
 
 **Description, tags, pinned comment:**
 Why do some people always stay up late – even when they're exhausted? Four reasons it happens, and the simple plan that closed the gap in two experiments.
 
-Chapters: reset from the render.
+Chapters:
+00:00 People who always stay up late
+00:25 It's procrastination – with bedtime
+01:08 Some are wired late (a little)
+01:44 The night feels like yours
+02:14 "One more episode" keeps you switched on
+03:06 What helps: a plan you can keep
+03:43 The answer
+04:13 One thing to try today
 
 Sources:
 - Kroese, F. M., De Ridder, D. T. D., Evers, C., & Adriaanse, M. A. (2014). Bedtime procrastination: Introducing a new area of procrastination. Frontiers in Psychology, 5, 611. https://doi.org/10.3389/fpsyg.2014.00611
