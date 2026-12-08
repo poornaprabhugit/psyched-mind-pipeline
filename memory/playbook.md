@@ -221,3 +221,4 @@ Strategists:
 - **Fewer scheduled sessions:** daily summary now Sun/Wed/Fri 08:33; trend scouts Sun/Wed 05:41; strategist brief Fri (unchanged). Stats/snapshots workflows on GitHub keep collecting daily.
 - **Batch long videos:** make Thu + Sat together in one session from the reused motion kit.
 - Lessons from Tue v5d for the next videos: animate the hook question card (no static card > 3 s); chapter cards fully readable ~2 s; no loose stock clips around data points (use animation); no phone screens with readable system text; source labels must match the narration.
+- **Visual rule for long videos (user approved 8 Dec 12:47): HYBRID.** Stock footage for story moments (people, places, feelings); animation (motion kit) only for cards, data, studies, chapter openers and asks (subscribe, comment). A bad clip is swapped for a better stock clip, not an animation, unless the line is about data. Target ~50/50.
