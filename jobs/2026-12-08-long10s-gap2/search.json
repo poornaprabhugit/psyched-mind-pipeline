@@ -1,0 +1,124 @@
+{
+ "videos": [
+  {
+   "id": "G2s",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 10,
+     "text": "Online, people have a sharper name for it: revenge bedtime procrastination.",
+     "queries": [
+      "office workers late night",
+      "tired commuter train night",
+      "man working late office"
+     ]
+    },
+    {
+     "n": 110,
+     "text": "Online, people have a sharper name for it: revenge bedtime procrastination. (photos)",
+     "queries": [
+      "office workers late night",
+      "tired commuter train night",
+      "man working late office"
+     ],
+     "photos": true
+    },
+    {
+     "n": 21,
+     "text": "Staying up feels like taking it back.",
+     "queries": [
+      "woman tea at night relaxing",
+      "woman reading at night lamp",
+      "man relaxing night living room"
+     ]
+    },
+    {
+     "n": 121,
+     "text": "Staying up feels like taking it back. (photos)",
+     "queries": [
+      "woman tea at night relaxing",
+      "woman reading at night lamp",
+      "man relaxing night living room"
+     ],
+     "photos": true
+    },
+    {
+     "n": 29,
+     "text": "Hundreds of college students did a short writing exercise.",
+     "queries": [
+      "hand writing in notebook",
+      "student writing notes",
+      "writing plan on paper"
+     ]
+    },
+    {
+     "n": 129,
+     "text": "Hundreds of college students did a short writing exercise. (photos)",
+     "queries": [
+      "hand writing in notebook",
+      "student writing notes",
+      "writing plan on paper"
+     ],
+     "photos": true
+    },
+    {
+     "n": 33,
+     "text": "But here's the honest part.",
+     "queries": [
+      "woman thinking serious",
+      "man thoughtful face",
+      "person pensive window"
+     ]
+    },
+    {
+     "n": 133,
+     "text": "But here's the honest part. (photos)",
+     "queries": [
+      "woman thinking serious",
+      "man thoughtful face",
+      "person pensive window"
+     ],
+     "photos": true
+    },
+    {
+     "n": 35,
+     "text": "Together, they make the gap you noticed a minute ago.",
+     "queries": [
+      "dark bedroom night",
+      "woman in bed at night",
+      "man lying awake bed"
+     ]
+    },
+    {
+     "n": 135,
+     "text": "Together, they make the gap you noticed a minute ago. (photos)",
+     "queries": [
+      "dark bedroom night",
+      "woman in bed at night",
+      "man lying awake bed"
+     ],
+     "photos": true
+    },
+    {
+     "n": 36,
+     "text": "A bedtime people chose on purpose, and an if-then plan.",
+     "queries": [
+      "sticky note",
+      "writing note at night",
+      "note on table"
+     ]
+    },
+    {
+     "n": 136,
+     "text": "A bedtime people chose on purpose, and an if-then plan. (photos)",
+     "queries": [
+      "sticky note",
+      "writing note at night",
+      "note on table"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
