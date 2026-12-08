@@ -38,15 +38,16 @@ def hook_drawer(t, T, d, im, c):
 
 
 def sepah(t, T, d, im, c):
-    source(d, c, "Cleveland Clinic · Harvard Health", t)
+    source(d, c, "Cleveland Clinic · New York Times", t)
     text(d, (W // 2, 210), "THE MAN WHO COINED IT", 36, c.fade(GREY, ease(t / 0.5)))
     gold_rule(d, c, W // 2, 262, 160, (t - 0.1) / 0.6, 2)
     shimmer_text(d, im, c, (W // 2, 390), "Cameron Sepah", 104, t, 0.2)
     text(d, (W // 2, 500), "clinical psychologist · California · 2019", 44, c.fade(WHITE, ease((t - 0.6) / 0.5)), b=False)
     if t > 1.6:
         a = ease((t - 1.6) / 0.5)
-        d.rounded_rectangle((W // 2 - 520, 590, W // 2 + 520, 700), 22, outline=c.fade(RED, a), width=4)
-        text(d, (W // 2, 645), "“never really about dopamine”", 52, c.fade(WHITE, a))
+        d.rounded_rectangle((W // 2 - 560, 585, W // 2 + 560, 705), 22, outline=c.fade(RED, a), width=4)
+        text(d, (W // 2, 632), "“The title's not to be taken literally.”", 50, c.fade(WHITE, a))
+        text(d, (W // 2, 760), "Sepah to The New York Times, 2019", 32, c.fade(GREY, a), b=False)
 
 
 def phone_flip(t, T, d, im, c):
