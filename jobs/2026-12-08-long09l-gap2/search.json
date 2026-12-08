@@ -1,0 +1,105 @@
+{
+ "videos": [
+  {
+   "id": "G2l",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 27,
+     "text": "\u2026and more trips to the campus health center.",
+     "queries": [
+      "student coughing desk",
+      "woman blowing nose",
+      "clinic waiting room"
+     ]
+    },
+    {
+     "n": 127,
+     "text": "\u2026and more trips to the campus health center. (photos)",
+     "queries": [
+      "student coughing desk",
+      "woman blowing nose",
+      "clinic waiting room"
+     ],
+     "photos": true
+    },
+    {
+     "n": 15,
+     "text": "The bad feeling goes quiet. The video is fun. Your mood goes up.",
+     "queries": [
+      "woman laughing at phone couch",
+      "man laughing watching tv",
+      "person laughing smartphone sofa"
+     ]
+    },
+    {
+     "n": 115,
+     "text": "The bad feeling goes quiet. The video is fun. Your mood goes up. (photos)",
+     "queries": [
+      "woman laughing at phone couch",
+      "man laughing watching tv",
+      "person laughing smartphone sofa"
+     ],
+     "photos": true
+    },
+    {
+     "n": 17,
+     "text": "The future you \u2013 the one at eleven at night.",
+     "queries": [
+      "tired student desk night",
+      "man rubbing eyes computer night",
+      "woman tired laptop night"
+     ]
+    },
+    {
+     "n": 117,
+     "text": "The future you \u2013 the one at eleven at night. (photos)",
+     "queries": [
+      "tired student desk night",
+      "man rubbing eyes computer night",
+      "woman tired laptop night"
+     ],
+     "photos": true
+    },
+    {
+     "n": 39,
+     "text": "That task you named a minute ago? It's hard because of how it makes you feel.",
+     "queries": [
+      "woman deep breath desk",
+      "man opening notebook",
+      "calm woman writing notebook"
+     ]
+    },
+    {
+     "n": 139,
+     "text": "That task you named a minute ago? It's hard because of how it makes you feel. (photos)",
+     "queries": [
+      "woman deep breath desk",
+      "man opening notebook",
+      "calm woman writing notebook"
+     ],
+     "photos": true
+    },
+    {
+     "n": 41,
+     "text": "Tell us what you've been putting off. Send this to the friend\u2026",
+     "queries": [
+      "person writing notebook smiling",
+      "woman texting smiling",
+      "student smiling studying"
+     ]
+    },
+    {
+     "n": 141,
+     "text": "Tell us what you've been putting off. Send this to the friend\u2026 (photos)",
+     "queries": [
+      "person writing notebook smiling",
+      "woman texting smiling",
+      "student smiling studying"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
