@@ -103,3 +103,18 @@ Source: research/trend-2026-12-07.json (queries psychology · dopamine brain · 
 | How to Treat People the Right Way \| 11 Powerful Life Lessons… (LjgzSotOdUI, 1 Dec) | Penguin Shilajit (114K) | 208,843 = 11.3x | "How to…" + "N powerful life lessons" | title only | unknown | 10s | Short |
 | How to Age Better: 8 Everyday Habits Linked to Longevity (35Pvppu2A44, 3 Dec) | Penguin Shilajit (114K) | 89,618 vs 18,481 = 4.8x | "How to X: N everyday habits linked to Y" | title only | unknown | 11s | Short |
 Pattern this run: the only on-focus outlier is again the Hindi "**<X> Trap**" dopamine explainer (5.6x growth in 3 days); English winners are an **expert-Q&A long format** ("We asked a … N tough questions") and **"How to …: N everyday habits"** list Shorts; "If you lost your X habit, watch this" works for restart framing.
+
+## 2026-12-08
+(Thumbnails NOT viewed: i.ytimg.com blocked by the proxy (403) and WebFetch refused; thumbnail column = "not viewed". Title/hook/length from the API.)
+
+| video | channel (subs) | views vs median | title pattern | hook (title + first desc line) | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| Is Living Still Worth it? (Don't Click Away) (N-AW9nrcomc, 6 Dec) | Psych2Go (13.2M) | 288,948 = 4.1x | question + "(Don't Click Away)" retention plea | "Have you ever felt the desire to not exist…" | not viewed | 9:16 | Long (animated) |
+| What Being Touch Starved Feels Like \| An Animated Short Film (X3WXe24GOP0, 1 Dec) | Psych2Go (13.2M) | 263,285 = 3.8x | "What [X] feels like" + format label | "Some loneliness isn't in your head. It lives in your skin." | not viewed | 4:36 | Long (animated) |
+| 8 Wealth-Building Habits Rich People Follow… (zmOJL81eoyg, 6 Dec) | Businessmarket__ (268K) | 519,867 = 11.6x | "N habits [group] follow to [outcome]" | "Want to become financially stronger…" | not viewed | 6s (quirk) | Short |
+| 10 Tiny Habits That Make Writing Feel EASY (qmZ6puQErkE, 3 Dec) | Abbie Emmons (620K) | 37,083 = 4.1x | "N tiny habits that make X feel EASY" | "Ever sat down to write… an hour has gone by and you've written 50 words?" | not viewed | 21:55 | Long |
+| THE SECRET BEHIND YOUR CLASSROOM SEAT! (CjzevZUTpdA, 4 Dec) | JD Inspiration (524K) | 895,858 = 7.8x | "The secret behind your [everyday spot]" | "Your classroom seat might reveal more about your personality…" | not viewed | 1:12 | Short |
+| The SECRET 3-Step Morning Routine of Smart Students! (l1qjPgbKncY, 2 Dec) | JD Inspiration (524K) | 618,559 = 5.4x | "The SECRET N-step routine of [group]" | "Discover the morning routine of smart students…" | not viewed | 1:16 | Short |
+| Change Your Life in 30 Days \| 7 Habits That Will Transform You (_Jc8jUVEk-U, 1 Dec) | Readers Books Club (3.37M) | 80,340 = 10.9x | time-boxed "N days" + "N habits" | "What if the next 30 days could change the direction of your entire life?" | not viewed | 14:48 | Long |
+| 90% Students Fail This Memory Test (T8pmi3X8vIg, 3 Dec) | ZIVROXY (312K) | 24,343 = 3.8x | "90% fail this [test]" challenge | "Think you're smarter than most students? …test your brain" | not viewed | 39s (quirk) | Short |
+Pattern: Short list-habit titles "N habits [group] follow" and "secret behind [everyday spot]" win again; "Don't Click Away" retention plea works on Psych2Go.
