@@ -150,7 +150,7 @@ def screentime(t, T, d, im, c):
     text(d, (W // 2, 170), "BOTH GROUPS · EVERY WEEK", 36, c.fade(GREY, ease(t / 0.5)))
     for gi, (lab, col) in enumerate((("limited group", GOLD), ("changed nothing", (150, 150, 160)))):
         y = 330 + gi * 220
-        text(d, (420, y), lab, 44, c.fade(col, ease((t - 0.2) / 0.5)), anchor="rm")
+        text(d, (470, y), lab, 40, c.fade(col, ease((t - 0.2) / 0.5)), anchor="rm")
         for wk in range(3):
             q = back((t - 0.5 - wk * 0.45 - gi * 0.15) / 0.4)
             if q <= 0: continue

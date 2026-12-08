@@ -207,7 +207,8 @@ def after_line(t, T, d, im, c):
         a = ease((t - 2.3) / 0.5)
         for x in range(1200, 1660, 36): d.line((x, 300, x + 18, 300), fill=c.fade(GREY, a), width=4)
         d.line((1640, 305, 1640, 375), fill=c.fade(WHITE, a), width=4)
-        text(d, (1430, 250), "≈ 12 min a day less (phone)", 40, c.fade(WHITE, a), b=False)
+        text(d, (1190, 300), "other group", 32, c.fade(GREY, a), b=False, anchor="rm")
+        text(d, (1420, 250), "≈ 12 min a day less than the other group", 36, c.fade(WHITE, a), b=False)
 
 
 def dots143(t, T, d, im, c):
