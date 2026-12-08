@@ -1,0 +1,56 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "videos": [
+  {
+   "id": "U0",
+   "subject": "Does a dopamine detox work?",
+   "chapter": "Does a dopamine detox work?",
+   "lines": [
+    {
+     "text": "Some people lock their phones away for a whole day, hoping to reset their dopamine.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/hook_drawer.mp4"
+     ]
+    },
+    {
+     "text": "But Cameron Sepah, the psychologist who coined the term, says the name was never meant literally.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/sepah.mp4"
+     ]
+    },
+    {
+     "text": "So why do so many people say they feel better after? There's a real answer, and one part of it actually works.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/promise_q.mp4",
+      "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4"
+     ]
+    },
+    {
+     "text": "Videos of people trying it for a hundred hours get hundreds of thousands of views.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4"
+     ]
+    },
+    {
+     "text": "The idea sounds simple: too much fun drains your brain, so you stop everything and it resets.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/claim.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.05,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "note": "Tue opening re-voiced (rhythm FIX)"
+}
