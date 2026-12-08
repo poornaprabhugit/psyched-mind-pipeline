@@ -1,0 +1,577 @@
+{
+ "id": "V5",
+ "lines": [
+  {
+   "n": 1,
+   "text": "So does it actually work? By the end of this video, you'll know.",
+   "candidates": [
+    {
+     "pixabay_id": 119283,
+     "url": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/04/119283-717347146_small.jpg",
+     "page": "https://pixabay.com/videos/id-119283/",
+     "tags": "turtle, wild, jungle, lake, look back, sunbathing, green, looking at me, watching, rotten tree, hungary",
+     "duration": 11,
+     "query": "man thinking looking at phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 345244,
+     "url": "https://cdn.pixabay.com/video/2026/04/08/345244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/08/345244_small.jpg",
+     "page": "https://pixabay.com/videos/id-345244/",
+     "tags": "kingfisher, bird, fauna, river, plugged, at the water's edge, colorful, beak, plumage",
+     "duration": 10,
+     "query": "man thinking looking at phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 397,
+     "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_small.jpg",
+     "page": "https://pixabay.com/videos/id-397/",
+     "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+     "duration": 7,
+     "query": "man thinking looking at phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 88686,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_small.jpg",
+     "page": "https://pixabay.com/videos/id-88686/",
+     "tags": "phone, scrolling phone, woman, picnic, hands, girl, summer, nature",
+     "duration": 5,
+     "query": "woman puts phone down thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 330898,
+     "url": "https://cdn.pixabay.com/video/2026/01/28/330898_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/28/330898_small.jpg",
+     "page": "https://pixabay.com/videos/id-330898/",
+     "tags": "winter, river, forest, landscape, nature, snow, the water, water, trees, rocks, calmed down, decor, flows, calm, wellness",
+     "duration": 16,
+     "query": "woman puts phone down thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 327359,
+     "url": "https://cdn.pixabay.com/video/2026/01/13/327359_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/01/13/327359_small.jpg",
+     "page": "https://pixabay.com/videos/id-327359/",
+     "tags": "bird, kingfisher, female, down down, wind wind, water surface, winter",
+     "duration": 30,
+     "query": "woman puts phone down thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44438,
+     "url": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_small.jpg",
+     "page": "https://pixabay.com/videos/id-44438/",
+     "tags": "emotions, men staring, human, person, facial expressions, head, adult, people, young man, brown man, expression, men, one, facial",
+     "duration": 12,
+     "query": "young man staring at phone pensive",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "alone, person, man, people, guitar, sing, lonely, child, love, guy, happy, young, river, life, freedom, streets, night, light, sky, outdoor",
+     "duration": 24,
+     "query": "young man staring at phone pensive",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "His plan was an old idea: notice what pulls you, and cut back on it.",
+   "candidates": [
+    {
+     "pixabay_id": 185092,
+     "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_small.jpg",
+     "page": "https://pixabay.com/videos/id-185092/",
+     "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+     "duration": 19,
+     "query": "person writing list in notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22134,
+     "url": "https://cdn.pixabay.com/video/2019/03/20/22134-325481668_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/20/22134-325481668_small.jpg",
+     "page": "https://pixabay.com/videos/id-22134/",
+     "tags": "hand, chalk, blackboard, writing, marketing, customer, analysis, advertising, market, sale, promotion, price, internet, target, business, presentation, list, text, turquoise, close-up",
+     "duration": 12,
+     "query": "person writing list in notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11453,
+     "url": "https://cdn.pixabay.com/video/2017/08/19/11453-230272121_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/19/11453-230272121_small.jpg",
+     "page": "https://pixabay.com/videos/id-11453/",
+     "tags": "architecture, drawing, sketch, architect, design, plan, hand, pen, paper, notebook, building, floor-plan, drafting, creativity, workspace, laptop, interior, close-up, writing, desk, hand-drawn",
+     "duration": 12,
+     "query": "person writing list in notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189018,
+     "url": "https://cdn.pixabay.com/video/2023/11/13/189018-884234917_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/13/189018-884234917_small.jpg",
+     "page": "https://pixabay.com/videos/id-189018/",
+     "tags": "lipstick, make up, bride, woman, fashion, wedding, close up, texture",
+     "duration": 14,
+     "query": "hand writing in planner close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11606,
+     "url": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_small.jpg",
+     "page": "https://pixabay.com/videos/id-11606/",
+     "tags": "garlic, scallion, chopping, knife, cutting-board, mortar, grinding, slicing, food-preparation, cooking, kitchen, ingredient, hand, fresh, vegetable, close-up, homemade, seasoning, wood, recipe, garlic-chopping",
+     "duration": 38,
+     "query": "hand writing in planner close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 139,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_small.jpg",
+     "page": "https://pixabay.com/videos/id-139/",
+     "tags": "acoustic guitar, guitarist, guitar playing, strumming, fingerpicking, hand, finger, string, sound hole, musical instrument, music, musician, melody, chord, performance, close-up, wooden guitar, practice, seated, warm lighting",
+     "duration": 14,
+     "query": "hand writing in planner close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, home fitness, intense workout, woman training, high intensity, living room workout, fitness at home, active lifestyle, strength training, cardio routine, home gym, female athlete, health and fitness, energy boost, body workout, personal training, young woman, sweat session, full body workout, workout motivation, indoor training, daily exercise, strong woman",
+     "duration": 23,
+     "query": "woman writing notes at desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148596,
+     "url": "https://cdn.pixabay.com/video/2023/01/30/148596-794221551_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/30/148596-794221551_small.jpg",
+     "page": "https://pixabay.com/videos/id-148596/",
+     "tags": "investment, money, wealth, writing, chart, profit, grow",
+     "duration": 21,
+     "query": "person writing list in notebook",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "The internet took it literally anyway.",
+   "candidates": [
+    {
+     "pixabay_id": 3172,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_small.jpg",
+     "page": "https://pixabay.com/videos/id-3172/",
+     "tags": "smartphone, mobile phone, touchscreen, finger, hand, scrolling, close-up, screen, app, message, email, technology, communication, digital, wireless, internet, device, cellphone, browsing, tap, handheld, online",
+     "duration": 11,
+     "query": "scrolling social media feed phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129292,
+     "url": "https://cdn.pixabay.com/video/2022/08/27/129292-743827396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/27/129292-743827396_small.jpg",
+     "page": "https://pixabay.com/videos/id-129292/",
+     "tags": "internet, technology virtual, person, smart, media, relax, home wireless, technology, social teen, modern surfing, device, user, social media, smartphone, lifestyle",
+     "duration": 10,
+     "query": "scrolling social media feed phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26774,
+     "url": "https://cdn.pixabay.com/video/2019/09/11/26774-361091997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/11/26774-361091997_small.jpg",
+     "page": "https://pixabay.com/videos/id-26774/",
+     "tags": "smartphone, livestream, social media, live video, hand, screen, concert, audience, crowd, night, mobile, internet, communication, broadcasting, comment, vertical, event, light, entertainment, online",
+     "duration": 18,
+     "query": "scrolling social media feed phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2294,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_small.jpg",
+     "page": "https://pixabay.com/videos/id-2294/",
+     "tags": "touchscreen, smartphone, beautiful wallpaper, mobile device, screen, scrolling, swipe, browsing, webpage, interface, app, thumbnail, image gallery, grid, digital, technology, internet, close-up, blurred, out of focus, background, touch",
+     "duration": 14,
+     "query": "phone screen scrolling close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14214,
+     "url": "https://cdn.pixabay.com/video/2018/02/09/14214-255797028_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/09/14214-255797028_small.jpg",
+     "page": "https://pixabay.com/videos/id-14214/",
+     "tags": "programming, source code, computer, screen, software, system, failure, error, debugging, technology, data, terminal, coding, digital, text, scrolling, dark, teal, red, warning",
+     "duration": 40,
+     "query": "phone screen scrolling close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30470,
+     "url": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_small.jpg",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "tags": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "duration": 6,
+     "query": "phone screen scrolling close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148501,
+     "url": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_small.jpg",
+     "page": "https://pixabay.com/videos/id-148501/",
+     "tags": "market, walking, shopping people, looking, verona, italy",
+     "duration": 14,
+     "query": "people looking at smartphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253997,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_small.jpg",
+     "page": "https://pixabay.com/videos/id-253997/",
+     "tags": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look",
+     "duration": 8,
+     "query": "people looking at smartphones",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "They spent more time offline \u2013 with family and friends.",
+   "candidates": [
+    {
+     "pixabay_id": 74540,
+     "url": "https://cdn.pixabay.com/video/2021/05/19/74540-552602429_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/19/74540-552602429_small.jpg",
+     "page": "https://pixabay.com/videos/id-74540/",
+     "tags": "children, kids, boys, friends, happy, happiness, brother, together, young, water, childhood, portrait, joy, fun, nature, outdoors",
+     "duration": 18,
+     "query": "friends laughing together at cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42047,
+     "url": "https://cdn.pixabay.com/video/2020/06/14/42047-431407115_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/14/42047-431407115_small.jpg",
+     "page": "https://pixabay.com/videos/id-42047/",
+     "tags": "squirrel, animal, garden friend, watching",
+     "duration": 18,
+     "query": "friends laughing together at cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257182,
+     "url": "https://cdn.pixabay.com/video/2025/02/08/257182_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/08/257182_small.jpg",
+     "page": "https://pixabay.com/videos/id-257182/",
+     "tags": "moon, clouds, at noon, sky",
+     "duration": 12,
+     "query": "friends laughing together at cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3152,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_small.jpg",
+     "page": "https://pixabay.com/videos/id-3152/",
+     "tags": "restaurant, wine glass, glass, candle, candlelight, table setting, dining table, napkin, romance, dinner, ambiance, evening, bokeh, warm light, reflection, luxury, hospitality, interior, still life, dining",
+     "duration": 30,
+     "query": "adults talking at dinner table laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137264,
+     "url": "https://cdn.pixabay.com/video/2022/10/31/137264-766326227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/31/137264-766326227_small.jpg",
+     "page": "https://pixabay.com/videos/id-137264/",
+     "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+     "duration": 10,
+     "query": "adults talking at dinner table laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137260,
+     "url": "https://cdn.pixabay.com/video/2022/10/31/137260-766326215_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/31/137260-766326215_small.jpg",
+     "page": "https://pixabay.com/videos/id-137260/",
+     "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+     "duration": 7,
+     "query": "adults talking at dinner table laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77626,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_small.jpg",
+     "page": "https://pixabay.com/videos/id-77626/",
+     "tags": "dog, puppy, pet, field, friend, playing, animal, freedom, playful, nature, outdoors",
+     "duration": 8,
+     "query": "friends talking outdoors laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77623,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_small.jpg",
+     "page": "https://pixabay.com/videos/id-77623/",
+     "tags": "dog, puppy, field, playing, running, friend, pet, animal, playful, nature, outdoors",
+     "duration": 24,
+     "query": "friends talking outdoors laughing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "They also said they felt a little better.",
+   "candidates": [
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, lovers, hands, love, street, walking",
+     "duration": 27,
+     "query": "woman smiling walking outdoors",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, flowers, plants, field, garden, nature, gardening, petals, floral, flora, blossom, blooming, fresh, spring, park, outdoors",
+     "duration": 13,
+     "query": "woman smiling walking outdoors",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4722,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_small.jpg",
+     "page": "https://pixabay.com/videos/id-4722/",
+     "tags": "beach, feet, sand, walking, vacation, holidays, summer, foot, travel, sea, water, tropical, barefoot, relaxation, relax, ocean, people, nature, leisure, coast, person, coastline, lifestyle, outdoor, legs, walk, seaside, footprint, seashore, landscape, surf",
+     "duration": 12,
+     "query": "woman smiling walking outdoors",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 84973,
+     "url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_small.jpg",
+     "page": "https://pixabay.com/videos/id-84973/",
+     "tags": "people, sunset, stroll, moscow, glare, sky, culture park, evening, walk, park of culture, live wallpaper",
+     "duration": 10,
+     "query": "man smiling relaxed park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 203673,
+     "url": "https://cdn.pixabay.com/video/2024/03/10/203673-922748456_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/10/203673-922748456_small.jpg",
+     "page": "https://pixabay.com/videos/id-203673/",
+     "tags": "man, trees, forest, netherlands, drenthe, national park dwingelderveld, national park, dwingelderveld, sunrise, darkness, alone, walking",
+     "duration": 23,
+     "query": "man smiling relaxed park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 177081,
+     "url": "https://cdn.pixabay.com/video/2023/08/21/177081-857004160_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/21/177081-857004160_small.jpg",
+     "page": "https://pixabay.com/videos/id-177081/",
+     "tags": "man, alone, walking, hiking, morning, fog, national park, netherlands, drenthe, dwingelderveld, nature, scenic, landscape",
+     "duration": 29,
+     "query": "man smiling relaxed park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22590,
+     "url": "https://cdn.pixabay.com/video/2019/04/05/22590-328624827_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/05/22590-328624827_small.jpg",
+     "page": "https://pixabay.com/videos/id-22590/",
+     "tags": "woman, bouquet, flower, tulip, gypsophila, greenery, window, interior, sunlight, backlight, portrait, smile, posing, hair-touching, looking, blouse, mustard, elegance, lifestyle, natural-light, spring",
+     "duration": 9,
+     "query": "woman smiling sunlight",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24541,
+     "url": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_small.jpg",
+     "page": "https://pixabay.com/videos/id-24541/",
+     "tags": "beach, ocean, wave, shoreline, sand, summer, vacation, pet, woman, man, dog, ball, animal, play, fetch, sea, surf, coast, recreation, sunlight, outdoor, seascape",
+     "duration": 37,
+     "query": "woman smiling sunlight",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Even the group that changed nothing felt less anxious.",
+   "candidates": [
+    {
+     "pixabay_id": 88687,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88687-607824531_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88687-607824531_small.jpg",
+     "page": "https://pixabay.com/videos/id-88687/",
+     "tags": "phone, screen, picnic, fruits, summer, floating screen, mobile device, mobile",
+     "duration": 6,
+     "query": "person checking phone screen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15305,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_small.jpg",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "tags": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+     "duration": 15,
+     "query": "woman looking at phone screen indoors",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15911,
+     "url": "https://cdn.pixabay.com/video/2018/04/30/15911-267503880_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/04/30/15911-267503880_small.jpg",
+     "page": "https://pixabay.com/videos/id-15911/",
+     "tags": "kitten, cat, gray, fur, face, eye, whisker, ear, blinking, looking, curious, cute, pet, animal, resting, basket, straw, close-up, indoor, feline",
+     "duration": 22,
+     "query": "woman looking at phone screen indoors",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3190,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3190-166339081_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3190-166339081_small.jpg",
+     "page": "https://pixabay.com/videos/id-3190/",
+     "tags": "hotel lobby, interior, beautiful wallpaper, lounge, sofa, chandelier, bokeh, blur, soft focus, indoors, hospitality, reception, window, architecture, modern, warm light, person, smartphone, silhouette, houseplant, relaxation, travel, seating, background, shallow focus",
+     "duration": 13,
+     "query": "man checking smartphone sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7826,
+     "url": "https://cdn.pixabay.com/video/2017/02/17/7826-204516436_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/17/7826-204516436_small.jpg",
+     "page": "https://pixabay.com/videos/id-7826/",
+     "tags": "woman, model, portrait, colored powder, powder cloud, colorful smoke, face paint, makeup, long hair, looking at camera, black background, studio, vibrant, color, creative, beauty, female, fashion, artistic, light",
+     "duration": 9,
+     "query": "woman looking at phone screen indoors",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "The break part \u2013 yes, it can help.",
+   "candidates": [
+    {
+     "pixabay_id": 146632,
+     "url": "https://cdn.pixabay.com/video/2023/01/15/146632-789534284_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/15/146632-789534284_small.jpg",
+     "page": "https://pixabay.com/videos/id-146632/",
+     "tags": "couple, beach, ocean, sea, walking, calm, travel, honeymoon, love, together, water, nature, landscape",
+     "duration": 10,
+     "query": "friends walking together park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 231259,
+     "url": "https://cdn.pixabay.com/video/2024/09/13/231259_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/13/231259_small.jpg",
+     "page": "https://pixabay.com/videos/id-231259/",
+     "tags": "tunnel, path, trees, walking path, park, fallen leaves, wind, autumn, bench",
+     "duration": 19,
+     "query": "friends walking together park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 210511,
+     "url": "https://cdn.pixabay.com/video/2024/05/03/210511_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/03/210511_small.jpg",
+     "page": "https://pixabay.com/videos/id-210511/",
+     "tags": "cat, kitty, pet, park, cute, woman, owner, animal, together, close-up, meow, friends, friendship",
+     "duration": 16,
+     "query": "friends walking together park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 173333,
+     "url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_small.jpg",
+     "page": "https://pixabay.com/videos/id-173333/",
+     "tags": "street, crosswalk, people, walking, crossing street, city",
+     "duration": 19,
+     "query": "people walking outdoors talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 229071,
+     "url": "https://cdn.pixabay.com/video/2024/08/31/229071_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/31/229071_small.jpg",
+     "page": "https://pixabay.com/videos/id-229071/",
+     "tags": "nurse, elderly, wheelchair, garden, outdoor, walk, retirement, care, happy, knee, pain, discussing, senior, talking, smiling, helping, friendly, rehabilitation, compassion, patience, listening",
+     "duration": 22,
+     "query": "people walking outdoors talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 123161,
+     "url": "https://cdn.pixabay.com/video/2022/07/04/123161-727211232_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/04/123161-727211232_small.jpg",
+     "page": "https://pixabay.com/videos/id-123161/",
+     "tags": "bridge, parliament, people, ship, hungary, budapest, danube, people walking",
+     "duration": 22,
+     "query": "people walking outdoors talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 41932,
+     "url": "https://cdn.pixabay.com/video/2020/06/13/41932-431406921_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/13/41932-431406921_small.jpg",
+     "page": "https://pixabay.com/videos/id-41932/",
+     "tags": "park, walk, couple, republic of korea, autumn, landscape, travel, korea, autumn leaves",
+     "duration": 11,
+     "query": "couple walking autumn park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 83,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/83-135733269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/83-135733269_small.jpg",
+     "page": "https://pixabay.com/videos/id-83/",
+     "tags": "night, riverside, promenade, walkway, tree, string-light, illumination, couple, dog, walking, leash, park, waterfront, evening, autumn, canopy, bokeh, warm-light, path, urban",
+     "duration": 20,
+     "query": "couple walking autumn park",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

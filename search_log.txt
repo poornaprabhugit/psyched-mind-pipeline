@@ -1,0 +1,8 @@
+961 clips used in earlier videos are skipped
+V5 L1: 8 candidates
+V5 L2: 8 candidates
+V5 L3: 8 candidates
+V5 L4: 8 candidates
+V5 L5: 8 candidates
+V5 L6: 5 candidates
+V5 L7: 8 candidates
