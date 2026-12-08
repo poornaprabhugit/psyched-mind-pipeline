@@ -1,0 +1,107 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "videos": [
+  {
+   "id": "T0",
+   "subject": "People who always wait until the last minute",
+   "chapter": "People who always wait until the last minute",
+   "lines": [
+    {
+     "text": "It's eleven at night, your deadline is tomorrow morning, and you're only just starting – again.",
+     "clips": [
+      "https://pixabay.com/get/g7028a865f3a8989bb025eb07973e35f5596ff20a263a70ffa8461b2cc62defa2c759fcb7a1da3ec3894769f42640a3b6e3e9b41847fce0a6b9f98caf09aa9c87_1280.jpg",
+      "https://pixabay.com/get/g2e8ab40b528de24592fcbb9dc130944c4d73441bc7e3f61cee9a9ff65fd75d5af8d91389a05ecefb6da6da352cf17a5a9662cb985f9f043cb0b32ee1ec2b2a34_1280.jpg"
+     ]
+    },
+    {
+     "text": "This is the psychology of people who always wait until the last minute: four things research found, and one that helps you do it less.",
+     "clips": [
+      "repo:assets/2026-12-08-long09l-v5/title.mp4"
+     ]
+    },
+    {
+     "text": "Maybe it's your taxes, a report, the kitchen, or a call you keep not returning.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/08/22/4737-179738682_large.mp4",
+      "https://cdn.pixabay.com/video/2018/03/21/15133-261402898_large.mp4"
+     ]
+    },
+    {
+     "text": "Most people think it's a time problem, or just laziness.",
+     "clips": [
+      "https://pixabay.com/get/gcd6dff7c55d2ca6ad195ca6033b4640dd7cb17c44a7753beefb32991af954ac141c356883d739383b15f5906478d3477_1280.jpg"
+     ]
+    },
+    {
+     "text": "But the research says it's mostly not about laziness. So what's really going on?",
+     "clips": [
+      "repo:assets/2026-12-08-long09l-v5/q_doing.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.05,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "S0",
+   "subject": "People who always stay up late",
+   "chapter": "People who always stay up late",
+   "lines": [
+    {
+     "text": "It's past midnight, your eyes hurt, you're exhausted – and you're still scrolling.",
+     "clips": [
+      "https://pixabay.com/get/gf3f5992c0e90469179df216fecc46ed22525489c60c55883e21af9a4ce11fc90bedcfb393ed3e66610c304d02a97d37c77d7ef2375ebabbac30ff36ae33b711e_1280.jpg",
+      "https://pixabay.com/get/gf85ef93c1feb85f8b794ad190094e1af5a2927ff523fad0ce74a9d352f4602959db1babd0e49f4456f0c3c6125718db681e9841ce298d20bfc8b8bdd931027ad_1280.jpg"
+     ]
+    },
+    {
+     "text": "This is the psychology of people who stay up late even when they're tired: four things that play a part, and one plan that closed the gap.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/title.mp4",
+      "https://pixabay.com/get/gf85ef93c1feb85f8b794ad190094e1af5a2927ff523fad0ce74a9d352f4602959db1babd0e49f4456f0c3c6125718db681e9841ce298d20bfc8b8bdd931027ad_1280.jpg"
+     ]
+    },
+    {
+     "text": "There's no work to finish, no baby crying, no emergency.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_large.mp4"
+     ]
+    },
+    {
+     "text": "You just don't go to bed.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4"
+     ]
+    },
+    {
+     "text": "So if you're tired, and you know you should sleep, what keeps you up?",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/q_up.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.05,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "note": "Re-voiced openings (user 8 Dec: robotic): flowing sentences, fewer full stops, rate 1.05"
+}
