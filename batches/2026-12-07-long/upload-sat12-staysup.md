@@ -3,12 +3,11 @@
 **Title A (recommended):** Psychology of People Who Stay Up Late (Even When Tired)
 **Title B (Test & compare):** Revenge Bedtime Procrastination: Why You Stay Up Late
 **Schedule:** Sat 12 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No, category Education, language English
-**Chapters:** final (from the v3 render) – already in the description below
+**Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v5b FINAL.mp4`**
 
-**Thumbnails (made from frames of the final video)**
-- **A – `sat12-staysup-A.jpg`:** man in the dark, face lit by his phone. Text: **"TIRED. STILL UP."**
-- **B – `sat12-staysup-B.jpg` (lead in Test & compare):** glowing old TV in a dark red room. Text: **"JUST ONE MORE"**.
-Upload B as the main thumbnail and add A in Test & compare (Thumbnail + Title test). Studio needs the video uploaded first.
+**Thumbnails (Title + thumbnail A/B test):**
+- **A2 (main, with title A):** `sat12-staysup-A2.jpg` – moon + phone, "TIRED. STILL UP."
+- **B2 (with title B):** `sat12-staysup-B2.jpg` – next-episode play button, "JUST ONE MORE"
 
 **End screen:** link the Thu 10 Dec video ("Psychology of People Who Always Wait Until the Last Minute") + Subscribe.
 
@@ -21,9 +20,9 @@ Chapters:
 01:08 Some are wired late (a little)
 01:44 The night feels like yours
 02:14 "One more episode" keeps you switched on
-03:06 What helps: a plan you can keep
-03:43 The answer
-04:13 One thing to try today
+03:03 What helps: a plan you can keep
+03:40 The answer
+04:10 One thing to try today
 
 Sources:
 - Kroese, F. M., De Ridder, D. T. D., Evers, C., & Adriaanse, M. A. (2014). Bedtime procrastination: Introducing a new area of procrastination. Frontiers in Psychology, 5, 611. https://doi.org/10.3389/fpsyg.2014.00611
