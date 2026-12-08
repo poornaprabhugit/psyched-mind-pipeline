@@ -1,0 +1,63 @@
+{
+ "videos": [
+  {
+   "id": "L1",
+   "subject": "It's procrastination \u2013 with bedtime",
+   "chapter": "It's procrastination \u2013 with bedtime",
+   "lines": [
+    {
+     "text": "Number one. There's no reason \u2013 and that's exactly what makes it a habit worth studying.",
+     "clips": [
+      "repo:assets/2026-12-07-long10s/c06_one.mp4",
+      "https://cdn.pixabay.com/video/2024/09/11/230851_large.mp4"
+     ]
+    },
+    {
+     "text": "Researchers in the Netherlands gave it a name: bedtime procrastination. Going to bed later than you meant to, when nothing is stopping you.",
+     "clips": [
+      "repo:assets/2026-12-07-long10s/c07_def.mp4"
+     ]
+    },
+    {
+     "text": "In their survey of a hundred and seventy-seven adults, people who put off bedtime more also reported getting too little sleep and feeling more tired during the day.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2026/09/19/377601_large.mp4"
+     ]
+    },
+    {
+     "text": "And it went with self-control in general. People who found it harder to stick to plans also put off bed more. Bedtime is just one more plan.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/12/11/1658-148614500_medium.mp4"
+     ]
+    },
+    {
+     "text": "Online, people have a sharper name for it: revenge bedtime procrastination. It started on Chinese social media.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/05/29/9400-219429071_large.mp4",
+      "https://cdn.pixabay.com/video/2022/10/07/133894-758336551_medium.mp4"
+     ]
+    },
+    {
+     "text": "Quick check. What time did you plan to sleep last night? And what time did you actually sleep? Hold on to that gap.",
+     "clips": [
+      "repo:assets/2026-12-07-long10s/c10_gap.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "note": "Sat stay-up-late v2 \u2013 final-review fixes"
+}
