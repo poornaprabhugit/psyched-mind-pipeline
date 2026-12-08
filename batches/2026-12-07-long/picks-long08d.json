@@ -1,7 +1,6 @@
 {
  "L1": [
-  "g:101-3",
-  "g:101-6"
+  "url:https://pixabay.com/get/g96aa373c169cec840c05e3c60baced6a58ace42ba8554e4e4b56b40e7a5790bd9d78b69b0b71b3f4fca42b31a496b711758562fdd66b5e8cda7db7a197ffbf34_1280.jpg"
  ],
  "L2": [
   "card:c02_title",
@@ -49,7 +48,7 @@
  ],
  "L15": [
   "card:c14_study1",
-  "15-2"
+  "url:https://pixabay.com/get/g0d9f6e02e1553c32b90206a545009db0e659c1fc8317b1eb86f38773789a561e3c8f007714b912abe583195b5c30cb0ad198505d50d9c1922ffa6bbb57c749e3_1280.jpg"
  ],
  "L16": [
   "16-4"
@@ -91,7 +90,8 @@
   "card:c26_wellbeing"
  ],
  "L28": [
-  "28-0"
+  "url:https://pixabay.com/get/g4bf3a2287dcd2f836119216deda6b4bef8f540a4afe3908ecc937ad75987692e5ba718f9a64486adef74bf071853198c7bf6cde1b1acfe7b5d6f4ebe3b969f76_1280.jpg",
+  "url:https://pixabay.com/get/gfddc60e854d897666e03c22df536c63b582cb62bc3cafaf4616e2daf5c707b5e7df326e5b6235bb9b86f476b209f322dd9818743398f8696bb1780a825b775de_1280.jpg"
  ],
  "L29": [
   "card:d28_after"
@@ -145,7 +145,8 @@
   "card:c42_try"
  ],
  "L45": [
-  "45-3"
+  "url:https://pixabay.com/get/g62a1b5a072142587159f6f4393ebb08523fe427be5c9051e46a76cedc5d2568884d3473d067c854ec998b074eb8e89cb0aed69f4e3fa83ce65f1568201b802d8_1280.jpg",
+  "url:https://pixabay.com/get/g04ad8a1a22c7c3866679bcda3859eba0b557bf33e77f533f0f58bbb5ecb2be6a9d938566aab52f087ac310d4fffc15a1c9312164a6ab3623b8a7dd7f6a127f62_1280.jpg"
  ],
  "L46": [
   "card:c44_end"

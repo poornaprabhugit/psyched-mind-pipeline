@@ -23,13 +23,15 @@ for line in body.splitlines():
     m = re.match(r"^\*\*L\d+[bc]?\*\* `[\d:]+` (.*)$", line)
     if m:
         n += 1
-        text = re.sub(r"\s*\[[^\]]*\]", "", m.group(1)).strip()
+        text = re.sub(r"\s*\[[^\]]*\]", "", m.group(1)).strip().replace('"', "").replace("“", "").replace("”", "")
         picks = P.get(f"L{n}")
         if not isinstance(picks, list) or not [p for p in picks if p != "GAP"]:
             sys.exit(f"line L{n} has no pick: {text[:60]}")
         clips = []
         for p in picks:
             if p == "GAP": continue
+            if p.startswith("url:"):
+                clips.append(p[4:]); continue
             if p.startswith("card:"):
                 clips.append(f"repo:assets/2026-12-07-{vid}/{p[5:]}.mp4"); continue
             if p.startswith("g:"):
