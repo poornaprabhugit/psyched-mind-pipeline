@@ -46,17 +46,16 @@
   "card:c12_works"
  ],
  "L15": [
-  "g:115-0"
+  "url:https://pixabay.com/get/g122f31306e29803339637f501dbefaab6096ac8abb7dffe262d8f39e36b6c8069631b60d294e9b60112dbb229ddde56e8355b707526e542ff8cf12aa1a1208c0_1280.jpg"
  ],
  "L16": [
   "g:16-0"
  ],
  "L17": [
-  "17-2",
+  "url:https://pixabay.com/get/gd23afc0dba74cf7cde32ecb14a9c4857744c81911a4ef61983e1e659f9b68b877a3313b5a741217c434438f0b5033d6cde39ffd5bcf07bde5c914d72320709db_1280.jpg",
   "card:d15_future"
  ],
  "L18": [
-  "18-3",
   "18-2"
  ],
  "L19": [
@@ -87,7 +86,8 @@
   "26-2"
  ],
  "L27": [
-  "27-4"
+  "url:https://pixabay.com/get/gdc911f0ce7eac4cf71a28141d49f29dbd91285de18cb92133ad961e7e0c605589f280562b21bed8c726a92b52787eae7acfc0ffac0b65015cd47221a9be06d36_1280.jpg",
+  "url:https://pixabay.com/get/ga266463c30b5537fd59adfe054f41626c76d44ca271226690d69e118ef3afa5ae1802a9e0dc050bea2b96281d9470c5a277178c54f80da5518cd9fd99be5345a_1280.jpg"
  ],
  "L28": [
   "card:d26_semester"
@@ -105,8 +105,8 @@
   "32-0"
  ],
  "L33": [
-  "33-2",
-  "card:c30_study"
+  "card:c30_study",
+  "33-2"
  ],
  "L34": [
   "34-3"
@@ -125,14 +125,14 @@
   "38-2"
  ],
  "L39": [
-  "39-0",
-  "card:d35_recap"
+  "card:d35_recap",
+  "url:https://pixabay.com/get/g21b812936c2febe54d2947a484dddc084f65ec5ec3047b421c8508b1a08602f3ec0019f95ded261a306570e58fe4aaf1e1b12970b8f96c624bb4a267914a30a5_1280.jpg"
  ],
  "L40": [
   "card:c36_try"
  ],
  "L41": [
-  "41-3"
+  "url:https://pixabay.com/get/g649c982f5009495f8a54bb7ade6ec45354baa251b956cef3055f7ff3ac8ed33fb59c3aa460bb5b3ff5ae6f34320e1ff9eac3d816485f09108f1a41d2a423fc0d_1280.jpg"
  ],
  "L42": [
   "card:c38_end"
