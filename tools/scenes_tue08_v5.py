@@ -233,7 +233,7 @@ L = {  # name: (draw, spoken line used for the duration estimate, extra seconds)
     "ch4": (chapter_opener("04", "Ten minutes a day", U.dots143, hold=1.4), "Study three. A hundred and forty-three college students. For three weeks, one group got a limit: ten minutes a day on each of three apps."),
     "lonely": (U.lonely, "The limited group felt less lonely. And their depression scores dropped more than the other group's."),
     "ten": (U.ten_min, "No drawer. No hundred hours. Just ten minutes per app."),
-    "answer": (chapter_opener("?", "The answer", title_reveal("BACK TO THE QUESTION", "Does a dopamine detox", "actually work?"), hold=1.3), "So, does a dopamine detox actually work? one"),
+    "answer": (title_reveal("BACK TO THE QUESTION", "Does a dopamine detox", "actually work?"), "So, does a dopamine detox actually work? one"),
     "claim_struck": (claim_struck, "The dopamine part – no. You can't drain it or reset it."),
     "verdict": (U.verdict, "The break part – yes, it can help. In these studies, less social media gave people back time, more time offline with others, and a smaller habit afterward."),
     "try": (chapter_opener("✓", "One thing to try today", try_today_v5, hold=1.6), "One thing to try today, from the third study. Students there kept each social app to ten minutes a day. For a small version, pick the app you open most, keep it to ten minutes today – and check your screen time tonight."),
@@ -274,3 +274,20 @@ L["comment"] = (comment_prompt, "In the study, three weeks of limits went with l
 
 if __name__ == "__main__" and sys.argv[2:] == ["comment"]:
     pass
+
+
+def offline_hour(t, T, d, im, c):
+    source(d, c, U.AL, t)
+    cx, cy = 560, 430
+    ring(d, cx, cy, 210, 1, c.fade(DIM, 0.9), 18)
+    ring(d, cx, cy, 210, ease((t - 0.2) / 1.2), c.fade(GOLD, 1), 18)
+    text(d, (cx, cy - 10), "≈ 1 hour", 54, c.fade(WHITE, ease(t / 0.5)))
+    text(d, (cx, cy + 55), "back a day", 36, c.fade(GREY, ease(t / 0.5)), b=False)
+    text(d, (1240, 250), "SPENT OFFLINE ON…", 36, c.fade(GREY, ease((t - 0.6) / 0.5)))
+    for i, (lb, col) in enumerate((("more time with friends & family", GOLD), ("more TV alone", (150, 150, 160)))):
+        q = back((t - 1.0 - i * 0.6) / 0.45)
+        if q <= 0: continue
+        y = 360 + i * 140
+        d.rounded_rectangle((860, y - 50, 1720, y + 50), 50, outline=c.fade(col, clamp(q)), width=4)
+        text(d, (1290, y), lb, 38, c.fade(WHITE, clamp(q)))
+    text(d, (1270, 650), "not more time on other apps", 38, c.fade(GOLD2, ease((t - 2.4) / 0.5)), b=False)
