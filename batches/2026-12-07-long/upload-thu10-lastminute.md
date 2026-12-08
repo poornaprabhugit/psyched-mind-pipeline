@@ -14,8 +14,8 @@
 03:48 One thing to try today
 
 **Thumbnails (Title + thumbnail A/B test):**
-- **A3 (main, with title A):** `thu10-lastminute-A3.jpg` – clock at 11:58, "NOT LAZY."
-- **B3 (with title B):** `thu10-lastminute-B3.jpg` – mood curve, "FEELS GOOD… FOR NOW"
+- **A3 (main, with title A):** `thu10-lastminute-A3.jpg` – stock photo, man rubbing his eyes at a laptop, "NOT LAZY."
+- **B3 (with title B):** `thu10-lastminute-B3.jpg` – stock photo, man biting a donut, "FEELS GOOD… FOR NOW"
 
 **Description, tags, pinned comment:**
 Why do some people always wait until the last minute? Research says it's not laziness. Here are four things research found – and the one thing linked to doing it less.

@@ -6,8 +6,8 @@
 **Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v5e FINAL.mp4`**
 
 **Thumbnails (Title + thumbnail A/B test):**
-- **A3 (main, with title A):** `sat12-staysup-A3.jpg` – moon + phone, "TIRED. STILL UP."
-- **B3 (with title B):** `sat12-staysup-B3.jpg` – next-episode play button, "JUST ONE MORE"
+- **A3 (main, with title A):** `sat12-staysup-A3.jpg` – stock photo, woman at a night window, "TIRED. STILL UP."
+- **B3 (with title B):** `sat12-staysup-B3.jpg` – stock photo, glowing old TV, "JUST ONE MORE"
 
 **End screen:** link the Thu 10 Dec video ("Psychology of People Who Always Wait Until the Last Minute") + Subscribe.
 
