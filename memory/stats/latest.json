@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-08T07:33:50.616327+00:00",
+ "collected_at": "2026-12-08T18:42:09.715405+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
@@ -7,10 +7,55 @@
    "viewCount": "12700",
    "subscriberCount": "14",
    "hiddenSubscriberCount": false,
-   "videoCount": "61"
+   "videoCount": "64"
   }
  },
  "videos": [
+  {
+   "id": "kfuqj4kLIkE",
+   "title": "Does a Dopamine Detox Actually Work? (3 Studies)",
+   "published": "2026-12-08T17:00:20Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT4M53S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "vGLXm48b9iw",
+   "title": "Why do you enjoy chocolate more after a break? \ud83c\udf6b",
+   "published": "2026-12-08T15:00:04Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "54",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "HRTEGWWDQ14",
+   "title": "Why do you eat more when there's more variety? \ud83e\udd6a",
+   "published": "2026-12-08T11:00:15Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "103",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "13Ru0DIF5jY",
    "title": "Can getting paid to work out make you keep going? \ud83c\udfcb\ufe0f",
@@ -19,7 +64,7 @@
    "publish_at": null,
    "duration": "PT17S",
    "statistics": {
-    "viewCount": "667",
+    "viewCount": "671",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -34,7 +79,7 @@
    "publish_at": null,
    "duration": "PT22S",
    "statistics": {
-    "viewCount": "871",
+    "viewCount": "877",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -49,7 +94,7 @@
    "publish_at": null,
    "duration": "PT20S",
    "statistics": {
-    "viewCount": "290",
+    "viewCount": "291",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -64,7 +109,7 @@
    "publish_at": null,
    "duration": "PT18S",
    "statistics": {
-    "viewCount": "52",
+    "viewCount": "58",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -79,7 +124,7 @@
    "publish_at": null,
    "duration": "PT5M15S",
    "statistics": {
-    "viewCount": "15",
+    "viewCount": "19",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -94,7 +139,7 @@
    "publish_at": null,
    "duration": "PT18S",
    "statistics": {
-    "viewCount": "670",
+    "viewCount": "672",
     "likeCount": "8",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -267,36 +312,6 @@
    }
   },
   {
-   "id": "vGLXm48b9iw",
-   "title": "Why do you enjoy chocolate more after a break? \ud83c\udf6b",
-   "published": "2026-12-05T10:48:59Z",
-   "privacy": "private",
-   "publish_at": "2026-12-08T15:00:00Z",
-   "duration": "PT21S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "HRTEGWWDQ14",
-   "title": "Why do you eat more when there's more variety? \ud83e\udd6a",
-   "published": "2026-12-05T10:48:57Z",
-   "privacy": "private",
-   "publish_at": "2026-12-08T11:00:00Z",
-   "duration": "PT22S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
    "id": "sOABxY6_arY",
    "title": "Why a cheaper gift can seem more generous \ud83c\udf81",
    "published": "2026-12-04T15:00:38Z",
@@ -439,7 +454,7 @@
    "publish_at": null,
    "duration": "PT22S",
    "statistics": {
-    "viewCount": "62",
+    "viewCount": "64",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -469,7 +484,7 @@
    "publish_at": null,
    "duration": "PT16S",
    "statistics": {
-    "viewCount": "45",
+    "viewCount": "46",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -529,7 +544,7 @@
    "publish_at": null,
    "duration": "PT20S",
    "statistics": {
-    "viewCount": "1395",
+    "viewCount": "1398",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -589,7 +604,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "1173",
+    "viewCount": "1174",
     "likeCount": "13",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -745,21 +760,6 @@
     "favoriteCount": "0",
     "commentCount": "0"
    }
-  },
-  {
-   "id": "NN45tRpB5Wc",
-   "title": "Why you hear your name in a noisy room \ud83d\udc42",
-   "published": "2026-11-21T15:00:00Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT19S",
-   "statistics": {
-    "viewCount": "30",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
   }
  ],
  "per_video": [
@@ -789,7 +789,7 @@
   },
   {
    "video": "sOABxY6_arY",
-   "views": 850,
+   "views": 847,
    "engagedViews": 352,
    "estimatedMinutesWatched": 83,
    "averageViewDuration": 12,
@@ -1070,18 +1070,6 @@
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 19,
    "averageViewPercentage": 106.76999999999998,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "NN45tRpB5Wc",
-   "views": 30,
-   "engagedViews": 7,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 60.35,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -1481,6 +1469,7 @@
   }
  ],
  "countries_by_video": {
+  "HRTEGWWDQ14": [],
   "13Ru0DIF5jY": [],
   "aieURViKykw": [],
   "Y_cr0oPihaQ": [],
