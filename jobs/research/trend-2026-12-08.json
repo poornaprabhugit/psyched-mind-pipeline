@@ -1,0 +1,22 @@
+{
+ "video_queries": [
+  "dopamine detox",
+  "how to build habits",
+  "new year resolutions",
+  "why can't i stop scrolling",
+  "psychology facts"
+ ],
+ "regions": ["US", "IN", "GB"],
+ "video_duration": "any",
+ "published_after": "2026-12-01T00:00:00Z",
+ "handles": ["Psych2go", "BrainyDose", "TopThink", "ZackDFilms", "Inkexplainer96"],
+ "min_subs": 100000,
+ "max_channels": 20,
+ "uploads": 30,
+ "idea_queries": ["dopamine detox", "how habits are formed"],
+ "idea_duration": "medium",
+ "idea_published_after": "2025-12-08T00:00:00Z",
+ "idea_ratio": 5,
+ "idea_min_subs": 1000,
+ "idea_max_subs": 100000
+}

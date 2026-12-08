@@ -14,4 +14,4 @@ _Topic rule during the trial: dopamine & habits. Evergreen phrasing people searc
 11. how to stop doomscrolling
 12. psychology of habits
 
-Last used: (scout writes the last query number here)
+Last used: 4 (8 Dec: #1 + #4 – #2, #3, #12 were already in the 7 Dec manual run; next run takes #5 + #6)
