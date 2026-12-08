@@ -24,8 +24,8 @@ run = lambda c: subprocess.run(["ffmpeg", "-y", "-v", "error"] + c, check=True)
 enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30"]
 with tempfile.TemporaryDirectory() as d:
     head, tail, lst, vid = (os.path.join(d, n) for n in ("head.mp4", "tail.mp4", "l.txt", "v.mp4"))
-    run(["-i", joined, "-t", f"{start:.3f}", "-an", "-vf", "fps=30,scale=1920:1080"] + enc + [head])
-    run(["-i", card, "-an", "-vf", "tpad=stop_mode=clone:stop_duration=60,fps=30,scale=1920:1080",
+    run(["-i", joined, "-t", f"{start:.3f}", "-an", "-vf", "setparams=range=tv,fps=30,scale=1920:1080"] + enc + [head])
+    run(["-i", card, "-an", "-vf", "setparams=range=tv,tpad=stop_mode=clone:stop_duration=60,fps=30,scale=1920:1080",
          "-t", f"{total - dur(head):.3f}"] + enc + [tail])
     open(lst, "w").write(f"file '{head}'\nfile '{tail}'\n")
     run(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid])
