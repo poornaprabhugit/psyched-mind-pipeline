@@ -28,7 +28,7 @@ def title(t, T, d, im, c):
     gold_rule(d, c, 1130, 300, 300, (t - 0.1) / 0.6, 2)
     shimmer_text(d, im, c, (1130, 410), "stay up late", 90, t, 0.25)
     shimmer_text(d, im, c, (1130, 525), "(even when tired)", 70, t, 0.45, col=WHITE)
-    pills(d, c, t, ["4 reasons", "1 plan that closed the gap"], 700, 1.8, sz=36)
+    pills(d, c, t, ["4 things that play a part", "1 plan that closed the gap"], 700, 1.8, sz=36)
 
 
 def q_up(t, T, d, im, c):
@@ -90,7 +90,7 @@ def genes(t, T, d, im, c):
 def dna_number(t, T, d, im, c):
     source(d, c, JO, t)
     helix(t, T, d, im, c, cy=300, amp=90, a=0.5)
-    n1 = int(697828 * ease((t - 0.2) / 1.4))
+    n1 = int(697828 * ease((t - 0.1) / 0.5))
     text(d, (620, 560), f"{n1:,}", 96, c.fade(WHITE, ease(t / 0.4)))
     text(d, (620, 650), "people's genes", 40, c.fade(GREY, ease(t / 0.4)), b=False)
     if t > 1.6:
@@ -197,12 +197,12 @@ def chain(t, T, d, im, c):
         if i:
             d.line((cx - 330, 430, cx - 270, 430), fill=c.fade(GOLD, clamp(q)), width=6)
             d.polygon([(cx - 270, 415), (cx - 250, 430), (cx - 270, 445)], fill=c.fade(GOLD, clamp(q)))
-    if t > 2.2: text(d, (W // 2, 640), "a survey at one point in time – a link, not proof", 38, c.fade(GREY, ease((t - 2.2) / 0.5)), b=False)
+    if t > 0.6: text(d, (W // 2, 640), "a survey at one point in time – a link, not proof", 38, c.fade(GREY, ease((t - 2.2) / 0.5)), b=False)
 
 
 def steps(t, T, d, im, c):
     source(d, c, VA, t)
-    text(d, (W // 2, 160), "A SHORT WRITING EXERCISE", 40, c.fade(GREY, ease(t / 0.5)))
+    text(d, (W // 2, 160), "A SHORT WRITING EXERCISE · EXAMPLE", 40, c.fade(GREY, ease(t / 0.5)))
     for i, (k, v) in enumerate((("WISH", "get to bed on time"), ("BEST PART", "waking up rested"), ("OBSTACLE", "…"), ("PLAN", "if… then…"))):
         q = back((t - 0.3 - i * 0.45) / 0.45)
         if q <= 0: continue
@@ -262,7 +262,7 @@ def ch_then(fn):  # first content of a chapter after the opener
 
 
 L = {
-    "title": (title, "This is the psychology of people who stay up late – even when they're tired. Four reasons it happens, and the one plan that closed the gap in two experiments."),
+    "title": (title, "This is the psychology of people who stay up late – even when they're tired. Four things that play a part, and the one plan that closed the gap in two experiments."),
     "q_up": (q_up, "So if you're tired, and you know you should sleep – what keeps you up?"),
     "ch1": (chapter_opener("01", "No reason – that's the habit", no_reason, hold=HOLD), "Number one. There's no reason – and that's exactly what makes it a habit worth studying. one two"),
     "defn": (defn, "Researchers in the Netherlands gave it a name: bedtime procrastination. Going to bed later than you meant to, when nothing is stopping you."),
@@ -276,7 +276,7 @@ L = {
     "binge": (binge, "Researchers surveyed four hundred and twenty-three young adults. About eight in ten called themselves binge-watchers – several episodes in one sitting."),
     "chain": (chain, "The link ran through one thing: how switched on their mind was at bedtime. A story with a cliffhanger can keep you thinking – even after the screen goes dark."),
     "sub": (subscribe_short, "If this is useful, subscribe – one everyday habit, checked against research, every week."),
-    "steps": (steps, "Hundreds of college students did a short writing exercise. Their wish: get to bed on time. The best part of that: waking up rested."),
+    "steps": (steps, "Hundreds of college students did a short writing exercise. Each picked their own wish – for example, get to bed on time – and the best part of it, like waking up rested."),
     "ifthen": (ifthen, "Then the obstacle – like the urge to keep watching videos. And a plan: If it's eleven o'clock, then I stop what I'm doing and get ready for bed."),
     "gapnum": (gap_number, "In the first experiment, the gap between their planned bedtime and their real one shrank by about thirty-three minutes a night, versus fourteen for the other group. In the second, it ended up more than half an hour smaller than the other group's."),
     "answer": (title_reveal("BACK TO THE QUESTION", "What keeps you up", "when you're tired?"), "So what keeps you up when you're tired? Not one thing. one two"),
