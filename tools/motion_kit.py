@@ -78,7 +78,7 @@ def render_scene(draw, seconds, out, bg=(17, 17, 20), push=0.035, dust_on=True, 
     k, base = vignette(c.bg)
     n = max(1, int(round(seconds * FPS)))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out]
+           "-i", "-", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "14", "-pix_fmt", "yuv420p", out]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(n):
         t = f / FPS
@@ -87,7 +87,7 @@ def render_scene(draw, seconds, out, bg=(17, 17, 20), push=0.035, dust_on=True, 
         draw(t, seconds, d, im, c)
         if push:
             s = 1 + push * ease_io(t / max(seconds, 0.1))
-            big = im.resize((int(W * s), int(H * s)), Image.BICUBIC)
+            big = im.resize((int(W * s), int(H * s)), Image.BILINEAR)
             x0, y0 = (big.width - W) // 2, (big.height - H) // 2
             im = big.crop((x0, y0, x0 + W, y0 + H))
         a = np.asarray(im).astype(np.float32)
@@ -107,13 +107,14 @@ def shimmer_text(d, im, c, xy, s, sz, t, t0=0.0, col=GOLD):
     text(d, (xy[0], xy[1] + int(18 * (1 - a))), s, sz, c.fade(col, a))
     sw = (t - t0 - 0.5) / 0.9
     if 0 < sw < 1:
-        tw = d.textlength(s, font=F(sz)); x = xy[0] - tw / 2 + sw * (tw + 200) - 100
-        m = Image.new("L", (W, H), 0); md = ImageDraw.Draw(m)
-        md.text((xy[0], xy[1]), s, font=F(sz), fill=255, anchor="mm")
-        band = Image.new("L", (W, H), 0); ImageDraw.Draw(band).polygon([(x - 40, 0), (x + 30, 0), (x - 10, H), (x - 80, H)], fill=200)
-        band = band.filter(ImageFilter.GaussianBlur(12))
         from PIL import ImageChops
-        im.paste(Image.new("RGB", (W, H), (255, 252, 230)), (0, 0), ImageChops.multiply(m, band))
+        tw = int(d.textlength(s, font=F(sz))) + 40; th = int(sz * 1.5)
+        bx, by = int(xy[0] - tw / 2), int(xy[1] - th / 2)
+        m = Image.new("L", (tw, th), 0); ImageDraw.Draw(m).text((tw / 2, th / 2), s, font=F(sz), fill=255, anchor="mm")
+        x = sw * (tw + 200) - 100
+        band = Image.new("L", (tw, th), 0); ImageDraw.Draw(band).polygon([(x - 40, 0), (x + 30, 0), (x - 10, th), (x - 80, th)], fill=200)
+        band = band.filter(ImageFilter.GaussianBlur(10))
+        im.paste(Image.new("RGB", (tw, th), (255, 252, 230)), (bx, by), ImageChops.multiply(m, band))
 
 
 def gold_rule(d, c, cx, y, half, p, w=3):
