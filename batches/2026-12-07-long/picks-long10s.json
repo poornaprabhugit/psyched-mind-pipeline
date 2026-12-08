@@ -4,8 +4,7 @@
   "g:101-0"
  ],
  "L2": [
-  "card:c02_title",
-  "2-0"
+  "card:c02_title"
  ],
  "L3": [
   "3-7"
@@ -31,7 +30,7 @@
   "9-4"
  ],
  "L10": [
-  "10-1"
+  "url:https://cdn.pixabay.com/video/2016/06/27/3608-172488324_large.mp4"
  ],
  "L11": [
   "card:c10_gap"
@@ -62,14 +61,14 @@
   "18-5"
  ],
  "L19": [
-  "g:19-0",
-  "g:119-4"
+  "g:19-0"
  ],
  "L20": [
   "20-7"
  ],
  "L21": [
-  "21-0"
+  "url:https://pixabay.com/get/g6233840fa7a7820252927f015129a03e45e73623ef62f531022b0549297185d386358c3a1c0a22bb69e6d6ec78ab5cf430467eb378d677ea0ddc10a4c4da4a7f_1280.jpg",
+  "url:https://pixabay.com/get/g1e8ea5b728256f254ef27fa72d3e1722f75e2b300e6810b1f1b31c319dc0406c5199f62100162b881f05198b6631bd90133eb3fbe94f52a8bb5d239ff8841ce5_1280.jpg"
  ],
  "L22": [
   "card:d21_nearfar"
@@ -78,8 +77,7 @@
   "card:c22_more"
  ],
  "L24": [
-  "card:c23_number",
-  "g:124-0"
+  "card:c23_number"
  ],
  "L25": [
   "25-5"
@@ -95,7 +93,7 @@
   "card:c26b_sub"
  ],
  "L29": [
-  "29-3"
+  "url:https://pixabay.com/get/g0868c402c13e8271711e966dcdd74474be5f75b0117ecf12389c78a11ab9ac83a4baf92eb460b65158c02863a18a5c873db3973dad8f40b8388d5b940bd18918_1280.jpg"
  ],
  "L30": [
   "card:c28_steps",
@@ -108,17 +106,18 @@
   "card:c30_number"
  ],
  "L33": [
-  "33-0"
+  "url:https://pixabay.com/get/gbbe7aa6d39d253e2e260184b1390c873aaad930a3255da944eb77abfff6b3517b54597fd4249e92ba13bdf86c5038c6c77020049f1e5097db7f315ddccdcec95_1280.jpg"
  ],
  "L34": [
   "card:c31_recap",
   "34-0"
  ],
  "L35": [
-  "35-0"
+  "url:https://pixabay.com/get/g28486d332faa0ea226f2434fe0c9b346ad0e8de9c3af093a3c7c9ac19c38c86f10a8ea66bb4c42c19b4e995dc5d57eb16b4f22db4cb9b7fd7e4d66e971daa420_1280.jpg",
+  "url:https://pixabay.com/get/g59b83649d9a6bccddbebed6b7a69d5462211b39fbea9ea721bb5e69a1f2ca13b09e7c1aae71a13e01dcf3189c43fa3bc8cc920e24f33e879ea993c2c1af9306a_1280.jpg"
  ],
  "L36": [
-  "36-6"
+  "url:https://pixabay.com/get/gd8a5efa3885f922831f2fd5d8d6df0e95605aa93db15b1dd9b0d6ac81cf30bc13697d1dbcebd735cc9badc1c18c4529669dd1ac634320ce713d6e7fe3704f669_1280.jpg"
  ],
  "L37": [
   "card:c34_try"

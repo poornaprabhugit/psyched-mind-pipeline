@@ -115,12 +115,17 @@ def you_future(p, d):
 def genes25(p, d):  # Jones 2019: most vs fewest morning variants → ≈ 25 min
     ctext(d, (W // 2, 150), "Sleep timing (activity monitors, 85,760 people)", 44, GREY)
     q = ease(p * 1.4)
-    for i, (lb, x, col) in enumerate((("MOST “morning” variants", 560, Y), ("FEWEST", 1360, GREY))):
-        d.line((x, 280, x, 280 + 300 * q), fill=col, width=16)
-        ctext(d, (x, 630), lb, 40, col)
+    ctext(d, (180, 300), "earlier", 34, GREY, False); ctext(d, (180, 600), "later", 34, GREY, False)
+    d.line((260, 280, 260, 620), fill=DARK, width=3)
+    for i, (lb, x, col, ys) in enumerate((("MOST “morning” variants", 560, Y, 330), ("FEWEST", 1360, GREY, 470))):
+        d.ellipse((x - 26, ys - 26, x + 26, ys + 26), fill=fade(col, q))
+        ctext(d, (x, ys - 70), "falls asleep", 34, fade(WHITE, q), False)
+        ctext(d, (x, 680), lb, 40, col)
+    if p > 0.45:
+        dashed(d, 560, 330, 1360, 330, GREY, 3); d.line((1360, 345, 1360, 455), fill=WHITE, width=4)
     if p > 0.6:
-        ctext(d, (960, 430), "≈ 25 minutes earlier", 64, Y)
-        ctext(d, (960, 740), "in sleep timing", 40, WHITE, False)
+        ctext(d, (900, 420), "≈ 25 min", 64, Y)
+        ctext(d, (960, 780), "difference in sleep timing", 40, WHITE, False)
 
 
 def binge_chain(p, d):
