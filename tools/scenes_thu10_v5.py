@@ -11,7 +11,7 @@ SP = "Sirois & Pychyl, 2013"
 TB = "Tice & Bratslavsky, 2000"
 TBa = "Tice & Baumeister, 1997 · Psychological Science"
 WO = "Wohl, Pychyl & Bennett, 2010"
-HOLD = 2.0
+HOLD = 2.6
 
 
 def pills(d, c, t, labels, y, t0, gap=60, sz=40, col=GOLD):
@@ -152,14 +152,14 @@ def future_you(t, T, d, im, c):
     person(d, 480, 470, 9, c.fade(GOLD, a))
     text(d, (480, 680), "you, now", 42, c.fade(WHITE, a), b=False)
     person(d, 1440, 470, 9, c.fade((150, 150, 160), ease((t - 0.4) / 0.5)))
-    text(d, (1440, 680), "future you · 11 PM", 42, c.fade(WHITE, ease((t - 0.4) / 0.5)), b=False)
+    text(d, (1440, 680), "future you · 11 PM", 50, c.fade(WHITE, ease((t - 0.4) / 0.5)), b=False)
     gold_rule(d, c, W // 2, 420, 300, (t - 0.6) / 0.6, 4)
     p = ease_io((t - 1.2) / 1.2)
     if t > 1.2:
         bx = 660 + (1250 - 660) * p
         by = 360 - 60 * math.sin(math.pi * p)
         d.rounded_rectangle((bx - 70, by - 45, bx + 70, by + 45), 10, fill=c.fade(WHITE, 1))
-        text(d, (bx, by), "THE BILL", 26, c.fade((17, 17, 20), 1))
+        text(d, (bx, by), "THE COST", 26, c.fade((17, 17, 20), 1))
     text(d, (W // 2, 180), "WHO PAYS?", 46, c.fade(GREY, ease((t - 0.2) / 0.5)))
 
 
@@ -230,7 +230,7 @@ def semester_lines(t, T, d, im, c):
             pts.append((x0 + (x1 - x0) * f, y1 - (y1 - y0) * v))
         if len(pts) > 1: d.line(pts, fill=c.fade(col, 1), width=8, joint="curve")
         if p > 0.95: text(d, (x1 + 20, y1 - (y1 - y0) * a1), lab, 32, c.fade(col, ease((t - 2.2) / 0.4)), b=False, anchor="lm")
-    if t > 2.4: text(d, (W // 2, 790), "grades lower too", 40, c.fade(GOLD2, ease((t - 2.4) / 0.5)), b=False)
+    if t > 2.4: text(d, (W // 2, 790), "+ lower grades · illustration of the direction", 38, c.fade(GOLD2, ease((t - 2.4) / 0.5)), b=False)
 
 
 # ---------------------------------------------------------------- 5 · forgiving

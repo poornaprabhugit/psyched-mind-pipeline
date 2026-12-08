@@ -123,7 +123,7 @@ def gold_rule(d, c, cx, y, half, p, w=3):
 
 
 def source(d, c, s, t):
-    if s: text(d, (W - 50, 34), s, 26, c.fade(GREY, ease(t / 0.8)), b=False, anchor="ra")
+    if s: text(d, (W - 50, 34), s, 34, c.fade(GREY, ease(t / 0.8)), b=False, anchor="ra")
 
 
 def person(d, x, y, s, col):
