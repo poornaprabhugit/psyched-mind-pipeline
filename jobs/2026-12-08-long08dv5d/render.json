@@ -1,0 +1,248 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "long": {
+  "id": "long08d_fix3",
+  "segments": [
+   "L0",
+   "L1",
+   "L3",
+   "L5"
+  ]
+ },
+ "note": "Tue v5d: 2nd external review – promise wording, Sepah named in VO, no park bench, offline-hour scene, answer without empty opener (+ v5c L1/L3 fixes)",
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "Does a dopamine detox work?",
+   "chapter": "Does a dopamine detox work?",
+   "lines": [
+    {
+     "text": "People lock their phones away for a whole day to \"reset\" their dopamine.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/hook_drawer.mp4"
+     ]
+    },
+    {
+     "text": "But Cameron Sepah, the psychologist who coined the term, says it was never really about dopamine.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/sepah.mp4"
+     ]
+    },
+    {
+     "text": "So if a dopamine reset isn't real, why do so many people say they feel better after? By the end of this video, you'll know why – and the one part research says actually helps.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/promise_q.mp4"
+     ]
+    },
+    {
+     "text": "Videos of people trying it for a hundred hours get hundreds of thousands of views.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4"
+     ]
+    },
+    {
+     "text": "The idea sounds simple. Too much fun drains your brain. So you stop everything, and it resets.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4",
+      "repo:assets/2026-12-08-long08d-v5/claim.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "The name is wrong",
+   "chapter": "The name is wrong",
+   "lines": [
+    {
+     "text": "His post was called Dopamine Fasting 2.0.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/ch1.mp4"
+     ]
+    },
+    {
+     "text": "His plan was an old idea with a catchy name: notice what pulls you, and cut back on it for a set time.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/08/19/11453-230272121_large.mp4"
+     ]
+    },
+    {
+     "text": "He later said the name shouldn't be taken literally. The internet took it literally anyway.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/04/130212-748134203_large.mp4",
+      "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_large.mp4"
+     ]
+    },
+    {
+     "text": "Here's the problem. Dopamine isn't a tank you empty and refill. Your brain makes it all day, every day.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/tank.mp4"
+     ]
+    },
+    {
+     "text": "One medical article put it plainly: the dopamine fast has very little to do with either fasting or dopamine.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/quote.mp4"
+     ]
+    },
+    {
+     "text": "And remember from our dopamine video: dopamine is the pull of wanting, not the feeling of fun. So \"too much fun drains it\" was never the right picture.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/wanting.mp4"
+     ]
+    },
+    {
+     "text": "So why do people feel better after? Three studies help answer that.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/three.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L3",
+   "subject": "A month without one app",
+   "chapter": "A month without one app",
+   "lines": [
+    {
+     "text": "Study two. Researchers paid people to switch off Facebook for four weeks. Would they just scroll somewhere else – or would something change?",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/ch3.mp4"
+     ]
+    },
+    {
+     "text": "Chance decided who switched off. The rest kept using it as normal, so the two groups could be compared fairly.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/09/19/50365-460279155_large.mp4"
+     ]
+    },
+    {
+     "text": "The people who switched off got back about an hour a day.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/02/27/66522-517685727_large.mp4"
+     ]
+    },
+    {
+     "text": "They didn't spend it on other apps. They spent more time offline – with family and friends, and yes, watching TV alone too.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/offline.mp4"
+     ]
+    },
+    {
+     "text": "They also said they felt a little better. A small change – but a real one.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/04/05/22590-328624827_large.mp4",
+      "repo:assets/2026-12-08-long08d-v5/gauge.mp4"
+     ]
+    },
+    {
+     "text": "Here's the surprising part. After the four weeks were over, they could go back. And they did. But less.",
+     "clips": [
+      "https://pixabay.com/get/g4bf3a2287dcd2f836119216deda6b4bef8f540a4afe3908ecc937ad75987692e5ba718f9a64486adef74bf071853198c7bf6cde1b1acfe7b5d6f4ebe3b969f76_1280.jpg",
+      "https://pixabay.com/get/gfddc60e854d897666e03c22df536c63b582cb62bc3cafaf4616e2daf5c707b5e7df326e5b6235bb9b86f476b209f322dd9818743398f8696bb1780a825b775de_1280.jpg"
+     ]
+    },
+    {
+     "text": "In the weeks after, they still used Facebook on their phones about twelve minutes a day less than the other group.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/after.mp4"
+     ]
+    },
+    {
+     "text": "The study didn't measure brains. But it suggests the break interrupted a routine – and part of that routine stayed gone.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/routine.mp4"
+     ]
+    },
+    {
+     "text": "If this is useful, subscribe – one everyday habit, checked against research, every week.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/sub.mp4"
+     ]
+    },
+    {
+     "text": "But four weeks off is a lot. Do you really need to quit completely?",
+     "clips": [
+      "https://pixabay.com/get/g7b44055a282f84dc4e698317df0c3f0614ce59069474dc98df0b0f10b4cb57c38abbb7368121bcadeb2352b07fb22d2e963b6227752f93b1fe6c3f87ba911170_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L5",
+   "subject": "The answer",
+   "chapter": "The answer",
+   "lines": [
+    {
+     "text": "So, does a dopamine detox actually work?",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/answer.mp4"
+     ]
+    },
+    {
+     "text": "The dopamine part – no. You can't drain it or reset it.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/claim_struck.mp4"
+     ]
+    },
+    {
+     "text": "The break part – yes, it can help. In these studies, less social media gave people back time, more time offline with others, and a smaller habit afterward.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/verdict.mp4"
+     ]
+    },
+    {
+     "text": "That itch you felt when you put your phone down? A strict detox fights it all day. These studies point to something smaller.",
+     "clips": [
+      "https://pixabay.com/get/gf2c216f83bcbe625eaf1226cdb8cf0b3944d59321547ea5d5cbbfff28d42e166fa6f2d142696f85ba12008d5b01c52dced0a2514f9d278d6c4b29f4f42ac8592_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ]
+}
