@@ -1,0 +1,112 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "long": {
+  "id": "long08d_fix",
+  "segments": [
+   "L1",
+   "L6"
+  ]
+ },
+ "note": "Tue v5b: L1 stray caption quote, L6 comment-prompt scene replaces night crowd",
+ "videos": [
+  {
+   "id": "L1",
+   "subject": "The name is wrong",
+   "chapter": "The name is wrong",
+   "lines": [
+    {
+     "text": "His post was called \"Dopamine Fasting 2.0.\"",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/ch1.mp4"
+     ]
+    },
+    {
+     "text": "His plan was an old idea with a catchy name: notice what pulls you, and cut back on it for a set time.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/08/19/11453-230272121_large.mp4"
+     ]
+    },
+    {
+     "text": "He later said the name shouldn't be taken literally. The internet took it literally anyway.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/04/130212-748134203_large.mp4",
+      "https://cdn.pixabay.com/video/2019/09/11/26774-361091997_large.mp4"
+     ]
+    },
+    {
+     "text": "Here's the problem. Dopamine isn't a tank you empty and refill. Your brain makes it all day, every day.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/tank.mp4"
+     ]
+    },
+    {
+     "text": "One medical article put it plainly: the dopamine fast has very little to do with either fasting or dopamine.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/quote.mp4"
+     ]
+    },
+    {
+     "text": "And remember from our dopamine video: dopamine is the pull of wanting, not the feeling of fun. So \"too much fun drains it\" was never the right picture.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/wanting.mp4"
+     ]
+    },
+    {
+     "text": "So why do people feel better after? Three studies help answer that.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_large.mp4",
+      "repo:assets/2026-12-08-long08d-v5/three.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L6",
+   "subject": "One thing to try today",
+   "chapter": "One thing to try today",
+   "lines": [
+    {
+     "text": "One thing to try today, from the third study. Students there kept each social app to ten minutes a day. For a small version, pick the app you open most, keep it to ten minutes today – and check your screen time tonight.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/try.mp4"
+     ]
+    },
+    {
+     "text": "In the study, three weeks of limits went with less loneliness – and just checking screen time went with less anxiety. Comment the one app you're capping at ten minutes today.",
+     "clips": [
+      "repo:assets/2026-12-08-long08d-v5/comment.mp4"
+     ]
+    },
+    {
+     "text": "And if you want to know why some habits stick for months, the next video is right here.",
+     "clips": [
+      "repo:assets/2026-12-07-long08d/c44_end.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ]
+}
