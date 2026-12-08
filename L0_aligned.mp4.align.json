@@ -1,0 +1,42 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 7.71,
+  "clips_used": 2,
+  "clips_given": 2,
+  "text": "It's eleven at night. The deadline is tomorrow morning. And "
+ },
+ {
+  "line": 1,
+  "start": 7.71,
+  "end": 15.33,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "This is the psychology of people who always wait until the l"
+ },
+ {
+  "line": 2,
+  "start": 15.33,
+  "end": 22.35,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "Maybe it's taxes. A report. Cleaning the kitchen. Calling so"
+ },
+ {
+  "line": 3,
+  "start": 22.35,
+  "end": 26.94,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "Most people think it's a time problem. Or a laziness problem"
+ },
+ {
+  "line": 4,
+  "start": 26.94,
+  "end": 32.54,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "But the research says it's mostly not about laziness. So wha"
+ }
+]
