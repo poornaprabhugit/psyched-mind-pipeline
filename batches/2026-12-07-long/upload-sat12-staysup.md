@@ -3,7 +3,7 @@
 **Title A (recommended):** Psychology of People Who Stay Up Late (Even When Tired)
 **Title B (Test & compare):** Revenge Bedtime Procrastination: Why You Stay Up Late
 **Schedule:** Sat 12 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No, category Education, language English
-**Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v5d FINAL.mp4`**
+**Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v5e FINAL.mp4`**
 
 **Thumbnails (Title + thumbnail A/B test):**
 - **A2 (main, with title A):** `sat12-staysup-A2.jpg` – moon + phone, "TIRED. STILL UP."
@@ -16,13 +16,13 @@ Why do some people always stay up late – even when they're exhausted? Four thi
 
 Chapters:
 00:00 People who always stay up late
-00:21 It's procrastination – with bedtime
-01:04 Some are wired late (a little)
-01:40 The night feels like yours
-02:11 "One more episode" keeps you switched on
-02:59 What helps: a plan you can keep
-03:37 The answer
-04:06 One thing to try today
+00:23 It's procrastination – with bedtime
+01:06 Some are wired late (a little)
+01:42 The night feels like yours
+02:13 "One more episode" keeps you switched on
+03:01 What helps: a plan you can keep
+03:39 The answer
+04:08 One thing to try today
 
 Sources:
 - Kroese, F. M., De Ridder, D. T. D., Evers, C., & Adriaanse, M. A. (2014). Bedtime procrastination: Introducing a new area of procrastination. Frontiers in Psychology, 5, 611. https://doi.org/10.3389/fpsyg.2014.00611
