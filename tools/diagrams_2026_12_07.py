@@ -170,8 +170,9 @@ JOBS = {
     "c24_hour": card(None, "≈ 60 minutes a day back", None, AL),
     "c26_wellbeing": card(None, "Well-being: a small rise", None, AL),
     "d28_after": (use_before_after, AL),
-    "c29b_sub": (subscribe, None, 8.0),
+    "c29b_sub": (subscribe, None, 11.0),  # line runs ~9.5 s (review 8 Dec: card looped)
     "c31_study3": card("STUDY 3", "143 students · 3 weeks", "10 min per app per day (3 apps)", HU),
+    "c34_ten": card("NO DRAWER · NO 100 HOURS", "10 minutes per app", "a day", HU),
     "c33_lonely": card("LIMITED GROUP", "Less lonely", "depression scores dropped more than the other group's", HU),
     "c37_q": (big_q("BACK TO THE QUESTION", "Does a dopamine detox", "actually work?"), None),
     "d39_verdict": (two_col("“Dopamine reset”", "can't drain or reset it", False, "Less social media", "time back · more offline · smaller habit", True), f"{AL} · {HU}"),
