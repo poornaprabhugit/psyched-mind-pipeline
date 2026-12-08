@@ -1,0 +1,105 @@
+{
+ "videos": [
+  {
+   "id": "G2d",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "You put your phone in a drawer.",
+     "queries": [
+      "putting phone in drawer",
+      "closing drawer",
+      "hand closing drawer"
+     ]
+    },
+    {
+     "n": 101,
+     "text": "You put your phone in a drawer. (photos)",
+     "queries": [
+      "putting phone in drawer",
+      "closing drawer",
+      "hand closing drawer"
+     ],
+     "photos": true
+    },
+    {
+     "n": 15,
+     "text": "Researchers asked people to sit alone in a plain room for fifteen minutes.",
+     "queries": [
+      "man sitting alone room",
+      "person sitting chair empty room",
+      "woman sitting alone white room"
+     ]
+    },
+    {
+     "n": 115,
+     "text": "Researchers asked people to sit alone in a plain room for fifteen minutes. (photos)",
+     "queries": [
+      "man sitting alone room",
+      "person sitting chair empty room",
+      "woman sitting alone white room"
+     ],
+     "photos": true
+    },
+    {
+     "n": 21,
+     "text": "It's asking you to sit with that itch \u2013 for hours.",
+     "queries": [
+      "bored man lying on bed",
+      "woman staring at ceiling",
+      "bored person bed"
+     ]
+    },
+    {
+     "n": 121,
+     "text": "It's asking you to sit with that itch \u2013 for hours. (photos)",
+     "queries": [
+      "bored man lying on bed",
+      "woman staring at ceiling",
+      "bored person bed"
+     ],
+     "photos": true
+    },
+    {
+     "n": 28,
+     "text": "After the four weeks were over, they could go back. And they did. But less.",
+     "queries": [
+      "unlocking phone",
+      "man opening phone",
+      "woman unlock smartphone"
+     ]
+    },
+    {
+     "n": 128,
+     "text": "After the four weeks were over, they could go back. And they did. But less. (photos)",
+     "queries": [
+      "unlocking phone",
+      "man opening phone",
+      "woman unlock smartphone"
+     ],
+     "photos": true
+    },
+    {
+     "n": 45,
+     "text": "Tell us what you notice. Send them this.",
+     "queries": [
+      "young man smiling phone",
+      "woman texting smiling",
+      "friends cafe daylight"
+     ]
+    },
+    {
+     "n": 145,
+     "text": "Tell us what you notice. Send them this. (photos)",
+     "queries": [
+      "young man smiling phone",
+      "woman texting smiling",
+      "friends cafe daylight"
+     ],
+     "photos": true
+    }
+   ]
+  }
+ ]
+}
