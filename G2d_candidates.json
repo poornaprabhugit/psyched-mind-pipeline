@@ -1,0 +1,865 @@
+{
+ "id": "G2d",
+ "lines": [
+  {
+   "n": 1,
+   "text": "You put your phone in a drawer.",
+   "candidates": [
+    {
+     "pixabay_id": 27539,
+     "url": "https://cdn.pixabay.com/video/2019/10/04/27539-364430966_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/04/27539-364430966_small.jpg",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "tags": "running, bridge, mountains, men running, running in morning, running in winters, running on old bridge, drone view running, running aerial view, men running in morning, monsoon running, men running in hills",
+     "duration": 8,
+     "query": "putting phone in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 32443,
+     "url": "https://cdn.pixabay.com/video/2020/02/16/32443-392248971_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/02/16/32443-392248971_small.jpg",
+     "page": "https://pixabay.com/videos/id-32443/",
+     "tags": "cpu, cpu socket, putting a cpu into a socket, hand, technology",
+     "duration": 10,
+     "query": "putting phone in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11254,
+     "url": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/09/11254-229053639_small.jpg",
+     "page": "https://pixabay.com/videos/id-11254/",
+     "tags": "bookshelf, book, library, education, knowledge, literature, shelf, textbook, bookstore, read, bookcase, studying, row, hand, male, man, setting, putting back",
+     "duration": 8,
+     "query": "putting phone in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 14338,
+     "url": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/02/16/14338-256171799_small.jpg",
+     "page": "https://pixabay.com/videos/id-14338/",
+     "tags": "oil, bubbles, water, experiment, abstract, yellow, macro, slow mo, opening, closing, titles, visuals, artistic, pattern, light, circle, creative, liquid, wet, aqua, colorful, color, colour, design, effect",
+     "duration": 60,
+     "query": "closing drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 286029,
+     "url": "https://cdn.pixabay.com/video/2025/06/15/286029_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/15/286029_small.jpg",
+     "page": "https://pixabay.com/videos/id-286029/",
+     "tags": "netherlands, sailboat, canal, bridge, bascule bridge, kornwerderzand, navigation, sailing, water, waterway, transportation, infrastructure, maritime, seascape, aerial view, opening, closing, boat, vessel, sea, lock, harbor",
+     "duration": 47,
+     "query": "closing drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 30470,
+     "url": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_small.jpg",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "tags": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "duration": 6,
+     "query": "closing drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73847,
+     "url": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.jpg",
+     "page": "https://pixabay.com/videos/id-73847/",
+     "tags": "sand, hand, beach, dessert, sea, live wallpaper",
+     "duration": 14,
+     "query": "hand closing drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39125,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39125-420997228_small.jpg",
+     "page": "https://pixabay.com/videos/id-39125/",
+     "tags": "honeycomb, honey, hand, close-up, beeswax, macro",
+     "duration": 13,
+     "query": "hand closing drawer",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 101,
+   "text": "You put your phone in a drawer. (photos)",
+   "candidates": [
+    {
+     "pixabay_id": 5975962,
+     "url": "https://pixabay.com/get/g62283b59fc700c34c8d7c6b589043fa46fc6a7b683214c259cf096e5bef82a02960a84419b3173dafff89831aaeb13e5c6f2fa58e01117e1c3a2fea58a186c3d_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc6268b43616af8912b77ee0963960d403b544f8344760d0b1c2b264314076e32b176e566e910ba222c934cfb8ff62319dd01b0002f8e44fe553b0e74e71cf686_640.jpg",
+     "page": "https://pixabay.com/photos/receptionists-phone-call-hotel-5975962/",
+     "tags": "receptionists, phone call, hotel, reception, woman, man, work, attention, lobby, employees, professional, company, assistance, hotel, hotel, hotel, hotel, hotel, reception",
+     "duration": 0,
+     "query": "putting phone in drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3216250,
+     "url": "https://pixabay.com/get/g7eb825d39905a081b9c44b3451092604f22fb3a1d6ce977ed50bfed64a8122aae6d0fd062bb9aaabd16ef17646199b04db658b977db841fa8bdbe092d8c4e221_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1a55400ebd603590c250d82507d63488985677932b5190be4f07ccfe2dec7895e662c461c3980c6323f2de7ba1dc1faa35a935bacb77e1c7b4626be8f3602e50_640.jpg",
+     "page": "https://pixabay.com/photos/golf-golf-ball-golfers-golf-club-3216250/",
+     "tags": "golf, golf ball, golfers, golf club, sport, fairway, ball, golf, golf, golf, golf, golf, golf ball, Chungcheongbuk-do, Cheongju-si, South Korea",
+     "duration": 0,
+     "query": "putting phone in drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 10321559,
+     "url": "https://pixabay.com/get/gd1eb82f2b8fadb8082e20ec08334cc247627e3c39fa42aadcb2ce6320112181ed3b273448344667b7b94e5f9399276dbaa373ae1139761ecfe5142a81f786533_1280.jpg",
+     "thumb": "https://pixabay.com/get/g04ceda7891167f1a2edfe25b4ac860fa37235d67079d911c811edc39e80002dad97335a19ae536ff1da735719c0aede8ffcd35a16ed167f935e3ca20bd8316e4_640.jpg",
+     "page": "https://pixabay.com/photos/golf-course-tree-blue-sky-summer-10321559/",
+     "tags": "golf course, tree, blue sky, summer, tranquility, nature, sport, grass field, solitude, greenery, countryside, hills, lonely landscape, soft light, peaceful landscape, lone tree, short grass, space, natural beauty",
+     "duration": 0,
+     "query": "putting phone in drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5156696,
+     "url": "https://pixabay.com/get/g96aa373c169cec840c05e3c60baced6a58ace42ba8554e4e4b56b40e7a5790bd9d78b69b0b71b3f4fca42b31a496b711758562fdd66b5e8cda7db7a197ffbf34_1280.jpg",
+     "thumb": "https://pixabay.com/get/gda7abfaf5911109883ecfaad8d96dc43d4b88c0f552f5bd146b12d33056e25f7d8e84fc836d94062fd43f7eefdb805d749e8f548d3267c312266f26c570757df_640.jpg",
+     "page": "https://pixabay.com/photos/cutlery-drawer-household-due-to-5156696/",
+     "tags": "cutlery, drawer, household, due to, cutlery tray, knife, fork, spoon, clean up, order, sort by, apartment, cutlery, drawer, drawer, drawer, drawer, drawer, cutlery tray, cutlery tray, cutlery tray",
+     "duration": 0,
+     "query": "closing drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4619641,
+     "url": "https://pixabay.com/get/g1a5f719ba93baa43d74ecb3c3acdc2f7e6cdc6e6638f08683f2df5a6111c4bbaf8a738f60963286b8f29d4beda6efd2083ee06f3902f43af4227ff0d588307cc_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4db2bd05b6f1857e3ef2bed026b95ffb0be2ec5f9ce36295b4f5b165d81309f832f79684646a094bfd4230e2d3de06fb10d2f7b4eeaf917a81ed513bad4f83eb_640.jpg",
+     "page": "https://pixabay.com/photos/wood-structure-dresser-texture-4619641/",
+     "tags": "wood, wallpaper 4k, structure, dresser, desktop backgrounds, windows wallpaper, texture, hd wallpaper, template, background, wallpaper hd, 4k wallpaper 1920x1080, surface, free background, 4k wallpaper, grain, boards, mac wallpaper, full hd wallpaper, beautiful wallpaper, close up, cool backgrounds, laptop wallpaper, free wallpaper, material",
+     "duration": 0,
+     "query": "closing drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4681628,
+     "url": "https://pixabay.com/get/g10d9a7a4185c8c17de9b79c6c69c32d5297ae6335ed720afddb89a512b5c6338a02db54a80ac0a9eccbf676b71647d4121135c93131ee4b0183f0dfcca6a3b0b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g789d36f0703d2fe818e5697af9ba29eefeaa1e6fe04b4238c5cb5adf1eb557c7cf054036428fb64b3822e1a878bfcf76502d3b973679c8e402458fdcdaee2499_640.jpg",
+     "page": "https://pixabay.com/photos/cutlery-forks-cutlery-tray-wardrobe-4681628/",
+     "tags": "cutlery, forks, cutlery tray, wardrobe, drawer, restaurant, coffee shop, drawer, drawer, drawer, drawer, drawer",
+     "duration": 0,
+     "query": "closing drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6767900,
+     "url": "https://pixabay.com/get/gbdb72713371945b3eaa8eb4161874e716bf719c6e7632dc70294ada0f19d54706b1dbc90604b0148c028223b55fc8041337420f8743e8aa2039c16747b732ea5_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1367754e53dfe03441528e68db740aa7fa547c47a3f1360b3106061a24d70fd440d938342d8524b79c3aa410efd5f1f86a36d7b539ee44f50c1e740cfccba5be_640.jpg",
+     "page": "https://pixabay.com/photos/cutlery-cooking-utensils-kitchen-6767900/",
+     "tags": "cutlery, cooking utensils, kitchen, kitchen utensils, drawer, cooking utensils, cooking utensils, kitchen, kitchen utensils, kitchen utensils, drawer, drawer, drawer, drawer, drawer",
+     "duration": 0,
+     "query": "hand closing drawer",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5944913,
+     "url": "https://pixabay.com/get/g5e12204bfcb2662a547ab4be9e08d3ef6b61fa550d53f63e76b6ad984e20207066486dd60f6f34b22c623835a000556df6593f976824e7a30c527195ab149184_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5ac7637e4f16e9b99dc91614ce3a7ce4ab1c81d6685ff42c9e3af0c743fbd45bb833a8249d3b21f221faf1d2a7d352a9f96433875ab1941e4df90980cfbeddb0_640.jpg",
+     "page": "https://pixabay.com/photos/grinder-nuts-coffee-grind-shell-5944913/",
+     "tags": "grinder, nuts, coffee, grind, shell, hard, wood, drawer, porcelain, metal, kitchen",
+     "duration": 0,
+     "query": "hand closing drawer",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Researchers asked people to sit alone in a plain room for fifteen minutes.",
+   "candidates": [
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "alone, person, man, people, guitar, sing, lonely, child, love, guy, happy, young, river, life, freedom, streets, night, light, sky, outdoor",
+     "duration": 24,
+     "query": "man sitting alone room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "man sitting alone room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202753,
+     "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_small.jpg",
+     "page": "https://pixabay.com/videos/id-202753/",
+     "tags": "man, path, walking, sunrise, netherlands, drenthe, alone",
+     "duration": 26,
+     "query": "man sitting alone room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1191,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_small.jpg",
+     "page": "https://pixabay.com/videos/id-1191/",
+     "tags": "conference room, furniture, modern, equipment, conference, business, chair, table, interior, boardroom, workplace, board, contemporary, elegant, meetings, place, room, empty, 133411649",
+     "duration": 17,
+     "query": "person sitting chair empty room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 191159,
+     "url": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_small.jpg",
+     "page": "https://pixabay.com/videos/id-191159/",
+     "tags": "gull, bird, snow, plumage, sitting, winter, wildlife",
+     "duration": 10,
+     "query": "person sitting chair empty room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1651,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_small.jpg",
+     "page": "https://pixabay.com/videos/id-1651/",
+     "tags": "guitarist, music, playing, guitar player, room, studio, musician, life performance, guitar, musical, instrument, play, electric, person, man, young, acoustic, entertainment, musical instrument, player, acoustic guitar, rock music",
+     "duration": 15,
+     "query": "person sitting chair empty room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, home fitness, intense workout, woman training, high intensity, living room workout, fitness at home, active lifestyle, strength training, cardio routine, home gym, female athlete, health and fitness, energy boost, body workout, personal training, young woman, sweat session, full body workout, workout motivation, indoor training, daily exercise, strong woman",
+     "duration": 23,
+     "query": "woman sitting alone white room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172986,
+     "url": "https://cdn.pixabay.com/video/2023/07/23/172986-848188095_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/23/172986-848188095_small.jpg",
+     "page": "https://pixabay.com/videos/id-172986/",
+     "tags": "gull, bird, water bird, white, sitting, plumage, wildlife",
+     "duration": 20,
+     "query": "woman sitting alone white room",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "text": "Researchers asked people to sit alone in a plain room for fifteen minutes. (photos)",
+   "candidates": [
+    {
+     "pixabay_id": 4665088,
+     "url": "https://pixabay.com/get/g11631ea155ea07a2dacb42056901162c121c7520045409886acd22ca4ede4e7d150c0b11f8c0573d44d8decd79fd993c368d05892edaa6f3cc91816c35e98751_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge3350b4e75d2510142cb99067216a60aeb8e8cbf972c4872bd195e7e6d461661991384637d5446ebcfe282feed0328e6392ec3fd2a55113174b90ee9ae175f02_640.jpg",
+     "page": "https://pixabay.com/photos/man-lonely-emotion-alone-dormant-4665088/",
+     "tags": "man, lonely, emotion, alone, dormant, break, sitting, depression, lonliness, expression, sad, person, masculine, young, social, dirty, room, lost places, urban, mood, portrait, life, depression, depression, depression, depression, depression, lonliness, lonliness, lonliness, sad",
+     "duration": 0,
+     "query": "man sitting alone room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1834267,
+     "url": "https://pixabay.com/get/g0d9f6e02e1553c32b90206a545009db0e659c1fc8317b1eb86f38773789a561e3c8f007714b912abe583195b5c30cb0ad198505d50d9c1922ffa6bbb57c749e3_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc3b90e4f0aad559b92d199126e2782bbdd168b8ec894c0b1bf9c8f743fc53ed6ad66aefbe79be16d38d148c535801ebea6e6b34518845b3ca49078d51f9e806b_640.jpg",
+     "page": "https://pixabay.com/photos/indoors-adult-men-people-daytime-1834267/",
+     "tags": "indoors, adult, men, people, daytime, sitting, window, looking, portrait, technology, clothing, room, facial expression, side view, office, furniture, business, pensive, connection",
+     "duration": 0,
+     "query": "man sitting alone room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1240159,
+     "url": "https://pixabay.com/get/g8b48eb62873f834b60acf6ac20325e72f81be7dfc8abc201af8e2524a43c52e7f461fbe44066755708f5d79265c587a10ed9d4365cd852ce385208e48c19402c_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd171671076b31f5801bd31844f22159b78f6a3f765eeb4f95a221305ad0bf17b0c2208a8cf20e34392998475fa7b48c4689d967c3b2c52610fb7ea84dffc0d7a_640.jpg",
+     "page": "https://pixabay.com/photos/television-time-watch-idleness-bum-1240159/",
+     "tags": "television, time, watch, idleness, bum, pastime, vacation, show, laziness, life style, loneliness, premises, attention, boredom, movie, hobby, comfort, aging, vision, leisure, human, relaxation, sit, lazy, football",
+     "duration": 0,
+     "query": "man sitting alone room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2181916,
+     "url": "https://pixabay.com/get/g6ab6be17d20bf63f6f6edfab8676896721a86ee05558c15cc2dad35b80764062facebb125a97fcbe0926a43aecad5bb59f58e6bfb793f2dc94cbe36096ea4db8_1280.jpg",
+     "thumb": "https://pixabay.com/get/g938f97ca43274ba2763f68ea49b5f1dd7b36e497356da41d65f7d042fed2735e5f3bba71f5da9e5da6c4a5f5d07c25dfd24e4e0acae0a486c0b5eb731249b949_640.jpg",
+     "page": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
+     "tags": "chairs, empty, office, room, table, windows, furniture, meeting room, conference room, interior design, minimalist, minimalistic, interior decoration, office, office, office, office, office",
+     "duration": 0,
+     "query": "person sitting chair empty room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2181980,
+     "url": "https://pixabay.com/get/g04dd3236f12ac803f886757b3dfcbcac2d4e70524a9eaa2c62568956aac1fa791aba0b1034db0d8742e9d2e6173b4ac4ba7f7523a5d2e561bae9559f8b303297_1280.jpg",
+     "thumb": "https://pixabay.com/get/g9a89f9a9d996704f26625792d829faf16260528a951e8e19cc9f32a63409f8463b8a37bde39c1b7535830ef4ff5d3d41a26bb8d8e742794bc5eba885fe391af5_640.jpg",
+     "page": "https://pixabay.com/photos/chairs-conference-room-contemporary-2181980/",
+     "tags": "chairs, conference room, contemporary, empty, indoors, interior design, room, table, whiteboards, boardroom, furniture, interior decoration, conference room, conference room, conference room, interior design, interior design, room, room, room, room, room, table, table, boardroom, furniture, furniture",
+     "duration": 0,
+     "query": "person sitting chair empty room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2181919,
+     "url": "https://pixabay.com/get/g6387091f00148306089821e8b39dec218a306f825bdf97278d98473b7e950b2ef79b40c4cbe105f45db04e1540d3e8a41500672fdb619ca55b07b0829011ea3e_1280.jpg",
+     "thumb": "https://pixabay.com/get/g035c1a589cbe6a5588a7f70df8f43e585f109c42b736743a9bb4b49c646be8ad0a554e03afeec19653024325580812adcd54b11c2aa62ef513a31b2f07947a3e_640.jpg",
+     "page": "https://pixabay.com/photos/chairs-conference-room-empty-2181919/",
+     "tags": "chairs, conference room, empty, indoors, tables, monitor, furniture, interior design, interior decoration, minimalist, minimalistic, conference room, conference room, conference room, conference room, conference room, furniture, furniture, interior design, interior design, interior design",
+     "duration": 0,
+     "query": "person sitting chair empty room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 4506318,
+     "url": "https://pixabay.com/get/g5749b0a03246c5483293758910d13ec660abbe05b8c758921fc2e115079bc2964f4940c096006db8b2a1ffae240bc117481b1f1a00731be302c415b94bb62609_1280.jpg",
+     "thumb": "https://pixabay.com/get/g4b0a20af920aa9b5991d11a4722d44d32f75e3d756ba9b051ba3bdce00ac33ee6006d01c764889507612abf1d42c9b6c7b269b3a53548ecbbe057a2459279274_640.jpg",
+     "page": "https://pixabay.com/photos/woman-sad-sunlight-girl-female-4506318/",
+     "tags": "woman, sad, sunlight, girl, female, lady, sad girl, beautiful, lonely, alone, hair, brown hair, sunny, meadow, outdoors, portrait",
+     "duration": 0,
+     "query": "woman sitting alone white room",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1820868,
+     "url": "https://pixabay.com/get/gd51796c13145262cc1cbeabbbcff38e598183907c9bcb8bd3888557282330fb0605e6e8ffe920c3bc2a61c3da88476fe92082d6de8d3276a1f1228993596d9ae_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf4966c2385d9787fd84a4b7f666faff814abe794754c743ec4b5de68fc522938aa0661809fdf8d28ec3c28ad475d6b4a529a0283e3c2afa39ec9dd54825989a0_640.jpg",
+     "page": "https://pixabay.com/photos/woman-waterfall-forest-sunlight-1820868/",
+     "tags": "woman, waterfall, forest, sunlight, asian, sitting, alone, resting, relaxing, pensive, traditional wear, tree, river, nature, waterfall, waterfall, waterfall, relaxing, relaxing, relaxing, relaxing, relaxing",
+     "duration": 0,
+     "query": "woman sitting alone white room",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "It's asking you to sit with that itch \u2013 for hours.",
+   "candidates": [
+    {
+     "pixabay_id": 179207,
+     "url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_small.jpg",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "tags": "cow, meadow, pasture, animals on the farm, lying, grass, group, beef, dairy cows, wildlife",
+     "duration": 14,
+     "query": "bored man lying on bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 147248,
+     "url": "https://cdn.pixabay.com/video/2023/01/20/147248-791334029_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/20/147248-791334029_small.jpg",
+     "page": "https://pixabay.com/videos/id-147248/",
+     "tags": "wolf, predator, lying, dangerous, furry, wildlife",
+     "duration": 21,
+     "query": "bored man lying on bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186195,
+     "url": "https://cdn.pixabay.com/video/2023/10/23/186195-877323695_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/23/186195-877323695_small.jpg",
+     "page": "https://pixabay.com/videos/id-186195/",
+     "tags": "cow, ruminant, pasture, meadow, nature, animals on the farm, dairy cows, group, landscape",
+     "duration": 15,
+     "query": "bored man lying on bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 260397,
+     "url": "https://cdn.pixabay.com/video/2025/02/23/260397_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/23/260397_small.jpg",
+     "page": "https://pixabay.com/videos/id-260397/",
+     "tags": "fog, sun, fog ceiling, sunshine, mist, ripe, hoarfrost, winter's day, winter morning, sunrise, sunlight, sunbeams, sea of fog, nature, landscape",
+     "duration": 40,
+     "query": "woman staring at ceiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 345244,
+     "url": "https://cdn.pixabay.com/video/2026/04/08/345244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/08/345244_small.jpg",
+     "page": "https://pixabay.com/videos/id-345244/",
+     "tags": "kingfisher, bird, fauna, river, plugged, at the water's edge, colorful, beak, plumage",
+     "duration": 10,
+     "query": "woman staring at ceiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12127,
+     "url": "https://cdn.pixabay.com/video/2017/09/20/12127-235051444_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/09/20/12127-235051444_small.jpg",
+     "page": "https://pixabay.com/videos/id-12127/",
+     "tags": "footage, dawn, city, sunrise, sun, beach, sky, river, nature, water, early morning, clouds, landscape, morning, at dawn",
+     "duration": 7,
+     "query": "woman staring at ceiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47139,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_small.jpg",
+     "page": "https://pixabay.com/videos/id-47139/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress",
+     "duration": 18,
+     "query": "bored person bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172687,
+     "url": "https://cdn.pixabay.com/video/2023/07/21/172687-849651731_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/21/172687-849651731_small.jpg",
+     "page": "https://pixabay.com/videos/id-172687/",
+     "tags": "couple, massage, wellness, spa, bed, unwind, sport",
+     "duration": 14,
+     "query": "bored person bed",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "text": "It's asking you to sit with that itch \u2013 for hours. (photos)",
+   "candidates": [
+    {
+     "pixabay_id": 1839623,
+     "url": "https://pixabay.com/get/gd611a5aedc12caee02d85c80e7b17de92028f979475055edf1438c21290f8945f4498bb7db68bcdd39e588f313c6e0f5dab1f206608cc92448b1ceb2cbdfabed_1280.jpg",
+     "thumb": "https://pixabay.com/get/g52a61c6590079316223527e1291ae4d07e9401ae7207bbf351bbc735b401153e06906cff477ab351adf11d88ad66496cca5ee79828d6dccb70558ac3d6f5a40d_640.jpg",
+     "page": "https://pixabay.com/photos/girl-grass-nature-summer-cute-1839623/",
+     "tags": "girl, grass, nature, summer, cute, outdoors, leisure, childhood, pretty, small, little girl, headband, pink dress, innocence, bored, annoyed, kid, lying down, girl, girl, girl, girl, girl, little girl, little girl, little girl, little girl, bored, bored, bored, annoyed, annoyed, kid",
+     "duration": 0,
+     "query": "bored man lying on bed",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2437110,
+     "url": "https://pixabay.com/get/g5a7990b3c5f5fc75db4751e67cf5e715c869a6f4da69308a6861c6400b17db388cf21fc960dca2011cade88378517e534006fc654aa0ed44e732c7acbc68c57a_1280.jpg",
+     "thumb": "https://pixabay.com/get/g071df5eef2c6c4cafdcb5a346cac11d221f5e4f3e5e5ffbcde2360e52c5680b78950c760958b995983854e8a64468b28cdda303dcc0f288c76fdf7d18c4b454a_640.jpg",
+     "page": "https://pixabay.com/photos/continental-bulldog-dog-animal-pet-2437110/",
+     "tags": "continental bulldog, dog, animal, pet, animal portrait, lazy, tired, bored, nature, boredom, brown dog, fur, animal world, dog portrait, dog breed, purebred",
+     "duration": 0,
+     "query": "bored man lying on bed",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7544821,
+     "url": "https://pixabay.com/get/gf401aca093048e71a9bd3d712017b4aa1cc0b6470b7efce0440726088207027185a5f367dc498deb084a68c1a8ed51292abb556b86d3de07e16e175251eca806_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc3cc6ebac473034717b828a5223e1e613528f501acae29398907057cf6741751a92f4ece87219eff040f79ba512d1909059fdc7622d029637447a891deec00de_640.jpg",
+     "page": "https://pixabay.com/photos/cat-feline-bed-pet-animal-7544821/",
+     "tags": "cat, feline, bed, pet, animal, nature, domestic cat, domestic animal",
+     "duration": 0,
+     "query": "bored man lying on bed",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 5073270,
+     "url": "https://pixabay.com/get/g0b67249eef46fd5d6b531db5b73850c709415419ed4d27b0d55f1a3a1dbbf64aa239414820ee42cf1614b7a9a26af724ef1a7abadf9fd62bf23167150c9b42cd_1280.jpg",
+     "thumb": "https://pixabay.com/get/ga3d15fadbd1b47dde92469dbde9e8b36629c5d2b7e44ae5c0d8b210e50c590f6867437f23c8f2bf18facc45cc19c780c722239caf94d2895b56a93b158088921_640.jpg",
+     "page": "https://pixabay.com/photos/bird-kestrel-falcon-hawk-animal-5073270/",
+     "tags": "bird, kestrel, falcon, hawk, animal, nature, wildlife, wild, natural, landscape, feather, predator, hunter, flight, beak, flying, seasonal, eyes, portrait, subject, staring, bird of prey, prey, black animals, black landscape, black portrait, black eye, black natural, falcon, hawk, hawk, hawk, hawk, hawk",
+     "duration": 0,
+     "query": "woman staring at ceiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2944820,
+     "url": "https://pixabay.com/get/ged060fb6cbdd2a21e8b5e97b66fa2802b92dbe96abb101e77c9eec943f1c4108712cba9d9b3945293b6ed1284f654b7f92de35bd352c8db7df4b23d52d0589f4_1280.jpg",
+     "thumb": "https://pixabay.com/get/g95ac24d41c55544c11a1c28b51761a246babfc1cb1f60e28578549e37650a40c118abd69bac0277b683652406e60682df8511f6c69512dd93acc05463dd7bd46_640.jpg",
+     "page": "https://pixabay.com/photos/cats-eyes-cat-black-looking-gaze-2944820/",
+     "tags": "cat's eyes, cat, black, looking, gaze, nature, staring, observing, feline, black cat, pet, mammal, animal, kitty, halloween",
+     "duration": 0,
+     "query": "woman staring at ceiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2072907,
+     "url": "https://pixabay.com/get/g0e16e808899331ff19d607aaac438a4196df0c911ab21dfbdb898418772c53a50f2eb425220c5b3d70345a4df4e4c5f373102daff579f2e7e6e9f08757dfaec4_1280.jpg",
+     "thumb": "https://pixabay.com/get/gfdef3547a545a00e3cd0f7797b2bb86bd2ccf7d426fe0197c94bd1a8de8f9cb2f436cd0ed52dbd027448588cc82889eb70f654dee0b4deb16199c0d1e21c923b_640.jpg",
+     "page": "https://pixabay.com/photos/smile-happy-people-fun-young-2072907/",
+     "tags": "smile, happy, people, fun, young, woman, happiness, girl, smiling, portrait, female, person, cheerful, face, summer, lifestyle, looking, black woman, fashion, nature, attractive, model, glamour, african, posing, black people",
+     "duration": 0,
+     "query": "woman staring at ceiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 731165,
+     "url": "https://pixabay.com/get/g9874e2e98ce02ea8ad2ca7ecb90bedf95bf40b9feeb5252dc9fbd240131d80b54690ab5d952bad01ad0ff66cfaf99c7ef61b18deed39708465983691cac1ed86_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc8f345dc3531e885c53e66fd572826131b28ea3c874c6b09b338227aacce619a0b882b9a173ff5d21ef10e99ce3b981c_640.jpg",
+     "page": "https://pixabay.com/photos/little-boy-window-waiting-bored-731165/",
+     "tags": "little boy, window, waiting, bored, tired, nature, rainy weather, glass window, raindrops, water droplets, wet, kid, child, inside, train, looking out, boring, travel, rain, weather, water, droplets, sad",
+     "duration": 0,
+     "query": "bored person bed",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2605540,
+     "url": "https://pixabay.com/get/g5e989d30db992452f17658531084b9156fc27925267b783ef01460ede55a1c335fedb7fa47ee7f0f3712840fe7b3d548453dcf4e30ccbc9562972e8ea1b27d7d_1280.jpg",
+     "thumb": "https://pixabay.com/get/ge7079edd1d12d427dc77a14a77aefda334623fe1a2403ffc15bea35b7649242fbe2b29ab789c19a9bd5131cf180a9e318a7ed4143aa60f3c204bbef05a628b59_640.jpg",
+     "page": "https://pixabay.com/photos/reading-books-magazine-study-hands-2605540/",
+     "tags": "reading, books, magazine, study, hands, feet, bed, reading, reading, reading, magazine, magazine, magazine, magazine, magazine, study, study",
+     "duration": 0,
+     "query": "bored person bed",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "After the four weeks were over, they could go back. And they did. But less.",
+   "candidates": [
+    {
+     "pixabay_id": 88686,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_small.jpg",
+     "page": "https://pixabay.com/videos/id-88686/",
+     "tags": "phone, scrolling phone, woman, picnic, hands, girl, summer, nature",
+     "duration": 5,
+     "query": "unlocking phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 83869,
+     "url": "https://cdn.pixabay.com/video/2021/08/04/83869-584870610_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/04/83869-584870610_small.jpg",
+     "page": "https://pixabay.com/videos/id-83869/",
+     "tags": "woman, phone, communication, joyful, model, happy, park, tourist, lifestyle",
+     "duration": 27,
+     "query": "unlocking phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 79759,
+     "url": "https://cdn.pixabay.com/video/2021/07/01/79759-570129603_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/01/79759-570129603_small.jpg",
+     "page": "https://pixabay.com/videos/id-79759/",
+     "tags": "ammo, ammunition, barrel, bullet, charge, closeup, crime, double-barreled, gun, handgun, holding, hunter, load, man, metal, object, opening, outdoors, prepare, reload, reloading, rifle, shooting, shotgun, weapon",
+     "duration": 10,
+     "query": "man opening phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39183,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_small.jpg",
+     "page": "https://pixabay.com/videos/id-39183/",
+     "tags": "cycling, man, bike, helmet, road, cyclist, safety, sports, fitness",
+     "duration": 6,
+     "query": "man opening phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man opening phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3172,
+     "url": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_small.jpg",
+     "page": "https://pixabay.com/videos/id-3172/",
+     "tags": "smartphone, scroll, emails, messages, app, mobile, device, modern, communication, internet, wireless, touchscreen, technology, digital, cellphone, gadget, telephone, using, equipment, hand, cellular, multimedia, smart phone, communicator, screen",
+     "duration": 11,
+     "query": "woman unlock smartphone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8255,
+     "url": "https://cdn.pixabay.com/video/2017/03/08/8255-207598607_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/08/8255-207598607_small.jpg",
+     "page": "https://pixabay.com/videos/id-8255/",
+     "tags": "iphone, photo, photography, pictures, smartphone, app, touchscreen, device, electronics, record",
+     "duration": 15,
+     "query": "woman unlock smartphone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2294,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2294-157183594_small.jpg",
+     "page": "https://pixabay.com/videos/id-2294/",
+     "tags": "scrolling, touchscreen, mobile phone, smartphone, background, tablet, beautiful wallpaper, computer, using, internet, communication, screen, tablet pc, technology, bokeh, blur",
+     "duration": 14,
+     "query": "woman unlock smartphone",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "text": "After the four weeks were over, they could go back. And they did. But less. (photos)",
+   "candidates": [
+    {
+     "pixabay_id": 869669,
+     "url": "https://pixabay.com/get/g4bf3a2287dcd2f836119216deda6b4bef8f540a4afe3908ecc937ad75987692e5ba718f9a64486adef74bf071853198c7bf6cde1b1acfe7b5d6f4ebe3b969f76_1280.jpg",
+     "thumb": "https://pixabay.com/get/gdcea41cc9068dbb9bfa9fa976fbf78f925f2fe51133a1e070b44f3bbc90f0a44885ed5458cc021779404c168853e4d0f_640.jpg",
+     "page": "https://pixabay.com/photos/phone-technology-mobile-internet-869669/",
+     "tags": "phone, technology, mobile, internet, touchscreen, wireless, gadget, pin, man, hand, communication, smartphone, screen, digital, connection, modern, online, display, telephone, social media, touch, phone, phone, mobile, internet, smartphone, online, online, social media, social media, social media, social media, social media",
+     "duration": 0,
+     "query": "unlocking phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 563064,
+     "url": "https://pixabay.com/get/gfddc60e854d897666e03c22df536c63b582cb62bc3cafaf4616e2daf5c707b5e7df326e5b6235bb9b86f476b209f322dd9818743398f8696bb1780a825b775de_1280.jpg",
+     "thumb": "https://pixabay.com/get/g660e9101ea7412d67edebfa18d03f22310352696e6cf0f7bea9cf7fcdb82a25d5afa8984cc1eda0e26d343a8233ce324_640.jpg",
+     "page": "https://pixabay.com/photos/iphone-apple-phone-telephone-563064/",
+     "tags": "iphone, apple, phone, telephone, mobile phone, cell, electronics, smartphone, ring, write, fast, sms, electronic equipment, apple iphone, iphone 6, iphone 6 plus, iphone plus, plus, phablet, iphone, iphone, iphone, iphone, iphone, phone, phone, mobile phone, mobile phone, smartphone, sms, sms, apple iphone, iphone 6",
+     "duration": 0,
+     "query": "unlocking phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 2735443,
+     "url": "https://pixabay.com/get/g4cac76d1b238dddfbfa730f8b61be8b3b15cbf3b0bf4f2dd43c0c52ef91756a645049003f660871c0955530377fd2d934046eae5f7248449c0e51e6a2c5c075b_1280.jpg",
+     "thumb": "https://pixabay.com/get/g1d83b90f2002883272cc4d5db5a176d728a42697e60168fd63ff394e263ba7d21705136a0e9b11368cbe947147bbf8ed7fec8f6261cba8fa0da4d7f9fa4f8a34_640.jpg",
+     "page": "https://pixabay.com/photos/iphone-new-smartphone-phone-white-2735443/",
+     "tags": "iphone, new, smartphone, phone, white, free wallpaper, background, plus, mobile, screen, technology, mac wallpaper, communication, hd wallpaper, wallpaper 4k, windows wallpaper, black, illustrative, wallpaper hd, smart, laptop wallpaper, gold, hand, gadget, mockup, touch, apple, business, display, modern, full hd wallpaper, cellular, wireless, telephone, 7, black business, desktop backgrounds, black technology, black phone, black apple, black mobile, 4k wallpaper, black news, beautiful wallpaper, black community, black communication, 4k wallpaper 1920x1080, black company, free background, black smartphone, black telephone, black iphone, cool backgrounds, black new",
+     "duration": 0,
+     "query": "unlocking phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3263009,
+     "url": "https://pixabay.com/get/g6267a6476a88a51fd55fe0daa91d21ba3e72ed5209c248fc6b167672de4271762f91e882928bb59e236b8b5c608229dcc8a39850fb1042a80298d05bdceba405_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb0661e83361bf49cf1a80e0f8920838fd7c3dd3a92f14c35a33caa94e96af62bfc0495c6dc53c728bb417ca21fe757fa4e0a1a07e98015ade4c1aaafd80a7d69_640.jpg",
+     "page": "https://pixabay.com/photos/outside-man-people-summer-nature-3263009/",
+     "tags": "outside, man, people, summer, nature, selfie, self-image, gapes, mobile, forest, green, tree, the man, the person, photo, shoot, camera, phone, angry, screams, roar, empower, empowerment, jaw, mouth, stare, selfie, selfie, selfie, selfie, selfie",
+     "duration": 0,
+     "query": "man opening phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 790424,
+     "url": "https://pixabay.com/get/gdfb9d0ae4e76d29ce4222aea21de3a2e99dfd6a9b55755ae390e1a81caf4bb06e214d2a1bc63593cf2906651b22b8fc303cb4129669aa51228b9932c17d2353c_1280.jpg",
+     "thumb": "https://pixabay.com/get/g5d5cc9f87730bf0f30ad104843093b758311c780e1450371a6753265518b145c6efab9799106833c1d3586d9edd26753_640.jpg",
+     "page": "https://pixabay.com/photos/window-person-mobile-facade-house-790424/",
+     "tags": "window, person, mobile, facade, house, human, smoking, to sit, break, recreation, building, city",
+     "duration": 0,
+     "query": "man opening phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 6952958,
+     "url": "https://pixabay.com/get/gd39a7c84b39bd4e2825c01f76f9dbe60f2308efcb7fa3ff03120752f988aa315bf9e86485b3481fcfa46f99d38fe759f9f3d4acb1a0c3ec0bdd50279cee1336d_1280.jpg",
+     "thumb": "https://pixabay.com/get/ged8293d1f1eb9a57710e0fef2e10b1bd4b35d3d4db0f51c762a50f1e69936e96af8bdde70c0ea0a84c3f1e1c81dea853d206b9b4e2e332843d94a4269868cf8b_640.jpg",
+     "page": "https://pixabay.com/photos/pneumatic-desk-office-desk-6952958/",
+     "tags": "pneumatic desk, office desk, office workspace, the standing desk, standing desk, standing desk, standing desk, standing desk, standing desk, standing desk",
+     "duration": 0,
+     "query": "man opening phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1847044,
+     "url": "https://pixabay.com/get/g072110b14094e68ac675e18cce03e67b1508b2fe16f8fe184c6dfdd3ecb200916df0d3d50e7192d437db59e660f4274823819aa016b240f829a917993b24e2fd_1280.jpg",
+     "thumb": "https://pixabay.com/get/g56f5843a91e1e544cc43aaaf015ffc0786cc06549bd2b5707a4bcf4c24904d6e7c65d63b7ee570f762f297c73bf8b976da1c2bef63ebb0f7cdeefe22bebe23d1_640.jpg",
+     "page": "https://pixabay.com/photos/woman-smartphone-technology-1847044/",
+     "tags": "woman, smartphone, technology, communication, texting, chatting, using the phone, young woman, daylight, face, female, girl, hands, mobile phone, model, outdoors, caucasian, smartphone, smartphone, texting, texting, texting, texting, texting, chatting, mobile phone, mobile phone",
+     "duration": 0,
+     "query": "woman unlock smartphone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 500291,
+     "url": "https://pixabay.com/get/g8f48b257ad2e496b27024a43d8e38f9b4dc8a754ab8fe57b186bdb0323862ed6c82457c46572891f5df5f2353b9ab7940ee7106dc093862ac4012585ba2453cf_1280.jpg",
+     "thumb": "https://pixabay.com/get/gb5ecf6a24765d40a767a7f68bc77a8def9c8bd6672b55e6797281648bf7d2ed07f77010fcefcbf7715f1bda2e7dbd1c9_640.jpg",
+     "page": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/",
+     "tags": "iphone, hand, girl, smartphone, mobile phone, cell phone, phone, screen, style, touchscreen, communication, device, technology, iphone 6, apple, iphone, iphone, iphone, smartphone, smartphone, smartphone, mobile phone, mobile phone, cell phone, cell phone, phone, phone, phone, phone, phone",
+     "duration": 0,
+     "query": "woman unlock smartphone",
+     "kind": "photo"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "Tell us what you notice. Send them this.",
+   "candidates": [
+    {
+     "pixabay_id": 132653,
+     "url": "https://cdn.pixabay.com/video/2022/09/26/132653-754103324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/26/132653-754103324_small.jpg",
+     "page": "https://pixabay.com/videos/id-132653/",
+     "tags": "man, guy, young, fun, happy, joke, glasses, style, summer, smile, face",
+     "duration": 8,
+     "query": "young man smiling phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44223,
+     "url": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_small.jpg",
+     "page": "https://pixabay.com/videos/id-44223/",
+     "tags": "happy, child, childhood, portrait, fun, happiness, kid, cute, cheerful, joy, face, young, little, smiling, smile, caucasian, boy",
+     "duration": 11,
+     "query": "young man smiling phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3279,
+     "url": "https://cdn.pixabay.com/video/2016/05/25/3279-168129546_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/25/3279-168129546_small.jpg",
+     "page": "https://pixabay.com/videos/id-3279/",
+     "tags": "man, relaxation, smartphone, park, boy, human, meadow, summer, beer, young man, lie, sitting, to sunbathe, grass, relaxed, relax, potsdam",
+     "duration": 11,
+     "query": "young man smiling phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33631,
+     "url": "https://cdn.pixabay.com/video/2020/03/13/33631-398856295_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/13/33631-398856295_small.jpg",
+     "page": "https://pixabay.com/videos/id-33631/",
+     "tags": "child, child smiling, baby, kid, happy, smile, childhood, person, little, children, cheerful, girl, happiness, female, cute, family, smiling, laugh, playing",
+     "duration": 30,
+     "query": "woman texting smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40289,
+     "url": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_small.jpg",
+     "page": "https://pixabay.com/videos/id-40289/",
+     "tags": "pool, infinity pool, relax, woman, turquoise, vacations, happy, smiling, luxury holiday, swim, the pool area, asia, thailand, fun, fun activity, joy, summer time, dream life, beautiful view",
+     "duration": 39,
+     "query": "woman texting smiling",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 364199,
+     "url": "https://cdn.pixabay.com/video/2026/07/15/364199_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/15/364199_small.jpg",
+     "page": "https://pixabay.com/videos/id-364199/",
+     "tags": "restaurant, sign, group of people, company, urban area, architecture, stroll, local business, outdoor cafe, street scene, friends, outdoor seating, lunch, meeting place, urban environment, gathering, rural gathering, social interaction, daylight",
+     "duration": 10,
+     "query": "friends cafe daylight",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189819,
+     "url": "https://cdn.pixabay.com/video/2023/11/19/189819-887078801_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/19/189819-887078801_small.jpg",
+     "page": "https://pixabay.com/videos/id-189819/",
+     "tags": "road, cars, forest, daylight, autumn, netherlands, drenthe",
+     "duration": 19,
+     "query": "friends cafe daylight",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 18241,
+     "url": "https://cdn.pixabay.com/video/2018/09/15/18241-290348821_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/09/15/18241-290348821_small.jpg",
+     "page": "https://pixabay.com/videos/id-18241/",
+     "tags": "city, pollution, dust, buildings, skyscraper, fog, daylight",
+     "duration": 12,
+     "query": "friends cafe daylight",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 145,
+   "text": "Tell us what you notice. Send them this. (photos)",
+   "candidates": [
+    {
+     "pixabay_id": 2359566,
+     "url": "https://pixabay.com/get/g62a1b5a072142587159f6f4393ebb08523fe427be5c9051e46a76cedc5d2568884d3473d067c854ec998b074eb8e89cb0aed69f4e3fa83ce65f1568201b802d8_1280.jpg",
+     "thumb": "https://pixabay.com/get/gd72c78fe4f2df08a1cf481013570d0f0915fc59a49df74a1d573abc43e10bb4d4497174ec2783fa2ef6d119311ceff4a6be3a1331b32be3e140ff10f1990045f_640.jpg",
+     "page": "https://pixabay.com/photos/seeing-telephone-man-young-african-2359566/",
+     "tags": "seeing, telephone, man, young, african, beauty, male, beautiful, social, style, portrait, seeing, seeing, seeing, seeing, seeing, african, african, social",
+     "duration": 0,
+     "query": "young man smiling phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9454864,
+     "url": "https://pixabay.com/get/gbe8c762a1cadbe9d2146be7eeb071ece254ab7de93f2ab996d56d228f2058ee88e86713fba3a01352bec6716a23debafa9863dabf85484cc324237ca7f2a2324_1280.jpg",
+     "thumb": "https://pixabay.com/get/gf65b32c1dbefc17fb94d82fca84b35607f65ed082c44121d1ec19a38504d682c119156afd1c5753a91efb1ef82a9fede55e28d4fd37f64519420aa422ae9c8c9_640.jpg",
+     "page": "https://pixabay.com/photos/people-young-couple-happy-girl-9454864/",
+     "tags": "people, young, couple, happy, girl, boy, casual, smartphone, sitting, benches, park, nature, spring, relaxation, lifestyle",
+     "duration": 0,
+     "query": "young man smiling phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 3247587,
+     "url": "https://pixabay.com/get/g2662800bd0529ec8e148d290f6046241d8565fcdf6e4e99d42f89ae74a66541c9dab7e2e6bebd303df9eb523804e5b11272f31e8b257afa2a1e0bbebceae9c74_1280.jpg",
+     "thumb": "https://pixabay.com/get/gadfe78c7d6b508dfc3fd47e127874301406b3ef871fed3667e5d88eb497dd36f8d80bb0a0427cd5ec115b823d0e95e135f1dcdfe4fd0a7d156aff567077d6bd4_640.jpg",
+     "page": "https://pixabay.com/photos/african-kenyan-adult-man-outdoors-3247587/",
+     "tags": "african, kenyan, adult, man, outdoors, portrait, happy, young, smiling, casual, lifestyle, friendly, confident, alone, boy, face, fun, positive, one, leisure, joy, headphone, iphone, phone, quality high, kenyan, kenyan, kenyan, kenyan, kenyan",
+     "duration": 0,
+     "query": "young man smiling phone",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1687945,
+     "url": "https://pixabay.com/get/g9251cd4225ada29dda88997b9d91bdde81f631716630becb9e6b3ac3914da089d5f45efd4ac54ddde9e616adc50751d520f011c886d68f585b82d7a77927a98f_1280.jpg",
+     "thumb": "https://pixabay.com/get/gc5dd0f96f990be7dee449ab7149d5c486d0690af7a7c7a67e8c9b1b6d87cb70455a695a5f64b1058872a7d159c5eed0f669e1178003743113cc2d4e768d77e97_640.jpg",
+     "page": "https://pixabay.com/photos/beautiful-girl-smiling-young-woman-1687945/",
+     "tags": "beautiful, girl, smiling, young, woman, female, smile, happy, face, attractive, model, portrait, person, healthy, beautiful woman smiling, people, cute, white, youth, adult, woman smile, beauty girl, woman smiling, eyes, happiness, beautiful smile, skin, natural, smiling woman, joy, teen, fresh, beautiful women, green, caucasian, beautiful woman, girl mobile, using mobile, mobile",
+     "duration": 0,
+     "query": "woman texting smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 1687944,
+     "url": "https://pixabay.com/get/g882d39b242271d9bb4abf3f06ea5c2e02c323532cf0c184cb7eb5c6e799c314ddecf0feecc49f01c8118ab44c7fdfe7ce06cae75cf49ff20cda8ba0c84bb3731_1280.jpg",
+     "thumb": "https://pixabay.com/get/g772328c4b4fe330d40a8d7409bd372bbccfcb952989dd9072e75b99d4afaaf1960abc8962bc621c23a3d4c0c06834f40ce4c9742309db566dd5a729f43a0f692_640.jpg",
+     "page": "https://pixabay.com/photos/beautiful-girl-smiling-young-woman-1687944/",
+     "tags": "beautiful, girl, smiling, young, woman, female, smile, happy, face, attractive, model, portrait, person, healthy, beautiful woman smiling, people, cute, white, youth, adult, woman smile, beauty girl, woman smiling, eyes, happiness, beautiful smile, skin, natural, smiling woman, joy, teen, fresh, beautiful women, green, caucasian, beautiful woman, girl mobile, using mobile, mobile, gray happy, gray beauty, gray mobile, gray smile, gray healthy, gray happiness",
+     "duration": 0,
+     "query": "woman texting smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7796329,
+     "url": "https://pixabay.com/get/g6681d0f823f4a955364f45dda1351c038312c3b137ed0b0c7a4350317418fe5412e58a1d28287c7e805db1358a00b91c3e9e15b3dc4780f88d516b3675b6d818_1280.jpg",
+     "thumb": "https://pixabay.com/get/g6b035a68aa9eb50fec165b0e6074640d942c46231858e5e364f83d3f3ce7b05e03cdd2d56a281a277af959b53ff537f94eb61adb1781cd3d36b8a8256a935801_640.jpg",
+     "page": "https://pixabay.com/photos/girl-woman-smile-happy-smartphone-7796329/",
+     "tags": "girl, woman, smile, happy, smartphone, nature, beach",
+     "duration": 0,
+     "query": "woman texting smiling",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 9633169,
+     "url": "https://pixabay.com/get/g04ad8a1a22c7c3866679bcda3859eba0b557bf33e77f533f0f58bbb5ecb2be6a9d938566aab52f087ac310d4fffc15a1c9312164a6ab3623b8a7dd7f6a127f62_1280.jpg",
+     "thumb": "https://pixabay.com/get/g773e703a16f452dd979c6850c63e773502ce852db8b7f6c46eb33f485ddde4fe7885e389b60e4bce35fa5c12f39ca1cda1632492c444b5fb7bf20f577ab8f642_640.jpg",
+     "page": "https://pixabay.com/photos/girls-sitting-tables-terrace-9633169/",
+     "tags": "girls, sitting, tables, terrace, restaurant, brasserie, recreation, entertainment, urban, lifestyle, people",
+     "duration": 0,
+     "query": "friends cafe daylight",
+     "kind": "photo"
+    },
+    {
+     "pixabay_id": 7356363,
+     "url": "https://pixabay.com/get/g16284f2ba57fcf8399572b93595125be9d990a8cc545d1c85d4f25a2f5591f56434b8117f4af78fdd3d812c77f15cc44d7452615dbf339d68c817c0066252e93_1280.jpg",
+     "thumb": "https://pixabay.com/get/g8c6829ab6a5c197ffbfe568c78c84b8a3532a53b20ccece66c202235e04251df3e55b8919b9ae4b06decaf5025f8e11bbdbb4109a23771e848537e7d4b2d5389_640.jpg",
+     "page": "https://pixabay.com/photos/women-cafe-outdoors-casual-sitting-7356363/",
+     "tags": "women, cafe, outdoors, casual, sitting, drinks, street, urban, friends",
+     "duration": 0,
+     "query": "friends cafe daylight",
+     "kind": "photo"
+    }
+   ]
+  }
+ ]
+}

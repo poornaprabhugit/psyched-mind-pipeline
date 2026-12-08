@@ -1,0 +1,11 @@
+957 clips used in earlier videos are skipped
+G2d L1: 8 candidates
+G2d L101: 8 candidates
+G2d L15: 8 candidates
+G2d L115: 8 candidates
+G2d L21: 8 candidates
+G2d L121: 8 candidates
+G2d L28: 8 candidates
+G2d L128: 8 candidates
+G2d L45: 8 candidates
+G2d L145: 8 candidates
