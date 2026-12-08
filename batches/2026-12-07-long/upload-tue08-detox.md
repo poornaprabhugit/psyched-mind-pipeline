@@ -3,23 +3,23 @@
 **Title A (recommended):** Does a Dopamine Detox Actually Work? (3 Studies)
 **Title B (Test & compare):** Dopamine Detox Works – Just Not the Way You Think
 **Schedule:** Tue 8 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No, category Education, language English
-**Chapters:** reset from the final render, paste into the description
+**Chapters:** final (from the v2 render) – already in the description below
 
-**Thumbnails (Test & compare, real-photo look, ≤ 4 words, adds to the title)**
-- **A – the drawer:** a hand sliding a phone into a kitchen drawer, warm light. Text: **"DOESN'T RESET IT"**.
-- **B – the itch:** a person on a couch staring at a face-down phone on the table, hand hovering. Text: **"15 MINUTES. NOTHING."**
-
+**Thumbnails (made from frames of the final video)**
+- **A – `tue08-detox-A.jpg` (main):** a phone in a kitchen drawer. Text: **"DOESN'T RESET IT"**.
+- **B – `tue08-detox-B.jpg`:** a man sitting still by a lake. Text: **"15 MINUTES. NOTHING."**
+Upload A as the main thumbnail and add B in Test & compare (Thumbnail + Title test).
 
 **Description, tags, pinned comment:**
 Does a "dopamine detox" actually work? We looked at what the research says – what's wrong with the idea, and the part that helps.
 
 0:00 Does a dopamine detox work?
 0:30 1 · The name is wrong
-1:25 2 · Fifteen minutes of nothing
-2:41 3 · A month without one app
-3:56 4 · Ten minutes a day
-4:52 The answer
-5:34 One thing to try today
+1:14 2 · Fifteen minutes of nothing
+2:07 3 · A month without one app
+3:08 4 · Ten minutes a day
+3:43 The answer
+4:15 One thing to try today
 
 Sources:
 - Wilson, T. D., et al. (2014). Just think: The challenges of the disengaged mind. Science, 345(6192), 75–77. https://doi.org/10.1126/science.1250830
