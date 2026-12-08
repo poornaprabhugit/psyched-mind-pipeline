@@ -1,0 +1,401 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "People who always stay up late",
+   "chapter": "People who always stay up late",
+   "lines": [
+    {
+     "text": "It's past midnight. You're tired. Your eyes hurt. And you're still scrolling.",
+     "clips": [
+      "https://pixabay.com/get/gf3f5992c0e90469179df216fecc46ed22525489c60c55883e21af9a4ce11fc90bedcfb393ed3e66610c304d02a97d37c77d7ef2375ebabbac30ff36ae33b711e_1280.jpg",
+      "https://pixabay.com/get/gf85ef93c1feb85f8b794ad190094e1af5a2927ff523fad0ce74a9d352f4602959db1babd0e49f4456f0c3c6125718db681e9841ce298d20bfc8b8bdd931027ad_1280.jpg"
+     ]
+    },
+    {
+     "text": "This is the psychology of people who stay up late – even when they're tired. Four reasons it happens, and the one plan that closed the gap in two experiments.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/title.mp4"
+     ]
+    },
+    {
+     "text": "Nothing is keeping you up. No work. No baby. No emergency.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_medium.mp4"
+     ]
+    },
+    {
+     "text": "You just… don't go to bed.",
+     "clips": [
+      "https://pixabay.com/get/g8ae5a28458c1dba48403d1c71d8d0d7e2c13ab6f789d0aeb854e051f25e2ba26be26ee3b38ad6333bed4ea73eab3a3c8c5d895a39942d9f473776f38da026e4f_1280.jpg"
+     ]
+    },
+    {
+     "text": "So if you're tired, and you know you should sleep – what keeps you up?",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/q_up.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "It's procrastination – with bedtime",
+   "chapter": "It's procrastination – with bedtime",
+   "lines": [
+    {
+     "text": "Number one. There's no reason – and that's exactly what makes it a habit worth studying.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/ch1.mp4"
+     ]
+    },
+    {
+     "text": "Researchers in the Netherlands gave it a name: bedtime procrastination. Going to bed later than you meant to, when nothing is stopping you.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/defn.mp4"
+     ]
+    },
+    {
+     "text": "In their survey of a hundred and seventy-seven adults, people who put off bedtime more also reported getting too little sleep and feeling more tired during the day.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2026/09/19/377601_large.mp4"
+     ]
+    },
+    {
+     "text": "And it went with self-control in general. People who found it harder to stick to plans also put off bed more. Bedtime is just one more plan.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/12/11/1658-148614500_medium.mp4"
+     ]
+    },
+    {
+     "text": "Online, people have a sharper name for it: revenge bedtime procrastination. It started on Chinese social media.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/06/27/3608-172488324_large.mp4"
+     ]
+    },
+    {
+     "text": "Quick check. What time did you plan to sleep last night? And what time did you actually sleep? Hold on to that gap.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/gap.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L2",
+   "subject": "Some are wired late (a little)",
+   "chapter": "Some are wired late (a little)",
+   "lines": [
+    {
+     "text": "Number two. Some people really are night owls. It's partly in your genes.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/ch2.mp4"
+     ]
+    },
+    {
+     "text": "One study looked at the genes of almost seven hundred thousand people and found three hundred and fifty-one places in our DNA linked to being a morning person.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/dna.mp4"
+     ]
+    },
+    {
+     "text": "So yes – your body clock is partly yours from birth.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/04/11/35693-407701673_large.mp4"
+     ]
+    },
+    {
+     "text": "But here's the size of it. Even the people carrying the most of these morning variants slept only about twenty-five minutes earlier than the people carrying the fewest.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/min25.mp4"
+     ]
+    },
+    {
+     "text": "Twenty-five minutes. Not two hours.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/07/01/122810-726391893_large.mp4"
+     ]
+    },
+    {
+     "text": "So these genes nudge your night a little later. They don't explain the gap between the bedtime you planned and the one you got. That gap is something else.",
+     "clips": [
+      "https://pixabay.com/get/g699244025c12a7033453768b473fa7b423d431bcfa13b61a48740292b2e7e887075d04c2499f45a31194f949fb2439bae346eafcea6336151118ab29a930f68e_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L3",
+   "subject": "The night feels like yours",
+   "chapter": "The night feels like yours",
+   "lines": [
+    {
+     "text": "Number three. This one doesn't come from a lab. It comes from the people who gave it a name. The night is the only time that feels like theirs.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/ch3.mp4"
+     ]
+    },
+    {
+     "text": "Work, school, family, messages – the day belongs to everyone else. At eleven at night, nobody needs you.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2025/04/23/273922_large.mp4"
+     ]
+    },
+    {
+     "text": "So going to bed feels like giving that time up. Staying up feels like taking it back.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/07/26/125627-733826821_large.mp4"
+     ]
+    },
+    {
+     "text": "That's the revenge part. Not revenge on anyone – a way to get some of your day back.",
+     "clips": [
+      "https://pixabay.com/get/g6233840fa7a7820252927f015129a03e45e73623ef62f531022b0549297185d386358c3a1c0a22bb69e6d6ec78ab5cf430467eb378d677ea0ddc10a4c4da4a7f_1280.jpg",
+      "https://pixabay.com/get/g1e8ea5b728256f254ef27fa72d3e1722f75e2b300e6810b1f1b31c319dc0406c5199f62100162b881f05198b6631bd90133eb3fbe94f52a8bb5d239ff8841ce5_1280.jpg"
+     ]
+    },
+    {
+     "text": "And the next episode is one click away. A rested morning is hours away.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/near_far.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L4",
+   "subject": "\"One more episode\" keeps you switched on",
+   "chapter": "\"One more episode\" keeps you switched on",
+   "lines": [
+    {
+     "text": "Number four. It may not be the TV itself. It may be the way you watch it.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/ch4.mp4"
+     ]
+    },
+    {
+     "text": "Researchers surveyed four hundred and twenty-three young adults. About eight in ten called themselves binge-watchers – several episodes in one sitting.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/binge.mp4"
+     ]
+    },
+    {
+     "text": "The more often people binge-watched, the worse they said they slept – more tired, more trouble sleeping. Regular TV watching wasn't linked to that.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/04/20/36702-412858334_large.mp4"
+     ]
+    },
+    {
+     "text": "The link ran through one thing: how switched on their mind was at bedtime. A story with a cliffhanger can keep you thinking – even after the screen goes dark.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/chain.mp4"
+     ]
+    },
+    {
+     "text": "This was a survey at one point in time, so it can't prove the binge-watching came first. But it fits the night you probably know.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/11/26/29483-376565549_medium.mp4"
+     ]
+    },
+    {
+     "text": "If this is useful, subscribe – one everyday habit, checked against research, every week.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/sub.mp4"
+     ]
+    },
+    {
+     "text": "So if the problem is a habit, can a simple plan help? Two experiments tested exactly that.",
+     "clips": [
+      "https://pixabay.com/get/g0868c402c13e8271711e966dcdd74474be5f75b0117ecf12389c78a11ab9ac83a4baf92eb460b65158c02863a18a5c873db3973dad8f40b8388d5b940bd18918_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L5",
+   "subject": "What helps: a plan you can keep",
+   "chapter": "What helps: a plan you can keep",
+   "lines": [
+    {
+     "text": "Hundreds of college students did a short writing exercise. Their wish: get to bed on time. The best part of that: waking up rested.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/steps.mp4"
+     ]
+    },
+    {
+     "text": "Then the obstacle – like the urge to keep watching videos. And a plan: If it's eleven o'clock, then I stop what I'm doing and get ready for bed.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/ifthen.mp4"
+     ]
+    },
+    {
+     "text": "In the first experiment, the gap between their planned bedtime and their real one shrank by about thirty-three minutes a night, versus fourteen for the other group. In the second, it ended up more than half an hour smaller than the other group's.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/gapnum.mp4"
+     ]
+    },
+    {
+     "text": "But here's the honest part. They didn't go to bed much earlier. The gap shrank mostly because they picked a bedtime they could actually keep.",
+     "clips": [
+      "https://pixabay.com/get/gbbe7aa6d39d253e2e260184b1390c873aaad930a3255da944eb77abfff6b3517b54597fd4249e92ba13bdf86c5038c6c77020049f1e5097db7f315ddccdcec95_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L6",
+   "subject": "The answer",
+   "chapter": "The answer",
+   "lines": [
+    {
+     "text": "So what keeps you up when you're tired? Not one thing.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/answer.mp4"
+     ]
+    },
+    {
+     "text": "No real reason – just a plan you keep putting off. A night that feels like the only time that's yours. And one more episode that keeps your mind switched on. Your genes can move your night a little later. But the gap you noticed a minute ago? That's the part a plan can change.",
+     "clips": [
+      "https://pixabay.com/get/g28486d332faa0ea226f2434fe0c9b346ad0e8de9c3af093a3c7c9ac19c38c86f10a8ea66bb4c42c19b4e995dc5d57eb16b4f22db4cb9b7fd7e4d66e971daa420_1280.jpg",
+      "https://pixabay.com/get/g59b83649d9a6bccddbebed6b7a69d5462211b39fbea9ea721bb5e69a1f2ca13b09e7c1aae71a13e01dcf3189c43fa3bc8cc920e24f33e879ea993c2c1af9306a_1280.jpg"
+     ]
+    },
+    {
+     "text": "The plan that helped wasn't try harder. It was a bedtime people chose on purpose, and an if-then plan for the moment they'd usually stay up. It closed the gap – even though they didn't sleep longer.",
+     "clips": [
+      "https://pixabay.com/get/gd8a5efa3885f922831f2fd5d8d6df0e95605aa93db15b1dd9b0d6ac81cf30bc13697d1dbcebd735cc9badc1c18c4529669dd1ac634320ce713d6e7fe3704f669_1280.jpg"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L7",
+   "subject": "One thing to try today",
+   "chapter": "One thing to try today",
+   "lines": [
+    {
+     "text": "One thing to try today, from those experiments. Pick a bedtime for tonight that you'll really keep. Name the one thing most likely to keep you up. Then finish this sentence: If it's that time, then I will… – and put it where you'll see it.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/try.mp4"
+     ]
+    },
+    {
+     "text": "Tell us in the comments: what's your gap – and what keeps you up? And send this to the night owl in your life.",
+     "clips": [
+      "repo:assets/2026-12-08-long10s-v5/comment.mp4"
+     ]
+    },
+    {
+     "text": "And if you put off more than just bedtime, this video on people who always wait until the last minute is for you.",
+     "clips": [
+      "repo:assets/2026-12-07-long10s/c36_end.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.1,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.6,
+ "long": {
+  "id": "long10s",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7"
+  ]
+ },
+ "note": "Sat v5: hybrid – motion-kit scenes for cards/data/asks, stock for story moments (user 8 Dec)"
+}
