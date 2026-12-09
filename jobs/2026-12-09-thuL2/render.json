@@ -1,0 +1,67 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "videos": [
+  {
+   "id": "T2",
+   "subject": "It works – for now",
+   "chapter": "It works – for now",
+   "lines": [
+    {
+     "text": "Try this: think of one thing you're putting off right now, and just name it in your head. Got it? Hold on to that.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/11/02/137512-766715283_large.mp4"
+     ]
+    },
+    {
+     "text": "Number two, and here's the uncomfortable part: putting it off really does make you feel better, at least for a while.",
+     "clips": [
+      "repo:assets/2026-12-09-long09l-v6/ch2.mp4"
+     ]
+    },
+    {
+     "text": "The bad feeling from the task goes quiet, the video is fun, and your mood goes up.",
+     "clips": [
+      "pxphoto:2868705"
+     ]
+    },
+    {
+     "text": "That's why it keeps happening. Over time, the habit can stick: when this task shows up, doing something else helps.",
+     "clips": [
+      "repo:assets/2026-12-09-long09l-v6/loop.mp4"
+     ]
+    },
+    {
+     "text": "The problem is who pays for it – not you right now, but the future you, at eleven at night.",
+     "clips": [
+      "repo:assets/2026-12-09-long09l-v6/future.mp4"
+     ]
+    },
+    {
+     "text": "So does that trade actually cost anything? Two researchers followed students through a whole semester to find out.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/02/22/32708-394004598_large.mp4"
+     ]
+    },
+    {
+     "text": "Early on, they measured who tended to put things off. Then they tracked stress, health, and grades.",
+     "clips": [
+      "repo:assets/2026-12-09-long09l-v6/study.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "note": "Thu v6 L2 re-render with fixed loop/future scenes"
+}
