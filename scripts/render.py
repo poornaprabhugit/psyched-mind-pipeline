@@ -35,7 +35,18 @@ def http(method, path, body=None):
         return json.loads(r.read())
 
 
+def resolve_photo(url):
+    """"pxphoto:<id>" -> a fresh Pixabay image URL (the pixabay.com/get/ links from a search expire after ~1 day)."""
+    pid = url.split(":", 1)[1]
+    key = os.environ.get("PIXABAY_API_KEY", "")
+    with urllib.request.urlopen(f"https://pixabay.com/api/?key={key}&id={pid}", timeout=60) as r:
+        hit = json.loads(r.read())["hits"][0]
+    return hit.get("largeImageURL") or hit["webformatURL"]
+
+
 def download(url, target):
+    if url.startswith("pxphoto:"):
+        url = resolve_photo(url)
     if url.startswith("repo:"):  # a file committed in this repo (e.g. code-drawn diagrams for long videos)
         shutil.copy(url[5:], target)
         return
@@ -218,7 +229,7 @@ def main(job_path, vid, mpt_dir, outdir):
             files = []
             for url in l["clips"]:
                 if url not in seen:
-                    ext = os.path.splitext(url.split("?")[0])[1].lower() or ".mp4"
+                    ext = ".jpg" if url.startswith("pxphoto:") else (os.path.splitext(url.split("?")[0])[1].lower() or ".mp4")
                     name = f"{vid}_{len(seen) + 1:03d}{ext}"
                     download(url, os.path.join(local, name))
                     seen[url] = name

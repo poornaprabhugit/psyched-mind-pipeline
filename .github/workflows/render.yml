@@ -51,6 +51,8 @@ jobs:
           cd mpt && nohup uv run python main.py > ../mpt_api.log 2>&1 &
           sleep 15
       - name: Render
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python scripts/render.py "${{ needs.plan.outputs.file }}" "${{ matrix.id }}" mpt out
       - name: Keep logs
         if: always()
