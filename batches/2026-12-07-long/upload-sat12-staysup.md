@@ -3,7 +3,7 @@
 **Title A (recommended):** Psychology of People Who Stay Up Late (Even When Tired)
 **Title B (Test & compare):** Why You Stay Up Late Even When You're Exhausted (rewrite from external review, 8 Dec)
 **Schedule:** Sat 12 Dec 2026 18:00 Amsterdam, public, not made for kids, Altered content: No, category Education, language English
-**Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v5e FINAL.mp4`**
+**Chapters:** final (v5b, 8 Dec) – already in the description below · **Video file: `Sat 12 Dec - Stay Up Late v6b FINAL.mp4`**
 
 **Thumbnails (Title + thumbnail A/B test):**
 - **A3 (main, with title A):** `sat12-staysup-A3.jpg` – stock photo, woman at a night window, "TIRED. STILL UP."
@@ -12,17 +12,17 @@
 **End screen:** link the Thu 10 Dec video ("Psychology of People Who Always Wait Until the Last Minute") + Subscribe.
 
 **Description, tags, pinned comment:**
-Why do some people always stay up late – even when they're exhausted? Four things that play a part, and the simple plan that closed the gap in two experiments.
+Why do some people always stay up late – even when they're exhausted? Four things that play a part, and the simple plan that shrank the gap in two experiments.
 
 Chapters:
 00:00 People who always stay up late
-00:23 It's procrastination – with bedtime
-01:06 Some are wired late (a little)
-01:42 The night feels like yours
-02:13 "One more episode" keeps you switched on
-03:01 What helps: a plan you can keep
-03:39 The answer
-04:08 One thing to try today
+00:25 It's procrastination – with bedtime
+01:12 Some are wired late (a little)
+01:49 The night feels like yours
+02:22 "One more episode" keeps you switched on
+03:12 What helps: a plan you can keep
+03:54 The answer
+04:28 One thing to try today
 
 Sources:
 - Kroese, F. M., De Ridder, D. T. D., Evers, C., & Adriaanse, M. A. (2014). Bedtime procrastination: Introducing a new area of procrastination. Frontiers in Psychology, 5, 611. https://doi.org/10.3389/fpsyg.2014.00611
