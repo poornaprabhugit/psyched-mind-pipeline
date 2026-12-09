@@ -118,3 +118,17 @@ Pattern this run: the only on-focus outlier is again the Hindi "**<X> Trap**" do
 | Change Your Life in 30 Days \| 7 Habits That Will Transform You (_Jc8jUVEk-U, 1 Dec) | Readers Books Club (3.37M) | 80,340 = 10.9x | time-boxed "N days" + "N habits" | "What if the next 30 days could change the direction of your entire life?" | not viewed | 14:48 | Long |
 | 90% Students Fail This Memory Test (T8pmi3X8vIg, 3 Dec) | ZIVROXY (312K) | 24,343 = 3.8x | "90% fail this [test]" challenge | "Think you're smarter than most students? …test your brain" | not viewed | 39s (quirk) | Short |
 Pattern: Short list-habit titles "N habits [group] follow" and "secret behind [everyday spot]" win again; "Don't Click Away" retention plea works on Psych2Go.
+
+## 2026-12-09
+
+| video | channel (subs) | views vs median | title pattern | hook (title + first desc line) | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| Is Living Still Worth it? (Don't Click Away) (N-AW9nrcomc, 6 Dec) | Psych2Go (13.2M) | 326,637 = 4.8x | question + "(Don't Click Away)" retention plea | "Have you ever felt the desire to not exist…" | thumb not viewable (curl 403, WebFetch not permitted) | 9:16 | Long (animated) |
+| What Being Touch Starved Feels Like | An Animated Short Film (X3WXe24GOP0, 1 Dec) | Psych2Go (13.2M) | 272,851 = 4.0x | "What [X] feels like" + format label | "Some loneliness isn't in your head. It lives in your skin." | thumb not viewable (curl 403, WebFetch not permitted) | 4:36 | Long (animated) |
+| Body Recomposition Isn't Hard, It's Misunderstood (TdnrPpPM_SE, 27 Nov) | monke (226K) | 500,562 = 4.8x | "[Goal] isn't hard, it's misunderstood" reframe | "Build consistency & discipline with Monke's app" (promo first; explains body recomposition) | thumb not viewable (curl 403, WebFetch not permitted) | 6:24 | Long |
+| 10 Tiny Habits That Make Writing Feel EASY (qmZ6puQErkE, 3 Dec) | Abbie Emmons (620K) | 39,545 = 4.4x | "N tiny habits that make X feel EASY" | "Have you ever sat down to write, SUPER excited… only to…" | thumb not viewable (curl 403, WebFetch not permitted) | 21:55 | Long |
+| 8 Wealth-Building Habits Rich People Follow to Increase Income, Assets… (zmOJL81eoyg, 6 Dec) | Businessmarket__ (269K) | 575,099 = 12.8x | "N habits [group] follow to [outcome]" | title repeated as first desc line | thumb not viewable (curl 403, WebFetch not permitted) | 0:06 | Short (6s quirk) |
+| 8 Manifestation Habits That Can Transform Your Mindset, Energy & Daily Life (hmJVPB_UNmQ, 5 Dec) | Businessmarket__ (269K) | 186,331 = 4.2x | "N [topic] habits that can transform [X]" | "Want to develop a positive mindset and stay focused…" | thumb not viewable (curl 403, WebFetch not permitted) | 0:06 | Short (6s quirk) |
+| You'll Never Scroll Again After Watching This. (aNTVoMhf9wU, 3 Dec) | Ella Ringrose (323K) | 9,655 = 4.4x | bold promise "You'll never X again" | "It's midnight. You said 'one more video' an hour ago." (everyday moment) | thumb not viewable (curl 403, WebFetch not permitted) | 2:36 | Short/mid |
+| Watch This Before 2027 | Reprogram Your Mind in 30 Days (tXpJMWj-VVo, 29 Nov) | Dr Amiett Kumar (1.09M) | 240,405 = 27.4x | "Watch this before [date]" + time-boxed N days | "What if the next 30 days could change the way you experience 2027?" | thumb not viewable (curl 403, WebFetch not permitted) | 13:14 | Long |
+Pattern: time-boxed / seasonal framing ("before 2027", "30 days") and "N habits [group]" keep winning; Psych2Go keeps hitting 4-5x with emotional "what X feels like" animated longs.
