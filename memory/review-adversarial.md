@@ -26,3 +26,5 @@ Rules:
 4. If the cut holds up with zero Critical or High flaws, list every stress test you ran and why it survived.
 
 End with one line: **VERDICT: FIX** (any Critical/High) or **VERDICT: PASS** (only Medium or none). Text findings only – no edits, no commits.
+
+- End card check: any empty box/outline/placeholder drawn on the end card = High (user rule, 9 Dec).

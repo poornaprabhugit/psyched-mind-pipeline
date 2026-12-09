@@ -229,3 +229,6 @@ Strategists:
 2. **Sharper B titles now:** Thu B = "Why You Wait Until the Last Minute (Even When You Hate It)", Sat B = "Why You Stay Up Late Even When You're Exhausted" (title A + A3 thumb vs title B + B3 thumb). Tue's running test is left alone.
 3. **Cadence from 14–20 Dec:** 1–2 long videos/week (Tue + Sat 18:00) and 7 Shorts/week (1/day 16:00 Amsterdam). Every Short belongs to a long video: leaves one question open, last ~3 s spoken + on-screen pointer to the full video, Related video set to it. Replaces the loop ending and 14/week (user 14 Nov). This week's 14 scheduled Shorts (ACT vs CUR test) stay as they are. The LEN20 vs LEN40 Shorts test is postponed.
 4. **Series test "Why smart people do irrational things"** (money/decision quirks – our best Shorts cluster): decide after this week's numbers (~13 Dec); if yes, one of next week's long videos + its Shorts form the pilot.
+
+## 9 Dec 2026 – End card rule (user)
+- End card = dark frame + "Thanks for watching" (+ the spoken pointer caption) only. **No placeholder boxes/outlines** for the end-screen elements: they show as empty boxes wherever Studio's elements aren't drawn (private/preview, some players). Keep the lower two-thirds clear so Studio's elements have room.

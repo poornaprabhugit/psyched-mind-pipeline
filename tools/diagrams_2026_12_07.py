@@ -29,8 +29,7 @@ def subscribe(p, d):  # mid-video ask (≤ 8 s line)
 
 def endscreen(p, d):  # dark, calm frame – Studio end-screen elements sit on top
     ctext(d, (W // 2, 150), "Thanks for watching", 56, fade(Y, ease(p * 1.5)))
-    for x0 in (260, 1060):
-        d.rounded_rectangle((x0, 330, x0 + 600, 668), 20, outline=DARK, width=4)
+    # no placeholder boxes (user, 9 Dec): Studio's own elements show on top; empty outlines look broken
 
 
 def boxes_chain(labels, strike_from=None, colors=None, bw=None, fs=44):
