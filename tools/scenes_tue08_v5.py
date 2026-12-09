@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from motion_kit import *  # noqa
 import upgrade_tue08 as U
 
-WPS = 2.8
+WPS = 2.4  # 8 Dec: voice rate 1.0 (was 2.8 at 1.1)
 
 
 def dur_for(text, extra=0.8, lo=3.0): return max(lo, len(text.split()) / WPS + extra)

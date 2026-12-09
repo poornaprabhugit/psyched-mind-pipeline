@@ -57,7 +57,7 @@ def q_doing(t, T, d, im, c):
         w = d.textlength("LAZY?", font=F(120))
         d.line((W // 2 - w / 2 - 20, 275, W // 2 - w / 2 - 20 + (w + 40) * p, 265), fill=c.fade(RED, 1), width=12)
     text(d, (W // 2, 420), "mostly not", 48, c.fade(GREY, ease((t - 1.2) / 0.5)), b=False)
-    if t > 1.8: shimmer_text(d, im, c, (W // 2, 580), "So what are they actually doing?", 76, t, 1.8)
+    if t > 1.8: shimmer_text(d, im, c, (W // 2, 580), "So what's really going on?", 76, t, 1.8)
 
 
 # ---------------------------------------------------------------- 1 · mood
@@ -307,6 +307,25 @@ def comment_putoff(t, T, d, im, c):
         text(d, (W // 2, 660), "send this to the friend who always does it last minute", 42, c.fade(GOLD2, a), b=False)
 
 
+def habit_loop(t, T, d, im, c):
+    source(d, c, SP, t)
+    text(d, (W // 2, 140), "WHY IT KEEPS HAPPENING", 40, c.fade(GREY, ease(t / 0.5)))
+    labs = ("task shows up", "bad feeling", "do something else", "feel better")
+    cx, cy, R = W // 2, 470, 260
+    for i, lb in enumerate(labs):
+        q = back((t - 0.3 - i * 0.5) / 0.45)
+        if q <= 0: continue
+        ang = -math.pi / 2 + i * math.pi / 2
+        x, y = cx + R * 1.5 * math.cos(ang), cy + R * math.sin(ang)
+        w = d.textlength(lb, font=F(38)) + 70
+        d.rounded_rectangle((x - w / 2, y - 40, x + w / 2, y + 40), 40, outline=c.fade(GOLD if i == 3 else WHITE, clamp(q)), width=4)
+        text(d, (x, y), lb, 38, c.fade(WHITE, clamp(q)))
+    p = ease((t - 2.2) / 1.0)
+    if p > 0:
+        d.arc((cx - R * 1.5 + 160, cy - R + 60, cx + R * 1.5 - 160, cy + R - 60), -60, -60 + 300 * p, fill=c.fade(GOLD, 1), width=6)
+    if t > 3.0: text(d, (cx, cy), "the habit can stick", 46, c.fade(GOLD2, ease((t - 3.0) / 0.5)))
+
+
 def _fc(name, fn):
     return name, fn
 
@@ -318,6 +337,7 @@ L = {
     "give_in": (give_in, "Researchers have a name for it: giving in to feel good."),
     "near_far": (near_far, "The snack is right here. The good feeling of being done is days away."),
     "ch2": (chapter_opener("02", "It works – for now", works_now, hold=HOLD), "Number two. Here's the uncomfortable part: putting it off does make you feel better. For a while. one two"),
+    "loop": (habit_loop, "That's why it keeps happening. Over time, the habit can stick: when this task shows up, doing something else helps."),
     "future": (future_you, "The problem is who pays for it. Not you, right now. The future you – the one at eleven at night."),
     "study": (semester_study, "Early on, they measured who tended to put things off. Then they tracked stress, health, and grades."),
     "ch3": (chapter_opener("03", "Early on, they feel better", early_better, hold=HOLD), "Number three. Early in the semester, the procrastinators were feeling better. one two three"),

@@ -28,7 +28,7 @@ def title(t, T, d, im, c):
     gold_rule(d, c, 1130, 300, 300, (t - 0.1) / 0.6, 2)
     shimmer_text(d, im, c, (1130, 410), "stay up late", 90, t, 0.25)
     shimmer_text(d, im, c, (1130, 525), "(even when tired)", 70, t, 0.45, col=WHITE)
-    pills(d, c, t, ["4 things that play a part", "1 plan that closed the gap"], 700, 1.8, sz=36)
+    pills(d, c, t, ["4 things that play a part", "1 plan that shrank the gap"], 700, 1.8, sz=36)
 
 
 def q_up(t, T, d, im, c):
@@ -257,14 +257,43 @@ def comment_gap(t, T, d, im, c):
     if t > 2.2: text(d, (W // 2, 660), "send this to the night owl in your life", 42, c.fade(GOLD2, ease((t - 2.2) / 0.5)), b=False)
 
 
+def dose(t, T, d, im, c):
+    source(d, c, EX, t)
+    text(d, (W // 2, 150), "MORE BINGE-WATCHING · WORSE SLEEP (SURVEY)", 40, c.fade(GREY, ease(t / 0.5)))
+    for i, (lb, h) in enumerate((("rarely", 0.25), ("sometimes", 0.5), ("often", 0.85))):
+        x = 560 + i * 400; base = 700
+        hh = 380 * h * ease((t - 0.4 - i * 0.3) / 0.8)
+        d.rounded_rectangle((x - 80, base - hh, x + 80, base), 14, fill=c.fade(GOLD, 1))
+        text(d, (x, base + 50), lb, 38, c.fade(WHITE, ease((t - 0.2) / 0.5)), b=False)
+    d.line((340, 700, 1580, 700), fill=c.fade(DIM, 1), width=3)
+    if t > 1.8: text(d, (W // 2, 790), "poorer sleep · more tired · more trouble sleeping", 38, c.fade(GOLD2, ease((t - 1.8) / 0.5)), b=False)
+    text(d, (250, 470), "sleep problems", 32, c.fade(GREY, ease((t - 0.6) / 0.5)), b=False)
+
+
+def honest(t, T, d, im, c):
+    source(d, c, VA, t)
+    text(d, (W // 2, 150), "THE HONEST PART", 42, c.fade(GREY, ease(t / 0.5)))
+    rows = (("went to bed much earlier?", False), ("slept longer?", False), ("gap shrank?", True))
+    for i, (lb, ok) in enumerate(rows):
+        q = ease((t - 0.4 - i * 0.6) / 0.4)
+        if q <= 0: continue
+        y = 300 + i * 130
+        d.text((520, y), lb, font=F(56), fill=c.fade(WHITE, q), anchor="lm")
+        col = GOLD if ok else RED
+        if ok: d.line((1420, y, 1445, y + 25, 1490, y - 25), fill=c.fade(col, q), width=10)
+        else:
+            d.line((1420, y - 25, 1470, y + 25), fill=c.fade(col, q), width=10); d.line((1470, y - 25, 1420, y + 25), fill=c.fade(col, q), width=10)
+    if t > 2.4: text(d, (W // 2, 720), "they picked a bedtime they could actually keep", 42, c.fade(GOLD2, ease((t - 2.4) / 0.5)), b=False)
+
+
 def ch_then(fn):  # first content of a chapter after the opener
     return fn
 
 
 L = {
-    "title": (title, "This is the psychology of people who stay up late – even when they're tired. Four things that play a part, and the one plan that closed the gap in two experiments."),
+    "title": (title, "This is the psychology of people who stay up late – even when they're tired. Four things that play a part, and the one plan that shrank the gap in two experiments."),
     "q_up": (q_up, "So if you're tired, and you know you should sleep – what keeps you up?"),
-    "ch1": (chapter_opener("01", "No reason – that's the habit", no_reason, hold=HOLD), "Number one. There's no reason – and that's exactly what makes it a habit worth studying. one two"),
+    "ch1": (chapter_opener("01", "It has a name", no_reason, hold=HOLD), "Number one. There's no reason – and that's exactly what makes it a habit worth studying. one two"),
     "defn": (defn, "Researchers in the Netherlands gave it a name: bedtime procrastination. Going to bed later than you meant to, when nothing is stopping you."),
     "gap": (gap_check, "Quick check. What time did you plan to sleep last night? And what time did you actually sleep? Hold on to that gap."),
     "ch2": (chapter_opener("02", "Some are wired late (a little)", genes, hold=HOLD), "Number two. Some people really are night owls. It's partly in your genes. one two"),
@@ -279,6 +308,8 @@ L = {
     "steps": (steps, "Hundreds of college students did a short writing exercise. Each picked their own wish – for example, get to bed on time – and the best part of it, like waking up rested."),
     "ifthen": (ifthen, "Then the obstacle – like the urge to keep watching videos. And a plan: If it's eleven o'clock, then I stop what I'm doing and get ready for bed."),
     "gapnum": (gap_number, "In the first experiment, the gap between their planned bedtime and their real one shrank by about thirty-three minutes a night, versus fourteen for the other group. In the second, it ended up more than half an hour smaller than the other group's."),
+    "dose": (dose, "The more often people binge-watched, the worse they said they slept – more tired, more trouble sleeping."),
+    "honest": (honest, "But here's the honest part: they didn't go to bed much earlier. The gap shrank mostly because they picked a bedtime they could actually keep."),
     "answer": (title_reveal("BACK TO THE QUESTION", "What keeps you up", "when you're tired?"), "So what keeps you up when you're tired? Not one thing. one two"),
     "try": (chapter_opener("✓", "One thing to try today", try_plan, hold=HOLD), "One thing to try today, from those experiments. Pick a bedtime for tonight that you'll really keep. Name the one thing most likely to keep you up. Then finish this sentence: If it's that time, then I will… – and put it where you'll see it."),
     "comment": (comment_gap, "Tell us in the comments: what's your gap – and what keeps you up? And send this to the night owl in your life."),
