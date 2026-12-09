@@ -16,13 +16,13 @@ Why do some people always stay up late – even when they're exhausted? Four thi
 
 Chapters:
 00:00 People who always stay up late
-00:25 It's procrastination – with bedtime
-01:12 Some are wired late (a little)
-01:49 The night feels like yours
-02:22 "One more episode" keeps you switched on
-03:12 What helps: a plan you can keep
-03:54 The answer
-04:28 One thing to try today
+00:26 It's procrastination – with bedtime
+01:13 Some are wired late (a little)
+01:50 The night feels like yours
+02:23 "One more episode" keeps you switched on
+03:13 What helps: a plan you can keep
+03:55 The answer
+04:34 One thing to try today
 
 Sources:
 - Kroese, F. M., De Ridder, D. T. D., Evers, C., & Adriaanse, M. A. (2014). Bedtime procrastination: Introducing a new area of procrastination. Frontiers in Psychology, 5, 611. https://doi.org/10.3389/fpsyg.2014.00611
