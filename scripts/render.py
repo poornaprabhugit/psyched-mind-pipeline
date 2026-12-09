@@ -39,7 +39,8 @@ def resolve_photo(url):
     """"pxphoto:<id>" -> a fresh Pixabay image URL (the pixabay.com/get/ links from a search expire after ~1 day)."""
     pid = url.split(":", 1)[1]
     key = os.environ.get("PIXABAY_API_KEY", "")
-    with urllib.request.urlopen(f"https://pixabay.com/api/?key={key}&id={pid}", timeout=60) as r:
+    req = urllib.request.Request(f"https://pixabay.com/api/?key={key}&id={pid}", headers={"User-Agent": "psyched-mind-pipeline"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         hit = json.loads(r.read())["hits"][0]
     return hit.get("largeImageURL") or hit["webformatURL"]
 
