@@ -8,15 +8,15 @@
     {
      "text": "It's past midnight, your eyes hurt, you're exhausted – and you're still scrolling.",
      "clips": [
-      "https://pixabay.com/get/gf3f5992c0e90469179df216fecc46ed22525489c60c55883e21af9a4ce11fc90bedcfb393ed3e66610c304d02a97d37c77d7ef2375ebabbac30ff36ae33b711e_1280.jpg",
-      "https://pixabay.com/get/gf85ef93c1feb85f8b794ad190094e1af5a2927ff523fad0ce74a9d352f4602959db1babd0e49f4456f0c3c6125718db681e9841ce298d20bfc8b8bdd931027ad_1280.jpg"
+      "pxphoto:2013929",
+      "pxphoto:2600578"
      ]
     },
     {
      "text": "This is the psychology of people who stay up late even when they're tired: four things that play a part, and one plan that closed the gap.",
      "clips": [
       "repo:assets/2026-12-09-long10s-v6/title.mp4",
-      "https://pixabay.com/get/gf85ef93c1feb85f8b794ad190094e1af5a2927ff523fad0ce74a9d352f4602959db1babd0e49f4456f0c3c6125718db681e9841ce298d20bfc8b8bdd931027ad_1280.jpg"
+      "pxphoto:2600578"
      ]
     },
     {
@@ -142,7 +142,7 @@
     {
      "text": "So these genes nudge your night a little later, but they don't explain the gap between the bedtime you planned and the one you got.",
      "clips": [
-      "https://pixabay.com/get/g699244025c12a7033453768b473fa7b423d431bcfa13b61a48740292b2e7e887075d04c2499f45a31194f949fb2439bae346eafcea6336151118ab29a930f68e_1280.jpg"
+      "pxphoto:8407976"
      ]
     }
    ],
@@ -184,8 +184,8 @@
     {
      "text": "That's the revenge part. Not revenge on anyone – a way to get some of your day back.",
      "clips": [
-      "https://pixabay.com/get/g6233840fa7a7820252927f015129a03e45e73623ef62f531022b0549297185d386358c3a1c0a22bb69e6d6ec78ab5cf430467eb378d677ea0ddc10a4c4da4a7f_1280.jpg",
-      "https://pixabay.com/get/g1e8ea5b728256f254ef27fa72d3e1722f75e2b300e6810b1f1b31c319dc0406c5199f62100162b881f05198b6631bd90133eb3fbe94f52a8bb5d239ff8841ce5_1280.jpg"
+      "pxphoto:2324842",
+      "pxphoto:465350"
      ]
     },
     {
@@ -251,7 +251,7 @@
     {
      "text": "So if the problem is a habit, can a simple plan help? Two experiments tested exactly that.",
      "clips": [
-      "https://pixabay.com/get/g0868c402c13e8271711e966dcdd74474be5f75b0117ecf12389c78a11ab9ac83a4baf92eb460b65158c02863a18a5c873db3973dad8f40b8388d5b940bd18918_1280.jpg"
+      "pxphoto:933262"
      ]
     }
    ],
@@ -323,14 +323,14 @@
     {
      "text": "No real reason – just a plan you keep putting off. A night that feels like the only time that's yours. And one more episode that keeps your mind switched on. Your genes can move your night a little later. But the gap you noticed a minute ago? That's the part a plan can change.",
      "clips": [
-      "https://pixabay.com/get/g28486d332faa0ea226f2434fe0c9b346ad0e8de9c3af093a3c7c9ac19c38c86f10a8ea66bb4c42c19b4e995dc5d57eb16b4f22db4cb9b7fd7e4d66e971daa420_1280.jpg",
-      "https://pixabay.com/get/g59b83649d9a6bccddbebed6b7a69d5462211b39fbea9ea721bb5e69a1f2ca13b09e7c1aae71a13e01dcf3189c43fa3bc8cc920e24f33e879ea993c2c1af9306a_1280.jpg"
+      "pxphoto:2584139",
+      "pxphoto:2600578"
      ]
     },
     {
      "text": "The plan that helped wasn't try harder. It was a bedtime people chose on purpose, and an if-then plan for the moment they'd usually stay up. It shrank the gap – even though they didn't sleep longer.",
      "clips": [
-      "https://pixabay.com/get/gd8a5efa3885f922831f2fd5d8d6df0e95605aa93db15b1dd9b0d6ac81cf30bc13697d1dbcebd735cc9badc1c18c4529669dd1ac634320ce713d6e7fe3704f669_1280.jpg"
+      "pxphoto:593333"
      ]
     }
    ],
@@ -398,5 +398,5 @@
    "L7"
   ]
  },
- "note": "v6 (9 Dec): voice rate 1.0, pauses up to 0.85 s kept, choppy lines rewritten, review High items fixed"
+ "note": "v6 (9 Dec): voice rate 1.0, pauses up to 0.85 s kept, choppy lines rewritten, review High items fixed · run with pxphoto ids"
 }
