@@ -13,21 +13,16 @@
      ]
     },
     {
-     "text": "This is the psychology of people who stay up late even when they're tired: four things that play a part, and one plan that closed the gap.",
+     "text": "This is the psychology of people who stay up late even when they're tired. Four things play a part, and one plan shrank the gap.",
      "clips": [
       "repo:assets/2026-12-09-long10s-v6/title.mp4",
       "pxphoto:2600578"
      ]
     },
     {
-     "text": "There's no work to finish, no baby crying, no emergency.",
+     "text": "There's no work to finish, no baby crying, no emergency – you just don't go to bed.",
      "clips": [
-      "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_large.mp4"
-     ]
-    },
-    {
-     "text": "You just don't go to bed.",
-     "clips": [
+      "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_large.mp4",
       "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4"
      ]
     },
@@ -45,7 +40,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -134,9 +129,9 @@
      ]
     },
     {
-     "text": "That's twenty-five minutes, not two hours.",
+     "text": "That's a difference of about twenty-five minutes – a small nudge.",
      "clips": [
-      "https://cdn.pixabay.com/video/2022/07/01/122810-726391893_large.mp4"
+      "repo:assets/2026-12-09-long10s-v6/min25b.mp4"
      ]
     },
     {
@@ -315,13 +310,13 @@
    "chapter": "The answer",
    "lines": [
     {
-     "text": "So what keeps you up when you're tired? Not one thing.",
+     "text": "So what keeps you up when you're tired? It's not one thing.",
      "clips": [
       "repo:assets/2026-12-09-long10s-v6/answer.mp4"
      ]
     },
     {
-     "text": "No real reason – just a plan you keep putting off. A night that feels like the only time that's yours. And one more episode that keeps your mind switched on. Your genes can move your night a little later. But the gap you noticed a minute ago? That's the part a plan can change.",
+     "text": "It's partly a plan you keep putting off, partly a night that feels like the only time that's yours, and partly one more episode that keeps your mind switched on. Your genes nudge your night a little later, but the gap you noticed earlier is the part a plan can change.",
      "clips": [
       "pxphoto:2584139",
       "pxphoto:2600578"
@@ -341,7 +336,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -377,7 +372,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }

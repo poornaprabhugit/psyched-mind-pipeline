@@ -286,6 +286,14 @@ def honest(t, T, d, im, c):
     if t > 2.4: text(d, (W // 2, 720), "they picked a bedtime they could actually keep", 42, c.fade(GOLD2, ease((t - 2.4) / 0.5)), b=False)
 
 
+def min25b(t, T, d, im, c):
+    source(d, c, JO, t)
+    q = ease(t / 0.4)
+    shimmer_text(d, im, c, (W // 2, 400), "≈ 25 min", 130, t, 0.0)
+    text(d, (W // 2, 530), "a small nudge", 50, c.fade(WHITE, ease((t - 0.8) / 0.4)), b=False)
+    text(d, (W // 2, 620), "the gap between the most and fewest morning genes", 38, c.fade(GOLD2, ease((t - 1.6) / 0.5)), b=False)
+
+
 def ch_then(fn):  # first content of a chapter after the opener
     return fn
 
@@ -299,6 +307,7 @@ L = {
     "ch2": (chapter_opener("02", "Some are wired late (a little)", genes, hold=HOLD), "Number two. Some people really are night owls. It's partly in your genes. one two"),
     "dna": (dna_number, "One study looked at the genes of almost seven hundred thousand people and found three hundred and fifty-one places in our DNA linked to being a morning person."),
     "min25": (min25, "But here's the size of it. Even the people carrying the most of these morning variants slept only about twenty-five minutes earlier than the people carrying the fewest."),
+    "min25b": (min25b, "That's a difference of about twenty-five minutes – a small nudge."),
     "ch3": (chapter_opener("03", "The night feels like yours", night_yours, hold=HOLD), "Number three. This one doesn't come from a lab. It comes from the people who gave it a name. The night is the only time that feels like theirs."),
     "near_far": (near_far, "And the next episode is one click away. A rested morning is hours away."),
     "ch4": (chapter_opener("04", "One more episode", autoplay, hold=HOLD), "Number four. It may not be the TV itself. It may be the way you watch it. one two"),
