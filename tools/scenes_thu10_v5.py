@@ -158,7 +158,7 @@ def future_you(t, T, d, im, c):
     if t > 1.2:
         bx = 660 + (1250 - 660) * p
         by = 360 - 60 * math.sin(math.pi * p)
-        d.rounded_rectangle((bx - 70, by - 45, bx + 70, by + 45), 10, fill=c.fade(WHITE, 1))
+        d.rounded_rectangle((bx - 95, by - 45, bx + 95, by + 45), 10, fill=c.fade(WHITE, 1))
         text(d, (bx, by), "THE COST", 26, c.fade((17, 17, 20), 1))
     text(d, (W // 2, 180), "WHO PAYS?", 46, c.fade(GREY, ease((t - 0.2) / 0.5)))
 
@@ -323,7 +323,9 @@ def habit_loop(t, T, d, im, c):
     p = ease((t - 2.2) / 1.0)
     if p > 0:
         d.arc((cx - R * 1.5 + 160, cy - R + 60, cx + R * 1.5 - 160, cy + R - 60), -60, -60 + 300 * p, fill=c.fade(GOLD, 1), width=6)
-    if t > 3.0: text(d, (cx, cy), "the habit can stick", 46, c.fade(GOLD2, ease((t - 3.0) / 0.5)))
+    if t > 3.0:
+        text(d, (cx, cy - 26), "the habit", 40, c.fade(GOLD2, ease((t - 3.0) / 0.5)))
+        text(d, (cx, cy + 26), "can stick", 40, c.fade(GOLD2, ease((t - 3.0) / 0.5)))
 
 
 def _fc(name, fn):
