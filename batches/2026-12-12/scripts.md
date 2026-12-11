@@ -8,24 +8,24 @@ _Written Fri 11 Dec 2026, 13:34–17:30 Amsterdam (scheduled weekly batch). SCRI
 
 **This week's ONE change = TIED SHORTS (user, 8 + 9 Dec).** Every Short belongs to one of the week's long videos: it gives a real result, leaves ONE question open that the long video answers, and ends with a ~3 s spoken + on-screen pointer – **"The full answer is in the video linked below."** – instead of the loop ending. Related video = that long video once public. No other variable changes: same voice (Christopher until the user picks a new one), real-look stock, hook card, end card, length ~20–25 s. The LENGTH test stays postponed; no ACT/CUR arms this week (openings are varied, no "Ever…" template).
 
-**Shorts topic filter (user, 9 Dec):** each study chosen to pass ≥ 2 of (a) happens to your body/senses/memory without choosing, (b) you can feel or test it during the Short, (c) a small everyday habit people secretly do. 6 of 7 pass; T4 passes (a) only (see note). No topic from memory/topics_log.md is repeated.
+**Shorts topic filter (user, 9 Dec):** each study chosen to pass ≥ 2 of (a) happens to your body/senses/memory without choosing, (b) you can feel or test it during the Short, (c) a small everyday habit people secretly do. 6 of 7 pass; T04 passes (a) only (see note). No topic from memory/topics_log.md is repeated.
 
 ## Schedule
 | Day (16:00) | ID | Topic | Filter | Linked long → its open question | Related link live | Prediction |
 |---|---|---|---|---|---|---|
-| Mon 14 | **T1** | Light through closed eyelids | a + b | Tue TV → "Why do so many of us sleep with the TV on anyway?" | Tue 15 18:00 (+26 h) | medium |
-| Tue 15 | **T2** | One night with the light on (heart rate) | a + c | Tue TV → same | Tue 15 18:00 (+2 h) | medium |
-| Wed 16 | **T3** | Replaying the day keeps you up | a + c | Tue TV → "What do people put on to quiet those thoughts – and why does it work?" | live | medium |
-| Thu 17 | **T4** | First night somewhere new – half your brain keeps watch | a | Tue TV → "So why do so many people fall asleep to a TV?" | live | high |
-| Fri 18 | **T5** | Write a word 30 times – it looks wrong (jamais vu) | a + b | Sat songs → "Why does repeating break a word but make a song stick?" | Sat 19 18:00 (+26 h) | high |
-| Sat 19 | **T6** | Your own voice on a recording | a + b | Sat songs → "If your own voice can sound strange, why does a word you know sound weird too?" | Sat 19 18:00 (+2 h) | high |
-| Sun 20 | **T7** | Seeing lips changes what you hear | a + b | Sat songs → "If your eyes can change a sound, why does a repeated word sound weird?" | live | medium |
+| Mon 14 | **T01** | Light through closed eyelids | a + b | Tue TV → "Why do so many of us sleep with the TV on anyway?" | Tue 15 18:00 (+26 h) | medium |
+| Tue 15 | **T02** | One night with the light on (heart rate) | a + c | Tue TV → same | Tue 15 18:00 (+2 h) | medium |
+| Wed 16 | **T03** | Replaying the day keeps you up | a + c | Tue TV → "What do people put on to quiet those thoughts – and why does it work?" | live | medium |
+| Thu 17 | **T04** | First night somewhere new – half your brain keeps watch | a | Tue TV → "So why do so many people fall asleep to a TV?" | live | high |
+| Fri 18 | **T05** | Write a word 30 times – it looks wrong (jamais vu) | a + b | Sat songs → "Why does repeating break a word but make a song stick?" | Sat 19 18:00 (+26 h) | high |
+| Sat 19 | **T06** | Your own voice on a recording | a + b | Sat songs → "If your own voice can sound strange, why does a word you know sound weird too?" | Sat 19 18:00 (+2 h) | high |
+| Sun 20 | **T07** | Seeing lips changes what you hear | a + b | Sat songs → "If your eyes can change a sound, why does a repeated word sound weird?" | live | medium |
 
-**Why 4 + 3:** Shorts before their long goes public point to a video that isn't linked yet. Tue-long Shorts on Mon–Thu and Sat-long Shorts on Fri–Sun keep the worst gap at 26 h (Mon 14, Fri 18); 3 + 4 would leave Thu 17 pointing to an unpublished video for 50 h. **Needs the user (go-live step):** set Related video on T1/T2 right after Tue 18:00 and on T5/T6 right after Sat 18:00.
+**Why 4 + 3:** Shorts before their long goes public point to a video that isn't linked yet. Tue-long Shorts on Mon–Thu and Sat-long Shorts on Fri–Sun keep the worst gap at 26 h (Mon 14, Fri 18); 3 + 4 would leave Thu 17 pointing to an unpublished video for 50 h. **Needs the user (go-live step):** set Related video on T01/T02 right after Tue 18:00 and on T05/T06 right after Sat 18:00.
 
 **Predictions** (bands: low < 50 / medium 50–200 / high > 200 day-1 views → memory/predictions.csv). High = a self-test or a moment almost everyone has had (hotel first night, word looking wrong, own voice) – the shape of our two breakouts. The pointer ending is new, so calibration is weaker than usual.
 
-**Spare (verified, not scheduled):** musical chills – Salimpoor et al. 2011, Nature Neuroscience (8 PET + fMRI, dopamine release in caudate while waiting for the peak, nucleus accumbens at the chills) – fails the filter (only (a); no song audio allowed, so viewers can't feel it during the Short). **Dropped:** "counting sheep" angle (not a condition in Harvey & Payne 2002 – press-only); McGurk percentages "98% of adults" (secondary sources only – the 1976 full text was not reachable; T7 uses the abstract's claim + the 2015 full-text study instead).
+**Spare (verified, not scheduled):** musical chills – Salimpoor et al. 2011, Nature Neuroscience (8 PET + fMRI, dopamine release in caudate while waiting for the peak, nucleus accumbens at the chills) – fails the filter (only (a); no song audio allowed, so viewers can't feel it during the Short). **Dropped:** "counting sheep" angle (not a condition in Harvey & Payne 2002 – press-only); McGurk percentages "98% of adults" (secondary sources only – the 1976 full text was not reachable; T07 uses the abstract's claim + the 2015 full-text study instead).
 
 ## CLIP RULES AT PICK STAGE (user, 9 Dec – for the render session; apply to every Short and both long videos)
 1. **Reject children** – any clip with a child or baby, even in the background.
@@ -44,7 +44,7 @@ _Written Fri 11 Dec 2026, 13:34–17:30 Amsterdam (scheduled weekly batch). SCRI
 
 ---
 
-## T1 · Mon 14 Dec 16:00 · linked: Tue long (TV on) · filter a + b · predicted medium
+## T01 · Mon 14 Dec 16:00 · linked: Tue long (TV on) · filter a + b · predicted medium
 **Title:** Can you see light with your eyes closed? 👁️
 **Hook card:** Eyes closed. Still see light?
 **Script (57 words):**
@@ -66,7 +66,7 @@ Full video: Why You Can't Fall Asleep Without the TV On.
 **Pinned comment:** Did you see the red glow? 👀 Do you sleep with the TV on?
 **Prediction:** medium – a real 2-second self-test (like our breakouts), but "light through eyelids" is less of a daily moment than a stuck song.
 
-## T2 · Tue 15 Dec 16:00 · linked: Tue long (TV on) · filter a + c · predicted medium
+## T02 · Tue 15 Dec 16:00 · linked: Tue long (TV on) · filter a + c · predicted medium
 **Title:** What one night with the light on does while you sleep 💡
 **Hook card:** One night with the light on.
 **Script (60 words):**
@@ -89,7 +89,7 @@ Full video: Why You Can't Fall Asleep Without the TV On.
 **Prediction:** medium – a habit many people have (c) + a surprising "you didn't feel it" twist; health-adjacent topics have been mid for us (nature 233).
 _"handled insulin less well" = insulin resistance in plain words; no advice line._
 
-## T3 · Wed 16 Dec 16:00 · linked: Tue long (TV on) · filter a + c · predicted medium
+## T03 · Wed 16 Dec 16:00 · linked: Tue long (TV on) · filter a + c · predicted medium
 **Title:** Why your brain replays the day when you try to sleep 🌙
 **Hook card:** Replaying it all in bed?
 **Script (60 words):**
@@ -111,7 +111,7 @@ Full video: Why You Can't Fall Asleep Without the TV On.
 **Pinned comment:** What does your brain replay at night? A word is enough 👇
 **Prediction:** medium – very relatable bedtime moment (c), but no number and no self-test.
 
-## T4 · Thu 17 Dec 16:00 · linked: Tue long (TV on) · filter a (only – see note) · predicted high
+## T04 · Thu 17 Dec 16:00 · linked: Tue long (TV on) · filter a (only – see note) · predicted high
 **Title:** Why you sleep badly the first night in a hotel 🏨
 **Hook card:** First night somewhere new?
 **Script (60 words):**
@@ -132,9 +132,9 @@ Source: Tamaki, M., Bang, J. W., Watanabe, T., & Sasaki, Y. (2016). Night watch 
 Full video: Why You Can't Fall Asleep Without the TV On.
 **Pinned comment:** Do you sleep worse the first night away? Yes or no 👇
 **Prediction:** high – a moment almost everyone has had (hotel, relatives' couch) with a clear "one half of your brain" hook.
-**Filter note:** passes (a) only – it's an experience, not a habit, and can't be tested during the Short. Kept because the other night-and-senses candidates were weaker (Harvey & Payne = insomnia sample, abstract only; own-name-in-sleep studies = (a) only, too). Swap option if the user prefers: move T4 to the Sat long with the musical-chills spare (also (a) only) – not better.
+**Filter note:** passes (a) only – it's an experience, not a habit, and can't be tested during the Short. Kept because the other night-and-senses candidates were weaker (Harvey & Payne = insomnia sample, abstract only; own-name-in-sleep studies = (a) only, too). Swap option if the user prefers: move T04 to the Sat long with the musical-chills spare (also (a) only) – not better.
 
-## T5 · Fri 18 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted high
+## T05 · Fri 18 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted high
 **Title:** Write a word 30 times and it starts to look wrong ✍️
 **Hook card:** Write one word 30 times.
 **Script (60 words):**
@@ -157,7 +157,7 @@ Full video: Why Songs Get Stuck in Your Head (and Words Sound Weird).
 **Prediction:** high – a self-test from our proven topic (word 1,400), new study and new angle (writing, not saying).
 _Follow-up of the "say one word" breakout with its own study (playbook §4 – never a clone): writing instead of saying, jamais vu instead of meaning ratings._
 
-## T6 · Sat 19 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted high
+## T06 · Sat 19 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted high
 **Title:** Why your voice sounds weird on a recording 🎙️
 **Hook card:** Hum with your ears covered.
 **Script (62 words):**
@@ -180,7 +180,7 @@ Full video: Why Songs Get Stuck in Your Head (and Words Sound Weird).
 **Prediction:** high – near-universal moment + a 2-second self-test (ears covered).
 _"may make your voice sound lower" – Orepic says bone conduction "is assumed to" act as a low-pass filter → hedged. Hughes & Harrison only in the description (abstract-level)._
 
-## T7 · Sun 20 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted medium
+## T07 · Sun 20 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted medium
 **Title:** Watch these lips – what do you hear? 👄
 **Hook card:** Watch the lips. What do you hear?
 **Script (63 words):**
