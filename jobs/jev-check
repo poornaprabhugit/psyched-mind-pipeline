@@ -1,3 +1,1 @@
-batch=batches/2026-12-12
-# rerun 2026-12-11T12:53:29Z
-# rerun 2026-12-11T13:05:20Z after commit-step fix
+clips=batches/2026-12-12-long/render/long11-render.json
