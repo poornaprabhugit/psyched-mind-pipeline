@@ -1,0 +1,865 @@
+{
+ "id": "G1",
+ "lines": [
+  {
+   "n": 1,
+   "text": "So why do so many of us fall asleep with the TV on, an old episode playing low in the dark?",
+   "candidates": [
+    {
+     "pixabay_id": 61698,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61698-500316053_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61698-500316053_small.jpg",
+     "page": "https://pixabay.com/videos/id-61698/",
+     "tags": "woman, chocolate, hazelnut, spread, jar, snack, dessert, sweet, food, opening, lid, evening, home, couch, television, blue light, close-up, portrait, indulgence, comfort, late-night snack",
+     "duration": 11,
+     "query": "television night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 361362,
+     "url": "https://cdn.pixabay.com/video/2026/06/29/361362_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/06/29/361362_small.jpg",
+     "page": "https://pixabay.com/videos/id-361362/",
+     "tags": "munich, olympic park, night, television tower, moon, clouds, dark, city, trees, horizon, timelapse",
+     "duration": 16,
+     "query": "television night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 88738,
+     "url": "https://cdn.pixabay.com/video/2021/09/15/88738-608445717_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/15/88738-608445717_small.jpg",
+     "page": "https://pixabay.com/videos/id-88738/",
+     "tags": "television, CRT television, static, television static, analog signal, signal interference, visual noise, no signal, vintage, retro, malfunction, electronic device, dark room, eerie, horror, monochrome, gray, screen, close-up, nostalgia",
+     "duration": 10,
+     "query": "television night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29552,
+     "url": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_small.jpg",
+     "page": "https://pixabay.com/videos/id-29552/",
+     "tags": "television, CRT screen, static, malfunction, interference, flicker, analog signal, retro, vintage, screen, TV set, electronics, broadcast, dark room, red light, black, white, monochrome, distortion, TV snow",
+     "duration": 18,
+     "query": "watching tv dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 211497,
+     "url": "https://cdn.pixabay.com/video/2024/05/11/211497_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/11/211497_small.jpg",
+     "page": "https://pixabay.com/videos/id-211497/",
+     "tags": "meerkat, mammal, wildlife, animal, alert, lookout, upright, curious, watching, fur, brown, dark-patch, nature, outdoors, tree trunk, rock, savanna, portrait, bokeh, head-turn",
+     "duration": 15,
+     "query": "watching tv dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198979,
+     "url": "https://cdn.pixabay.com/video/2024/02/02/198979-909251560_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198979-909251560_small.jpg",
+     "page": "https://pixabay.com/videos/id-198979/",
+     "tags": "buildings, skyscrapers, tv tower, city, aerial, drone, urban, sunshine, park, river, water, pudong, shanghai tv tower, pearl tower, shanghai, china",
+     "duration": 13,
+     "query": "watching tv dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126924,
+     "url": "https://cdn.pixabay.com/video/2022/08/06/126924-737187450_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/06/126924-737187450_small.jpg",
+     "page": "https://pixabay.com/videos/id-126924/",
+     "tags": "crescent moon, moonlight, winter, snow, arched window, interior, living room, night, mountain, pine tree, starry sky, cozy, blue, landscape, sofa, framed picture, wooden floor, shadow, fantasy, snow-covered, nightscape, moonlit night, snowy mountain",
+     "duration": 10,
+     "query": "sofa night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 373338,
+     "url": "https://cdn.pixabay.com/video/2026/08/30/373338_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/30/373338_small.jpg",
+     "page": "https://pixabay.com/videos/id-373338/",
+     "tags": "cabin, night, rain, weather, water, couch, sofa, furniture, chair, interior, window, cozy, cushion, bedroom, indoors, white noise",
+     "duration": 55,
+     "query": "sofa night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "First, if this is you, you have plenty of company.",
+   "candidates": [
+    {
+     "pixabay_id": 40797,
+     "url": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_small.jpg",
+     "page": "https://pixabay.com/videos/id-40797/",
+     "tags": "man, silhouette, window, city, night, cityscape, skyscraper, city-traffic, light, reflection, hand, glass, looking-out-window, contemplation, solitude, urban, interior, dark, night-lights, urban-scene, backlighting, night-city, man-silhouette",
+     "duration": 16,
+     "query": "city night windows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7260,
+     "url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_small.jpg",
+     "page": "https://pixabay.com/videos/id-7260/",
+     "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
+     "duration": 15,
+     "query": "city night windows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16224,
+     "url": "https://cdn.pixabay.com/video/2018/05/15/16224-270577444_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/15/16224-270577444_small.jpg",
+     "page": "https://pixabay.com/videos/id-16224/",
+     "tags": "city, night, rain, beautiful wallpaper, window, glass, raindrop, water, droplet, reflection, bokeh, light, skyline, skyscraper, building, highway, traffic, vehicle, urban, blur, background",
+     "duration": 15,
+     "query": "city night windows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 214755,
+     "url": "https://cdn.pixabay.com/video/2024/06/01/214755_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/01/214755_small.jpg",
+     "page": "https://pixabay.com/videos/id-214755/",
+     "tags": "night, road, light-trail, traffic, apartment-building, city, timelapse, long-exposure, streetlight, hillside, residential, urban, blue-hour, vehicle, curve, illumination, architecture, sky, motion, concrete",
+     "duration": 9,
+     "query": "apartment night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 170887,
+     "url": "https://cdn.pixabay.com/video/2023/07/10/170887-844432947_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/10/170887-844432947_small.jpg",
+     "page": "https://pixabay.com/videos/id-170887/",
+     "tags": "train, commuter-train, railway, railway-track, railway-switch, cityscape, urban, Osaka, Japan, night, dusk, high-rise, apartment-building, headlight, red-signal, railway-signal, transportation, rail-transport, curve, illuminated, moving",
+     "duration": 12,
+     "query": "apartment night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12592,
+     "url": "https://cdn.pixabay.com/video/2017/10/24/12592-240358922_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/10/24/12592-240358922_small.jpg",
+     "page": "https://pixabay.com/videos/id-12592/",
+     "tags": "city, night, moon, full moon, surreal, fantasy, sky, traffic, car, road, rain, wet road, reflection, headlight, taillight, streetlight, apartment building, urban, traffic jam, cinematic, night sky",
+     "duration": 12,
+     "query": "apartment night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 12421,
+     "url": "https://cdn.pixabay.com/video/2017/10/10/12421-238795719_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/10/10/12421-238795719_small.jpg",
+     "page": "https://pixabay.com/videos/id-12421/",
+     "tags": "moon, clouds, window, night, sky, night view, fantastic, night clouds, lights, night shooting, autumn",
+     "duration": 12,
+     "query": "window night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 156373,
+     "url": "https://cdn.pixabay.com/video/2023/03/27/156373-812591896_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/27/156373-812591896_small.jpg",
+     "page": "https://pixabay.com/videos/id-156373/",
+     "tags": "house, stream, village, countryside, night, moon, moonlight, window, cottage, footbridge, wooden bridge, stone path, tree, reflection, water, rural landscape, nature, evening, tranquil, glowing window",
+     "duration": 6,
+     "query": "window night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "We'll come back to that study, because of what it found about that light.",
+   "candidates": [
+    {
+     "pixabay_id": 47159,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_small.jpg",
+     "page": "https://pixabay.com/videos/id-47159/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress, sleep, insomnia, night",
+     "duration": 22,
+     "query": "woman sleeping",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 382957,
+     "url": "https://cdn.pixabay.com/video/2026/10/15/382957_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/10/15/382957_small.jpg",
+     "page": "https://pixabay.com/videos/id-382957/",
+     "tags": "building, terrace, balcony, windows, doors, parapet, rampart, swing, woman, child, play, happiness, family, mom, baby, mother, grandmother, together, nap, sleep, asleep",
+     "duration": 7,
+     "query": "woman sleeping",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39009,
+     "url": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_small.jpg",
+     "page": "https://pixabay.com/videos/id-39009/",
+     "tags": "cat, white cat, domestic cat, sleeping, animal, sleep, nap, pet, feline, cozy, comfort, relaxed, peaceful, close-up, portrait, fur, ear, blanket, soft, indoors, resting, curled-up, home",
+     "duration": 11,
+     "query": "woman sleeping",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 170134,
+     "url": "https://cdn.pixabay.com/video/2023/07/05/170134-842720330_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/05/170134-842720330_small.jpg",
+     "page": "https://pixabay.com/videos/id-170134/",
+     "tags": "baby, newborn, infant, sleeping, sleep, nap, rest, blanket, fleece, wrapped, close-up, face, hand, peaceful, cozy, soft, indoors, childhood, care, portrait, dream",
+     "duration": 10,
+     "query": "sleeping face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 16230,
+     "url": "https://cdn.pixabay.com/video/2018/05/15/16230-270577464_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/15/16230-270577464_small.jpg",
+     "page": "https://pixabay.com/videos/id-16230/",
+     "tags": "cat, domestic cat, feline, pet, sleeping, animal, resting, nap, relaxed, close-up, cat face, whisker, fur, cream-colored, gray, colorpoint, lying, wooden surface, indoor, peaceful, black background",
+     "duration": 18,
+     "query": "sleeping face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 81695,
+     "url": "https://cdn.pixabay.com/video/2021/07/16/81695-577017248_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/16/81695-577017248_small.jpg",
+     "page": "https://pixabay.com/videos/id-81695/",
+     "tags": "seal, sea lion, fur seal, pinniped, marine mammal, wildlife, animal, sleeping, resting, close-up, face, eye, whisker, muzzle, fur, rock, coast, sunlight, brown, nature, wild, portrait",
+     "duration": 9,
+     "query": "sleeping face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140274,
+     "url": "https://cdn.pixabay.com/video/2022/11/24/140274-774824206_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/24/140274-774824206_small.jpg",
+     "page": "https://pixabay.com/videos/id-140274/",
+     "tags": "bedroom, bed, fireplace, rain, cozy, relaxation, pet, dog, blanket, pillow, lamp, window, interior, hotel room, robe, rug, warm light, sleep, comfort, night, rainy weather, bedside table, wood panel",
+     "duration": 7,
+     "query": "bedroom night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257593,
+     "url": "https://cdn.pixabay.com/video/2025/02/10/257593_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/10/257593_small.jpg",
+     "page": "https://pixabay.com/videos/id-257593/",
+     "tags": "campfire, flames, night, fire, camp, burn, burning, wood, outdoors, bonfire, wind, sparks, orange, night time, dark, consume, firewood",
+     "duration": 14,
+     "query": "bedroom night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "But first, the question almost nobody asks: if you're not really watching, why does switching it off feel so wrong?",
+   "candidates": [
+    {
+     "pixabay_id": 2449,
+     "url": "https://cdn.pixabay.com/video/2016/03/14/2449-159139941_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/03/14/2449-159139941_small.jpg",
+     "page": "https://pixabay.com/videos/id-2449/",
+     "tags": "cat, animal, ginger, domestic cat, longhair, sleeping, nap, resting, sleepy, fluffy, fur, close-up, lying down, pet, feline, whisker, paw, remote control, indoors, relaxation, orange",
+     "duration": 37,
+     "query": "remote control",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 119278,
+     "url": "https://cdn.pixabay.com/video/2022/06/04/119278-717347141_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/04/119278-717347141_small.jpg",
+     "page": "https://pixabay.com/videos/id-119278/",
+     "tags": "drone, quadcopter, camera drone, aerial photography, flying, hovering, propeller, camera, gimbal, lake, water, sky, sunset, landscape, remote control, technology, unmanned aircraft, outdoors, flight, aerial filming, white, calm water",
+     "duration": 14,
+     "query": "remote control",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8396,
+     "url": "https://cdn.pixabay.com/video/2017/03/15/8396-208571065_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/15/8396-208571065_small.jpg",
+     "page": "https://pixabay.com/videos/id-8396/",
+     "tags": "smartphone, tablet, smartwatch, laptop, desktop computer, media player, remote control, computer mouse, keyboard, stylus, electronic device, consumer electronics, technology, touchscreen, digital display, wearable, product collage, product showcase, silver, black",
+     "duration": 89,
+     "query": "remote control",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 124253,
+     "url": "https://cdn.pixabay.com/video/2022/07/15/124253-730508540_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/15/124253-730508540_small.jpg",
+     "page": "https://pixabay.com/videos/id-124253/",
+     "tags": "woman, relaxation, sofa, remote control, television, living room, home, leisure, comfort, pillow, blanket, interior, sitting, smile, entertainment, curtain, gray sofa, female person, cozy home, remote, home entertainment",
+     "duration": 15,
+     "query": "tv remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 364184,
+     "url": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/15/364184_small.jpg",
+     "page": "https://pixabay.com/videos/id-364184/",
+     "tags": "dirt road, mountain path, steep slope, terraced hills, farming, highlands, remote, rural, adventure, landscape, ha giang, vietnam, drone, aerial, 4k",
+     "duration": 8,
+     "query": "tv remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 241802,
+     "url": "https://cdn.pixabay.com/video/2024/11/17/241802_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/17/241802_small.jpg",
+     "page": "https://pixabay.com/videos/id-241802/",
+     "tags": "aerial view, drone, mountain road, winding road, hairpin bend, switchback, mountain, mountain range, valley, hillside, highland, grassland, landscape, nature, scenic, travel, road, curve, remote, daylight",
+     "duration": 18,
+     "query": "tv remote",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21723,
+     "url": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_small.jpg",
+     "page": "https://pixabay.com/videos/id-21723/",
+     "tags": "European robin, songbird, bird, wildlife, nature, moss, mossy branch, branch, perch, perched, orange breast, gray plumage, beak, feather, forest, woodland, close-up, alert, turning, tail, natural habitat",
+     "duration": 21,
+     "query": "turning off tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 185092,
+     "url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_small.jpg",
+     "page": "https://pixabay.com/videos/id-185092/",
+     "tags": "book, page, wind, beach, sand, sunset, sunlight, literature, reading, paper, page-turning, breeze, coast, outdoors, golden-hour, warm-light, tranquility, close-up, storytelling, knowledge",
+     "duration": 19,
+     "query": "turning off tv",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "They also said they felt less lonely watching their favorite show than watching whatever happened to be on.",
+   "candidates": [
+    {
+     "pixabay_id": 149475,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_small.jpg",
+     "page": "https://pixabay.com/videos/id-149475/",
+     "tags": "couple, romance, man, woman, strawberry, feeding, sofa, orange juice, smile, affection, playful, relaxation, home, indoors, breakfast, fruit, leisure, relationship, couch, happy",
+     "duration": 10,
+     "query": "woman sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 113877,
+     "url": "https://cdn.pixabay.com/video/2022/04/14/113877-699653928_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/14/113877-699653928_small.jpg",
+     "page": "https://pixabay.com/videos/id-113877/",
+     "tags": "woman, book, reading, sofa, cushion, sunlight, relaxation, leisure, smile, outdoors, lifestyle, comfort, paperback, page-turning, sitting, calm, natural-light, brunette, white-shirt, striped-cushion, sunny-day",
+     "duration": 29,
+     "query": "woman sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 124256,
+     "url": "https://cdn.pixabay.com/video/2022/07/15/124256-730503327_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/15/124256-730503327_small.jpg",
+     "page": "https://pixabay.com/videos/id-124256/",
+     "tags": "woman, tablet, video-call, online-meeting, remote-work, communication, technology, home, living-room, smiling, speaking, internet, digital-device, teleconference, work-from-home, comfortable, clock, flower, basket, sofa",
+     "duration": 15,
+     "query": "woman sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15305,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_small.jpg",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "tags": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+     "duration": 15,
+     "query": "relaxing couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 65530,
+     "url": "https://cdn.pixabay.com/video/2021/02/17/65530-514501932_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/17/65530-514501932_small.jpg",
+     "page": "https://pixabay.com/videos/id-65530/",
+     "tags": "dog, pet, animal, lying, sofa, couch, portrait, close-up, brown, fur, sleepy, relaxed, gaze, eye, indoors, home, companion, mammal, canine, cushion, head, cute",
+     "duration": 21,
+     "query": "relaxing couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61701,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_small.jpg",
+     "page": "https://pixabay.com/videos/id-61701/",
+     "tags": "woman, television, chocolate-spread, hazelnut-spread, jar, snack, blanket, couch, home, indoors, evening, dim-light, portrait, close-up, watching, relaxation, comfort-food, sweet, hand, contemplation",
+     "duration": 10,
+     "query": "relaxing couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 229275,
+     "url": "https://cdn.pixabay.com/video/2024/09/01/229275_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/01/229275_small.jpg",
+     "page": "https://pixabay.com/videos/id-229275/",
+     "tags": "couple, woman, romance, affection, kiss, embrace, picnic, lakeside, lake, nature, blanket, book, flower, white-clothing, blouse, forest, water, summer, smile, intimacy",
+     "duration": 46,
+     "query": "woman blanket",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 228129,
+     "url": "https://cdn.pixabay.com/video/2024/08/24/228129_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/24/228129_small.jpg",
+     "page": "https://pixabay.com/videos/id-228129/",
+     "tags": "picnic, outdoor, wine, pouring, wineglass, bottle, bread, baguette, croissant, cheese, grape, pastry, fruit, food, blanket, picnic blanket, hand, countryside, dining, feast, rustic",
+     "duration": 17,
+     "query": "woman blanket",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Then came the experiments, where people first wrote about a fight with someone close to them \u2013 the kind of moment that leaves you feeling a little alone.",
+   "candidates": [
+    {
+     "pixabay_id": 152798,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_small.jpg",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "tags": "couple, holding hands, love, romance, relationship, affection, walk, street, city, sunset, backlight, lens flare, silhouette, hand, finger, togetherness, outdoors, urban, sunlight, golden hour, warm light",
+     "duration": 27,
+     "query": "couple argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42854,
+     "url": "https://cdn.pixabay.com/video/2020/06/22/42854-433896396_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/22/42854-433896396_small.jpg",
+     "page": "https://pixabay.com/videos/id-42854/",
+     "tags": "argument, confrontation, disagreement, anger, pointing, gesture, facial-expression, body-language, man, duo, conversation, conflict, tension, outdoors, fence, gate, park, red-shirt, dark-shirt, greenery, daylight, emotion",
+     "duration": 20,
+     "query": "couple argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151194,
+     "url": "https://cdn.pixabay.com/video/2023/02/18/151194-800210466_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/18/151194-800210466_small.jpg",
+     "page": "https://pixabay.com/videos/id-151194/",
+     "tags": "love, couple, park, old, care, friends, people",
+     "duration": 19,
+     "query": "couple argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47139,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47139-450995618_small.jpg",
+     "page": "https://pixabay.com/videos/id-47139/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress",
+     "duration": 18,
+     "query": "sad woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 272239,
+     "url": "https://cdn.pixabay.com/video/2025/04/16/272239_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/16/272239_small.jpg",
+     "page": "https://pixabay.com/videos/id-272239/",
+     "tags": "woman, sadness, sad, coffee, cup, drink, man",
+     "duration": 35,
+     "query": "sad woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45287,
+     "url": "https://cdn.pixabay.com/video/2020/07/22/45287-442643087_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/22/45287-442643087_small.jpg",
+     "page": "https://pixabay.com/videos/id-45287/",
+     "tags": "woman, portrait, face, touching-face, cheek, closed-eyes, wet-hair, brunette, beauty, emotion, sadness, contemplation, stress, loneliness, studio, white-background, head-turn, hair-movement, close-up, swimsuit, bare-shoulder",
+     "duration": 14,
+     "query": "sad woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "laptop, keyboard, typing, hand, computer, technology, work, office, internet, writing, data-entry, close-up, notebook computer, silver, black, screen, input, productivity, digital, key press",
+     "duration": 18,
+     "query": "writing notebook",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 87593,
+     "url": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_small.jpg",
+     "page": "https://pixabay.com/videos/id-87593/",
+     "tags": "office, meeting, colleague, teamwork, collaboration, laptop, computer, document, paper, discussion, business, project, planning, work, professional, team, writing, reading, indoors, brick-wall",
+     "duration": 32,
+     "query": "writing notebook",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "In another study, simply thinking about a favorite show made words about rejection come to mind less easily.",
+   "candidates": [
+    {
+     "pixabay_id": 6389,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6389-191704465_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6389-191704465_small.jpg",
+     "page": "https://pixabay.com/videos/id-6389/",
+     "tags": "office, open-plan, coworking, workplace, man, employee, walking, sitting, desk, chair, sofa, interior, beautiful wallpaper, blurred, bokeh, shallow-focus, modern, business, workspace, ceiling-light, warm-light, background",
+     "duration": 13,
+     "query": "man sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 164381,
+     "url": "https://cdn.pixabay.com/video/2023/05/24/164381-830461330_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/24/164381-830461330_small.jpg",
+     "page": "https://pixabay.com/videos/id-164381/",
+     "tags": "camera, tripod, man, interview, recording, videography, content creator, speaking, gesture, living room, sofa, screen, monitor, equipment, filming, presentation, indoor, blurred background, shallow focus, home, static camera",
+     "duration": 16,
+     "query": "man sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 116700,
+     "url": "https://cdn.pixabay.com/video/2022/05/11/116700-708909981_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/11/116700-708909981_small.jpg",
+     "page": "https://pixabay.com/videos/id-116700/",
+     "tags": "man, reading, book, page-turning, wine, red-wine, wineglass, candle, candle-holder, leaning-tower-of-pisa, miniature, sofa, leather-sofa, relaxation, leisure, indoor, warm-light, candlelight, reader, hand, close-up",
+     "duration": 28,
+     "query": "man sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 154222,
+     "url": "https://cdn.pixabay.com/video/2023/03/11/154222-807166890_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/11/154222-807166890_small.jpg",
+     "page": "https://pixabay.com/videos/id-154222/",
+     "tags": "Pomeranian, dog, pet, canine, fluffy, animal, orange, cream, sitting, sofa, cushion, indoors, home, cute, companion, panting, tongue, white, relaxed, domestic-animal",
+     "duration": 9,
+     "query": "relaxing sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 85464,
+     "url": "https://cdn.pixabay.com/video/2021/08/18/85464-589196049_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/18/85464-589196049_small.jpg",
+     "page": "https://pixabay.com/videos/id-85464/",
+     "tags": "cat, ginger cat, long-haired cat, pet, feline, grooming, brushing, brush, fur, animal, whiskers, relaxed, domestic cat, owner, hand, sofa, yellow, indoors, affection, pet care, close-up",
+     "duration": 20,
+     "query": "relaxing sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109816,
+     "url": "https://cdn.pixabay.com/video/2022/03/06/109816-685705722_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/06/109816-685705722_small.jpg",
+     "page": "https://pixabay.com/videos/id-109816/",
+     "tags": "dog, puppy, pet, canine, domestic animal, lying, animal, resting, close-up, portrait, looking, eye, muzzle, nose, collar, red, black-and-white, cute, relaxed, indoors, cushion, sofa",
+     "duration": 27,
+     "query": "relaxing sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 60132,
+     "url": "https://cdn.pixabay.com/video/2020/12/23/60132-494332200_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/23/60132-494332200_small.jpg",
+     "page": "https://pixabay.com/videos/id-60132/",
+     "tags": "dog, pet, animal, canine, mixed-breed dog, brown fur, long-haired, lying down, resting, looking, portrait, indoors, blue collar, couch, alert, companion, domestic, close-up, cute, golden-brown",
+     "duration": 46,
+     "query": "resting couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 179207,
+     "url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_small.jpg",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "tags": "cow, cattle, pasture, meadow, grass, lying, resting, herd, farm animal, brown-and-white, dairy cow, forest, mountain, countryside, rural, livestock, nature, landscape, outdoors, calm",
+     "duration": 14,
+     "query": "resting couch",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "None of this was tested at bedtime, so here's the careful version: when the house goes quiet at night, those familiar voices may do the same job.",
+   "candidates": [
+    {
+     "pixabay_id": 157298,
+     "url": "https://cdn.pixabay.com/video/2023/04/03/157298-814463042_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/03/157298-814463042_small.jpg",
+     "page": "https://pixabay.com/videos/id-157298/",
+     "tags": "street, road, village, house, moon, night, dark, rural, empty, old-house, window, light, power-line, pole, tree, asphalt, moonlight, night-scene, quiet, deserted",
+     "duration": 7,
+     "query": "quiet house night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 165574,
+     "url": "https://cdn.pixabay.com/video/2023/06/02/165574-832969051_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/06/02/165574-832969051_small.jpg",
+     "page": "https://pixabay.com/videos/id-165574/",
+     "tags": "alley, moon, moonlight, night, village, house, architecture, pavement, stone, tree, shadow, sky, cloud, orange, quiet, solitude, rural, perspective, low-light, outdoor, nocturnal",
+     "duration": 6,
+     "query": "quiet house night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 154083,
+     "url": "https://cdn.pixabay.com/video/2023/03/10/154083-806988013_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/10/154083-806988013_small.jpg",
+     "page": "https://pixabay.com/videos/id-154083/",
+     "tags": "rural, village, dirt road, lane, cottage, house, night, moon, moonlight, night sky, star, tree, stone, window, utility pole, countryside, nightscape, quiet, path, residential",
+     "duration": 7,
+     "query": "quiet house night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 233399,
+     "url": "https://cdn.pixabay.com/video/2024/09/26/233399_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/26/233399_small.jpg",
+     "page": "https://pixabay.com/videos/id-233399/",
+     "tags": "couple, love, romance, relationship, bedroom, bed, breakfast, breakfast-in-bed, coffee, mug, pastry, pajama, morning, cozy, smile, laughter, togetherness, home, relaxation, intimacy",
+     "duration": 22,
+     "query": "bedroom dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 203449,
+     "url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_small.jpg",
+     "page": "https://pixabay.com/videos/id-203449/",
+     "tags": "forest, conifer, tree, sunlight, sunbeam, woodland, moss, evergreen, nature, wilderness, shadow, canopy, morning, green, dark, old-growth, tranquility, backlight, sun, foliage, ray",
+     "duration": 15,
+     "query": "bedroom dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 71122,
+     "url": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_small.jpg",
+     "page": "https://pixabay.com/videos/id-71122/",
+     "tags": "ocean, sea, beautiful wallpaper, wave, water, surface, ripple, choppy, rough-sea, dark, blue, nature, texture, movement, background, abstract, moody, aquatic, current, swell, seascape",
+     "duration": 19,
+     "query": "bedroom dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11186,
+     "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_small.jpg",
+     "page": "https://pixabay.com/videos/id-11186/",
+     "tags": "kerosene lantern, oil lamp, lantern, kerosene, flame, glow, illumination, vintage, antique, rustic, firewood, woodpile, warmth, darkness, close-up, still life, camping, emergency light, brown, night",
+     "duration": 11,
+     "query": "lamp night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 436,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/436-136195884_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/436-136195884_small.jpg",
+     "page": "https://pixabay.com/videos/id-436/",
+     "tags": "fire, flame, water, reflection, night, darkness, torch, firelight, ritual, ceremony, spirituality, river, lamp, floating-lamp, India, festival, worship, offering, glow, movement",
+     "duration": 5,
+     "query": "lamp night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "But company is only half of it, because the moment the room goes silent, something else gets loud.",
+   "candidates": [
+    {
+     "pixabay_id": 6970,
+     "url": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_small.jpg",
+     "page": "https://pixabay.com/videos/id-6970/",
+     "tags": "lion, hagenbeck, yawning, big cat, to sunbathe, panthera leo, rock, majestic, zoo, awake",
+     "duration": 21,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149481,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149481-796105914_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149481-796105914_small.jpg",
+     "page": "https://pixabay.com/videos/id-149481/",
+     "tags": "couple, romance, man, woman, strawberry, feeding, bed, breakfast in bed, champagne, dessert, cake, fruit, wineglass, playful, intimacy, relaxation, celebration, brunch, love, cuddle, interior, bright, romantic date",
+     "duration": 10,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 161178,
+     "url": "https://cdn.pixabay.com/video/2023/05/01/161178-822846940_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/01/161178-822846940_small.jpg",
+     "page": "https://pixabay.com/videos/id-161178/",
+     "tags": "Doronicum orientale, leopard's bane, yellow flower, flower, blooming, garden, flora, nature, yellow, daisy-like flower, close-up, shallow depth of field, bokeh, spring, sunlight, petal, pollen, ornamental plant, green background, flowering plant, flower bed",
+     "duration": 40,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 128638,
+     "url": "https://cdn.pixabay.com/video/2022/08/21/128638-741747819_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/21/128638-741747819_small.jpg",
+     "page": "https://pixabay.com/videos/id-128638/",
+     "tags": "rapids, waterfall, mountain stream, bach, torrent, stream bed, wild water, spray",
+     "duration": 16,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, home fitness, intense workout, woman training, high intensity, living room workout, fitness at home, active lifestyle, strength training, cardio routine, home gym, female athlete, health and fitness, energy boost, body workout, personal training, young woman, sweat session, full body workout, workout motivation, indoor training, daily exercise, strong woman",
+     "duration": 23,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 144013,
+     "url": "https://cdn.pixabay.com/video/2022/12/23/144013-784164324_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/23/144013-784164324_small.jpg",
+     "page": "https://pixabay.com/videos/id-144013/",
+     "tags": "patient, woman, medical-examination, abdomen, electrode, wire, sensor, healthcare, clinic, diagnostic, medical-equipment, hospital-bed, caregiver, medical-procedure, lying-down, monitoring, torso, green-shirt, close-up, medicine",
+     "duration": 13,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 128633,
+     "url": "https://cdn.pixabay.com/video/2022/08/21/128633-741747807_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/21/128633-741747807_small.jpg",
+     "page": "https://pixabay.com/videos/id-128633/",
+     "tags": "mountain stream, bach, stream bed, watercourse, rock, rush, rushing water, torrent, wild water",
+     "duration": 16,
+     "query": "woman awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111252,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111252-690770644_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111252-690770644_small.jpg",
+     "page": "https://pixabay.com/videos/id-111252/",
+     "tags": "dog, pet, dog bed, resting, waking, stretching, lying, panting, playful, indoor, home, companion, animal, small dog, white, black, pink, colorful, collar, tongue, relaxing",
+     "duration": 23,
+     "query": "woman awake bed",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Lying in the dark, your mind may replay the day \u2013 what you said in that meeting, what you forgot, what's waiting tomorrow.",
+   "candidates": [
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181376,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_small.jpg",
+     "page": "https://pixabay.com/videos/id-181376/",
+     "tags": "boat, wooden-boat, man, fishing-boat, zille-boat, man-in-boat, paddling, lake, Hallstatt-lake, Hallstatt, Austria, Alps, mountain, forest, mountain-landscape, calm-water, reflection, shoreline, traditional-boat, alpine-lake, summer, wide-shot",
+     "duration": 15,
+     "query": "man awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "man awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130210,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_small.jpg",
+     "page": "https://pixabay.com/videos/id-130210/",
+     "tags": "woman, tablet, stylus, writing, digital note-taking, thinking, concentration, sitting, technology, touchscreen, office, work, business, creativity, learning, professional, window, urban, daylight, lifestyle",
+     "duration": 17,
+     "query": "thinking bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 276144,
+     "url": "https://cdn.pixabay.com/video/2025/05/02/276144_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/02/276144_small.jpg",
+     "page": "https://pixabay.com/videos/id-276144/",
+     "tags": "salt lake, dry, lake, scenic, scenery, aerial view, landscape, salt bed, australia, morning sun, sunrise, peaceful, nature",
+     "duration": 28,
+     "query": "thinking bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 348106,
+     "url": "https://cdn.pixabay.com/video/2026/04/22/348106_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/04/22/348106_small.jpg",
+     "page": "https://pixabay.com/videos/id-348106/",
+     "tags": "salt lake, aerial view, nature, salt, outdoors, landscape, travel, western australia, lake bed, lake, scenic",
+     "duration": 21,
+     "query": "thinking bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253997,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_small.jpg",
+     "page": "https://pixabay.com/videos/id-253997/",
+     "tags": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look",
+     "duration": 8,
+     "query": "man awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24541,
+     "url": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_small.jpg",
+     "page": "https://pixabay.com/videos/id-24541/",
+     "tags": "beach, ocean, wave, shoreline, sand, summer, vacation, woman, man, dog, ball, play, animal, fetch, pet, sea, surf, coast, recreation, sunlight, outdoor, seascape",
+     "duration": 37,
+     "query": "man awake bed",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
