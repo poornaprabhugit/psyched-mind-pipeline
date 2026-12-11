@@ -1,4 +1,4 @@
-# Batch 2026-12-12 – SCRIPTS (tied Shorts week) – waiting for the user's approval
+# Batch 2026-12-12 – SCRIPTS (tied Shorts week) – APPROVED by the user 11 Dec 2026 – in production.
 
 _Written Fri 11 Dec 2026, 13:34–17:30 Amsterdam (scheduled weekly batch). SCRIPTS ONLY – no clip search, render or upload before the user's approval is recorded (memory/scoreboard.md or claude/channel-status.md)._
 
