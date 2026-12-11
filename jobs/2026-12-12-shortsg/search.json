@@ -1,0 +1,95 @@
+{
+ "videos": [
+  {
+   "id": "T01",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Close your eyes facing a bright light",
+     "queries": [
+      "eyes closed sun",
+      "closed eyes face",
+      "woman eyes closed"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "red light gets through",
+     "queries": [
+      "red light",
+      "red glow",
+      "sunlight face"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "blue and green",
+     "queries": [
+      "blue light",
+      "night blue",
+      "green light"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "sleep with a TV glowing all night",
+     "queries": [
+      "watching tv night",
+      "television dark",
+      "sofa sleeping"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T02",
+   "lines": [
+    {
+     "n": 1,
+     "text": "a night under room light kept sleepers' hearts beating faster",
+     "queries": [
+      "sleeping lamp",
+      "bedroom lamp night",
+      "woman sleeping"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "slept a night in dim light",
+     "queries": [
+      "dark bedroom",
+      "night bed",
+      "man sleeping"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "their bodies handled insulin less well",
+     "queries": [
+      "waking up",
+      "morning bed",
+      "tired morning"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "didn't feel they'd slept worse",
+     "queries": [
+      "woman waking smiling",
+      "stretching bed",
+      "morning coffee"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "leave the TV on",
+     "queries": [
+      "television night",
+      "tv remote",
+      "living room night"
+     ]
+    }
+   ]
+  }
+ ]
+}
