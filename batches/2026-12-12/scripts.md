@@ -8,7 +8,7 @@ _Written Fri 11 Dec 2026, 13:34–17:30 Amsterdam (scheduled weekly batch). SCRI
 
 **This week's ONE change = TIED SHORTS (user, 8 + 9 Dec).** Every Short belongs to one of the week's long videos: it gives a real result, leaves ONE question open that the long video answers, and ends with a ~3 s spoken + on-screen pointer – **"The full answer is in the video linked below."** – instead of the loop ending. Related video = that long video once public. No other variable changes: same voice (Christopher until the user picks a new one), real-look stock, hook card, end card, length ~22–25 s (60–69 words incl. the pointer). The LENGTH test stays postponed; no ACT/CUR arms this week (openings are varied, no "Ever…" template).
 
-**Shorts topic filter (user, 9 Dec):** each study chosen to pass ≥ 2 of (a) happens to your body/senses/memory without choosing, (b) you can feel or test it during the Short, (c) a small everyday habit people secretly do. 6 of 7 pass; T04 passes (a) only (see note). No topic from memory/topics_log.md is repeated.
+**Shorts topic filter (user, 9 Dec):** each study chosen to pass ≥ 2 of (a) happens to your body/senses/memory without choosing, (b) you can feel or test it during the Short, (c) a small everyday habit people secretly do. All 7 pass (T04 hotel Short swapped for the tablet-vs-book study, user 11 Dec). No topic from memory/topics_log.md is repeated.
 
 ## Schedule
 | Day (16:00) | ID | Topic | Filter | Linked long → its open question | Related link live | Prediction |
@@ -16,7 +16,7 @@ _Written Fri 11 Dec 2026, 13:34–17:30 Amsterdam (scheduled weekly batch). SCRI
 | Mon 14 | **T01** | Light through closed eyelids | a + b | Tue TV → "Why do so many of us sleep with the TV on?" | Tue 15 18:00 (+26 h) | medium |
 | Tue 15 | **T02** | One night with the light on (heart rate) | a + c | Tue TV → same | Tue 15 18:00 (+2 h) | medium |
 | Wed 16 | **T03** | Replaying the day keeps you up | a + c | Tue TV → "Why do so many people fall asleep to a TV instead of silence?" | live | medium |
-| Thu 17 | **T04** | First night somewhere new – half your brain keeps watch | a | Tue TV → "So why do so many people turn on a TV to fall asleep?" | live | high |
+| Thu 17 | **T04** | Tablet vs paper book before bed (swapped in for the hotel Short) | a + c | Tue TV → "Why do so many of us fall asleep to an even bigger screen?" | live | medium |
 | Fri 18 | **T05** | Write a word 30 times – it looks wrong (jamais vu) | a + b (try right after – 30 copies take ~1 min) | Sat songs → "Why does repeating break a word, but make a song stick?" | Sat 19 18:00 (+26 h) | high |
 | Sat 19 | **T06** | Your own voice on a recording | a + b | Sat songs → "Why does a repeated word sound weird?" | Sat 19 18:00 (+2 h) | high |
 | Sun 20 | **T07** | Seeing lips changes what you hear | a + b | Sat songs → "Why does a word you repeat start to sound weird?" | live | medium |
@@ -109,28 +109,28 @@ Full video: Why You Can't Fall Asleep Without the TV On.
 **Pinned comment:** What does your brain replay at night? A word is enough 👇
 **Prediction:** medium – very relatable bedtime moment (c), but no number and no self-test.
 
-## T04 · Thu 17 Dec 16:00 · linked: Tue long (TV on) · filter a (only – see note) · predicted high
-**Title:** Why you sleep badly the first night in a hotel 🏨
-**Hook card:** First night somewhere new?
-**Script (68 words ≈ 25 s):**
-On your first night somewhere new, half your brain may stay on watch. In a sleep lab, the left side of people's brains slept less deeply on the first night, reacted more to odd sounds and woke them faster – by night two, it had settled. So why do so many people turn on a TV to fall asleep? The full answer is in the video linked below.
+## T04 · Thu 17 Dec 16:00 · linked: Tue long (TV on) · filter a + c · predicted medium
+_Swapped in 11 Dec (user: swap the hotel Short, which passed the filter on (a) only)._
+**Title:** Tablet vs paper book before bed: what changed? 📖
+**Hook card:** Tablet vs paper book before bed
+**Script (66 words ≈ 24 s):**
+In a small sleep lab study, people who read on a bright tablet before bed took about ten minutes longer to fall asleep than with a paper book. Their sleep hormone, melatonin, was cut by about half, and the next morning they felt sleepier. So why do so many of us fall asleep to an even bigger screen? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | On your first night somewhere new, half your brain may stay on watch. | woman lying awake in hotel bed · man in hotel room at night awake · suitcase next to hotel bed night |
-| 2 | In a sleep lab, the left side of people's brains slept less deeply on the first night, | 🎬 motion-kit: two brain halves, the left one glowing "on watch" (no sleep-lab stock – medical/CGI/children risk) |
-| 3 | reacted more to odd sounds and woke them faster – | hotel corridor at night · woman waking up suddenly at night |
-| 4 | by night two, it had settled. | woman sleeping peacefully hotel morning · man asleep calm bed |
-| 5 | So why do so many people turn on a TV to fall asleep? | hotel room tv glow at night · person asleep tv light dark room |
-| 6 | The full answer is in the video linked below. | dark room tv glow on wall · remote on bed |
+| 1 | In a small sleep lab study, people who read on a bright tablet before bed | woman reading tablet in bed at night screen not visible · man in bed holding tablet face lit |
+| 2 | took about ten minutes longer to fall asleep than with a paper book. | woman reading paper book in bed lamp · man reading book in bed night |
+| 3 | Their sleep hormone, melatonin, was cut by about half, | dark bedroom person lying awake · woman awake in bed eyes open night |
+| 4 | and the next morning they felt sleepier. | tired woman yawning in morning kitchen · man sleepy with coffee morning |
+| 5 | So why do so many of us fall asleep to an even bigger screen? | living room tv glow on wall at night · person asleep on sofa blue light |
+| 6 | The full answer is in the video linked below. | dark living room tv glow · remote on blanket |
 
-**First clip:** someone awake in a hotel bed with a suitcase in view (literal "somewhere new"); 🟨 card on line 3 "Night 1: left side lighter sleep · more alert to odd sounds".
-**Description:** In sleep-lab experiments with 35 young adults, on the first night in a new place the left hemisphere's default-mode network showed shallower slow-wave sleep than the right, responded more to deviant sounds and led to faster wake-ups; the difference was gone on the second night ("first-night effect"). Small lab samples.
-Source: Tamaki, M., Bang, J. W., Watanabe, T., & Sasaki, Y. (2016). Night watch in one brain hemisphere during sleep associated with the first-night effect in humans. Current Biology, 26(9), 1190–1194. https://doi.org/10.1016/j.cub.2016.02.063 · https://pmc.ncbi.nlm.nih.gov/articles/PMC4864126/
-Full video: Why You Can't Fall Asleep Without the TV On.
-**Pinned comment:** Do you sleep worse the first night away? Yes or no 👇
-**Prediction:** high – a moment almost everyone has had (hotel, relatives' couch) with a clear "one half of your brain" hook.
-**Filter note:** passes (a) only – it's an experience, not a habit, and can't be tested during the Short. Kept because the other night-and-senses candidates were weaker (Harvey & Payne = insomnia sample, abstract only; own-name-in-sleep studies = (a) only, too). Swap option if the user prefers: move T04 to the Sat long with the musical-chills spare (also (a) only) – not better.
+**First clip:** a person in bed with a tablet, face lit, screen NOT readable (side/back angle); hook card on frame 1; 🟨 card on lines 2–3 "Tablet: ~10 min longer to fall asleep · melatonin ~½".
+**Description:** In a randomized crossover lab study, 12 healthy young adults read for ~4 hours before bed for 5 evenings on a light-emitting tablet (iPad, max brightness) and 5 evenings from a printed book. With the tablet they took longer to fall asleep (25.7 vs 15.8 min), evening melatonin was suppressed ~55%, melatonin onset came ~1.5 h later, they had less REM sleep, felt less sleepy in the evening and sleepier the next morning. Small lab study.
+Source: Chang, A.-M., Aeschbach, D., Duffy, J. F., & Czeisler, C. A. (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS, 112(4), 1232–1237. https://doi.org/10.1073/pnas.1418490112 · https://pmc.ncbi.nlm.nih.gov/articles/PMC4313820/
+Full video: Why Sleeping With the TV On Feels Like Company.
+**Pinned comment:** Book or screen in bed – which one are you? 👇
+**Prediction:** medium – a habit most viewers have (c) + a clear number, but "tablet" is a bit narrower than "phone".
 
 ## T05 · Fri 18 Dec 16:00 · linked: Sat long (songs/words) · filter a + b · predicted high
 **Title:** Write a word 30 times – it can start to look wrong ✍️

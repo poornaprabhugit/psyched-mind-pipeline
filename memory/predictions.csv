@@ -61,7 +61,7 @@ batch,id,topic,youtube_id,angle,slot,predicted,predicted_reason,day1_views,day7_
 2026-12-12,t01,Light through closed eyelids,,sleep & senses (tied → long 11 TV),Mon 14 Dec 16:00,medium,"2-s self-test, less of a daily moment",,,,,,tied Short; filter a+b
 2026-12-12,t02,One night with the light on,,sleep & senses (tied → long 11 TV),Tue 15 Dec 16:00,medium,"common habit + ""you didn't feel it"" twist; health-adjacent mid for us",,,,,,tied; a+c
 2026-12-12,t03,Replaying the day in bed,,sleep & senses (tied → long 11 TV),Wed 16 Dec 16:00,medium,"relatable bedtime moment, no number, no self-test",,,,,,tied; a+c
-2026-12-12,t04,First night somewhere new,,sleep & senses (tied → long 11 TV),Thu 17 Dec 16:00,high,"near-universal hotel moment + ""half your brain"" hook",,,,,,tied; a only
+2026-12-12,t04,Tablet vs paper book before bed,,sleep & senses (tied → long 11 TV),Thu 17 Dec 16:00,medium,common habit + clear number; tablet narrower than phone,,,,,,tied; a+c; swapped in 11 Dec for the hotel Short (user)
 2026-12-12,t05,Write a word 30 times (jamais vu),,words & sound (tied → long 12 songs),Fri 18 Dec 16:00,high,"self-test from our proven topic, new study/angle",,,,,,tied; a+b
 2026-12-12,t06,Own voice on a recording,,words & sound (tied → long 12 songs),Sat 19 Dec 16:00,high,near-universal moment + ears-covered self-test,,,,,,tied; a+b
 2026-12-12,t07,McGurk lips,,words & sound (tied → long 12 songs),Sun 20 Dec 16:00,medium,true self-test but drawn lips may weaken it,,,,,,tied; a+b; code-drawn lips
