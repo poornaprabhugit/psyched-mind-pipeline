@@ -46,6 +46,7 @@ L = {
     "ch1": (chapter_opener("01", "It feels like company", card_live("STUDY · 701 STUDENTS", "Lonely → a favorite show", "one of the top 2 things they do", DG), hold=HOLD),
             "Reason one: a familiar show may feel like company. Psychologists asked about seven hundred students what they do when they feel lonely, and watching a favorite show was one of the two things they named most."),
     "s3": (card_live("EXPERIMENT · 116 PEOPLE", "Fight → favorite show", "mood and self-esteem dropped less", DG + ", Study 3"), "Those who then wrote about their favorite show didn't feel as bad afterward, and their mood and self-esteem dropped less than in the comparison group."),
+    "s4": (card_live("EXPERIMENT · 193 PEOPLE", "Think of a favorite show", "words about rejection came to mind less easily", DG + ", Study 4"), "In another study, simply thinking about a favorite show made words about rejection come to mind less easily."),
     "surr": (card_live("SOCIAL SURROGACY", "Familiar characters ≈ people you know", None, DG), "The researchers call it social surrogacy – familiar characters can feel a little like people you know."),
     "ch2": (chapter_opener("02", "Something to follow", None, hold=HOLD), "Reason two: your own thoughts."),
     "zoc": (card_live("STUDY · 70 PEOPLE", "Replaying a stressful moment", "linked to taking longer to fall asleep", "Zoccola, Dickerson & Lam, 2009"), "In one study, people who kept going back over a stressful speech they'd given said it took them longer to fall asleep that night."),

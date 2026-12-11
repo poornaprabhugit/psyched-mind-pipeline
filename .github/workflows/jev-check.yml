@@ -37,6 +37,6 @@ jobs:
         if: always()
         run: |
           git config user.name "pipeline-bot"; git config user.email "pipeline@users.noreply.github.com"
-          for f in batches/*/jev-check.md jobs/*/jev-clips.md; do [ -e "$f" ] && git add "$f"; done; true  # one missing glob used to abort the whole add (11 Dec)
+          for f in batches/*/jev-check.md batches/*/render/jev-clips.md jobs/*/jev-clips.md; do [ -e "$f" ] && git add "$f"; done; true  # one missing glob used to abort the whole add (11 Dec)
           git commit -qm "jev check $(date -u +%F' '%H:%M)" || exit 0
           git pull -q --rebase origin main && git push -q origin HEAD:main
