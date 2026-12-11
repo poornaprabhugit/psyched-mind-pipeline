@@ -1,0 +1,141 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Repeat a word and it starts to sound strange, yet hear a song a few times and it can play in your head all day.",
+     "queries": [
+      "woman humming while washing dishes",
+      "man talking to himself close up",
+      "woman nodding head to music while working"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "After about fifteen seconds it may stop sounding like a word and start sounding like a strange noise – hold on to that feeling, because we'll explain it.",
+     "queries": [
+      "confused man frowning",
+      "woman puzzled expression close up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 7,
+     "text": "First, the songs – and if you thought a stuck song was just you, it isn't.",
+     "queries": [
+      "adults commuting on train",
+      "adults crossing city street"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "People who played or listened to more music reported it more often – that's a survey, so it shows a link, not a cause.",
+     "queries": [
+      "hands on acoustic guitar neck close up",
+      "woman listening to music with headphones on bus"
+     ]
+    },
+    {
+     "n": 10,
+     "text": "So a stuck song is normal, but why that song, and not the one you actually love?",
+     "queries": [
+      "woman with earbuds walking street",
+      "car radio dial close up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 14,
+     "text": "A familiar shape with one small surprise may be what makes a tune easy for your brain to replay – and the song named most often was Lady Gaga's \"Bad Romance\".",
+     "queries": [
+      "woman singing along in car",
+      "friends singing together at party",
+      "Most named: 'Bad Romance'"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "But a catchy tune isn't the whole story, so what turns a catchy song into a stuck one? One team tested it with brand-new songs.",
+     "queries": [
+      "person putting on headphones",
+      "student with headphones in library"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 19,
+     "text": "That may be your morning, with a chorus you heard a few times yesterday now playing while you try to focus.",
+     "queries": [
+      "woman at office desk distracted",
+      "man trying to concentrate on laptop"
+     ]
+    },
+    {
+     "n": 20,
+     "text": "So for songs, repeating seems to build something, and the loop may get a little stronger.",
+     "queries": [
+      "bricklayer laying bricks",
+      "hands stacking stones one by one"
+     ]
+    },
+    {
+     "n": 21,
+     "text": "But then why does repeating \"milk\" do the opposite – shouldn't the word get stronger too?",
+     "queries": [
+      "glass of milk on table",
+      "pouring milk into glass"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 23,
+     "text": "But what exactly wears out – the sound, the meaning, or something in between?",
+     "queries": [
+      "frayed rope close up",
+      "thread breaking close up"
+     ]
+    },
+    {
+     "n": 29,
+     "text": "That may be what you felt at the start: you could still hear \"milk\", and you still know what milk is, but the two stopped connecting so easily.",
+     "queries": [
+      "woman pouring milk into coffee",
+      "man shrugging confused"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "Now hum a few notes of a song that's been stuck in your head lately, and notice how easily it plays, even though you're not trying to remember anything.",
+     "queries": [
+      "woman humming eyes closed",
+      "man humming quietly at desk",
+      "Hum it. Notice how easily it plays."
+     ]
+    }
+   ]
+  }
+ ]
+}
