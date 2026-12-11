@@ -1,7 +1,7 @@
 {
  "tighten": true,
  "clean_variant": true,
- "note": "T01 (Mon 14 Dec 16:00) tied Short → long 11; picks 11 Dec · v2: voice_rate 1.0 (v1 16.8 s ≈ 214 wpm too fast), dark eye clip + duplicate fire clip dropped",
+ "note": "T01 (Mon 14 Dec 16:00) tied Short → long 11; picks 11 Dec · v2: voice_rate 1.0 (v1 16.8 s ≈ 214 wpm too fast), dark eye clip + duplicate fire clip dropped · v3: red flame clip back on the red-light line",
  "videos": [
   {
    "id": "t01",
@@ -16,6 +16,7 @@
    "clips": [
     "https://cdn.pixabay.com/video/2021/01/25/62827-505080359_medium.mp4",
     "https://cdn.pixabay.com/video/2023/08/31/178472-859955927_large.mp4",
+    "https://cdn.pixabay.com/video/2020/06/04/41073-427854766_large.mp4",
     "https://cdn.pixabay.com/video/2019/02/19/21531-318988171_large.mp4",
     "https://cdn.pixabay.com/video/2024/07/14/221180_large.mp4",
     "https://cdn.pixabay.com/video/2021/10/05/90877-629483574_large.mp4",
