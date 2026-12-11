@@ -1,0 +1,182 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "So why do so many of us fall asleep with the TV on, an old episode playing low in the dark?",
+     "queries": [
+      "woman asleep on couch tv light night",
+      "tv glow reflected on wall dark room",
+      "person sleeping on sofa under blanket dark room"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Often you're not even watching, because you know that episode so well you could say the lines along with it.",
+     "queries": [
+      "man lying on sofa eyes closing tv light",
+      "tired woman under blanket in dark room tv flicker",
+      "remote control on blanket"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 5,
+     "text": "First, if this is you, you have plenty of company.",
+     "queries": [
+      "apartment building windows at night",
+      "city apartments lit windows night",
+      "suburban houses at night lights"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "We'll come back to that study, because of what it found about that light.",
+     "queries": [
+      "woman sleeping face lit by tv light",
+      "bedroom at night soft blue light"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "But first, the question almost nobody asks: if you're not really watching, why does switching it off feel so wrong?",
+     "queries": [
+      "hand holding remote in dark room",
+      "person in bed reaching for remote",
+      "hand reaching for remote silhouette dark room"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 12,
+     "text": "They also said they felt less lonely watching their favorite show than watching whatever happened to be on.",
+     "queries": [
+      "young woman alone on couch smiling tv glow on face",
+      "man relaxing on sofa evening alone"
+     ]
+    },
+    {
+     "n": 13,
+     "text": "Then came the experiments, where people first wrote about a fight with someone close to them – the kind of moment that leaves you feeling a little alone.",
+     "queries": [
+      "woman sitting alone upset after argument",
+      "man writing in notebook at table sad"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "In another study, simply thinking about a favorite show made words about rejection come to mind less easily.",
+     "queries": [
+      "man lying on sofa smiling eyes half closed",
+      "woman on couch with tea relaxed evening"
+     ]
+    },
+    {
+     "n": 17,
+     "text": "None of this was tested at bedtime, so here's the careful version: when the house goes quiet at night, those familiar voices may do the same job.",
+     "queries": [
+      "quiet apartment at night single lamp",
+      "woman in bed listening in dark room"
+     ]
+    },
+    {
+     "n": 18,
+     "text": "But company is only half of it, because the moment the room goes silent, something else gets loud.",
+     "queries": [
+      "dark silent bedroom woman eyes open",
+      "man lying awake in dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 20,
+     "text": "Lying in the dark, your mind may replay the day – what you said in that meeting, what you forgot, what's waiting tomorrow.",
+     "queries": [
+      "man lying awake in bed thinking at night",
+      "woman staring at ceiling in bed"
+     ]
+    },
+    {
+     "n": 22,
+     "text": "So does giving your mind something else to follow help? A sleep study tested a version of that with forty-one people who had trouble falling asleep.",
+     "queries": [
+      "woman in bed eyes closed calm",
+      "man lying in bed eyes closed peaceful"
+     ]
+    },
+    {
+     "n": 24,
+     "text": "A TV on low may work a bit like that, giving your attention an easy story to follow so the worries get less room. That part is our reading of these studies – nobody measured it with a TV.",
+     "queries": [
+      "man asleep on couch tv light flicker",
+      "woman dozing on sofa evening"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 26,
+     "text": "The catch is that it stays on after you're asleep, and closed eyelids still let some light through.",
+     "queries": [
+      "sleeping woman tv light changing on face",
+      "dark living room tv glow empty sofa"
+     ]
+    },
+    {
+     "n": 28,
+     "text": "A small nightlight wasn't linked to it.",
+     "queries": [
+      "night light plug in empty hallway",
+      "dim plug in night light on wall"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "A small lab study looked at something else: after one night under ordinary room light, young adults' heart rate stayed higher while they slept.",
+     "queries": [
+      "woman sleeping in bed with lamp on",
+      "bedroom ceiling light on at night"
+     ]
+    },
+    {
+     "n": 32,
+     "text": "That study used a ceiling light, not a TV, so nobody knows yet whether a screen does exactly the same.",
+     "queries": [
+      "ceiling lamp turned on in dark room",
+      "tv glow on wall dark room"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "So if a TV may help you fall asleep, but its light stays on all night, what can you do?",
+     "queries": [
+      "woman in bed looking at remote thinking",
+      "man sitting up in bed at night"
+     ]
+    }
+   ]
+  }
+ ]
+}
