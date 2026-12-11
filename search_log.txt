@@ -1,0 +1,10 @@
+991 clips used in earlier videos are skipped
+T01 L1: 8 candidates
+T01 L2: 8 candidates
+T01 L3: 8 candidates
+T01 L4: 8 candidates
+T02 L1: 8 candidates
+T02 L2: 8 candidates
+T02 L3: 8 candidates
+T02 L4: 8 candidates
+T02 L5: 8 candidates
