@@ -1,0 +1,187 @@
+{
+ "videos": [
+  {
+   "id": "G1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 1,
+     "text": "So why do so many of us fall asleep with the TV on, an old episode playing low in the dark?",
+     "queries": [
+      "television night",
+      "watching tv dark",
+      "sofa night"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "First, if this is you, you have plenty of company.",
+     "queries": [
+      "city night windows",
+      "apartment night",
+      "window night"
+     ]
+    },
+    {
+     "n": 8,
+     "text": "We'll come back to that study, because of what it found about that light.",
+     "queries": [
+      "woman sleeping",
+      "sleeping face",
+      "bedroom night"
+     ]
+    },
+    {
+     "n": 9,
+     "text": "But first, the question almost nobody asks: if you're not really watching, why does switching it off feel so wrong?",
+     "queries": [
+      "remote control",
+      "tv remote",
+      "turning off tv"
+     ]
+    },
+    {
+     "n": 12,
+     "text": "They also said they felt less lonely watching their favorite show than watching whatever happened to be on.",
+     "queries": [
+      "woman sofa",
+      "relaxing couch",
+      "woman blanket"
+     ]
+    },
+    {
+     "n": 13,
+     "text": "Then came the experiments, where people first wrote about a fight with someone close to them \u2013 the kind of moment that leaves you feeling a little alone.",
+     "queries": [
+      "couple argument",
+      "sad woman",
+      "writing notebook"
+     ]
+    },
+    {
+     "n": 15,
+     "text": "In another study, simply thinking about a favorite show made words about rejection come to mind less easily.",
+     "queries": [
+      "man sofa",
+      "relaxing sofa",
+      "resting couch"
+     ]
+    },
+    {
+     "n": 17,
+     "text": "None of this was tested at bedtime, so here's the careful version: when the house goes quiet at night, those familiar voices may do the same job.",
+     "queries": [
+      "quiet house night",
+      "bedroom dark",
+      "lamp night"
+     ]
+    },
+    {
+     "n": 18,
+     "text": "But company is only half of it, because the moment the room goes silent, something else gets loud.",
+     "queries": [
+      "woman awake bed",
+      "insomnia",
+      "sleepless"
+     ]
+    },
+    {
+     "n": 20,
+     "text": "Lying in the dark, your mind may replay the day \u2013 what you said in that meeting, what you forgot, what's waiting tomorrow.",
+     "queries": [
+      "insomnia",
+      "man awake bed",
+      "thinking bed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 22,
+     "text": "So does giving your mind something else to follow help? A sleep study tested a version of that with forty-one people who had trouble falling asleep.",
+     "queries": [
+      "woman sleeping bed",
+      "eyes closed bed",
+      "calm sleep"
+     ]
+    },
+    {
+     "n": 24,
+     "text": "A TV on low may work a bit like that, giving your attention an easy story to follow so the worries get less room. That part is our reading of these studies \u2013 nobody measured it with a TV.",
+     "queries": [
+      "man sleeping sofa",
+      "asleep couch",
+      "sleeping tv"
+     ]
+    },
+    {
+     "n": 26,
+     "text": "The catch is that it stays on after you're asleep, and closed eyelids still let some light through.",
+     "queries": [
+      "sleeping woman light",
+      "tv light",
+      "blue light face"
+     ]
+    },
+    {
+     "n": 28,
+     "text": "A small nightlight wasn't linked to it.",
+     "queries": [
+      "night light",
+      "lamp dark",
+      "small lamp"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "A small lab study looked at something else: after one night under ordinary room light, young adults' heart rate stayed higher while they slept.",
+     "queries": [
+      "bedroom lamp",
+      "woman sleeping lamp",
+      "sleeping light"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "So if a TV may help you fall asleep, but its light stays on all night, what can you do?",
+     "queries": [
+      "woman bed thinking",
+      "man bed night",
+      "remote control"
+     ]
+    },
+    {
+     "n": 37,
+     "text": "Both of those happen while you're falling asleep, and neither may need the screen to stay on until morning.",
+     "queries": [
+      "falling asleep",
+      "sleepy woman",
+      "sleep blanket"
+     ]
+    },
+    {
+     "n": 39,
+     "text": "It costs nothing, and it keeps the company while you drift off.",
+     "queries": [
+      "dark bedroom",
+      "sleeping peacefully",
+      "man sleeping"
+     ]
+    },
+    {
+     "n": 40,
+     "text": "And if you know someone who can't sleep without the TV, send this to them.",
+     "queries": [
+      "woman phone smiling",
+      "texting friend",
+      "phone message"
+     ]
+    }
+   ]
+  }
+ ]
+}
