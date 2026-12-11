@@ -24,3 +24,8 @@ Mechanical check only. For each flag: fix it, or write "false alarm – why" nex
 | T07 |  | 68 |
 
 Summary: 1 rule flags, 0 structure flags.
+
+## Claude's notes (11 Dec)
+- **script-tue15-tvon.md · advice P=0.58 → FIXED.** Jev read the pre-review version ("try this tonight: set the sleep timer for thirty or sixty minutes" right after the heart-rate/weight lines). Now: "here's one idea to try tonight – our idea, not something these studies tested: set the sleep timer…", no minute numbers, the "keep this part short" recap line removed, and the weight finding reported as the adjusted 17% link. No health, fitness or money instruction remains.
+- Word counts above are the pre-trim drafts' code counts; final Shorts are 60–69 words (scripts.md).
+- Workflow fix: the commit step's `git add batches/*/jev-check.md jobs/*/jev-clips.md` aborted on the missing `jobs/*` glob, so the first two runs produced the report but never committed it (fixed in .github/workflows/jev-check.yml).
