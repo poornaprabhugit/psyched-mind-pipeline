@@ -1,0 +1,14 @@
+968 clips used in earlier videos are skipped
+L0 L1: 8 candidates
+L0 L6: 8 candidates
+L1 L7: 8 candidates
+L1 L9: 8 candidates
+L1 L10: 8 candidates
+L2 L14: 8 candidates
+L2 L15: 8 candidates
+L3 L19: 8 candidates
+L3 L20: 8 candidates
+L3 L21: 8 candidates
+L4 L23: 8 candidates
+L4 L29: 8 candidates
+L4 L30: 8 candidates
