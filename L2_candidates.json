@@ -1,0 +1,435 @@
+{
+ "id": "L2",
+ "lines": [
+  {
+   "n": 12,
+   "text": "They also said they felt less lonely watching their favorite show than watching whatever happened to be on.",
+   "candidates": [
+    {
+     "pixabay_id": 253475,
+     "url": "https://cdn.pixabay.com/video/2025/01/19/253475_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/19/253475_small.jpg",
+     "page": "https://pixabay.com/videos/id-253475/",
+     "tags": "sunrise, fog, mist, fog ceiling, nature, landscape, on the wisenberg",
+     "duration": 30,
+     "query": "young woman alone on couch smiling tv glow on face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149475,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_small.jpg",
+     "page": "https://pixabay.com/videos/id-149475/",
+     "tags": "couple, romance, man, woman, strawberry, feeding, sofa, orange juice, smile, affection, playful, relaxation, home, indoors, breakfast, fruit, leisure, relationship, couch, happy",
+     "duration": 10,
+     "query": "young woman alone on couch smiling tv glow on face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38962,
+     "url": "https://cdn.pixabay.com/video/2020/05/13/38962-420224580_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/13/38962-420224580_small.jpg",
+     "page": "https://pixabay.com/videos/id-38962/",
+     "tags": "model, walk, female model, beautiful girl, fashion, face, female, young, glamour, attractive, makeup, hair, woman",
+     "duration": 14,
+     "query": "young woman alone on couch smiling tv glow on face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 272873,
+     "url": "https://cdn.pixabay.com/video/2025/04/19/272873_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/19/272873_small.jpg",
+     "page": "https://pixabay.com/videos/id-272873/",
+     "tags": "woman, model, freckles, female, texture, fashion, lady, dress, young, eyes, pose, face",
+     "duration": 14,
+     "query": "young woman alone on couch smiling tv glow on face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+     "duration": 14,
+     "query": "man relaxing on sofa evening alone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245583,
+     "url": "https://cdn.pixabay.com/video/2024/12/08/245583_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/08/245583_small.jpg",
+     "page": "https://pixabay.com/videos/id-245583/",
+     "tags": "man, kefalonia, greece, island, walking, alone, landscape",
+     "duration": 22,
+     "query": "man relaxing on sofa evening alone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "man, silhouette, guitar, guitarist, musician, playing, acoustic guitar, suspension bridge, bridge, bridge lighting, dusk, twilight, sunset, evening, urban, bokeh, colorful light, seated, solitude, outdoors",
+     "duration": 24,
+     "query": "man relaxing on sofa evening alone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 298105,
+     "url": "https://cdn.pixabay.com/video/2025/08/18/298105_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/18/298105_small.jpg",
+     "page": "https://pixabay.com/videos/id-298105/",
+     "tags": "man, walking, alone, nature, bench, sunrise, fog, early, mist, forest, landscape, trees",
+     "duration": 33,
+     "query": "man relaxing on sofa evening alone",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Then came the experiments, where people first wrote about a fight with someone close to them \u2013 the kind of moment that leaves you feeling a little alone.",
+   "candidates": [
+    {
+     "pixabay_id": 123,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/123-135736590_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/123-135736590_small.jpg",
+     "page": "https://pixabay.com/videos/id-123/",
+     "tags": "alley, trees, strolling, woman, walking, evening, setting sun, summer, walk, hike, alone, travel, pedestrian, street, road, countryside, green",
+     "duration": 12,
+     "query": "woman sitting alone upset after argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 283923,
+     "url": "https://cdn.pixabay.com/video/2025/06/06/283923_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/06/283923_small.jpg",
+     "page": "https://pixabay.com/videos/id-283923/",
+     "tags": "fog, clouds, landscape, moisture, fogging, evening atmosphere, after the rain, rainy",
+     "duration": 24,
+     "query": "woman sitting alone upset after argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73404,
+     "url": "https://cdn.pixabay.com/video/2021/05/07/73404-548671139_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/07/73404-548671139_small.jpg",
+     "page": "https://pixabay.com/videos/id-73404/",
+     "tags": "woman, cherry blossom, tree, flower, petal, falling petal, sitting, red dress, moonlight, sunbeam, fog, mist, fantasy, surrealism, digital art, spring, pink, night, tranquility, sakura",
+     "duration": 33,
+     "query": "woman sitting alone upset after argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2301,
+     "url": "https://cdn.pixabay.com/video/2016/02/29/2301-157183628_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2301-157183628_small.jpg",
+     "page": "https://pixabay.com/videos/id-2301/",
+     "tags": "couple, romance, love, embrace, hug, affection, relationship, man, woman, bench, park, sitting, outdoors, cityscape, skyline, palm tree, scenic, leisure, happiness, arm around shoulder",
+     "duration": 17,
+     "query": "woman sitting alone upset after argument",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181376,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_small.jpg",
+     "page": "https://pixabay.com/videos/id-181376/",
+     "tags": "boat, wooden-boat, man, fishing-boat, zille-boat, man-in-boat, paddling, lake, Hallstatt-lake, Hallstatt, Austria, Alps, mountain, forest, mountain-landscape, calm-water, reflection, shoreline, traditional-boat, alpine-lake, summer, wide-shot",
+     "duration": 15,
+     "query": "man writing in notebook at table sad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 78640,
+     "url": "https://cdn.pixabay.com/video/2021/06/23/78640-566794186_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/23/78640-566794186_small.jpg",
+     "page": "https://pixabay.com/videos/id-78640/",
+     "tags": "laptop, typing, hand, keyboard, computer, mug, cup, wooden-table, workspace, work, technology, office, home-office, remote-work, writing, productivity, close-up, digital, business, black",
+     "duration": 16,
+     "query": "man writing in notebook at table sad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "laptop, keyboard, typing, hand, computer, technology, work, office, internet, writing, data-entry, close-up, notebook computer, silver, black, screen, input, productivity, digital, key press",
+     "duration": 18,
+     "query": "man writing in notebook at table sad",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39892,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_small.jpg",
+     "page": "https://pixabay.com/videos/id-39892/",
+     "tags": "man, laptop, typing, browsing, website, real estate, property listing, apartment, house, online, internet, computer, hand, work, office, business, technology, search, wooden table, close-up",
+     "duration": 15,
+     "query": "man writing in notebook at table sad",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "In another study, simply thinking about a favorite show made words about rejection come to mind less easily.",
+   "candidates": [
+    {
+     "pixabay_id": 6574,
+     "url": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_small.jpg",
+     "page": "https://pixabay.com/videos/id-6574/",
+     "tags": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid, blink, coat, calm, mammal, portrait, detail, gaze, domestic-animal, horse-eye, face, eye-contact, nature",
+     "duration": 19,
+     "query": "man lying on sofa smiling eyes half closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 64931,
+     "url": "https://cdn.pixabay.com/video/2021/02/11/64931-511728209_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/11/64931-511728209_small.jpg",
+     "page": "https://pixabay.com/videos/id-64931/",
+     "tags": "cat, feline, domestic-cat, white, animal, mammal, pet, whisker, paw, ear, eye, portrait, lying, lounging, rolling, playful, relaxed, outdoor, pavement, sunlight, close-up, fur, green-eye",
+     "duration": 11,
+     "query": "man lying on sofa smiling eyes half closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 49370,
+     "url": "https://cdn.pixabay.com/video/2020/09/08/49370-459436750_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/08/49370-459436750_small.jpg",
+     "page": "https://pixabay.com/videos/id-49370/",
+     "tags": "cat, domestic-cat, tabby, feline, pet, animal, green-eye, whisker, fur, close-up, portrait, lying, resting, relaxed, sleepy, blinking, indoor, soft-focus, blanket, cute",
+     "duration": 36,
+     "query": "man lying on sofa smiling eyes half closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15304,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15304-262921863_small.jpg",
+     "page": "https://pixabay.com/videos/id-15304/",
+     "tags": "dog, pet, canine, mixed-breed, red-brown, long-haired, fur, collar, green-collar, sofa, indoor, lying, resting, looking, head-turn, close-up, animal, portrait, calm, domestic, adorable",
+     "duration": 16,
+     "query": "man lying on sofa smiling eyes half closed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61701,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_small.jpg",
+     "page": "https://pixabay.com/videos/id-61701/",
+     "tags": "woman, television, chocolate-spread, hazelnut-spread, jar, snack, blanket, couch, home, indoors, evening, dim-light, portrait, close-up, watching, relaxation, comfort-food, sweet, hand, contemplation",
+     "duration": 10,
+     "query": "woman on couch with tea relaxed evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43147,
+     "url": "https://cdn.pixabay.com/video/2020/06/26/43147-435893243_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/26/43147-435893243_small.jpg",
+     "page": "https://pixabay.com/videos/id-43147/",
+     "tags": "man, silhouette, tea, shore, chinese temple, background, traditional culture, tea culture, the buddha system, monk, lay, to chat with, meditation, fan, on sat, chinese style, abode, beautiful wallpaper, temple",
+     "duration": 27,
+     "query": "woman on couch with tea relaxed evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 318540,
+     "url": "https://cdn.pixabay.com/video/2025/11/28/318540_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/11/28/318540_small.jpg",
+     "page": "https://pixabay.com/videos/id-318540/",
+     "tags": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+     "duration": 18,
+     "query": "woman on couch with tea relaxed evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138588,
+     "url": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_small.jpg",
+     "page": "https://pixabay.com/videos/id-138588/",
+     "tags": "ocean, sea, beach, wave, shoreline, surf, seafoam, sunset, twilight, horizon, water, coast, seascape, nature, calm, relaxation, evening, orange, blue, close-up",
+     "duration": 29,
+     "query": "woman on couch with tea relaxed evening",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "None of this was tested at bedtime, so here's the careful version: when the house goes quiet at night, those familiar voices may do the same job.",
+   "candidates": [
+    {
+     "pixabay_id": 11186,
+     "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_small.jpg",
+     "page": "https://pixabay.com/videos/id-11186/",
+     "tags": "kerosene lantern, oil lamp, lantern, kerosene, flame, glow, illumination, vintage, antique, rustic, firewood, woodpile, warmth, darkness, close-up, still life, camping, emergency light, brown, night",
+     "duration": 11,
+     "query": "quiet apartment at night single lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34826,
+     "url": "https://cdn.pixabay.com/video/2020/04/02/34826-403777550_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/02/34826-403777550_small.jpg",
+     "page": "https://pixabay.com/videos/id-34826/",
+     "tags": "daffodil, flower, blooming, flower-bud, blossom, timelapse, spring, yellow, orange, macro, close-up, botanical, growth, opening, trumpet-corona, stem, studio, gray-background, nature, single-flower",
+     "duration": 59,
+     "query": "quiet apartment at night single lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 112429,
+     "url": "https://cdn.pixabay.com/video/2022/03/31/112429-694704491_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/31/112429-694704491_small.jpg",
+     "page": "https://pixabay.com/videos/id-112429/",
+     "tags": "wood anemone, wildflower, flower, white, yellow, blue sky, spring, nature, flora, bloom, close-up, macro, stem, leaf, sunlight, outdoors, copy space, botanical, anemone, single flower, stillness",
+     "duration": 30,
+     "query": "quiet apartment at night single lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 436,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/436-136195884_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/436-136195884_small.jpg",
+     "page": "https://pixabay.com/videos/id-436/",
+     "tags": "fire, flame, water, reflection, night, darkness, torch, firelight, ritual, ceremony, spirituality, river, lamp, floating-lamp, India, festival, worship, offering, glow, movement",
+     "duration": 5,
+     "query": "quiet apartment at night single lamp",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 112059,
+     "url": "https://cdn.pixabay.com/video/2022/03/27/112059-692839393_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/27/112059-692839393_small.jpg",
+     "page": "https://pixabay.com/videos/id-112059/",
+     "tags": "young woman, road, walk in the woods, pine, forest, nature, landscape",
+     "duration": 14,
+     "query": "woman in bed listening in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122873,
+     "url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_small.jpg",
+     "page": "https://pixabay.com/videos/id-122873/",
+     "tags": "raindrop, rainy day, plant in the rain, rainy",
+     "duration": 55,
+     "query": "woman in bed listening in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 281135,
+     "url": "https://cdn.pixabay.com/video/2025/05/23/281135_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/05/23/281135_small.jpg",
+     "page": "https://pixabay.com/videos/id-281135/",
+     "tags": "beach in mexico, beach, cancun",
+     "duration": 15,
+     "query": "woman in bed listening in dark room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, home fitness, intense workout, woman training, high intensity, living room workout, fitness at home, active lifestyle, strength training, cardio routine, home gym, female athlete, health and fitness, energy boost, body workout, personal training, young woman, sweat session, full body workout, workout motivation, indoor training, daily exercise, strong woman",
+     "duration": 23,
+     "query": "woman in bed listening in dark room",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "But company is only half of it, because the moment the room goes silent, something else gets loud.",
+   "candidates": [
+    {
+     "pixabay_id": 28544,
+     "url": "https://cdn.pixabay.com/video/2019/10/31/28544-370332703_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/31/28544-370332703_small.jpg",
+     "page": "https://pixabay.com/videos/id-28544/",
+     "tags": "vintage-car, speedster, roadster, sports-car, classic-car, silver, convertible, open-top, rear-engine, engine-bay, open-hood, automobile, wheel, tire, windshield, cockpit, headlight, walkaround, industrial-yard, sunlight",
+     "duration": 50,
+     "query": "dark silent bedroom woman eyes open",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44648,
+     "url": "https://cdn.pixabay.com/video/2020/07/14/44648-439940295_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/14/44648-439940295_small.jpg",
+     "page": "https://pixabay.com/videos/id-44648/",
+     "tags": "woman, shushing, silence, quiet, finger, lips, gesture, portrait, close-up, face, brunette, studio, dark-background, eye-contact, expression, secret, confidentiality, communication, female-portrait, black-top",
+     "duration": 9,
+     "query": "dark silent bedroom woman eyes open",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73711,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_small.jpg",
+     "page": "https://pixabay.com/videos/id-73711/",
+     "tags": "woman, portrait, face, close-up, eye, gaze, makeup, shadow, lighting, dark, background, expression, smile, model, beauty, headshot, beautiful wallpaper, cinematic, dramatic, chiaroscuro, low-key lighting, direct gaze",
+     "duration": 25,
+     "query": "dark silent bedroom woman eyes open",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eyelid, eyeshadow, makeup, woman, face, eyebrow, eyelash, eyeliner, mascara, beauty, cosmetics, skin, close-up, portrait, pink, purple, black hair, eye makeup, glamour, iris",
+     "duration": 6,
+     "query": "dark silent bedroom woman eyes open",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6970,
+     "url": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_small.jpg",
+     "page": "https://pixabay.com/videos/id-6970/",
+     "tags": "lion, hagenbeck, yawning, big cat, to sunbathe, panthera leo, rock, majestic, zoo, awake",
+     "duration": 21,
+     "query": "man lying awake in dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 179207,
+     "url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_small.jpg",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "tags": "cow, cattle, pasture, meadow, grass, lying, resting, herd, farm animal, brown-and-white, dairy cow, forest, mountain, countryside, rural, livestock, nature, landscape, outdoors, calm",
+     "duration": 14,
+     "query": "man lying awake in dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 99888,
+     "url": "https://cdn.pixabay.com/video/2021/12/07/99888-654330862_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/07/99888-654330862_small.jpg",
+     "page": "https://pixabay.com/videos/id-99888/",
+     "tags": "lion, male lion, mane, wildlife, animal, mammal, predator, big cat, resting, lying, portrait, close-up, zoo, captivity, brown, dark, leaf, forest floor, nature, watchful",
+     "duration": 11,
+     "query": "man lying awake in dark",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172687,
+     "url": "https://cdn.pixabay.com/video/2023/07/21/172687-849651731_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/21/172687-849651731_small.jpg",
+     "page": "https://pixabay.com/videos/id-172687/",
+     "tags": "couple, woman, man, massage, back massage, spa, wellness, relaxation, therapist, massage table, shoulder, treatment, bodywork, health, comfort, indoor, lying down, professional, couple massage, blond hair",
+     "duration": 14,
+     "query": "man lying awake in dark",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
