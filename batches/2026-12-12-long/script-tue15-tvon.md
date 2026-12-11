@@ -1,9 +1,9 @@
-# Long video 11 · Tue 15 Dec 2026, 18:00 Amsterdam · HYBRID (stock story + motion-kit data) · Psychology of sleeping with the TV on
+# Long video 11 · MON 14 Dec 2026, 12:00 Amsterdam (moved from Tue 15 18:00, user 11 Dec) · HYBRID (stock story + motion-kit data) · Psychology of sleeping with the TV on
 
 **Proven idea:** "Psychology of People Who Sleep With the TV On" – https://youtu.be/N1ga29XY1mY (Quietly Human) · **123×** on a 14.2K-sub channel (1,740,851 views, 14:09, published 8 Nov 2026; research/ideamine-2026-12-07.json). The strongest ratio in research/trends/idea-mine.md that fits the Shorts topic filter (happens to your senses/body at night + a small habit people secretly do). **Caveat:** the idea mine could not judge that video's production (thumbnails blocked), so "proven" = ratio only. Same viewer question; our own studies, story, title and thumbnails – nothing copied (no "Psychology of People Who Sleep With the TV On" title).
 **Why not the fallback:** the rendered "Why You Speed Up When You're Almost Done" (jobs/2026-12-05-long08r) stays the fallback if this video is not locked by Sun 13 Dec 23:00.
 **Status: SCRIPT ONLY – waiting for approval.** No clip search, render or upload before approval.
-**Tied Shorts (Related video = this long once public, Tue 15 18:00):** T01 Mon 14 eyelids · T02 Tue 15 light during sleep (Mason) · T03 Wed 16 replaying the day (Zoccola) · T04 Thu 17 first night somewhere new (Tamaki). All four end on the open question this video opens with.
+**Tied Shorts (Related video = this long, set right after it goes public Mon 14 12:00):** T01 Mon 14 eyelids · T02 Tue 15 light during sleep (Mason) · T03 Wed 16 replaying the day (Zoccola) · T04 Thu 17 tablet vs paper book (Chang 2015). All four end on the open question this video opens with.
 **Studies (main, new to the channel):** Gradisar et al. 2013 (US poll, N = 1,508) · Derrick, Gabriel & Hugenberg 2009 (social surrogacy, 4 studies) · Harvey & Payne 2002 (imagery vs no instructions, N = 41, insomnia) · Park et al. 2019 (JAMA Intern Med, N = 43,722 women, prospective, correlational). One supporting line each: Zoccola et al. 2009 (T03's study), Mason et al. 2022 (T02's study). None used before (memory/facts.md, batches/*-long/).
 **Precise wording:** Park and Gradisar are surveys → "linked", never causal. Derrick tested writing/thinking about a show, never bedtime → "may". Harvey & Payne = insomnia sample, one night → said. Mason = ceiling light, not a TV → said. No medical or sleep-treatment advice; no weight-loss angle (the weight finding is reported once, as a link).
 **Voice:** Christopher, voice_rate 1.0, tighten_gap 0.85 (until the user picks the new voice). Flowing sentences; ≤ 1 deliberate fragment per line; promise 21 words.
@@ -234,7 +234,7 @@ This video explains research findings. It is not medical advice.
 
 **Pinned comment:** Do you fall asleep with the TV on? What's the show you always put on? 👇
 
-**End screen:** Subscribe + "Psychology of People Who Stay Up Late (Even When Tired)" (EqTxQjqgYcE, public Sat 12 Dec). Home-tab spotlight → this video Tue 15–Fri 18.
+**End screen:** Subscribe + "Psychology of People Who Stay Up Late (Even When Tired)" (EqTxQjqgYcE, public Sat 12 Dec). Home-tab spotlight → this video Mon 14–Thu 17.
 
 ## 7 · Facts used (primary source checked 11 Dec – added to memory/facts.md)
 | Line | Claim | Source (what was opened) |
