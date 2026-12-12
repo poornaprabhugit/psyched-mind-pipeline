@@ -29,3 +29,8 @@
 | Follows | 17 | n/a (<100 followers, no demographics) |
 - Facebook brings 2.5× Instagram's views but fewer interactions. Daily FB views roughly halved from ~29 Nov.
 - Profile visits are ~0 on both since late Nov → the new "link in bio / on our Page" test (14–27 Dec) starts from a base of ~0 visits; even a few bio-link taps would be a change.
+
+## Bio / Page link check (12 Dec ~13:47)
+- Instagram bio: youtube.com/@thepsychedmindhq ✓ (account has only 2 followers, 54 posts).
+- Facebook Page status: "Page has no issues", no Community Standards violations, no restrictions, Recommendations active, Monetisation not eligible.
+- Facebook action button was "Send message" → changed to "Watch now" → youtube.com/@ThePsychedMindHQ (user approved; settings-log).
