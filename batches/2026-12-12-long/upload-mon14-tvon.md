@@ -13,7 +13,7 @@
 - **After 12:00:** Related video on T01 → this video; Home-tab spotlight → this video.
 
 ## B01 · Short T01 – public **Mon 14 Dec 16:00**
-- **File:** B01 Mon14 1600 T01 eyelids.mp4 (19.0 s, −16.8 LUFS) · IG/FB: B01 Mon14 T01 eyelids clean IG-FB.mp4
+- **File:** B01 Mon14 1600 T01 eyelids.mp4 (19.0 s, −16.8 LUFS) · IG/FB: B01 Mon14 T01 eyelids clean IG-FB.mp4 – caption in batches/2026-12-12/meta-captions.md (T01)
 - **Title:** Can you see light with your eyes closed? 👁️
 - **Description:** from batches/2026-12-12/scripts.md T01 + "Full video: Why Sleeping With the TV On Feels Like Company" (plain text – Shorts links aren't clickable).
 - **Related video:** long 11 (set after it goes public at 12:00) · **Pinned comment:** Did you see the red glow? 👀 Do you sleep with the TV on?
