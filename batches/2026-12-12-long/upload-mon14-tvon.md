@@ -10,7 +10,7 @@
 - **Settings:** not made for kids · Altered content: No · Education · English
 - **End screen (last ~8 s, card says only "Thanks for watching"):** Subscribe + "Psychology of People Who Stay Up Late (Even When Tired)"
 - **Pinned comment:** Do you fall asleep with the TV on? What's the show you always put on? 👇
-- **After 12:00:** Related video on T01 → this video; Home-tab spotlight → this video.
+- **After 12:00:** Related video on T01 → this video (v7 = https://youtu.be/5JvUkIi7p0o; old LUZa4xKCwDI is Private); Home-tab spotlight → this video.
 
 ## B01 · Short T01 – public **Mon 14 Dec 16:00**
 - **File:** B01 Mon14 1600 T01 eyelids.mp4 (19.0 s, −16.8 LUFS) · IG/FB: B01 Mon14 T01 eyelids clean IG-FB.mp4 – caption in batches/2026-12-12/meta-captions.md (T01)
