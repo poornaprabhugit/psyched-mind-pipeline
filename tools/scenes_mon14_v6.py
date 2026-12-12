@@ -13,6 +13,10 @@ DG = "Derrick, Gabriel & Hugenberg, 2009"
 TVBLUE = (90, 150, 255)
 
 
+def source(d, c, s, t):  # override motion_kit: 100 px from the edge, brighter
+    if s: text(d, (W - 100, 40), s, 32, c.fade((175, 175, 185), ease(t / 0.8)), b=False, anchor="ra")
+
+
 # ------------------------------------------------------------------ primitives
 def words_in(d, c, xy, s, sz, t, t0, dur, col, b=True, rise=22):
     """Centered line whose words appear one by one between t0 and t0+dur (each rises + fades in)."""
@@ -119,7 +123,7 @@ def title(t, T, d, im, c):
     kicker(d, c, "THE QUESTION", t, 150)
     gold_rule(d, c, W // 2, 195, 180, (t - 0.1) / 0.6, 2)
     shimmer_text(d, im, c, (W // 2, 320), "Why does the TV", 96, t, 0.25)
-    shimmer_text(d, im, c, (W // 2, 440), "help you fall asleep?", 96, t, 0.55)
+    shimmer_text(d, im, c, (W // 2, 440), "feel like company?", 96, t, 0.55)
     # beat 2: the TV fades in and keeps flickering; beat 3: the sleeper and zzz
     a = ease((t - 1.8) / 0.6)
     if a > 0:
@@ -205,14 +209,16 @@ def s3(t, T, d, im, c):
     source(d, c, DG + ", Study 3", t)
     kicker(d, c, "EXPERIMENT · 116 PEOPLE", t)
     words_in(d, c, (W // 2, 210), "After a fight: write about your favorite show", 54, t, 0.2, 1.4, GOLD)
-    # two mood bars start full and drop – the show group drops less
-    a = ease((t - 1.5) / 0.4)
-    drop = ease_io((t - 2.6) / 2.0)
-    bar(d, c, 700, 360, 900, 70, 1 - 0.55 * drop, GREY, a, "comparison group", WHITE)
-    bar(d, c, 700, 480, 900, 70, 1 - 0.25 * drop, GOLD, a, "favorite show", GOLD)
-    text(d, (1150, 300), "MOOD", 34, c.fade(GREY, a))
-    words_in(d, c, (W // 2, 680), "mood and self-esteem dropped less", 50, t, 5.0, 1.0, WHITE, b=False)
-    text(d, (W // 2, 760), "(bars show direction, not exact sizes)", 30, c.fade(GREY, ease((t - 5.4) / 0.5)), b=False)
+    # two arrows point down: a long one (comparison) and a short one (favorite show) – direction only, no scale
+    a = ease((t - 1.5) / 0.4); drop = ease_io((t - 2.6) / 2.0)
+    for x, ln, col, lab in ((720, 300, GREY, "comparison group"), (1200, 130, GOLD, "favorite show")):
+        y0 = 320; y1 = y0 + 40 + ln * drop
+        if a > 0:
+            text(d, (x, 290), lab, 40, c.fade(col, a), b=False)
+            d.line((x, y0, x, y1), fill=c.fade(col, a), width=14)
+            d.polygon([(x - 30, y1), (x + 30, y1), (x, y1 + 40)], fill=c.fade(col, a))
+    text(d, (960, 420), "MOOD ↓", 36, c.fade(GREY, a))
+    words_in(d, c, (W // 2, 760), "mood and self-esteem dropped less", 50, t, 5.0, 1.0, WHITE, b=False)
 
 
 def s4(t, T, d, im, c):
@@ -373,6 +379,36 @@ def end(t, T, d, im, c):
     zzz(d, c, W // 2 + 120, 540, t, 2.2, ease((t - 2.2) / 0.4))
 
 
+def sub(t, T, d, im, c):
+    subscribe_short(t, T, d, im, c)
+    gold_rule(d, c, W // 2, 750, 170, (t - 3.6) / 0.6, 4)            # beat 2: "every week" gets underlined
+    for k in range(2):                                                   # beat 3: the bell pulses again every 3 s (silent)
+        tt = ((t - 5.0) % 3.0) - k * 0.3 if t > 5.0 else -1
+        if 0 < tt < 1.2:
+            rr = 120 + 220 * ease(tt / 1.2)
+            d.ellipse((1330 - rr, 330 - rr, 1330 + rr, 330 + rr), outline=c.fade(GOLD, 0.6 * (1 - tt / 1.2)), width=4)
+
+
+def follow(t, T, d, im, c):
+    """L23 (review 12 Dec: replaces 11 s of TV static): the TV sends an easy 'story' (gold dots) toward the sleeper;
+    the day's worries around the head fade out as the story arrives. Caption says it is our reading, not measured."""
+    kicker(d, c, "OUR READING · NOT TESTED WITH A TV", t)
+    tv(d, c, 520, 420, 0.7, t, 1, ease(t / 0.4))
+    sleeper(d, c, 1280, 470, 0.9, t, 0, ease((t - 0.3) / 0.4))
+    hx, hy = 1225, 420
+    for k in range(9):                       # story dots flow TV → head, a gentle wave
+        p = ((t * 0.35) + k / 9) % 1
+        if t < 1.0 + k * 0.2: continue
+        x = 700 + (hx - 120 - 700) * p; y = 420 - 60 * math.sin(p * math.pi) + 12 * math.sin(t * 3 + k)
+        d.ellipse((x - 12, y - 12, x + 12, y + 12), fill=c.fade(GOLD, math.sin(math.pi * p)))
+    calm = ease_io((t - 3.0) / 3.0)
+    for i, (w, dx, dy) in enumerate((("that meeting", -120, -230), ("what you said", 200, -170), ("tomorrow", 330, -80))):
+        a = ease((t - 0.4 - i * 0.3) / 0.4) * (1 - calm)
+        if a > 0: text(d, (hx + dx, hy + dy + 6 * math.sin(t * 2 + i)), w, 40, c.fade(WHITE, a), b=False)
+    if calm > 0.6: zzz(d, c, 1280, 400, t, 6.0, ease((t - 6.0) / 0.5))
+    words_in(d, c, (W // 2, 720), "an easy story to follow → less room for worries", 50, t, 1.2, 1.6, GOLD)
+
+
 def ch(num, title_s, then, hold=2.0):
     return chapter_opener(num, title_s, then, hold=hold)
 
@@ -380,7 +416,7 @@ def ch(num, title_s, then, hold=2.0):
 DRAW = {"title": title, "q": q, "poll": poll, "icons": icons, "ch1": ch("01", "It feels like company", lonely), "s3": s3, "s4": s4,
         "surr": surr, "ch2": chapter_opener("02", "Something to follow", None, hold=1.7),
         "zoc": zoc, "hp": hp, "ch3": chapter_opener("03", "The catch you don't feel", None, hold=1.7), "rr": rr, "link": link,
-        "mason": mason, "sub": subscribe_short, "answer": answer, "recap": recap, "try": tryit, "end": end}
+        "mason": mason, "sub": sub, "answer": answer, "recap": recap, "try": tryit, "end": end, "follow": follow}
 # Beats were designed on a short clock; stretch each scene so its LAST beat lands at ~80% of the voice line
 # (reveals then follow the narration; the final state holds only ~20% of T, ~2-3 s). Flicker/zzz/drift keep moving.
 BASE = {"title": 4.0, "poll": 6.5, "icons": 5.0, "s3": 6.5, "s4": 5.2, "surr": 3.6, "zoc": 4.5, "hp": 5.0, "rr": 6.0,
@@ -405,6 +441,7 @@ def ch_stretch(num, title_s, fn, base, hold=2.0):
 for k, b in BASE.items(): DRAW[k] = stretched(DRAW[k], b)
 DRAW["ch1"] = ch_stretch("01", "It feels like company", lonely, 4.4)
 L = {k: (DRAW[k], L5[k][1]) for k in L5}
+L["follow"] = (stretched(follow, 7.0), "A TV on low may work a bit like that, giving your attention an easy story to follow so the worries get less room. That part is our reading of these studies – nobody measured it with a TV.")
 
 if __name__ == "__main__":
     from scenes_tue08_v5 import dur_for
