@@ -1,0 +1,362 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.45,
+ "long": {
+  "id": "long11",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5"
+  ]
+ },
+ "note": "Long 11 v6 fix \u2013 review 12 Dec: 5 clips swapped (L1 opening, L8 CGI, L16 village, L23 static \u2192 animated 'follow', L38 Apple logo), title card 'company', s3 arrows, sub beat, tighten_gap 0.45",
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "Why the TV stays on",
+   "chapter": "Why the TV stays on",
+   "lines": [
+    {
+     "text": "So why do so many of us fall asleep with the TV on, an old episode playing low in the dark?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/11/09/240463_medium.mp4"
+     ]
+    },
+    {
+     "text": "Here's the psychology behind it \u2013 two reasons that fit the research, the catch you don't feel, and one small change to try.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/title.mp4"
+     ]
+    },
+    {
+     "text": "Often you're not even watching, because you know that episode so well you could say the lines along with it.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/05/02/37918-415925014_large.mp4"
+     ]
+    },
+    {
+     "text": "And yet when the room goes quiet and dark, sleep can feel harder to find \u2013 so what is the TV actually doing for you?",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/q.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "You're not alone",
+   "chapter": "You're not alone",
+   "lines": [
+    {
+     "text": "First, if this is you, you have plenty of company.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_medium.mp4",
+      "https://cdn.pixabay.com/video/2024/06/01/214755_large.mp4"
+     ]
+    },
+    {
+     "text": "In a US poll of about fifteen hundred people, TV was the most common screen in the hour before bed. About six in ten used it a few nights a week or more.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/poll.mp4"
+     ]
+    },
+    {
+     "text": "And in a study of almost forty-four thousand American women, about one in nine said they slept with a light or the TV on in the room.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/icons.mp4"
+     ]
+    },
+    {
+     "text": "We'll come back to that study, because of what it found about that light.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4"
+     ]
+    },
+    {
+     "text": "But first, the question almost nobody asks: if you're not really watching, why does switching it off feel so wrong?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/07/15/124253-730508540_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L2",
+   "subject": "1 \u00b7 It feels like company",
+   "chapter": "1 \u00b7 It feels like company",
+   "lines": [
+    {
+     "text": "Reason one: a familiar show may feel like company. Psychologists asked about seven hundred students what they do when they feel lonely, and watching a favorite show was one of the two things they named most.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/ch1.mp4"
+     ]
+    },
+    {
+     "text": "They also said they felt less lonely watching their favorite show than watching whatever happened to be on.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/07/15/124256-730503327_large.mp4"
+     ]
+    },
+    {
+     "text": "Then came the experiments, where people first wrote about a fight with someone close to them \u2013 the kind of moment that leaves you feeling a little alone.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/07/22/45287-442643087_large.mp4"
+     ]
+    },
+    {
+     "text": "Those who then wrote about their favorite show didn't feel as bad afterward, and their mood and self-esteem dropped less than in the comparison group.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/s3.mp4"
+     ]
+    },
+    {
+     "text": "In another study, simply thinking about a favorite show made words about rejection come to mind less easily.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/s4.mp4"
+     ]
+    },
+    {
+     "text": "The researchers call it social surrogacy \u2013 familiar characters can feel a little like people you know.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/surr.mp4"
+     ]
+    },
+    {
+     "text": "None of this was tested at bedtime, so here's the careful version: when the house goes quiet at night, those familiar voices may do the same job.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/08/01/224223_medium.mp4"
+     ]
+    },
+    {
+     "text": "But company is only half of it, because the moment the room goes silent, something else gets loud.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/05/10/73711-549547411_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L3",
+   "subject": "2 \u00b7 Something to follow",
+   "chapter": "2 \u00b7 Something to follow",
+   "lines": [
+    {
+     "text": "Reason two: your own thoughts.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/ch2.mp4"
+     ]
+    },
+    {
+     "text": "Lying in the dark, your mind may replay the day \u2013 what you said in that meeting, what you forgot, what's waiting tomorrow.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/06/13/216598_medium.mp4"
+     ]
+    },
+    {
+     "text": "In one study, people who kept going back over a stressful speech they'd given said it took them longer to fall asleep that night.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/zoc.mp4"
+     ]
+    },
+    {
+     "text": "So does giving your mind something else to follow help? A sleep study tested a version of that with forty-one people who had trouble falling asleep.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/06/28/79390-569653292_large.mp4"
+     ]
+    },
+    {
+     "text": "For one night, some were asked to keep their mind busy picturing a scene in detail, some got no instructions \u2013 and the picture group fell asleep sooner.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/hp.mp4"
+     ]
+    },
+    {
+     "text": "A TV on low may work a bit like that, giving your attention an easy story to follow so the worries get less room. That part is our reading of these studies \u2013 nobody measured it with a TV.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/follow.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L4",
+   "subject": "3 \u00b7 The catch you don't feel",
+   "chapter": "3 \u00b7 The catch you don't feel",
+   "lines": [
+    {
+     "text": "So a TV may help you drift off.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/ch3.mp4"
+     ]
+    },
+    {
+     "text": "The catch is that it stays on after you're asleep, and closed eyelids still let some light through.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/01/21/62553-504654646_medium.mp4"
+     ]
+    },
+    {
+     "text": "Back to those forty-four thousand women. Over about six years, those who slept with a light or TV on in the room were more likely to gain eleven pounds or more \u2013 about seventeen percent more likely, once the researchers allowed for other differences.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/rr.mp4"
+     ]
+    },
+    {
+     "text": "A small nightlight wasn't linked to it.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/05/05/3034-165547326_large.mp4"
+     ]
+    },
+    {
+     "text": "It was a survey over time, so it shows a link, not a cause, and the researchers say themselves they can't rule out other explanations.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/link.mp4"
+     ]
+    },
+    {
+     "text": "A small lab study looked at something else: after one night under ordinary room light, young adults' heart rate stayed higher while they slept.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/10/16/135141-761273478_large.mp4",
+      "https://cdn.pixabay.com/video/2022/10/16/135167-761273582_large.mp4"
+     ]
+    },
+    {
+     "text": "And here's the strange part: they didn't feel like they had slept any worse.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/mason.mp4"
+     ]
+    },
+    {
+     "text": "That study used a ceiling light, not a TV, so nobody knows yet whether a screen does exactly the same.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/08/08/113-135736259_large.mp4"
+     ]
+    },
+    {
+     "text": "Quick thing: if this is useful, tap subscribe \u2013 every week we take one everyday habit and check it against the research.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/sub.mp4"
+     ]
+    },
+    {
+     "text": "So if a TV may help you fall asleep, but its light stays on all night, what can you do?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/08/30/11721-231759067_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L5",
+   "subject": "The answer + one idea to try tonight",
+   "chapter": "The answer + one idea to try tonight",
+   "lines": [
+    {
+     "text": "Back to our question: if you're not really watching, why does the TV help?",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/answer.mp4"
+     ]
+    },
+    {
+     "text": "Putting these studies together, a familiar show may feel like company, and it gives your mind an easy story to follow, so the day's worries get quieter. Both of those happen while you're falling asleep, and neither may need the screen to stay on until morning.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/recap.mp4"
+     ]
+    },
+    {
+     "text": "If you fall asleep with the TV on, here's one idea to try tonight \u2013 our idea, not something these studies tested: set the sleep timer, so the company is there while you drift off and the room goes dark once you're asleep.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/try.mp4"
+     ]
+    },
+    {
+     "text": "It costs nothing, and it keeps the company while you drift off.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_large.mp4"
+     ]
+    },
+    {
+     "text": "And if you know someone who can't sleep without the TV, send this to them.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/05/19/212637_large.mp4"
+     ]
+    },
+    {
+     "text": "And if one more episode turns into two when you should be asleep, the next video is for you.",
+     "clips": [
+      "repo:assets/2026-12-12-long11v6/end.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ]
+}
