@@ -17,3 +17,15 @@
 ## Meta – Business Suite content insights (last posts 10–12 Dec)
 - Business Suite rows 10–12 Dec: Facebook Page Reels 0 views (one = 1); Instagram 5–11 (tongs 11, email 8, hunger 5).
 - **Correction (user, checked on the Page's Reels tab):** older Facebook Reels do get real views – 201, 184 (chocolate), 144, 116, 21. Only the newest ones (paper clips/hunger 11 Dec, email 11 Dec, tongs 12 Dec, + a few others) sit at 0–2. So Facebook is not dead; recent Reels either start slowly on Facebook or something changed around 10 Dec. Re-check the 10–12 Dec Reels on ~15 Dec before deciding anything. No Page restriction check done (Business Support Home switched the browser into the Page profile instead).
+
+## Meta account totals – Business Suite Insights → Results, last 30 days (12 Nov–11 Dec)
+| | Facebook Page | Instagram |
+|---|---|---|
+| Views | 8.4K (viewers 7.0K) | 3.4K (reach 2.6K) |
+| Daily views | ~230–500 until ~28 Nov, ~110–280 since | very uneven: 6–319; 9 Dec 299, 10–11 Dec 26–28 |
+| Content interactions | 18 | 42 |
+| Link clicks | 0 | 0 |
+| Profile / Page visits | 10 (last on ~25 Nov) | 5 (last on ~18 Nov) |
+| Follows | 17 | n/a (<100 followers, no demographics) |
+- Facebook brings 2.5× Instagram's views but fewer interactions. Daily FB views roughly halved from ~29 Nov.
+- Profile visits are ~0 on both since late Nov → the new "link in bio / on our Page" test (14–27 Dec) starts from a base of ~0 visits; even a few bio-link taps would be a change.
