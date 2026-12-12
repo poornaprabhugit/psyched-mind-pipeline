@@ -1,16 +1,106 @@
 {
- "collected_at": "2026-12-11T23:42:04.836821+00:00",
+ "collected_at": "2026-12-12T22:24:41.457756+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "14095",
+   "viewCount": "14135",
    "subscriberCount": "14",
    "hiddenSubscriberCount": false,
-   "videoCount": "71"
+   "videoCount": "74"
   }
  },
  "videos": [
+  {
+   "id": "EqTxQjqgYcE",
+   "title": "Psychology of People Who Stay Up Late (Even When Tired)",
+   "published": "2026-12-12T17:00:22Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT5M17S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "BX0tJ1rZnoU",
+   "title": "Why does talking about yourself feel so good? \ud83d\udde3\ufe0f",
+   "published": "2026-12-12T15:00:16Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "22",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "5JvUkIi7p0o",
+   "title": "Why Sleeping With the TV On Feels Like Company",
+   "published": "2026-12-12T14:42:51Z",
+   "privacy": "private",
+   "publish_at": "2026-12-14T11:00:00Z",
+   "duration": "PT4M54S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "LUZa4xKCwDI",
+   "title": "Why Sleeping With the TV On Feels Like Company",
+   "published": "2026-12-12T12:18:13Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT5M10S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "gFWbJg7HSdc",
+   "title": "Can you see light with your eyes closed? \ud83d\udc41\ufe0f",
+   "published": "2026-12-12T12:18:09Z",
+   "privacy": "private",
+   "publish_at": "2026-12-14T15:00:00Z",
+   "duration": "PT19S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "ndq0Qs673fo",
+   "title": "Why do you take less food with tongs than a spoon? \ud83e\udd57",
+   "published": "2026-12-12T11:00:28Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "133",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "ZrYt_F1YwDA",
    "title": "Would checking email less make you less stressed? \ud83d\udce7",
@@ -19,7 +109,7 @@
    "publish_at": null,
    "duration": "PT23S",
    "statistics": {
-    "viewCount": "10",
+    "viewCount": "13",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -49,7 +139,7 @@
    "publish_at": null,
    "duration": "PT4M58S",
    "statistics": {
-    "viewCount": "9",
+    "viewCount": "10",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -64,7 +154,7 @@
    "publish_at": null,
    "duration": "PT18S",
    "statistics": {
-    "viewCount": "164",
+    "viewCount": "166",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -78,21 +168,6 @@
    "privacy": "public",
    "publish_at": null,
    "duration": "PT22S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "EqTxQjqgYcE",
-   "title": "Psychology of People Who Stay Up Late (Even When Tired)",
-   "published": "2026-12-09T18:12:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T17:00:00Z",
-   "duration": "PT5M17S",
    "statistics": {
     "viewCount": "0",
     "likeCount": "0",
@@ -274,7 +349,7 @@
    "publish_at": null,
    "duration": "PT21S",
    "statistics": {
-    "viewCount": "571",
+    "viewCount": "572",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -312,36 +387,6 @@
    }
   },
   {
-   "id": "BX0tJ1rZnoU",
-   "title": "Why does talking about yourself feel so good? \ud83d\udde3\ufe0f",
-   "published": "2026-12-05T10:49:20Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T15:00:00Z",
-   "duration": "PT20S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "ndq0Qs673fo",
-   "title": "Why do you take less food with tongs than a spoon? \ud83e\udd57",
-   "published": "2026-12-05T10:49:18Z",
-   "privacy": "private",
-   "publish_at": "2026-12-12T11:00:00Z",
-   "duration": "PT24S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
    "id": "sOABxY6_arY",
    "title": "Why a cheaper gift can seem more generous \ud83c\udf81",
    "published": "2026-12-04T15:00:38Z",
@@ -349,7 +394,7 @@
    "publish_at": null,
    "duration": "PT21S",
    "statistics": {
-    "viewCount": "872",
+    "viewCount": "873",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -715,51 +760,6 @@
     "favoriteCount": "0",
     "commentCount": "0"
    }
-  },
-  {
-   "id": "kYTeZ33L77o",
-   "title": "Why losing a ticket feels worse than losing cash \ud83c\udf9f\ufe0f",
-   "published": "2026-11-23T15:00:37Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT20S",
-   "statistics": {
-    "viewCount": "689",
-    "likeCount": "6",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "LMaoFT1GscA",
-   "title": "Why you feel your phone buzz when it didn't \ud83d\udcf3",
-   "published": "2026-11-23T11:00:22Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT17S",
-   "statistics": {
-    "viewCount": "183",
-    "likeCount": "2",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "WDPDtmLAfmg",
-   "title": "Can money buy you happiness? The $75K myth \ud83d\udcb0",
-   "published": "2026-11-22T15:00:32Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT24S",
-   "statistics": {
-    "viewCount": "41",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
   }
  ],
  "per_video": [
@@ -789,11 +789,11 @@
   },
   {
    "video": "aieURViKykw",
-   "views": 907,
-   "engagedViews": 245,
+   "views": 901,
+   "engagedViews": 244,
    "estimatedMinutesWatched": 55,
    "averageViewDuration": 9,
-   "averageViewPercentage": 43.85,
+   "averageViewPercentage": 43.95,
    "likes": 5,
    "comments": 1,
    "shares": 0,
@@ -812,24 +812,12 @@
    "subscribersGained": 0
   },
   {
-   "video": "kYTeZ33L77o",
-   "views": 689,
-   "engagedViews": 182,
-   "estimatedMinutesWatched": 52,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 64,
-   "likes": 6,
-   "comments": 0,
-   "shares": 1,
-   "subscribersGained": 1
-  },
-  {
    "video": "13Ru0DIF5jY",
-   "views": 675,
+   "views": 674,
    "engagedViews": 140,
    "estimatedMinutesWatched": 46,
    "averageViewDuration": 13,
-   "averageViewPercentage": 80.56,
+   "averageViewPercentage": 80.68,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -908,13 +896,13 @@
    "subscribersGained": 0
   },
   {
-   "video": "LMaoFT1GscA",
-   "views": 183,
-   "engagedViews": 44,
-   "estimatedMinutesWatched": 14,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 90.72,
-   "likes": 2,
+   "video": "1uU2Np1L9gg",
+   "views": 162,
+   "engagedViews": 36,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 61.07,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0
@@ -993,11 +981,11 @@
   },
   {
    "video": "IeWpyvOMLHo",
-   "views": 81,
-   "engagedViews": 15,
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 158.36,
+   "views": 89,
+   "engagedViews": 20,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 135.22,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -1005,11 +993,11 @@
   },
   {
    "video": "vGLXm48b9iw",
-   "views": 73,
-   "engagedViews": 11,
+   "views": 74,
+   "engagedViews": 12,
    "estimatedMinutesWatched": 4,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 88.18,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 82.45,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -1076,6 +1064,18 @@
    "subscribersGained": 0
   },
   {
+   "video": "A4W81qQEjyk",
+   "views": 56,
+   "engagedViews": 16,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 67.01,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "i1wFv7MkaAQ",
    "views": 54,
    "engagedViews": 11,
@@ -1100,36 +1100,12 @@
    "subscribersGained": 0
   },
   {
-   "video": "A4W81qQEjyk",
-   "views": 48,
-   "engagedViews": 13,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 57.78,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "rrNp_6_cMHM",
    "views": 47,
    "engagedViews": 15,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 20,
    "averageViewPercentage": 130.33,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "WDPDtmLAfmg",
-   "views": 41,
-   "engagedViews": 6,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 77.35,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -1220,8 +1196,20 @@
    "subscribersGained": 0
   },
   {
+   "video": "e0FdkCaqK6A",
+   "views": 5,
+   "engagedViews": 4,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 8.23,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "kfuqj4kLIkE",
-   "views": 4,
+   "views": 5,
    "engagedViews": 4,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 75,
@@ -1409,33 +1397,39 @@
   },
   {
    "day": "2026-12-07",
-   "views": 1590,
+   "views": 1582,
    "subscribersGained": 1,
    "estimatedMinutesWatched": 113
   },
   {
    "day": "2026-12-08",
-   "views": 303,
+   "views": 296,
    "subscribersGained": 0,
-   "estimatedMinutesWatched": 335
+   "estimatedMinutesWatched": 334
   },
   {
    "day": "2026-12-09",
    "views": 177,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 15
+  },
+  {
+   "day": "2026-12-10",
+   "views": 186,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 14
   }
  ],
  "traffic_sources": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 12994,
+   "views": 13159,
    "averageViewDuration": 16
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 544,
-   "averageViewDuration": 11
+   "views": 550,
+   "averageViewDuration": 12
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -1444,12 +1438,12 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 99,
+   "views": 101,
    "averageViewDuration": 13
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 58,
+   "views": 59,
    "averageViewDuration": 115
   },
   {
@@ -1464,8 +1458,8 @@
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 9,
-   "averageViewDuration": 57
+   "views": 14,
+   "averageViewDuration": 47
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -1481,7 +1475,7 @@
  "countries": [
   {
    "country": "NL",
-   "views": 2605
+   "views": 2681
   },
   {
    "country": "SE",
@@ -1613,7 +1607,13 @@
   }
  ],
  "countries_by_video": {
-  "1uU2Np1L9gg": [],
+  "ndq0Qs673fo": [],
+  "1uU2Np1L9gg": [
+   {
+    "country": "NL",
+    "views": 72
+   }
+  ],
   "HRTEGWWDQ14": [
    {
     "country": "ID",
@@ -1914,26 +1914,6 @@
    {
     "country": "NL",
     "views": 58
-   }
-  ],
-  "kYTeZ33L77o": [
-   {
-    "country": "NL",
-    "views": 88
-   },
-   {
-    "country": "GB",
-    "views": 0
-   }
-  ],
-  "LMaoFT1GscA": [
-   {
-    "country": "NL",
-    "views": 68
-   },
-   {
-    "country": "DE",
-    "views": 64
    }
   ]
  }
