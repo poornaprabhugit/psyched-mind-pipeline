@@ -1,0 +1,45 @@
+{
+ "render_branch": "results/2026-12-12-upload",
+ "videos": [
+  {
+   "key": "C1",
+   "file": "long11.mp4",
+   "title": "Why Sleeping With the TV On Feels Like Company",
+   "description": "Why do so many people fall asleep with the TV on – even when they're not watching? Two reasons fit the research: a familiar show can feel like company (social surrogacy), and an easy story to follow may leave less room for the day's worries. Then the catch: in a study of 43,722 women, sleeping with a light or TV on in the room was linked to a 17% higher chance of gaining 5 kg (11 lb) or more over ~6 years, after adjusting for other factors (a link, not a cause), and in a small lab study one night under room light raised heart rate during sleep – while people felt they slept the same. One idea to try tonight (ours, not tested in these studies): the sleep timer.\n\nChapters\n0:00 Why the TV stays on\n0:28 You're not alone\n1:04 1 · It feels like company\n2:09 2 · Something to follow\n2:59 3 · The catch you don't feel\n4:12 The answer + one idea to try tonight\n\nSources\n- Gradisar, M., et al. (2013). The sleep and technology use of Americans: findings from the National Sleep Foundation's 2011 Sleep in America poll. Journal of Clinical Sleep Medicine, 9(12), 1291–1299. https://doi.org/10.5664/jcsm.3272\n- Derrick, J. L., Gabriel, S., & Hugenberg, K. (2009). Social surrogacy: How favored television programs provide the experience of belonging. Journal of Experimental Social Psychology, 45(2), 352–362. https://doi.org/10.1016/j.jesp.2008.12.003\n- Zoccola, P. M., Dickerson, S. S., & Lam, S. (2009). Rumination predicts longer sleep onset latency after an acute psychosocial stressor. Psychosomatic Medicine, 71(7), 771–775. https://doi.org/10.1097/PSY.0b013e3181ae58e8\n- Harvey, A. G., & Payne, S. (2002). The management of unwanted pre-sleep thoughts in insomnia: distraction with imagery versus general distraction. Behaviour Research and Therapy, 40(3), 267–277. https://doi.org/10.1016/S0005-7967(01)00012-2\n- Park, Y.-M. M., White, A. J., Jackson, C. L., Weinberg, C. R., & Sandler, D. P. (2019). Association of exposure to artificial light at night while sleeping with risk of obesity in women. JAMA Internal Medicine, 179(8), 1061–1071. https://doi.org/10.1001/jamainternmed.2019.0571\n- Mason, I. C., et al. (2022). Light exposure during sleep impairs cardiometabolic function. PNAS, 119(12), e2113290119. https://doi.org/10.1073/pnas.2113290119\n\nThis video explains research findings. It is not medical advice.",
+   "tags": [
+    "sleep with tv on",
+    "falling asleep with the tv on",
+    "why do i need the tv on to sleep",
+    "can't sleep without tv",
+    "sleeping with tv on",
+    "social surrogacy",
+    "bedtime habits",
+    "sleep psychology",
+    "psychology",
+    "habits",
+    "brain"
+   ],
+   "publish_at": "2026-12-14T11:00:00Z",
+   "category_id": "27",
+   "synthetic": false,
+   "thumbnail": "long11_thumb.jpg"
+  },
+  {
+   "key": "B01",
+   "file": "t01.mp4",
+   "title": "Can you see light with your eyes closed? 👁️",
+   "description": "Closed eyelids block most light, but not all. In a classic measurement, about 5.6% of red light passed through the eyelid, but only about 0.3% of blue and green light – the eyelid works like a red filter, which is why you see red with your eyes closed in bright light.\n\nSource: Ando, K., & Kripke, D. F. (1996). Light attenuation by the human eyelid. Biological Psychiatry, 39(1), 22–25. https://doi.org/10.1016/0006-3223(95)00109-3 (abstract checked; N not stated in the abstract – not used).\n\nFull video: Why Sleeping With the TV On Feels Like Company (Related video, linked above the title)\n\n#psychology #sleep #brain",
+   "tags": [
+    "psychology",
+    "sleep",
+    "eyelids",
+    "light",
+    "brain facts",
+    "science"
+   ],
+   "publish_at": "2026-12-14T15:00:00Z",
+   "category_id": "27",
+   "synthetic": false
+  }
+ ]
+}
