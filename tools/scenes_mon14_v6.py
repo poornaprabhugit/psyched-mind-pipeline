@@ -389,8 +389,10 @@ BASE = {"title": 4.0, "poll": 6.5, "icons": 5.0, "s3": 6.5, "s4": 5.2, "surr": 3
 
 def stretched(fn, base):
     def draw(t, T, d, im, c):
-        k = base / (0.8 * T) if 0.8 * T > base else 1.0
-        fn(t * k, T * k, d, im, c)
+        # first second at normal speed (content appears immediately), the rest stretched so the last beat lands at ~0.8 T
+        if 0.8 * T <= base or t <= 1.0: return fn(t, T, d, im, c)
+        k = (base - 1.0) / (0.8 * T - 1.0)
+        fn(1.0 + (t - 1.0) * k, base / 0.8, d, im, c)
     return draw
 
 
