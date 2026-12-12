@@ -1,0 +1,6 @@
+999 clips used in earlier videos are skipped
+fix L1: 8 candidates
+fix L8: 8 candidates
+fix L16: 8 candidates
+fix L23: 8 candidates
+fix L38: 8 candidates

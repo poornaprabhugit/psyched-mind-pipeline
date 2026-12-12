@@ -1,0 +1,435 @@
+{
+ "id": "fix",
+ "lines": [
+  {
+   "n": 1,
+   "text": "So why do so many of us fall asleep with the TV on, an old episode playing low in the dark?",
+   "candidates": [
+    {
+     "pixabay_id": 15305,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_small.jpg",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "tags": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+     "duration": 15,
+     "query": "asleep couch tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 180693,
+     "url": "https://cdn.pixabay.com/video/2023/09/15/180693-864967735_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/15/180693-864967735_small.jpg",
+     "page": "https://pixabay.com/videos/id-180693/",
+     "tags": "cat, face, yawn, animal, asleep, pet, cute",
+     "duration": 50,
+     "query": "asleep couch tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61698,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61698-500316053_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61698-500316053_small.jpg",
+     "page": "https://pixabay.com/videos/id-61698/",
+     "tags": "woman, chocolate, hazelnut, spread, jar, snack, dessert, sweet, food, opening, lid, evening, home, couch, television, blue light, close-up, portrait, indulgence, comfort, late-night snack",
+     "duration": 11,
+     "query": "asleep couch tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39009,
+     "url": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_small.jpg",
+     "page": "https://pixabay.com/videos/id-39009/",
+     "tags": "cat, white cat, domestic cat, sleeping, animal, sleep, nap, pet, feline, cozy, comfort, relaxed, peaceful, close-up, portrait, fur, ear, blanket, soft, indoors, resting, curled-up, home",
+     "duration": 11,
+     "query": "sleeping sofa night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 126924,
+     "url": "https://cdn.pixabay.com/video/2022/08/06/126924-737187450_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/06/126924-737187450_small.jpg",
+     "page": "https://pixabay.com/videos/id-126924/",
+     "tags": "crescent moon, moonlight, winter, snow, arched window, interior, living room, night, mountain, pine tree, starry sky, cozy, blue, landscape, sofa, framed picture, wooden floor, shadow, fantasy, snow-covered, nightscape, moonlit night, snowy mountain",
+     "duration": 10,
+     "query": "sleeping sofa night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 368458,
+     "url": "https://cdn.pixabay.com/video/2026/08/04/368458_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/04/368458_small.jpg",
+     "page": "https://pixabay.com/videos/id-368458/",
+     "tags": "night view, mountains, kii mountains, starry sky, cloud, japan",
+     "duration": 22,
+     "query": "sleeping sofa night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 240463,
+     "url": "https://cdn.pixabay.com/video/2024/11/09/240463_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/11/09/240463_small.jpg",
+     "page": "https://pixabay.com/videos/id-240463/",
+     "tags": "man, eye, face, eyeglasses, reflection, television, screen, watching, close-up, gaze, low-light, darkness, green-light, cinematic, indoors, concentration, entertainment, media, portrait, contemplative",
+     "duration": 18,
+     "query": "tv light face",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 185790,
+     "url": "https://cdn.pixabay.com/video/2023/10/20/185790-876545922_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/20/185790-876545922_small.jpg",
+     "page": "https://pixabay.com/videos/id-185790/",
+     "tags": "woman, portrait, close-up, fashion, model, blue-light, cyan-light, magenta-light, straight-hair, bangs, makeup, face, eye, gaze, blink, studio, dramatic-lighting, beauty, cinematic, colorful, expression, headshot",
+     "duration": 8,
+     "query": "tv light face",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "We'll come back to that study, because of what it found about that light.",
+   "candidates": [
+    {
+     "pixabay_id": 16163,
+     "url": "https://cdn.pixabay.com/video/2018/05/12/16163-269541522_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/05/12/16163-269541522_small.jpg",
+     "page": "https://pixabay.com/videos/id-16163/",
+     "tags": "cloud, sunset, sky, twilight, evening, sunlight, sun, cloudscape, storm, weather, timelapse, dramatic, orange, dark, dusk, moving-cloud, light-ray, nature, atmosphere, teal",
+     "duration": 32,
+     "query": "dark bedroom light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28860,
+     "url": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_small.jpg",
+     "page": "https://pixabay.com/videos/id-28860/",
+     "tags": "night, city, urban, traffic, car, headlight, taillight, bokeh, blur, chain-link fence, fence, light, road, red, yellow, white, dark, abstract, defocus, foreground, cinematic",
+     "duration": 14,
+     "query": "dark bedroom light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8451,
+     "url": "https://cdn.pixabay.com/video/2017/03/20/8451-209292190_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/20/8451-209292190_small.jpg",
+     "page": "https://pixabay.com/videos/id-8451/",
+     "tags": "sunset, sky, cloud, evening, dusk, twilight, horizon, sun, sunlight, cloudscape, dark-cloud, orange, yellow, blue, dramatic, nature, weather, atmosphere, fading-light, time-lapse",
+     "duration": 18,
+     "query": "dark bedroom light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47159,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_small.jpg",
+     "page": "https://pixabay.com/videos/id-47159/",
+     "tags": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, woman, isolation, girl, covid, flu, hygiene, protection, disease, portrait, depression, will be bored, sad, stress, sleep, insomnia, night",
+     "duration": 22,
+     "query": "woman sleeping night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22555,
+     "url": "https://cdn.pixabay.com/video/2019/04/03/22555-328624767_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/03/22555-328624767_small.jpg",
+     "page": "https://pixabay.com/videos/id-22555/",
+     "tags": "mountain, Schlern, Dolomites, night, night-sky, star, moonlight, cloud, timelapse, alpine, mountain-peak, ridge, snow, landscape, nature, twilight, astronomy, Italy, scenic, dark-sky",
+     "duration": 17,
+     "query": "woman sleeping night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 202877,
+     "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_small.jpg",
+     "page": "https://pixabay.com/videos/id-202877/",
+     "tags": "Mount Fuji, mountain, snow, cloud, night, star, sky, Japan, landscape, summit, silhouette, nature, mountain range, snowy summit, volcano, cloudscape, timelapse, scenic, starry sky, night landscape, darkness",
+     "duration": 12,
+     "query": "woman sleeping night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11186,
+     "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_small.jpg",
+     "page": "https://pixabay.com/videos/id-11186/",
+     "tags": "kerosene lantern, oil lamp, lantern, kerosene, flame, glow, illumination, vintage, antique, rustic, firewood, woodpile, warmth, darkness, close-up, still life, camping, emergency light, brown, night",
+     "duration": 11,
+     "query": "lamp bedroom night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 436,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/436-136195884_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/436-136195884_small.jpg",
+     "page": "https://pixabay.com/videos/id-436/",
+     "tags": "fire, flame, water, reflection, night, darkness, torch, firelight, ritual, ceremony, spirituality, river, lamp, floating-lamp, India, festival, worship, offering, glow, movement",
+     "duration": 5,
+     "query": "lamp bedroom night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "when the house goes quiet at night",
+   "candidates": [
+    {
+     "pixabay_id": 249590,
+     "url": "https://cdn.pixabay.com/video/2024/12/29/249590_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/29/249590_small.jpg",
+     "page": "https://pixabay.com/videos/id-249590/",
+     "tags": "night, moon, full moon, cloud, night sky, village, countryside, landscape, hill, forest, house, light, moonlight, cloud movement, time-lapse, nightscape, star, starry sky, blue, darkness, nature",
+     "duration": 40,
+     "query": "house night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 156373,
+     "url": "https://cdn.pixabay.com/video/2023/03/27/156373-812591896_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/27/156373-812591896_small.jpg",
+     "page": "https://pixabay.com/videos/id-156373/",
+     "tags": "house, stream, village, countryside, night, moon, moonlight, window, cottage, footbridge, wooden bridge, stone path, tree, reflection, water, rural landscape, nature, evening, tranquil, glowing window",
+     "duration": 6,
+     "query": "house night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207717,
+     "url": "https://cdn.pixabay.com/video/2024/04/12/207717_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/12/207717_small.jpg",
+     "page": "https://pixabay.com/videos/id-207717/",
+     "tags": "Sydney Opera House, Sydney, Australia, landmark, architecture, harbour, night, illumination, light projection, colorful, waterfront, reflection, water, cityscape, travel, tourism, exterior, evening light, harbour city, urban landmark, night view",
+     "duration": 12,
+     "query": "house night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26537,
+     "url": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_small.jpg",
+     "page": "https://pixabay.com/videos/id-26537/",
+     "tags": "live video production, live broadcast, video switcher, broadcast monitor, multiview, control room, operator, laptop, computer, monitor, keyboard, mixing console, media, event, livestream, production control, digital, heart symbol, screen, night setting",
+     "duration": 18,
+     "query": "living room night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20269,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_small.jpg",
+     "page": "https://pixabay.com/videos/id-20269/",
+     "tags": "ruins, house, burnt, burned, building, living room",
+     "duration": 13,
+     "query": "living room night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20267,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_small.jpg",
+     "page": "https://pixabay.com/videos/id-20267/",
+     "tags": "abandoned building, ruin, house, interior, room, living room, debris, rubble, decay, overgrown, vegetation, window, sunlight, dilapidated, fire damage, wood, floor, neglect, empty, soot",
+     "duration": 18,
+     "query": "living room night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 224223,
+     "url": "https://cdn.pixabay.com/video/2024/08/01/224223_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/08/01/224223_small.jpg",
+     "page": "https://pixabay.com/videos/id-224223/",
+     "tags": "city, cityscape, apartment, residential-building, high-rise, architecture, urban, night, dusk, evening, twilight, cloud, overcast, sky, window-light, illumination, timelapse, silhouette, evening-sky, real-estate",
+     "duration": 20,
+     "query": "apartment window night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33707,
+     "url": "https://cdn.pixabay.com/video/2020/03/14/33707-398277527_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/14/33707-398277527_small.jpg",
+     "page": "https://pixabay.com/videos/id-33707/",
+     "tags": "apartment, building, courtyard, residential, exterior, day-to-night, timelapse, daylight, dusk, night, sky, tree, grass, parking-lot, car, window, shadow, sunlight, blue-sky, suburban",
+     "duration": 14,
+     "query": "apartment window night",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "A TV on low may work a bit like that, giving your attention an easy story to follow",
+   "candidates": [
+    {
+     "pixabay_id": 198979,
+     "url": "https://cdn.pixabay.com/video/2024/02/02/198979-909251560_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198979-909251560_small.jpg",
+     "page": "https://pixabay.com/videos/id-198979/",
+     "tags": "buildings, skyscrapers, tv tower, city, aerial, drone, urban, sunshine, park, river, water, pudong, shanghai tv tower, pearl tower, shanghai, china",
+     "duration": 13,
+     "query": "watching tv night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 250395,
+     "url": "https://cdn.pixabay.com/video/2025/01/03/250395_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/03/250395_small.jpg",
+     "page": "https://pixabay.com/videos/id-250395/",
+     "tags": "building, castle, japanese castle, osaka castle, crescent moon, night view",
+     "duration": 24,
+     "query": "watching tv night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 169951,
+     "url": "https://cdn.pixabay.com/video/2023/07/04/169951-842348732_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/04/169951-842348732_small.jpg",
+     "page": "https://pixabay.com/videos/id-169951/",
+     "tags": "star, night sky, Milky Way, mountain, mountain range, silhouette, cloud, dusk, nightscape, timelapse, Japan, Hotaka, Chubu Sangaku National Park, alpine landscape, snow-covered, space, galaxy, astronomy, dark sky, nature, night photography",
+     "duration": 11,
+     "query": "watching tv night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61701,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_small.jpg",
+     "page": "https://pixabay.com/videos/id-61701/",
+     "tags": "woman, television, chocolate-spread, hazelnut-spread, jar, snack, blanket, couch, home, indoors, evening, dim-light, portrait, close-up, watching, relaxation, comfort-food, sweet, hand, contemplation",
+     "duration": 10,
+     "query": "woman watching tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 285973,
+     "url": "https://cdn.pixabay.com/video/2025/06/15/285973_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/15/285973_small.jpg",
+     "page": "https://pixabay.com/videos/id-285973/",
+     "tags": "crow, bird, nature, animal, wildlife, plumage, bird watching",
+     "duration": 22,
+     "query": "woman watching tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 374595,
+     "url": "https://cdn.pixabay.com/video/2026/09/05/374595_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/05/374595_small.jpg",
+     "page": "https://pixabay.com/videos/id-374595/",
+     "tags": "squirrel, nature, animal, wildlife, rodent, mammal, tree, cute, animal watching",
+     "duration": 47,
+     "query": "woman watching tv",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149475,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_small.jpg",
+     "page": "https://pixabay.com/videos/id-149475/",
+     "tags": "couple, romance, man, woman, strawberry, feeding, sofa, orange juice, smile, affection, playful, relaxation, home, indoors, breakfast, fruit, leisure, relationship, couch, happy",
+     "duration": 10,
+     "query": "man watching tv couch",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 302098,
+     "url": "https://cdn.pixabay.com/video/2025/09/06/302098_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/09/06/302098_small.jpg",
+     "page": "https://pixabay.com/videos/id-302098/",
+     "tags": "people, fisherman, fishing, sea, landscape, man, water, sunset, twilight, dusk, sky, ocean, nature, waves, seascape",
+     "duration": 28,
+     "query": "man watching tv couch",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "And if you know someone who can't sleep without the TV, send this to them.",
+   "candidates": [
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, spitz, river, mountains, water, animal, pet, friend, nature",
+     "duration": 10,
+     "query": "texting friend",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212637,
+     "url": "https://cdn.pixabay.com/video/2024/05/19/212637_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/19/212637_small.jpg",
+     "page": "https://pixabay.com/videos/id-212637/",
+     "tags": "woman, smartphone, mobile phone, texting, message, communication, technology, internet, smile, glasses, scarf, coat, touchscreen, typing, browsing, outdoor, courtyard, colonnade, lifestyle, connection",
+     "duration": 13,
+     "query": "texting friend",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 214734,
+     "url": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/31/214734_small.jpg",
+     "page": "https://pixabay.com/videos/id-214734/",
+     "tags": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+     "duration": 10,
+     "query": "texting friend",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 154835,
+     "url": "https://cdn.pixabay.com/video/2023/03/15/154835-808562582_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/15/154835-808562582_small.jpg",
+     "page": "https://pixabay.com/videos/id-154835/",
+     "tags": "woman, smartphone, phone use, smiling, communication, technology, mobile phone, touchscreen, typing, social media, online, app, portrait, blue background, white shirt, casual, digital lifestyle, joy, message, hand",
+     "duration": 12,
+     "query": "sending message phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19498,
+     "url": "https://cdn.pixabay.com/video/2018/11/23/19498-302627994_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/23/19498-302627994_small.jpg",
+     "page": "https://pixabay.com/videos/id-19498/",
+     "tags": "smartphone, mobile phone, digital communication, technology, crowd, person, walking, cafe, table, laptop, internet, social media, business, hand, touchscreen, online, connectivity, message, urban, monochrome, blur, consumer",
+     "duration": 12,
+     "query": "sending message phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 67825,
+     "url": "https://cdn.pixabay.com/video/2021/03/12/67825-523386992_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/12/67825-523386992_small.jpg",
+     "page": "https://pixabay.com/videos/id-67825/",
+     "tags": "woman, video editing, laptop, headphone, office, desk, computer, camera, camera lens, smartphone, notebook, pen, telephone, media production, postproduction, creative work, typing, screen, workplace, video editor",
+     "duration": 26,
+     "query": "woman typing phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 79338,
+     "url": "https://cdn.pixabay.com/video/2021/06/28/79338-569096056_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/28/79338-569096056_small.jpg",
+     "page": "https://pixabay.com/videos/id-79338/",
+     "tags": "smartphone, woman, hand, touchscreen, typing, mobile phone, communication, technology, device, red nail polish, blue dress, floral pattern, couch, sitting, close-up, browsing, internet, social media, leisure, second phone",
+     "duration": 15,
+     "query": "woman typing phone",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133902,
+     "url": "https://cdn.pixabay.com/video/2022/10/07/133902-758336570_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/07/133902-758336570_small.jpg",
+     "page": "https://pixabay.com/videos/id-133902/",
+     "tags": "nurse, doctor, healthcare, medical, smartphone, stethoscope, surgical-mask, glove, scrub, telemedicine, digital-health, touchscreen, typing, technology, communication, close-up, hospital, professional, woman, blue",
+     "duration": 11,
+     "query": "woman typing phone",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
