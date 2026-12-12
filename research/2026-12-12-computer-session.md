@@ -15,5 +15,5 @@
 - Per-Short "stayed to watch" for the ACT vs CUR test not pulled (14 pages) – do it at the day-7 verdict ~20 Dec.
 
 ## Meta – Business Suite content insights (last posts 10–12 Dec)
-- **Every Facebook Page Reel: 0 views** (10 Dec 16:00 = 1). The same Reels on **Instagram: 5–11 views** (tongs 11, email 8, hunger 5).
-- So "0 views on one platform" = the Facebook Page, every time, not random. Cause not established.
+- Business Suite rows 10–12 Dec: Facebook Page Reels 0 views (one = 1); Instagram 5–11 (tongs 11, email 8, hunger 5).
+- **Correction (user, checked on the Page's Reels tab):** older Facebook Reels do get real views – 201, 184 (chocolate), 144, 116, 21. Only the newest ones (paper clips/hunger 11 Dec, email 11 Dec, tongs 12 Dec, + a few others) sit at 0–2. So Facebook is not dead; recent Reels either start slowly on Facebook or something changed around 10 Dec. Re-check the 10–12 Dec Reels on ~15 Dec before deciding anything. No Page restriction check done (Business Support Home switched the browser into the Page profile instead).
