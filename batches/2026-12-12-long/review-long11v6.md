@@ -31,4 +31,38 @@ Method: 1 fps frames (480 px), 6 grid sheets at 2 s steps plus 1 fps close-ups o
 | First 30 s vs title | FIX (part of hook) | The title promises "feels like **company**", but the first 30 s never say "company" or show it. The visuals are static TV, a daylight hood man, and the question card. The promise ("two reasons…") is fine but generic. | Together with the new L1 clip, add "company" to the L2 title card or line, e.g. "WHY THE TV FEELS LIKE COMPANY" on the title_reveal. Optional VO tweak: "…two reasons – one of them is company – the catch you don't feel…" |
 | Overall bar (Psych2Go / School of Life) | FIX | The animated cards are now good and meet the new rule. The stock layer does not meet the bar: 13 of 22 stock slots are off-line or break a clip rule (CGI, Apple logo, culture clash, static noise, coffee at bedtime, candle as nightlight, horror moon, skincare ad). Many people would close the video in the first 7 s (static snow, no sleeper). | Swap the clips listed above (no card re-render needed except the sub.mp4 beat and the s3.mp4 bar label), re-assemble with gaps ≤ 0.5 s, pad audio, fix the description chapters, and re-review. |
 
-**VERDICT: FIX**
+**VERDICT: FIX** (round 1)
+
+---
+
+# Round 2 – v7 (`/home/claude/fx/C1 Mon14 1200 long11 TV-on v7.mp4`, 4:54)
+
+Scope agreed with the user: the worst 5 clips plus the small fixes. The other round-1 clip findings are **deferred**, not FIX.
+Method: 1 fps frames, grid sheets every 2 s, 1 fps close-ups of the new and changed cards, full-res crops (phone back, glasses reflection), frame diff 4 s apart, silencedetect, blackdetect, ebur128, ffprobe per stream.
+
+| Item | Result | Reason | Exact fix |
+|---|---|---|---|
+| L1 opening, 0:00–0:05 (240463) | PASS | A man's face lit green by a screen in the dark, close-up on his glasses. The reflection shows nothing readable, and there is no logo or child. It now shows "TV on in the dark at night" in place of static snow. (He is awake rather than drifting off, which is acceptable.) | – |
+| L8, 0:49–0:53 (11186 lantern) | PASS (nit) | No CGI. A glowing light on "…what it found about that light" works as a visual cue. Nit: a kerosene lantern in front of firewood reads as a cabin, not a bedroom. | Optional later: a bedside lamp glowing in a dark bedroom. |
+| L16, 1:48–1:57 (224223) | PASS | Mid-rise apartment blocks at dusk with a few lit windows. The place is neutral, nothing culture-specific, and it fits "when the house goes quiet at night". | – |
+| L23 follow.mp4, 2:38–2:49 | PASS | The new card builds in time with the voice: the TV appears, "story" dots travel to the sleeper, worry words ("that meeting / what you said / tomorrow") dim, and "an easy story to follow → less room for worries" builds word by word. The kicker "OUR READING · NOT TESTED WITH A TV" matches the caveat in the voiceover. No state holds longer than about 2 s. The first second (2:38) is a near-empty dark card, which is fine (blackdetect finds no run over 0.45 s). | – |
+| L38, 4:36–4:39 (212637) | PASS | A woman texting, with the phone back toward the camera. At full resolution the case is plain, with **no logo**, and the screen is not visible. It is a daytime outdoor colonnade, which is fine for a share ask. | – |
+| Title card, 0:06–0:13 | PASS | It now reads "Why does the TV feel like company?", which delivers the title's promise in the first 15 s. The headline builds, then the TV icon fades in (0:10), then the sleeper slides in (0:12). The longest still state is about 3 s. | – |
+| s3 card, 1:28–1:35 | PASS | Scaled bars are replaced by two down-arrows (comparison long, favorite show short) with "MOOD ↓" and no axis or numbers. They no longer imply a size of effect. They build with the voice. | – |
+| Subscribe card, 3:45–3:52 | PASS | SUBSCRIBE → SUBSCRIBED ✓ (3:46) → bell plus ripple (3:48) → "every week" underline (3:49) → bell pulse again (3:50–3:51). No state holds over 4 s. | – |
+| Static-card rule (whole video) | PASS | The frame diff 4 s apart is above 3% changed everywhere except 2:24–2:28 (a stock clip, not a card) and the end card. | – |
+| Source tags | PASS | Moved in on the re-rendered cards. Cards that were not re-rendered keep the round-1 nit (deferred). | – |
+| Stream end | PASS | Video 293.933 s vs audio 293.928 s, a 0.005 s difference. | – |
+| Pauses | PASS | Inside speech there are only 4 pauses over 0.5 s (0.51–0.57 s at 0:27.0, 1:00.6, 2:49.7, 3:58.9), and all four sit on chapter joins. Every line gap within a chapter is now ≤ 0.5 s (round 1: 41 pauses of 0.53–0.85 s). | – |
+| Loudness / black | PASS | −14.0 LUFS, peak −0.9 dB, LRA 2.1. blackdetect finds no run over 0.45 s apart from the end card. | – |
+| End card | PASS | Speech ends at about 4:45.6, then an 8.3 s silent end card. | – |
+| Chapters on frames | PASS | 0:27 / 1:00 / 2:03 / 2:49 / 3:59 match the chapter openers seen on frames (01 at ~1:01, 02 at 2:04, 03 at 2:50, answer at 4:00). | – |
+| Upload sheet chapters | FIX (text only) | `batches/2026-12-12-long/upload-mon14-tvon.md` line 8 still carries the **v6** times (0:28 / 1:04 / 2:09 / 2:59 / 4:12). Script §6 still has the estimates (0:34 / 1:15 …). Wrong chapter times break YouTube chapters for this upload. | Replace them with `0:00 Why the TV stays on · 0:27 You're not alone · 1:00 1 · It feels like company · 2:03 2 · Something to follow · 2:49 3 · The catch you don't feel · 3:59 The answer + one idea to try tonight`, in the sheet and in the pasted description. No re-render needed. |
+| Anything new broken | none found | No new typos, cut-off text, captions over card text, children, logos or readable screens. | – |
+| Deferred (out of scope, from round 1) | deferred | L3 daylight hooded man (0:14–0:19) · L9 posed smiling woman (0:54–1:01) · L13 skincare-style woman (1:20–1:27) · L20 man drinking coffee (2:06–2:13) · L26 red/blue man with eyes open (2:54–2:57) · L28 candle as "nightlight" (3:14) · L30 daylit hotel room (3:26–3:33) · L34 horror moon (3:53–3:58) · L39 stormy sea with lightning (4:32–4:35). | Next round, or a v8 if time allows. |
+
+The video itself meets the agreed scope. The only open item is the text-only chapter fix in the upload sheet and description, which must be done before upload.
+
+Condition: update the upload-sheet and description chapters (text only) before upload.
+
+VERDICT: PASS
