@@ -1,0 +1,42 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 4.32,
+  "clips_used": 1,
+  "clips_given": 2,
+  "text": "First, if this is you, you have plenty of company."
+ },
+ {
+  "line": 1,
+  "start": 4.32,
+  "end": 15.9,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "In a US poll of about fifteen hundred people, TV was the mos"
+ },
+ {
+  "line": 2,
+  "start": 15.9,
+  "end": 24.59,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "And in a study of almost forty-four thousand American women,"
+ },
+ {
+  "line": 3,
+  "start": 24.59,
+  "end": 29.43,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "We'll come back to that study, because of what it found abou"
+ },
+ {
+  "line": 4,
+  "start": 29.43,
+  "end": 37.54,
+  "clips_used": 1,
+  "clips_given": 1,
+  "text": "But first, the question almost nobody asks: if you're not re"
+ }
+]
