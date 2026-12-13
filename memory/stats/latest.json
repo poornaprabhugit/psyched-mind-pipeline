@@ -1,16 +1,46 @@
 {
- "collected_at": "2026-12-12T22:24:41.457756+00:00",
+ "collected_at": "2026-12-13T21:52:58.521916+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "14135",
+   "viewCount": "14307",
    "subscriberCount": "14",
    "hiddenSubscriberCount": false,
-   "videoCount": "74"
+   "videoCount": "76"
   }
  },
  "videos": [
+  {
+   "id": "5X7N03P5aYw",
+   "title": "Would a gray phone screen make you use it less? \u26ab",
+   "published": "2026-12-13T15:00:35Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "192",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "KLBZZRDbmjc",
+   "title": "Would you rather get a kiss now or in 3 days? \ud83d\udc8b",
+   "published": "2026-12-13T11:00:15Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "29",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "EqTxQjqgYcE",
    "title": "Psychology of People Who Stay Up Late (Even When Tired)",
@@ -19,7 +49,7 @@
    "publish_at": null,
    "duration": "PT5M17S",
    "statistics": {
-    "viewCount": "0",
+    "viewCount": "1",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -34,7 +64,7 @@
    "publish_at": null,
    "duration": "PT20S",
    "statistics": {
-    "viewCount": "22",
+    "viewCount": "23",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -94,7 +124,7 @@
    "publish_at": null,
    "duration": "PT24S",
    "statistics": {
-    "viewCount": "133",
+    "viewCount": "138",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -109,7 +139,7 @@
    "publish_at": null,
    "duration": "PT23S",
    "statistics": {
-    "viewCount": "13",
+    "viewCount": "14",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -139,7 +169,7 @@
    "publish_at": null,
    "duration": "PT4M58S",
    "statistics": {
-    "viewCount": "10",
+    "viewCount": "15",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -184,7 +214,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "91",
+    "viewCount": "93",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -199,7 +229,7 @@
    "publish_at": null,
    "duration": "PT21S",
    "statistics": {
-    "viewCount": "56",
+    "viewCount": "57",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -214,7 +244,7 @@
    "publish_at": null,
    "duration": "PT4M53S",
    "statistics": {
-    "viewCount": "5",
+    "viewCount": "6",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -351,36 +381,6 @@
    "statistics": {
     "viewCount": "572",
     "likeCount": "4",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "5X7N03P5aYw",
-   "title": "Would a gray phone screen make you use it less? \u26ab",
-   "published": "2026-12-05T10:49:26Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T15:00:00Z",
-   "duration": "PT21S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "KLBZZRDbmjc",
-   "title": "Would you rather get a kiss now or in 3 days? \ud83d\udc8b",
-   "published": "2026-12-05T10:49:23Z",
-   "privacy": "private",
-   "publish_at": "2026-12-13T11:00:00Z",
-   "duration": "PT20S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -619,7 +619,7 @@
    "publish_at": null,
    "duration": "PT20S",
    "statistics": {
-    "viewCount": "1400",
+    "viewCount": "1401",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -777,11 +777,11 @@
   },
   {
    "video": "_KKm_N_v83I",
-   "views": 1176,
-   "engagedViews": 625,
+   "views": 1177,
+   "engagedViews": 626,
    "estimatedMinutesWatched": 165,
    "averageViewDuration": 14,
-   "averageViewPercentage": 75.99,
+   "averageViewPercentage": 75.88,
    "likes": 13,
    "comments": 0,
    "shares": 0,
@@ -789,8 +789,8 @@
   },
   {
    "video": "aieURViKykw",
-   "views": 901,
-   "engagedViews": 244,
+   "views": 898,
+   "engagedViews": 243,
    "estimatedMinutesWatched": 55,
    "averageViewDuration": 9,
    "averageViewPercentage": 43.95,
@@ -813,11 +813,11 @@
   },
   {
    "video": "13Ru0DIF5jY",
-   "views": 674,
-   "engagedViews": 140,
-   "estimatedMinutesWatched": 46,
+   "views": 678,
+   "engagedViews": 142,
+   "estimatedMinutesWatched": 47,
    "averageViewDuration": 13,
-   "averageViewPercentage": 80.68,
+   "averageViewPercentage": 81.26,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -837,11 +837,11 @@
   },
   {
    "video": "s7lS7zTNwa0",
-   "views": 571,
-   "engagedViews": 132,
+   "views": 572,
+   "engagedViews": 133,
    "estimatedMinutesWatched": 41,
    "averageViewDuration": 13,
-   "averageViewPercentage": 62.99,
+   "averageViewPercentage": 62.74999999999999,
    "likes": 4,
    "comments": 0,
    "shares": 2,
@@ -861,11 +861,11 @@
   },
   {
    "video": "Y_cr0oPihaQ",
-   "views": 294,
-   "engagedViews": 39,
+   "views": 295,
+   "engagedViews": 40,
    "estimatedMinutesWatched": 19,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 105.14000000000001,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 103.38000000000001,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -885,7 +885,7 @@
   },
   {
    "video": "HRTEGWWDQ14",
-   "views": 225,
+   "views": 222,
    "engagedViews": 37,
    "estimatedMinutesWatched": 325,
    "averageViewDuration": 267,
@@ -897,11 +897,11 @@
   },
   {
    "video": "1uU2Np1L9gg",
-   "views": 162,
-   "engagedViews": 36,
+   "views": 166,
+   "engagedViews": 37,
    "estimatedMinutesWatched": 9,
    "averageViewDuration": 10,
-   "averageViewPercentage": 61.07,
+   "averageViewPercentage": 60.18,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -981,11 +981,11 @@
   },
   {
    "video": "IeWpyvOMLHo",
-   "views": 89,
-   "engagedViews": 20,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 135.22,
+   "views": 92,
+   "engagedViews": 22,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 127.73999999999998,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -993,7 +993,7 @@
   },
   {
    "video": "vGLXm48b9iw",
-   "views": 74,
+   "views": 73,
    "engagedViews": 12,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 17,
@@ -1184,6 +1184,18 @@
    "subscribersGained": 0
   },
   {
+   "video": "dLDKLGPXusk",
+   "views": 14,
+   "engagedViews": 4,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 161.85,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "7HuBvQUJOg0",
    "views": 11,
    "engagedViews": 4,
@@ -1196,12 +1208,24 @@
    "subscribersGained": 0
   },
   {
+   "video": "ZrYt_F1YwDA",
+   "views": 10,
+   "engagedViews": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 43.48,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "e0FdkCaqK6A",
-   "views": 5,
-   "engagedViews": 4,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 8.23,
+   "views": 9,
+   "engagedViews": 7,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 5.51,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -1409,7 +1433,7 @@
   },
   {
    "day": "2026-12-09",
-   "views": 177,
+   "views": 176,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 15
   },
@@ -1418,23 +1442,29 @@
    "views": 186,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 14
+  },
+  {
+   "day": "2026-12-11",
+   "views": 42,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 4
   }
  ],
  "traffic_sources": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 13159,
+   "views": 13186,
    "averageViewDuration": 16
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 550,
+   "views": 562,
    "averageViewDuration": 12
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 133,
-   "averageViewDuration": 65
+   "views": 134,
+   "averageViewDuration": 64
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -1458,8 +1488,8 @@
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 14,
-   "averageViewDuration": 47
+   "views": 16,
+   "averageViewDuration": 41
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -1468,7 +1498,7 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 3,
+   "views": 2,
    "averageViewDuration": 36
   }
  ],
@@ -1607,6 +1637,7 @@
   }
  ],
  "countries_by_video": {
+  "5X7N03P5aYw": [],
   "ndq0Qs673fo": [],
   "1uU2Np1L9gg": [
    {
