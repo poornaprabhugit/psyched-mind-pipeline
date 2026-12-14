@@ -1,0 +1,383 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "long": {
+  "id": "long12",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6"
+  ]
+ },
+ "note": "Long 12 songs/words (Fri 18 Dec 12:00) – hybrid v5, picks 14 Dec",
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "Your brain on repeat",
+   "chapter": "Your brain on repeat",
+   "lines": [
+    {
+     "text": "Repeat a word and it starts to sound strange, yet hear a song a few times and it can play in your head all day.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/09/03/4905-181288857_large.mp4",
+      "https://cdn.pixabay.com/video/2020/05/04/38116-415315967_medium.mp4"
+     ]
+    },
+    {
+     "text": "Here's why repetition does both – the songs most likely to stick, what wears out in a word, and what people say helps.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/title.mp4"
+     ]
+    },
+    {
+     "text": "So let's start with the part you can try right now: say the word \"milk\" out loud, again and again, and keep going while I talk – milk, milk, milk. After about fifteen seconds it may stop sounding like a word and start sounding like a strange noise – hold on to that feeling, because we'll explain it.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/milk.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "Almost everyone gets them",
+   "chapter": "Almost everyone gets them",
+   "lines": [
+    {
+     "text": "First, the songs – and if you thought a stuck song was just you, it isn't.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/06/27/3616-172490378_large.mp4",
+      "https://cdn.pixabay.com/video/2015/08/08/143-135737226_large.mp4"
+     ]
+    },
+    {
+     "text": "A researcher in Finland asked more than twelve thousand people online how often a song plays in their head by itself, and almost nine in ten said at least once a week.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/icons.mp4"
+     ]
+    },
+    {
+     "text": "People who played or listened to more music reported it more often – that's a survey, so it shows a link, not a cause.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/09/30/51199-463350353_medium.mp4",
+      "https://cdn.pixabay.com/video/2015/08/08/139-135737102_large.mp4"
+     ]
+    },
+    {
+     "text": "So a stuck song is normal, but why that song, and not the one you actually love?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2023/07/13/171435-845465118_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L2",
+   "subject": "1 · What makes a song sticky",
+   "chapter": "1 · What makes a song sticky",
+   "lines": [
+    {
+     "text": "Music researchers asked three thousand people to name the songs that got stuck in their heads, then compared a hundred of those songs with a hundred similar songs nobody named.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/ch1.mp4"
+     ]
+    },
+    {
+     "text": "The stuck songs were usually faster, and their shape was common, with the tune going up and then coming back down, like \"Twinkle, Twinkle, Little Star\".",
+     "clips": [
+      "repo:assets/2026-12-12-long12/arch.mp4"
+     ]
+    },
+    {
+     "text": "But they also had something unexpected – a surprising jump, or more repeated notes than a normal pop song.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/archjump.mp4"
+     ]
+    },
+    {
+     "text": "A familiar shape with one small surprise may be what makes a tune easy for your brain to replay – and the song named most often was Lady Gaga's \"Bad Romance\".",
+     "clips": [
+      "https://cdn.pixabay.com/video/2015/12/12/1670-148708866_large.mp4",
+      "repo:assets/2026-12-12-long12/badrom.mp4"
+     ]
+    },
+    {
+     "text": "But a catchy tune isn't the whole story, so what turns a catchy song into a stuck one? One team tested it with brand-new songs.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/02/29/2284-157183539_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L3",
+   "subject": "2 · New songs, on repeat",
+   "chapter": "2 · New songs, on repeat",
+   "lines": [
+    {
+     "text": "They played forty-four people the choruses of four new songs, each looped one to four times, and the next day people tried to remember short strings of numbers while each song played.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/ch2.mp4"
+     ]
+    },
+    {
+     "text": "About half said a song had come back on its own, playing in their head between the two visits.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/p52.mp4"
+     ]
+    },
+    {
+     "text": "And the most-repeated songs tended to get in the way of remembering the numbers more, though it wasn't the same for every song.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/bars.mp4"
+     ]
+    },
+    {
+     "text": "That may be your morning, with a chorus you heard a few times yesterday now playing while you try to focus.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/11/15/6395-191712337_large.mp4",
+      "https://cdn.pixabay.com/video/2020/05/12/38919-418897639_large.mp4"
+     ]
+    },
+    {
+     "text": "So for songs, repeating seems to build something, and the loop may get a little stronger.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/02/19/32615-393990034_large.mp4"
+     ]
+    },
+    {
+     "text": "But then why does repeating \"milk\" do the opposite – shouldn't the word get stronger too?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/10/25/93317-639372423_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L4",
+   "subject": "3 · Why \"milk\" falls apart",
+   "chapter": "3 · Why \"milk\" falls apart",
+   "lines": [
+    {
+     "text": "In the study behind our Short, people who said a word out loud for fifteen seconds rated it as less meaningful afterward – and writing a word over and over can make it look wrong, too.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/ch3.mp4"
+     ]
+    },
+    {
+     "text": "But what exactly wears out – the sound, the meaning, or something in between?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2018/10/21/18821-296338776_large.mp4",
+      "https://cdn.pixabay.com/video/2021/07/14/81488-575252194_large.mp4"
+     ]
+    },
+    {
+     "text": "Two researchers had people judge, again and again, whether a word like \"apple\" fits a category like \"fruit\" – and at first they got faster, but after many repeats they got a little slower.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/fruit.mp4"
+     ]
+    },
+    {
+     "text": "When the meaning stayed but the word changed, or when people only checked whether two words matched, that slowdown didn't happen.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/noslow.mp4"
+     ]
+    },
+    {
+     "text": "So the word wasn't broken, and the meaning wasn't broken – what got tired seems to be the link between them, even if only by about two hundredths of a second.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/link.mp4"
+     ]
+    },
+    {
+     "text": "That may be what you felt at the start: you could still hear \"milk\", and you still know what milk is, but the two stopped connecting so easily.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/03/09/33434-397128387_large.mp4",
+      "https://cdn.pixabay.com/video/2025/04/17/272620_large.mp4"
+     ]
+    },
+    {
+     "text": "Now hum a few notes of a song that's been stuck in your head lately, and notice how easily it plays, even though you're not trying to remember anything.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/04/26/37251-413536415_large.mp4",
+      "https://cdn.pixabay.com/video/2022/10/24/136272-764387700_large.mp4"
+     ]
+    },
+    {
+     "text": "Quick thing: if this is useful, tap subscribe – every week we take one everyday habit and check it against the research.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/sub.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L5",
+   "subject": "The answer",
+   "chapter": "The answer",
+   "lines": [
+    {
+     "text": "Back to our question: why does repeating make a song stick, but make a word fall apart? Putting these studies together, the difference may be what gets repeated, and how fast.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/answer.mp4"
+     ]
+    },
+    {
+     "text": "A song repeats over minutes and days – yesterday, this morning, in a store – and each time, your memory of the sound may get a little stronger, until your brain can play it on its own.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+      "https://cdn.pixabay.com/video/2026/02/21/335863_large.mp4"
+     ]
+    },
+    {
+     "text": "A word you repeat out loud comes two or three times a second, so the same link from sound to meaning fires again and again with no break, and it may get tired.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/05/07/116261-707327130_large.mp4"
+     ]
+    },
+    {
+     "text": "A stuck song may be mostly sound, often only a short piece, while a word only works if it points to a meaning – that part is our reading, not a measured result.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/08/30/11723-231759073_large.mp4"
+     ]
+    },
+    {
+     "text": "Same brain, same repetition – slow repeats may build a loop, and fast repeats may wear out a link.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/recap.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L6",
+   "subject": "What people say helps",
+   "chapter": "What people say helps",
+   "lines": [
+    {
+     "text": "So what helps when the loop won't stop? In a lab study – the one behind our other Short – chewing gum seemed to make a stuck song come back less often.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/gum.mp4"
+     ]
+    },
+    {
+     "text": "In two online surveys, researchers sorted over a thousand reports of what people do when a song is stuck, and a common one was playing the whole song, to finish the small piece that keeps looping.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/will.mp4"
+     ]
+    },
+    {
+     "text": "The reactions people called most popular and most effective were finding the song, or distracting themselves with other music or words.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/04/14/113877-699653928_large.mp4"
+     ]
+    },
+    {
+     "text": "That may sound odd after everything we just saw, but remember, the loop is usually a short piece – and these are people's own reports, not a lab test.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/05/01/37799-415200696_large.mp4"
+     ]
+    },
+    {
+     "text": "If you want to try it: next time a song loops in your head, play it once, all the way to the end – or chew some gum – and notice whether the loop goes quiet.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/try.mp4"
+     ]
+    },
+    {
+     "text": "And if a friend always has a song stuck in their head, send this to them.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/08/26/48255-453831896_large.mp4",
+      "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4"
+     ]
+    },
+    {
+     "text": "Your brain holds on to songs it never asked for, but it also lets go of things on purpose – and that's the next video.",
+     "clips": [
+      "repo:assets/2026-12-12-long12/end.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 0.92,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ]
+}
