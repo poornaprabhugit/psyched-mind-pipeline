@@ -1,0 +1,41 @@
+{
+ "videos": [
+  {
+   "id": "T03",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Replaying something awkward in bed may keep you awake longer.",
+     "queries": [
+      "awake bed",
+      "lying bed night",
+      "woman bed thinking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T04",
+   "lines": [
+    {
+     "n": 1,
+     "text": "people who read on a bright tablet before bed",
+     "queries": [
+      "tablet bed",
+      "reading tablet",
+      "tablet night"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "reading a paper book",
+     "queries": [
+      "reading book bed",
+      "book night lamp",
+      "woman reading bed"
+     ]
+    }
+   ]
+  }
+ ]
+}
