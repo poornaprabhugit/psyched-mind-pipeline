@@ -1,0 +1,865 @@
+{
+ "id": "G1",
+ "lines": [
+  {
+   "n": 33,
+   "text": "Putting these studies together, the difference may be what gets repeated, and how fast.",
+   "candidates": [
+    {
+     "pixabay_id": 202770,
+     "url": "https://cdn.pixabay.com/video/2024/03/03/202770-918944289_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/03/202770-918944289_small.jpg",
+     "page": "https://pixabay.com/videos/id-202770/",
+     "tags": "clock, wall clock, analog clock, time, hour, hand, hour hand, minute hand, second hand, clock face, numeral, radio controlled, time-lapse, ticking, timekeeping, circular, white, magenta, close-up, indoor",
+     "duration": 60,
+     "query": "clock ticking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7998,
+     "url": "https://cdn.pixabay.com/video/2017/02/28/7998-206146072_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/28/7998-206146072_small.jpg",
+     "page": "https://pixabay.com/videos/id-7998/",
+     "tags": "alarm clock, clock, analog clock, clock face, clock hand, second hand, hour hand, minute hand, time, timekeeping, time display, ticking, punctuality, waiting, still life, close-up, tabletop, indoors, black, white, gray, numeral, quartz clock",
+     "duration": 25,
+     "query": "clock ticking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 178664,
+     "url": "https://cdn.pixabay.com/video/2023/09/01/178664-860527292_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/01/178664-860527292_small.jpg",
+     "page": "https://pixabay.com/videos/id-178664/",
+     "tags": "clock, analog clock, time, clock face, clock hand, second hand, minute hand, hour hand, ticking, time passing, twelve o'clock, countdown, close-up, still life, minimalism, interior, tabletop, beige, black, shallow depth of field",
+     "duration": 15,
+     "query": "clock ticking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 66180,
+     "url": "https://cdn.pixabay.com/video/2021/02/24/66180-516904845_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/24/66180-516904845_small.jpg",
+     "page": "https://pixabay.com/videos/id-66180/",
+     "tags": "metronome, pendulum, rhythm, tempo, music, beat, timekeeping, mechanical, wooden, vintage, antique, musical instrument, practice, classical music, swinging, motion blur, close-up, brown, black background, allegro",
+     "duration": 30,
+     "query": "metronome",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172491,
+     "url": "https://cdn.pixabay.com/video/2023/07/20/172491-847499843_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/20/172491-847499843_small.jpg",
+     "page": "https://pixabay.com/videos/id-172491/",
+     "tags": "clock, analog clock, time, hour hand, minute hand, second hand, clock face, dial, desk clock, book, book stack, timekeeping, punctuality, schedule, education, study, still life, close-up, orange background, green",
+     "duration": 10,
+     "query": "clock second hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107900,
+     "url": "https://cdn.pixabay.com/video/2022/02/16/107900-679600381_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/16/107900-679600381_small.jpg",
+     "page": "https://pixabay.com/videos/id-107900/",
+     "tags": "wristwatch, watch, time, analog, second-hand, minute-hand, hour-hand, dial, chronograph, watch-face, metal, metal-bracelet, stainless-steel, detail, macro, close-up, light, reflection, orange, blue, timekeeping, precision, luxury",
+     "duration": 29,
+     "query": "clock second hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 84842,
+     "url": "https://cdn.pixabay.com/video/2021/08/12/84842-586995573_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/12/84842-586995573_small.jpg",
+     "page": "https://pixabay.com/videos/id-84842/",
+     "tags": "antique clock, analog clock, clock face, clock hand, second hand, time, timekeeping, close-up, macro, vintage, ornate, mechanical, dial, red, black, motion, time passing, decorative, nine, ten, shallow-depth-of-field",
+     "duration": 30,
+     "query": "clock second hand",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 68135,
+     "url": "https://cdn.pixabay.com/video/2021/03/16/68135-525363641_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/16/68135-525363641_small.jpg",
+     "page": "https://pixabay.com/videos/id-68135/",
+     "tags": "alarm clock, analog clock, time, hour hand, minute hand, second hand, morning, wake-up, bedside table, vintage, bell, clock face, numeral, houseplant, interior, warm light, close-up, still life, tabletop, timekeeping, ticking",
+     "duration": 27,
+     "query": "clock ticking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "A song repeats over minutes and days \u2013 yesterday, this morning, in a store \u2013 and each time, your memory of the sound may get a little stronger, until your brain can play it on its own.",
+   "candidates": [
+    {
+     "pixabay_id": 26967,
+     "url": "https://cdn.pixabay.com/video/2019/09/17/26967-361107936_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/17/26967-361107936_small.jpg",
+     "page": "https://pixabay.com/videos/id-26967/",
+     "tags": "radio telescope, telescope, bluesky, sky, landscape, astronomy, atmosphere, radio, scanning, space, satellite, earth, phenomenon",
+     "duration": 25,
+     "query": "radio kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26968,
+     "url": "https://cdn.pixabay.com/video/2019/09/17/26968-361107935_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/17/26968-361107935_small.jpg",
+     "page": "https://pixabay.com/videos/id-26968/",
+     "tags": "radio telescope, telescope, bluesky, sky, landscape, astronomy, atmosphere, radio, scanning, space, satellite, earth, phenomenon",
+     "duration": 26,
+     "query": "radio kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40041,
+     "url": "https://cdn.pixabay.com/video/2020/05/24/40041-424371544_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/24/40041-424371544_small.jpg",
+     "page": "https://pixabay.com/videos/id-40041/",
+     "tags": "radio telescope, radio dish, radio astronomy, observatory, astronomy, science, research, satellite, communication, technology, antenna array, Netherlands, Westerbork, landscape, countryside, forest, sky, field, barbed wire, outdoor",
+     "duration": 23,
+     "query": "radio kitchen",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 335863,
+     "url": "https://cdn.pixabay.com/video/2026/02/21/335863_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/02/21/335863_small.jpg",
+     "page": "https://pixabay.com/videos/id-335863/",
+     "tags": "sunrise, dog, woman, walking, park, forest, tree, sunlight, backlight, silhouette, pet, nature, landscape, morning, woodland, path, animal, shadow, outdoors, golden-hour, play",
+     "duration": 18,
+     "query": "woman walking morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216592,
+     "url": "https://cdn.pixabay.com/video/2024/06/13/216592_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/13/216592_small.jpg",
+     "page": "https://pixabay.com/videos/id-216592/",
+     "tags": "street-vendor, woman, handcart, conical-hat, street, urban, Vietnam, motorbike, pickup-truck, pedestrian, walking, morning, sunlight, tropical, tree, flower, labor, market, Southeast-Asia",
+     "duration": 11,
+     "query": "woman walking morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "man, walking, hiking, forest, woodland, trail, path, winter, frost, mist, fog, sunlight, sunbeam, silhouette, nature, landscape, solitude, outdoors, bare-tree, morning",
+     "duration": 14,
+     "query": "woman walking morning",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 84973,
+     "url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_small.jpg",
+     "page": "https://pixabay.com/videos/id-84973/",
+     "tags": "pedestrian, Moscow, park, sunset, evening, stroll, walking, crowd, gate, iron gate, city, urban, promenade, silhouette, backlight, golden hour, streetlamp, architecture, Russia, sunlight",
+     "duration": 10,
+     "query": "headphones walking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 284566,
+     "url": "https://cdn.pixabay.com/video/2025/06/09/284566_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/09/284566_small.jpg",
+     "page": "https://pixabay.com/videos/id-284566/",
+     "tags": "desert, dune, sand, Namibia, Africa, Namib Desert, aerial view, drone, landscape, wilderness, travel, person, walking, footprint, ridge, sunlight, shadow, arid, panorama, adventure, beige",
+     "duration": 20,
+     "query": "headphones walking",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "A word you repeat out loud comes two or three times a second, so the same link from sound to meaning fires again and again with no break, and it may get tired.",
+   "candidates": [
+    {
+     "pixabay_id": 43147,
+     "url": "https://cdn.pixabay.com/video/2020/06/26/43147-435893243_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/26/43147-435893243_small.jpg",
+     "page": "https://pixabay.com/videos/id-43147/",
+     "tags": "man, silhouette, tea, shore, chinese temple, background, traditional culture, tea culture, the buddha system, monk, lay, to chat with, meditation, fan, on sat, chinese style, abode, beautiful wallpaper, temple",
+     "duration": 27,
+     "query": "man talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43146,
+     "url": "https://cdn.pixabay.com/video/2020/06/26/43146-435893212_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/26/43146-435893212_small.jpg",
+     "page": "https://pixabay.com/videos/id-43146/",
+     "tags": "silhouette, man, lake, zen, china, temple, on sat, traditional culture, tea, tea culture, the buddha system, monk, to chat with, meditation, shake fan, abode, poetry",
+     "duration": 33,
+     "query": "man talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43771,
+     "url": "https://cdn.pixabay.com/video/2020/07/03/43771-436797309_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/03/43771-436797309_small.jpg",
+     "page": "https://pixabay.com/videos/id-43771/",
+     "tags": "man, conversation, talking, social interaction, outdoor, sports field, soccer field, goalpost, fence, standing, candid, side view, looking, casual clothing, pink shirt, navy shirt, male, body language, interpersonal, green field, greenery, documentary, daylight, discussion, serious expression",
+     "duration": 8,
+     "query": "man talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 199545,
+     "url": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/06/199545-910530517_small.jpg",
+     "page": "https://pixabay.com/videos/id-199545/",
+     "tags": "beef, beef patty, hamburger, burger, grilling, grill, electric grill, cooking, food, meat, close-up, seared, grill mark, juicy, browning, sizzling, oil droplet, protein, fast food, meal",
+     "duration": 7,
+     "query": "woman talking fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130651,
+     "url": "https://cdn.pixabay.com/video/2022/09/08/130651-747868387_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/08/130651-747868387_small.jpg",
+     "page": "https://pixabay.com/videos/id-130651/",
+     "tags": "woman, fast food, workshop, safety, convenience, lifestyle, takeaway, young, worker, work, uniform, take, service, person, people",
+     "duration": 9,
+     "query": "woman talking fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 309668,
+     "url": "https://cdn.pixabay.com/video/2025/10/13/309668_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/10/13/309668_small.jpg",
+     "page": "https://pixabay.com/videos/id-309668/",
+     "tags": "grackle, bird, windy, perched, talking, plumage, feathers, highkey",
+     "duration": 12,
+     "query": "woman talking fast",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 370570,
+     "url": "https://cdn.pixabay.com/video/2026/08/14/370570_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/14/370570_small.jpg",
+     "page": "https://pixabay.com/videos/id-370570/",
+     "tags": "man, customer service, call center, headset, microphone, bearded, operator, customer support, telephone, conversation, listening, speaking, office, close-up, communication, professional, workplace, technology, male, customer-support-agent",
+     "duration": 11,
+     "query": "speaking close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 116261,
+     "url": "https://cdn.pixabay.com/video/2022/05/07/116261-707327130_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/07/116261-707327130_small.jpg",
+     "page": "https://pixabay.com/videos/id-116261/",
+     "tags": "woman, anger, shouting, yelling, frustration, emotion, face, expression, curly-hair, sweater, turtleneck, knitwear, blue, portrait, indoor, wall, speaking, dramatic, close-up, vertical-video, movement",
+     "duration": 11,
+     "query": "speaking close up",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "A stuck song may be mostly sound, often only a short piece, while a word only works if it points to a meaning \u2013 that part is our reading, not a measured result.",
+   "candidates": [
+    {
+     "pixabay_id": 11723,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11723-231759073_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11723-231759073_small.jpg",
+     "page": "https://pixabay.com/videos/id-11723/",
+     "tags": "loudspeaker, speaker, woofer, audio, sound, music, stereo, hi-fi, speaker cone, diaphragm, audio equipment, sound system, acoustics, bass, electronics, technology, close-up, macro, texture, black, gray, home audio",
+     "duration": 30,
+     "query": "speaker music",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148746,
+     "url": "https://cdn.pixabay.com/video/2023/01/31/148746-794599341_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/31/148746-794599341_small.jpg",
+     "page": "https://pixabay.com/videos/id-148746/",
+     "tags": "turntable, vinyl record, record player, music, sound, analog, retro, vintage, tonearm, stylus, audio equipment, amplifier, speaker, hi-fi, rotation, close-up, shallow depth of field, indoor, warm light, music playback",
+     "duration": 37,
+     "query": "speaker music",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 171435,
+     "url": "https://cdn.pixabay.com/video/2023/07/13/171435-845465118_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/13/171435-845465118_small.jpg",
+     "page": "https://pixabay.com/videos/id-171435/",
+     "tags": "radio, vintage, retro, antique, tabletop radio, receiver, speaker, tuning dial, frequency scale, knob, analog, illuminated, warm light, dark background, electronics, audio, broadcasting, music, close-up, still life",
+     "duration": 10,
+     "query": "speaker music",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 93317,
+     "url": "https://cdn.pixabay.com/video/2021/10/25/93317-639372423_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/25/93317-639372423_small.jpg",
+     "page": "https://pixabay.com/videos/id-93317/",
+     "tags": "milk, pouring, glass, drinking glass, beverage, dairy, liquid, white, stream, filling, close-up, macro, black background, studio, minimalism, food, nutrition, calcium, protein, cow milk",
+     "duration": 44,
+     "query": "glass of milk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82041,
+     "url": "https://cdn.pixabay.com/video/2021/07/19/82041-577017485_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/19/82041-577017485_small.jpg",
+     "page": "https://pixabay.com/videos/id-82041/",
+     "tags": "coffee, milk, pouring, glass, beverage, drink, caffeine, brown, creamy, mixing, liquid, close-up, stream, foam, coffee-with-milk, latte, preparation, transformation, minimalism, macro",
+     "duration": 21,
+     "query": "glass of milk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 81175,
+     "url": "https://cdn.pixabay.com/video/2021/07/12/81175-575252148_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/12/81175-575252148_small.jpg",
+     "page": "https://pixabay.com/videos/id-81175/",
+     "tags": "coffee, beverage, drink, glass, spoon, stirring, swirl, creamy, cream, milk, foam, liquid, close-up, preparation, mixing, beige, tabletop, smooth, texture, refreshment, milk drink, coffee drink",
+     "duration": 36,
+     "query": "glass of milk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42701,
+     "url": "https://cdn.pixabay.com/video/2020/06/20/42701-432087143_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/20/42701-432087143_small.jpg",
+     "page": "https://pixabay.com/videos/id-42701/",
+     "tags": "architectural plan, site plan, blueprint, building design, construction, architecture, engineering, technical drawing, floor plan, building layout, urban planning, landscape plan, property development, project, document, paper, hand, pointing, finger, map, color-coded, close-up, planning, building complex",
+     "duration": 30,
+     "query": "pointing finger",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 191305,
+     "url": "https://cdn.pixabay.com/video/2023/11/29/191305-889685068_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/29/191305-889685068_small.jpg",
+     "page": "https://pixabay.com/videos/id-191305/",
+     "tags": "candlestick chart, trading, financial market, forex, investment, currency, price movement, market analysis, graph, tablet, touchscreen, stylus, finger, hand, pointing, red, green, close-up, digital device, financial data",
+     "duration": 26,
+     "query": "pointing finger",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "So what helps when the loop won't stop? In a lab study \u2013 the one behind our other Short \u2013 chewing gum seemed to make a stuck song come back less often.",
+   "candidates": [
+    {
+     "pixabay_id": 2104,
+     "url": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_small.jpg",
+     "page": "https://pixabay.com/videos/id-2104/",
+     "tags": "caterpillar, insect, butterfly, larva, milkweed, calotropis, leaf, feeding, chewing, wildlife, macro, close-up, nature, striped, yellow, black, white, tentacle, herbivore, plant",
+     "duration": 22,
+     "query": "chewing gum",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 298103,
+     "url": "https://cdn.pixabay.com/video/2025/08/18/298103_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/08/18/298103_small.jpg",
+     "page": "https://pixabay.com/videos/id-298103/",
+     "tags": "Highland cattle, cattle, cow, long-haired, horn, grazing, chewing, standing, pasture, meadow, grass, livestock, farm, agriculture, mammal, animal, brown, nature, rural, portrait, outdoor",
+     "duration": 12,
+     "query": "chewing gum",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 412,
+     "url": "https://cdn.pixabay.com/video/2015/08/12/412-136139401_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/12/412-136139401_small.jpg",
+     "page": "https://pixabay.com/videos/id-412/",
+     "tags": "elk, animal, chewing, eating, grazing, mammal, sitting, nature, brown, deer, fur",
+     "duration": 12,
+     "query": "chewing gum",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77623,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_small.jpg",
+     "page": "https://pixabay.com/videos/id-77623/",
+     "tags": "puppy, dog, golden retriever, pet, canine, animal, playing, rolling, lying, stick, chewing, grass, meadow, outdoors, nature, autumn, leaf, playful, cream-colored, fur",
+     "duration": 24,
+     "query": "woman chewing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77624,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77624-562965797_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77624-562965797_small.jpg",
+     "page": "https://pixabay.com/videos/id-77624/",
+     "tags": "bulldog, dog, pet, canine, animal, stick, branch, chewing, licking, lying, collar, outdoors, forest, woodland, camping, blanket, close-up, playful, brown, white",
+     "duration": 19,
+     "query": "woman chewing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 222133,
+     "url": "https://cdn.pixabay.com/video/2024/07/20/222133_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/20/222133_small.jpg",
+     "page": "https://pixabay.com/videos/id-222133/",
+     "tags": "moose, mammal, wildlife, animal, head, profile, antler, velvet, brown, grass, nature, herbivore, forest, outdoors, resting, close-up, portrait, lake, green, chewing",
+     "duration": 12,
+     "query": "woman chewing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 341430,
+     "url": "https://cdn.pixabay.com/video/2026/03/21/341430_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/03/21/341430_small.jpg",
+     "page": "https://pixabay.com/videos/id-341430/",
+     "tags": "koala, marsupial, wildlife, eucalyptus, gum-tree, leaf, feeding, climbing, tree-branch, arboreal, mammal, herbivore, Australia, native-animal, wild-animal, nature, forest, foliage, fluffy, canopy",
+     "duration": 11,
+     "query": "gum",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 319557,
+     "url": "https://cdn.pixabay.com/video/2025/12/03/319557_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/12/03/319557_small.jpg",
+     "page": "https://pixabay.com/videos/id-319557/",
+     "tags": "snow, snow-covered, mountain, valley, winter, tree, forest, aerial, drone, alpine, landscape, wilderness, fog, overcast, slope, ridge, creek, cold, nature, Australia, snow gum",
+     "duration": 10,
+     "query": "gum",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "The reactions people called most popular and most effective were finding the song, or distracting themselves with other music or words.",
+   "candidates": [
+    {
+     "pixabay_id": 113877,
+     "url": "https://cdn.pixabay.com/video/2022/04/14/113877-699653928_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/14/113877-699653928_small.jpg",
+     "page": "https://pixabay.com/videos/id-113877/",
+     "tags": "woman, book, reading, sofa, cushion, sunlight, relaxation, leisure, smile, outdoors, lifestyle, comfort, paperback, page-turning, sitting, calm, natural-light, brunette, white-shirt, striped-cushion, sunny-day",
+     "duration": 29,
+     "query": "reading book sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 116700,
+     "url": "https://cdn.pixabay.com/video/2022/05/11/116700-708909981_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/11/116700-708909981_small.jpg",
+     "page": "https://pixabay.com/videos/id-116700/",
+     "tags": "man, reading, book, page-turning, wine, red-wine, wineglass, candle, candle-holder, leaning-tower-of-pisa, miniature, sofa, leather-sofa, relaxation, leisure, indoor, warm-light, candlelight, reader, hand, close-up",
+     "duration": 28,
+     "query": "reading book sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 100583,
+     "url": "https://cdn.pixabay.com/video/2021/12/14/100583-658819750_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/12/14/100583-658819750_small.jpg",
+     "page": "https://pixabay.com/videos/id-100583/",
+     "tags": "paper, folded-paper, wind, flutter, sofa, leather, armchair, living-room, interior, home, book, pencil, lamp, table, reading, still-life, close-up, shallow-focus, dim-light, cinematic",
+     "duration": 19,
+     "query": "reading book sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137036,
+     "url": "https://cdn.pixabay.com/video/2022/10/29/137036-765458136_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/29/137036-765458136_small.jpg",
+     "page": "https://pixabay.com/videos/id-137036/",
+     "tags": "people, friends, hut, cabin, communication, house, ocean, sea, vancouver, waterfront, city, boat, ship, talking, sunset, sun",
+     "duration": 23,
+     "query": "friends talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, spitz, river, mountains, water, animal, pet, friend, nature",
+     "duration": 10,
+     "query": "friends talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137254,
+     "url": "https://cdn.pixabay.com/video/2022/10/31/137254-766326184_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/31/137254-766326184_small.jpg",
+     "page": "https://pixabay.com/videos/id-137254/",
+     "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+     "duration": 11,
+     "query": "friends talking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122234,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_small.jpg",
+     "page": "https://pixabay.com/videos/id-122234/",
+     "tags": "young man, man, reading, book, library, bookshelf, student, education, study, literature, knowledge, indoors, standing, concentration, casual clothing, printed book, page, reading room, learning, colorful book",
+     "duration": 7,
+     "query": "man reading",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 122229,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_small.jpg",
+     "page": "https://pixabay.com/videos/id-122229/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "man reading",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "That may sound odd after everything we just saw, but remember, the loop is usually a short piece \u2013 and these are people's own reports, not a lab test.",
+   "candidates": [
+    {
+     "pixabay_id": 37799,
+     "url": "https://cdn.pixabay.com/video/2020/05/01/37799-415200696_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/01/37799-415200696_small.jpg",
+     "page": "https://pixabay.com/videos/id-37799/",
+     "tags": "woman, person, red sweater, black trousers, black background, isolated, smile, laughter, happy, surprised, joy, expression, gesture, standing, looking up, portrait, studio, copy space, emotion, casual clothing, long hair",
+     "duration": 21,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186537,
+     "url": "https://cdn.pixabay.com/video/2023/10/26/186537-878842341_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/26/186537-878842341_small.jpg",
+     "page": "https://pixabay.com/videos/id-186537/",
+     "tags": "woman, Christmas, Santa-hat, gift, gift-box, unwrapping, surprise, smile, joy, celebration, holiday, Christmas-tree, ornament, ribbon, red, home, living-room, festive, lifestyle, excitement, Christmas-spirit",
+     "duration": 19,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50016,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_small.jpg",
+     "page": "https://pixabay.com/videos/id-50016/",
+     "tags": "gift, box, couple, man, woman, handover, surprise, smile, happiness, park, outdoors, table, tree, grass, red-shirt, black-jacket, striped-shirt, opening, meeting, romance, daylight",
+     "duration": 13,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, petal, stem, outdoor, sunlight, spring, gardening, botanical, close-up, gentle, floral",
+     "duration": 13,
+     "query": "woman shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24541,
+     "url": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_small.jpg",
+     "page": "https://pixabay.com/videos/id-24541/",
+     "tags": "beach, ocean, wave, shoreline, sand, summer, vacation, woman, man, dog, ball, play, animal, fetch, pet, sea, surf, coast, recreation, sunlight, outdoor, seascape",
+     "duration": 37,
+     "query": "woman shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, jogging, high-knees, fitness, home, living-room, indoor, exercise, sportswear, pink, energy, training, stamina, active-lifestyle, movement, window, sofa, houseplant",
+     "duration": 23,
+     "query": "woman shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 6128,
+     "url": "https://cdn.pixabay.com/video/2016/10/27/6128-189273032_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/10/27/6128-189273032_small.jpg",
+     "page": "https://pixabay.com/videos/id-6128/",
+     "tags": "hand, silhouette, beach, sunset, sea, ocean, horizon, twilight, dusk, summer, group, person, waving, raised-hand, celebration, freedom, backlight, orange, evening, shoreline",
+     "duration": 8,
+     "query": "raised eyebrows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eyelid, eyeshadow, makeup, woman, face, eyebrow, eyelash, eyeliner, mascara, beauty, cosmetics, skin, close-up, portrait, pink, purple, black hair, eye makeup, glamour, iris",
+     "duration": 6,
+     "query": "raised eyebrows",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "And if a friend always has a song stuck in their head, send this to them.",
+   "candidates": [
+    {
+     "pixabay_id": 74540,
+     "url": "https://cdn.pixabay.com/video/2021/05/19/74540-552602429_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/19/74540-552602429_small.jpg",
+     "page": "https://pixabay.com/videos/id-74540/",
+     "tags": "boy, child, friend, friendship, water, drinking, cup, sharing, smile, laughter, outdoors, nature, greenery, tree, woodland, childhood, play, happiness, red shirt, blue shirt, portrait",
+     "duration": 18,
+     "query": "friends laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 134547,
+     "url": "https://cdn.pixabay.com/video/2022/10/12/134547-759714628_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/12/134547-759714628_small.jpg",
+     "page": "https://pixabay.com/videos/id-134547/",
+     "tags": "woman, bikini, swimming-pool, resort, vacation, summer, sunglasses, sunhat, conversation, laughing, friendship, relaxation, sunbathing, swimwear, turquoise-water, blue-sky, outdoor, leisure, tropical, lifestyle, summer-vacation",
+     "duration": 6,
+     "query": "friends laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 187690,
+     "url": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_small.jpg",
+     "page": "https://pixabay.com/videos/id-187690/",
+     "tags": "child, friend, running, alley, alleyway, neighborhood, house, pathway, group, play, outdoor, residential, urban, concrete, dirt-road, bucket, tracking-shot, movement, lively, narrow",
+     "duration": 19,
+     "query": "friends laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 364199,
+     "url": "https://cdn.pixabay.com/video/2026/07/15/364199_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/15/364199_small.jpg",
+     "page": "https://pixabay.com/videos/id-364199/",
+     "tags": "restaurant, sign, group of people, company, urban area, architecture, stroll, local business, outdoor cafe, street scene, friends, outdoor seating, lunch, meeting place, urban environment, gathering, rural gathering, social interaction, daylight",
+     "duration": 10,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 31383,
+     "url": "https://cdn.pixabay.com/video/2020/01/18/31383-385863273_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/01/18/31383-385863273_small.jpg",
+     "page": "https://pixabay.com/videos/id-31383/",
+     "tags": "espresso, coffee, cafe, caffeine, shot, portafilter, grounds, java, latte, hot, aroma",
+     "duration": 33,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 214734,
+     "url": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/31/214734_small.jpg",
+     "page": "https://pixabay.com/videos/id-214734/",
+     "tags": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+     "duration": 10,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2408,
+     "url": "https://cdn.pixabay.com/video/2016/03/08/2408-158298505_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/03/08/2408-158298505_small.jpg",
+     "page": "https://pixabay.com/videos/id-2408/",
+     "tags": "africa, culture, dance, women, celebration, lifestyle, rural",
+     "duration": 10,
+     "query": "women laughing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 48255,
+     "url": "https://cdn.pixabay.com/video/2020/08/26/48255-453831896_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/26/48255-453831896_small.jpg",
+     "page": "https://pixabay.com/videos/id-48255/",
+     "tags": "woman, portrait, eyeglasses, smile, laugh, brunette, long-hair, adjusting-glasses, beauty, makeup, fashion, model, close-up, studio, pastel-background, pink, blue, hand, blue-nail-polish, looking-away",
+     "duration": 16,
+     "query": "women laughing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "That may be what you felt at the start: you could still hear \"milk\", and you still know what milk is, but the two stopped connecting so easily.",
+   "candidates": [
+    {
+     "pixabay_id": 93269,
+     "url": "https://cdn.pixabay.com/video/2021/10/25/93269-639372358_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/25/93269-639372358_small.jpg",
+     "page": "https://pixabay.com/videos/id-93269/",
+     "tags": "coffee, black-coffee, milk, pouring, cup, mug, cream, foam, swirl, beverage, hot-drink, caffeine, close-up, macro, dark-background, white-ceramic, mixing, liquid, still-life, beverage-photography, studio-shot",
+     "duration": 47,
+     "query": "pouring milk coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 82042,
+     "url": "https://cdn.pixabay.com/video/2021/07/19/82042-577017487_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/19/82042-577017487_small.jpg",
+     "page": "https://pixabay.com/videos/id-82042/",
+     "tags": "coffee, milk, pouring, glass, cup, beverage, espresso, latte, caffeine, foam, crema, hot-drink, liquid, close-up, preparation, brown, transparent, handle, stream, coffee-making, dark-background",
+     "duration": 28,
+     "query": "pouring milk coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 33434,
+     "url": "https://cdn.pixabay.com/video/2020/03/09/33434-397128387_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/09/33434-397128387_small.jpg",
+     "page": "https://pixabay.com/videos/id-33434/",
+     "tags": "latte, coffee, espresso, latte art, barista, milk, steamed milk, pouring, rosetta, coffee cup, beverage, cafe, preparation, milk foam, crema, hand, stainless steel, close-up, hot drink, coffee making",
+     "duration": 20,
+     "query": "pouring milk coffee",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181376,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_small.jpg",
+     "page": "https://pixabay.com/videos/id-181376/",
+     "tags": "boat, wooden-boat, man, fishing-boat, zille-boat, man-in-boat, paddling, lake, Hallstatt-lake, Hallstatt, Austria, Alps, mountain, forest, mountain-landscape, calm-water, reflection, shoreline, traditional-boat, alpine-lake, summer, wide-shot",
+     "duration": 15,
+     "query": "man shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "man, silhouette, guitar, guitarist, musician, playing, acoustic guitar, suspension bridge, bridge, bridge lighting, dusk, twilight, sunset, evening, urban, bokeh, colorful light, seated, solitude, outdoors",
+     "duration": 24,
+     "query": "man shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39183,
+     "url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_small.jpg",
+     "page": "https://pixabay.com/videos/id-39183/",
+     "tags": "cyclist, man, bicycle, helmet, cycling, sport, fitness, outdoor, night, darkness, portrait, profile, side view, safety, cycling jersey, athlete, road, low light, streetlight, endurance",
+     "duration": 6,
+     "query": "man shrugging",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 172811,
+     "url": "https://cdn.pixabay.com/video/2023/07/22/172811-847869846_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/22/172811-847869846_small.jpg",
+     "page": "https://pixabay.com/videos/id-172811/",
+     "tags": "milk, pouring, glass, liquid, dairy, beverage, white, nutrition, calcium, fresh, close-up, black-background, filling, stream, transparent, food, drink, healthy, studio, still-life",
+     "duration": 44,
+     "query": "milk glass",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8201,
+     "url": "https://cdn.pixabay.com/video/2017/03/06/8201-207209267_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/06/8201-207209267_small.jpg",
+     "page": "https://pixabay.com/videos/id-8201/",
+     "tags": "blue tit, songbird, garden bird, bird feeder, glass bottle, milk bottle, hanging, feeding, pecking, wildlife, garden, nature, small bird, yellow, blue, white, feather, outdoors, European bird, sunlight, close-up, green background",
+     "duration": 9,
+     "query": "milk glass",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "text": "Now hum a few notes of a song that's been stuck in your head lately, and notice how easily it plays, even though you're not trying to remember anything.",
+   "candidates": [
+    {
+     "pixabay_id": 129251,
+     "url": "https://cdn.pixabay.com/video/2022/08/27/129251-743827334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/27/129251-743827334_small.jpg",
+     "page": "https://pixabay.com/videos/id-129251/",
+     "tags": "woman, road, dubai, nature, landscape",
+     "duration": 6,
+     "query": "woman humming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63241,
+     "url": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_small.jpg",
+     "page": "https://pixabay.com/videos/id-63241/",
+     "tags": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protection, medical, quarantine, coronavirus, concept, care, protective, person, sick, happiness, young adult, protect, covid-19",
+     "duration": 21,
+     "query": "woman humming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148082,
+     "url": "https://cdn.pixabay.com/video/2023/01/26/148082-793525225_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/26/148082-793525225_small.jpg",
+     "page": "https://pixabay.com/videos/id-148082/",
+     "tags": "woman, model, arabic, abaya",
+     "duration": 13,
+     "query": "woman humming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 357054,
+     "url": "https://cdn.pixabay.com/video/2026/06/07/357054_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/06/07/357054_small.jpg",
+     "page": "https://pixabay.com/videos/id-357054/",
+     "tags": "song sparrow, sparrow, songbird, bird, wildlife, nature, perching, branch, tree, calling, singing, brown, green, plumage, birdwatching, avian, forest, outdoors, wild, small bird",
+     "duration": 13,
+     "query": "man singing quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47001,
+     "url": "https://cdn.pixabay.com/video/2020/08/12/47001-450094848_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/12/47001-450094848_small.jpg",
+     "page": "https://pixabay.com/videos/id-47001/",
+     "tags": "bird, singing, branch, tree, nature, rain",
+     "duration": 11,
+     "query": "man singing quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 37251,
+     "url": "https://cdn.pixabay.com/video/2020/04/26/37251-413536415_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/26/37251-413536415_small.jpg",
+     "page": "https://pixabay.com/videos/id-37251/",
+     "tags": "blackbird, bird, songbird, male, singing, call, perch, branch, tree, beak, orange-beak, feather, wildlife, nature, foliage, green, sunlight, close-up, woodland, birdsong",
+     "duration": 14,
+     "query": "man singing quietly",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 445,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/445-136216234_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/445-136216234_small.jpg",
+     "page": "https://pixabay.com/videos/id-445/",
+     "tags": "yoga, woman, triangle-pose, stretching, fitness, exercise, mountain, rocky-landscape, red-rock, sandstone, outdoor, balance, flexibility, wellness, sunlight, blue-sky, scenic-view, nature, activewear, overlook",
+     "duration": 14,
+     "query": "woman humming",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 263961,
+     "url": "https://cdn.pixabay.com/video/2025/03/11/263961_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/11/263961_small.jpg",
+     "page": "https://pixabay.com/videos/id-263961/",
+     "tags": "woman, quran, read, book reading, quranic verse, verses, truth, islamic, mosque, religion, muslim, forgiveness, islam, quran reading, woman reading quran",
+     "duration": 13,
+     "query": "woman humming",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+1025 clips used in earlier videos are skipped
+G1 L33: 8 candidates
+G1 L34: 8 candidates
+G1 L35: 8 candidates
+G1 L36: 8 candidates
+G1 L38: 8 candidates
+G1 L40: 8 candidates
+G1 L41: 8 candidates
+G1 L43: 8 candidates
+G1 L29: 8 candidates
+G1 L30: 8 candidates
