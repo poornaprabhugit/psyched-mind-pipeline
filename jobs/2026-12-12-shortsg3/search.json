@@ -1,0 +1,86 @@
+{
+ "videos": [
+  {
+   "id": "T05",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Write one word over and over",
+     "queries": [
+      "handwriting",
+      "writing pen paper",
+      "notebook writing"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "students copying a word by hand",
+     "queries": [
+      "student writing",
+      "woman writing",
+      "man writing desk"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "it looked wrong",
+     "queries": [
+      "confused woman",
+      "puzzled man",
+      "frowning"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "make a song stick",
+     "queries": [
+      "woman headphones",
+      "singing car",
+      "humming"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T06",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Cover your ears and hum",
+     "queries": [
+      "covering ears",
+      "hands over ears",
+      "ears closed"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "your voice",
+     "queries": [
+      "woman speaking",
+      "man talking",
+      "singing close up"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "a recording",
+     "queries": [
+      "microphone",
+      "recording voice",
+      "podcast microphone"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "listening back",
+     "queries": [
+      "woman headphones listening",
+      "man listening headphones",
+      "surprised face"
+     ]
+    }
+   ]
+  }
+ ]
+}
