@@ -1,0 +1,75 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "note": "Meta (IG/FB) versions of T02–T04: same clips, no spoken pointer, no cards; end card added by tools/meta_endcard.py",
+ "videos": [
+  {
+   "id": "t02meta",
+   "subject": "What one night with the light on does while you sleep 💡",
+   "script": "In a small lab study, a night under room light kept sleepers' hearts beating faster. Twenty young adults slept a night in dim light, then half slept a night under room light. The next morning their bodies handled insulin less well, yet they didn't feel they'd slept worse. So why do so many of us leave the TV on?",
+   "hook_text": "One night with the light on.",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2016/05/12/3190-166339081_large.mp4",
+    "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4",
+    "https://cdn.pixabay.com/video/2022/03/20/111327-691216302_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/26/233399_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/30/133115-755975156_large.mp4",
+    "https://cdn.pixabay.com/video/2020/02/27/32937-395456375_large.mp4",
+    "https://cdn.pixabay.com/video/2020/03/18/33902-399148548_medium.mp4",
+    "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_large.mp4",
+    "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_large.mp4"
+   ],
+   "settings": {
+    "voice_rate": 1.0
+   }
+  },
+  {
+   "id": "t03meta",
+   "subject": "Replaying the day in bed? What a study found 🌙",
+   "script": "Replaying something awkward in bed may keep you awake longer. In one study, people gave a stressful speech in front of judges, and those who kept going over it said they took longer to fall asleep that night. So why do so many people fall asleep to a TV instead of silence?",
+   "hook_text": "Replaying it all in bed?",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_large.mp4",
+    "https://cdn.pixabay.com/video/2022/06/20/121113-724685797_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/24/209264_large.mp4",
+    "https://cdn.pixabay.com/video/2025/05/25/281618_medium.mp4",
+    "https://cdn.pixabay.com/video/2023/07/05/170134-842720330_large.mp4",
+    "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_medium.mp4"
+   ],
+   "settings": {
+    "voice_rate": 1.0
+   }
+  },
+  {
+   "id": "t04meta",
+   "subject": "Tablet vs paper book before bed: what changed? 📖",
+   "script": "In a small sleep lab study, people who read on a bright tablet before bed took about ten minutes longer to fall asleep than with a paper book. Their sleep hormone, melatonin, was cut by about half, and the next morning they felt sleepier. So why do so many of us fall asleep to an even bigger screen?",
+   "hook_text": "Tablet vs paper book before bed",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2022/07/15/124255-730503324_large.mp4",
+    "https://cdn.pixabay.com/video/2019/04/01/22518-328624723_large.mp4",
+    "https://cdn.pixabay.com/video/2021/07/04/80108-572853450_large.mp4",
+    "https://cdn.pixabay.com/video/2023/03/06/153559-805688681_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/25/209424_medium.mp4",
+    "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_medium.mp4",
+    "https://cdn.pixabay.com/video/2016/03/03/2367-157663196_large.mp4",
+    "https://cdn.pixabay.com/video/2019/11/21/29313-374747478_large.mp4"
+   ],
+   "settings": {
+    "voice_rate": 1.0
+   }
+  }
+ ]
+}
