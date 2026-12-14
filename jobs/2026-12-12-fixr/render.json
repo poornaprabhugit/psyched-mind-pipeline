@@ -1,0 +1,135 @@
+{
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "clean_variant": true,
+ "note": "Review fix round 14 Dec: T03 (possible child + near-black clip out), T05 (whiteboard text out, line 3 shorter, voice 0.95), T06 (CGI-looking mic + cap lettering out, shorter lines, voice 0.95) + Meta versions",
+ "videos": [
+  {
+   "id": "t03",
+   "subject": "Replaying the day in bed? What a study found 🌙",
+   "script": "Replaying something awkward in bed may keep you awake longer. In one study, people gave a stressful speech in front of judges, and those who kept going over it said they took longer to fall asleep that night. So why do so many people fall asleep to a TV instead of silence? The full answer is in the video linked below.",
+   "hook_text": "Replaying it all in bed?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_large.mp4",
+    "https://cdn.pixabay.com/video/2022/06/20/121113-724685797_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/24/209264_large.mp4",
+    "https://cdn.pixabay.com/video/2025/05/25/281618_medium.mp4"
+   ],
+   "settings": {
+    "voice_rate": 1.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t03meta",
+   "subject": "Replaying the day in bed? What a study found 🌙",
+   "script": "Replaying something awkward in bed may keep you awake longer. In one study, people gave a stressful speech in front of judges, and those who kept going over it said they took longer to fall asleep that night. So why do so many people fall asleep to a TV instead of silence?",
+   "hook_text": "Replaying it all in bed?",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2021/01/06/61291-498228511_large.mp4",
+    "https://cdn.pixabay.com/video/2022/06/20/121113-724685797_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/24/209264_large.mp4",
+    "https://cdn.pixabay.com/video/2025/05/25/281618_medium.mp4"
+   ],
+   "settings": {
+    "voice_rate": 1.0
+   }
+  },
+  {
+   "id": "t05",
+   "subject": "Write a word 30 times – it can start to look wrong ✍️",
+   "script": "Write one word over and over, and around thirty times it may start to look wrong. About seven in ten students copying a word by hand stopped at least once because it looked strange – many said it was spelled right, but it looked wrong. So why does repeating break a word, but make a song stick? The full answer is in the video linked below.",
+   "hook_text": "Try it later: write one word 30 times.",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/02/19/151255-800360216_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/05/130298-746665188_large.mp4",
+    "https://cdn.pixabay.com/video/2025/02/12/257851_large.mp4"
+   ],
+   "settings": {
+    "voice_rate": 0.95
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t05meta",
+   "subject": "Write a word 30 times – it can start to look wrong ✍️",
+   "script": "Write one word over and over, and around thirty times it may start to look wrong. About seven in ten students copying a word by hand stopped at least once because it looked strange – many said it was spelled right, but it looked wrong. So why does repeating break a word, but make a song stick?",
+   "hook_text": "Try it later: write one word 30 times.",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/02/19/151255-800360216_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/05/130298-746665188_large.mp4",
+    "https://cdn.pixabay.com/video/2025/02/12/257851_large.mp4"
+   ],
+   "settings": {
+    "voice_rate": 0.95
+   }
+  },
+  {
+   "id": "t06",
+   "subject": "Why your voice sounds weird on a recording 🎙️",
+   "script": "Cover your ears and hum – that deeper sound is the voice only you hear. Part of your voice reaches you through the bones of your head, which may make it sound lower, and a recording leaves that part out. Your brain changes more than your voice – so why does a repeated word sound weird? The full answer is in the video linked below.",
+   "hook_text": "Cover your ears and hum.",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/04/30/161063-822582134_large.mp4",
+    "https://cdn.pixabay.com/video/2022/02/04/106700-673786402_large.mp4",
+    "https://cdn.pixabay.com/video/2020/07/03/43771-436797309_large.mp4",
+    "https://cdn.pixabay.com/video/2025/06/20/286879_large.mp4",
+    "https://cdn.pixabay.com/video/2022/07/10/123641-728686234_large.mp4"
+   ],
+   "settings": {
+    "voice_rate": 0.95
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t06meta",
+   "subject": "Why your voice sounds weird on a recording 🎙️",
+   "script": "Cover your ears and hum – that deeper sound is the voice only you hear. Part of your voice reaches you through the bones of your head, which may make it sound lower, and a recording leaves that part out. Your brain changes more than your voice – so why does a repeated word sound weird?",
+   "hook_text": "Cover your ears and hum.",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/04/30/161063-822582134_large.mp4",
+    "https://cdn.pixabay.com/video/2022/02/04/106700-673786402_large.mp4",
+    "https://cdn.pixabay.com/video/2020/07/03/43771-436797309_large.mp4",
+    "https://cdn.pixabay.com/video/2025/06/20/286879_large.mp4",
+    "https://cdn.pixabay.com/video/2022/07/10/123641-728686234_large.mp4"
+   ],
+   "settings": {
+    "voice_rate": 0.95
+   }
+  }
+ ]
+}

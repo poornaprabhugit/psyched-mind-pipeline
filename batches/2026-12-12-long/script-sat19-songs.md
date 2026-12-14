@@ -136,7 +136,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 
 ### 4 · Why "milk" falls apart (2:59)
 
-**L22** `2:59` In the study behind our Short, people who said a word out loud for fifteen seconds rated it as less meaningful afterward – and writing a word over and over can make it look wrong, too.
+**L22** `2:59` In a 1960 study, people who said a word out loud for fifteen seconds rated it as less meaningful afterward – and in a newer study, many people who wrote a word over and over said it started to look wrong.
 &nbsp;&nbsp;🎬 chapter_opener(3, "Why \"milk\" falls apart", then=card_live("FROM OUR SHORT", "15 seconds out loud → less meaning", src="Lambert & Jakobovits, 1960"))
 
 **L23** `3:15` But what exactly wears out – the sound, the meaning, or something in between?
@@ -182,7 +182,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 
 ### 6 · What people say helps (5:24)
 
-**L38** `5:24` So what helps when the loop won't stop? In a lab study – the one behind our other Short – chewing gum seemed to make a stuck song come back less often.  **[RE-HOOK – question]**
+**L38** `5:24` So what helps when the loop won't stop? In a lab study, chewing gum seemed to make a stuck song come back less often.  **[RE-HOOK – question]**
 &nbsp;&nbsp;🎞 "woman chewing gum" · "chewing gum pieces in hand no packaging"
 
 **L39** `5:36` In two online surveys, researchers sorted over a thousand reports of what people do when a song is stuck, and a common one was playing the whole song, to finish the small piece that keeps looping.
@@ -191,7 +191,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 **L40** `5:50` The reactions people called most popular and most effective were finding the song, or distracting themselves with other music or words.
 &nbsp;&nbsp;🎞 "man reading book on couch" · "friends talking at table"
 
-**L41** `5:58` That may sound odd after everything we just saw, but remember, the loop is usually a short piece – and these are people's own reports, not a lab test.
+**L41** `5:58` Playing the song again can sound backwards, but people said it finishes the short piece that keeps looping – and these are their own reports, not a lab test.
 &nbsp;&nbsp;🎞 "woman raising eyebrows surprised" · "person shrugging smiling"
 
 **L42** `6:09` If you want to try it: next time a song loops in your head, play it once, all the way to the end – or chew some gum – and notice whether the loop goes quiet.  **[TRY TODAY]**
@@ -227,6 +227,7 @@ Sources
 - Killingly, C., & Lacherez, P. (2023). The song that never ends. Quarterly Journal of Experimental Psychology, 76(11), 2535–2545. https://doi.org/10.1177/17470218231152368
 - Tian, X., & Huber, D. E. (2010). Testing an associative account of semantic satiation. Cognitive Psychology, 60(4), 267–290. https://doi.org/10.1016/j.cogpsych.2010.01.003
 - Williamson, V. J., Liikkanen, L. A., Jakubowski, K., & Stewart, L. (2014). Sticky tunes. PLoS ONE, 9(1), e86170. https://doi.org/10.1371/journal.pone.0086170
+- Moulin, C. J. A., et al. (2021). The the the the induction of jamais vu in the laboratory. Memory, 29(7).
 - From our Shorts: Lambert & Jakobovits (1960), https://doi.org/10.1037/h0045624 · Beaman, Powell & Rapley (2015), https://doi.org/10.1080/17470218.2015.1034142
 
 This video explains research findings. It is not medical advice.
@@ -239,3 +240,6 @@ This video explains research findings. It is not medical advice.
 
 ## 7 · Facts used
 All main facts are in memory/facts.md (Liikkanen 2012, Jakubowski 2017, Killingly & Lacherez 2023, Tian & Huber 2010, Williamson 2014 – primary sources opened 4 Dec; table in batches/2026-12-05-long/script-sat12.md §8). Changes vs the 4 Dec script: none of the numbers; wording only (flowing sentences, "may" kept on every synthesis line, "the study behind our Short" instead of "a study we covered").
+
+
+_Review fix round 14 Dec (adversarial video review): L22/L38 no longer say "our Short" (insider wording); L41 rewritten (was confusing); "Bad Romance" stock clip (blurred performer, possible real-person likeness) removed – the name card only; bar chart greys 1–3× and says only 4× was clearly different; end card trimmed to ~6 s after the last word. Moulin 2021 added to the sources for the L22 writing clause._

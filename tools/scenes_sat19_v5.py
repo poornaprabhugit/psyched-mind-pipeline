@@ -68,9 +68,9 @@ def bars4(t, T, d, im, c):
     source(d, c, KL, t); text(d, (W // 2, 170), "NEXT DAY · NUMBER MEMORY WHILE THE SONG PLAYED", 36, c.fade(GREY, ease(t / 0.6)))
     for i, h in enumerate([90, 130, 170, 230]):
         x = W // 2 - 360 + i * 240; hh = h * ease((t - 0.4 - i * 0.2) / 0.5)
-        d.rectangle((x - 60, 640 - hh, x + 60, 640), fill=c.fade(GOLD if i == 3 else DIM, 1))
+        d.rectangle((x - 60, 640 - hh, x + 60, 640), fill=c.fade(GOLD if i == 3 else (60, 60, 68), 1))
         text(d, (x, 690), f"played {i + 1}×", 38, c.fade(WHITE, ease((t - 0.3) / 0.5)), b=False)
-    text(d, (W // 2, 770), "more repeats tended to get in the way more · varied by song · pattern only", 36, c.fade(GREY, ease((t - 1.6) / 0.5)), b=False)
+    text(d, (W // 2, 770), "only 4× was clearly different · varied by song", 46, c.fade(WHITE, ease((t - 1.6) / 0.5)), b=False)
 
 
 def fruit(t, T, d, im, c):
@@ -118,14 +118,14 @@ L = {
     "ch2": (chapter_opener("02", "New songs, on repeat", card_live("STUDY · 44 PEOPLE", "4 new songs · looped 1–4×", "next day: number memory test", KL), hold=HOLD), ln(16)),
     "p52": (card_live("BETWEEN VISITS", "52%", "said a song came back on its own between visits", KL), ln(17)),
     "bars": (bars4, ln(18)),
-    "ch3": (chapter_opener("03", "Why \"milk\" falls apart", card_live("FROM OUR SHORT", "15 seconds out loud → less meaning", None, "Lambert & Jakobovits, 1960"), hold=HOLD), ln(22)),
+    "ch3": (chapter_opener("03", "Why \"milk\" falls apart", card_live("A 1960 STUDY", "15 seconds out loud → less meaning", None, "Lambert & Jakobovits, 1960"), hold=HOLD), ln(22)),
     "fruit": (fruit, ln(24)),
     "noslow": (noslow, ln(25)),
     "link": (link, ln(28)),
     "sub": (subscribe_short, ln(31)),
     "answer": (card_live("THE ANSWER", "Song repeated → sticks · Word repeated → falls apart"), ln(32, 33)),
     "recap": (recap, ln(37)),
-    "gum": (card_live("FROM OUR OTHER SHORT · LAB STUDY", "Chewing gum", "a stuck song came back less often", "Beaman, Powell & Rapley, 2015"), ln(38)),
+    "gum": (card_live("LAB STUDY", "Chewing gum", "a stuck song came back less often", "Beaman, Powell & Rapley, 2015"), ln(38)),
     "will": (card_live("2 SURVEYS · 1,046 REPORTS", "Play the whole song", "to finish the piece that loops", "Williamson et al., 2014"), ln(39)),
     "end": (card_live(None, "Thanks for watching"), ln(44)),
     "try": (card_live("TRY TODAY", "Song stuck? Play it once – to the end.", "or chew gum · then notice"), ln(42)),

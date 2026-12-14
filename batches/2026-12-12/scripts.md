@@ -135,14 +135,14 @@ Full video: Why Sleeping With the TV On Feels Like Company.
 ## T05 · Fri 18 Dec 16:00 · linked: Fri long (songs/words) · filter a + b · predicted high
 **Title:** Write a word 30 times – it can start to look wrong ✍️
 **Hook card:** Try it later: write one word 30 times.
-**Script (68 words ≈ 25 s):**
-Write one word over and over, and around thirty times it may start to look wrong. About seven in ten students copying a word by hand stopped at least once because it looked strange – many said they knew it was spelled right, but it looked wrong. So why does repeating break a word, but make a song stick? The full answer is in the video linked below.
+**Script (66 words ≈ 24 s):**
+Write one word over and over, and around thirty times it may start to look wrong. About seven in ten students copying a word by hand stopped at least once because it looked strange – many said it was spelled right, but it looked wrong. So why does repeating break a word, but make a song stick? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
 | 1 | Write one word over and over, and around thirty times it may start to look wrong. | hand writing word over and over notebook · close up pen writing on paper · student handwriting lines |
 | 2 | About seven in ten students copying a word by hand stopped at least once because it looked strange – | young adult writing in notebook at library · woman stops writing looks confused |
-| 3 | many said they knew it was spelled right, but it looked wrong. | close up handwritten words on paper · man staring at paper puzzled |
+| 3 | many said it was spelled right, but it looked wrong. | close up handwritten words on paper · man staring at paper puzzled |
 | 4 | So why does repeating break a word, but make a song stick? | woman humming with earbuds · man singing along while driving |
 | 5 | The full answer is in the video linked below. | headphones on desk · woman humming washing dishes |
 
@@ -157,15 +157,15 @@ _Follow-up of the "say one word" breakout with its own study (playbook §4 – n
 ## T06 · Sat 19 Dec 16:00 · linked: Fri long (songs/words) · filter a + b · predicted high
 **Title:** Why your voice sounds weird on a recording 🎙️
 **Hook card:** Hum with your ears covered.
-**Script (69 words ≈ 25 s):**
-Cover your ears and hum – that deeper sound is the voice only you hear. Part of your voice reaches you through the bones of your head, which may make it sound lower to you, and a recording leaves that part out. Your voice isn't the only sound your brain changes – so why does a repeated word sound weird? The full answer is in the video linked below.
+**Script (65 words ≈ 24 s):**
+Cover your ears and hum – that deeper sound is the voice only you hear. Part of your voice reaches you through the bones of your head, which may make it sound lower, and a recording leaves that part out. Your brain changes more than your voice – so why does a repeated word sound weird? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
 | 1 | Cover your ears and hum – that deeper sound is the voice only you hear. | woman covering ears with hands eyes closed · man hands over ears humming |
 | 2 | Part of your voice reaches you through the bones of your head, | woman speaking close up side profile · man talking face close up |
-| 3 | which may make it sound lower to you, and a recording leaves that part out. | woman listening to recording on headphones surprised · man speaking into microphone |
-| 4 | Your voice isn't the only sound your brain changes – so why does a repeated word sound weird? | woman repeating word to herself · confused man talking to himself |
+| 3 | which may make it sound lower, and a recording leaves that part out. | woman listening to recording on headphones surprised · man speaking into microphone |
+| 4 | Your brain changes more than your voice – so why does a repeated word sound weird? | woman repeating word to herself · confused man talking to himself |
 | 5 | The full answer is in the video linked below. | headphones on table · microphone in studio |
 
 **First clip:** a person pressing hands over both ears with eyes closed (literal action); 🎬 small code-drawn diagram on line 2 (head outline: sound through air + through bone, two paths) – motion-kit, 3 s.

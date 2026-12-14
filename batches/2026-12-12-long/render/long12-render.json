@@ -13,7 +13,7 @@
    "L6"
   ]
  },
- "note": "Long 12 songs/words (Fri 18 Dec 12:00) – hybrid v5, picks 14 Dec",
+ "note": "Long 12 songs/words (Fri 18 Dec 12:00) – hybrid v5, picks 14 Dec · v2 (review fix 14 Dec): L22/L38/L41 text, Bad Romance performer + headphones-with-TV + screaming clips removed, scenes ch3/gum/bars updated",
  "videos": [
   {
    "id": "L0",
@@ -121,14 +121,13 @@
     {
      "text": "A familiar shape with one small surprise may be what makes a tune easy for your brain to replay – and the song named most often was Lady Gaga's \"Bad Romance\".",
      "clips": [
-      "https://cdn.pixabay.com/video/2015/12/12/1670-148708866_large.mp4",
       "repo:assets/2026-12-12-long12/badrom.mp4"
      ]
     },
     {
      "text": "But a catchy tune isn't the whole story, so what turns a catchy song into a stuck one? One team tested it with brand-new songs.",
      "clips": [
-      "https://cdn.pixabay.com/video/2016/02/29/2284-157183539_large.mp4"
+      "https://cdn.pixabay.com/video/2015/12/11/1651-148614472_medium.mp4"
      ]
     }
    ],
@@ -205,7 +204,7 @@
    "chapter": "3 · Why \"milk\" falls apart",
    "lines": [
     {
-     "text": "In the study behind our Short, people who said a word out loud for fifteen seconds rated it as less meaningful afterward – and writing a word over and over can make it look wrong, too.",
+     "text": "In a 1960 study, people who said a word out loud for fifteen seconds rated it as less meaningful afterward – and in a newer study, many people who wrote a word over and over said it started to look wrong.",
      "clips": [
       "repo:assets/2026-12-12-long12/ch3.mp4"
      ]
@@ -288,7 +287,7 @@
     {
      "text": "A word you repeat out loud comes two or three times a second, so the same link from sound to meaning fires again and again with no break, and it may get tired.",
      "clips": [
-      "https://cdn.pixabay.com/video/2022/05/07/116261-707327130_large.mp4"
+      "https://cdn.pixabay.com/video/2020/07/03/43771-436797309_large.mp4"
      ]
     },
     {
@@ -322,7 +321,7 @@
    "chapter": "What people say helps",
    "lines": [
     {
-     "text": "So what helps when the loop won't stop? In a lab study – the one behind our other Short – chewing gum seemed to make a stuck song come back less often.",
+     "text": "So what helps when the loop won't stop? In a lab study, chewing gum seemed to make a stuck song come back less often.",
      "clips": [
       "repo:assets/2026-12-12-long12/gum.mp4"
      ]
@@ -340,7 +339,7 @@
      ]
     },
     {
-     "text": "That may sound odd after everything we just saw, but remember, the loop is usually a short piece – and these are people's own reports, not a lab test.",
+     "text": "Playing the song again can sound backwards, but people said it finishes the short piece that keeps looping – and these are their own reports, not a lab test.",
      "clips": [
       "https://cdn.pixabay.com/video/2020/05/01/37799-415200696_large.mp4"
      ]
