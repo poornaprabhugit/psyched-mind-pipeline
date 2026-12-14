@@ -1,0 +1,100 @@
+{
+ "videos": [
+  {
+   "id": "G1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Putting these studies together, the difference may be what gets repeated, and how fast.",
+     "queries": [
+      "clock ticking",
+      "metronome",
+      "clock second hand"
+     ]
+    },
+    {
+     "n": 34,
+     "text": "A song repeats over minutes and days \u2013 yesterday, this morning, in a store \u2013 and each time, your memory of the sound may get a little stronger, until your brain can play it on its own.",
+     "queries": [
+      "radio kitchen",
+      "woman walking morning",
+      "headphones walking"
+     ]
+    },
+    {
+     "n": 35,
+     "text": "A word you repeat out loud comes two or three times a second, so the same link from sound to meaning fires again and again with no break, and it may get tired.",
+     "queries": [
+      "man talking",
+      "woman talking fast",
+      "speaking close up"
+     ]
+    },
+    {
+     "n": 36,
+     "text": "A stuck song may be mostly sound, often only a short piece, while a word only works if it points to a meaning \u2013 that part is our reading, not a measured result.",
+     "queries": [
+      "speaker music",
+      "glass of milk",
+      "pointing finger"
+     ]
+    },
+    {
+     "n": 38,
+     "text": "So what helps when the loop won't stop? In a lab study \u2013 the one behind our other Short \u2013 chewing gum seemed to make a stuck song come back less often.",
+     "queries": [
+      "chewing gum",
+      "woman chewing",
+      "gum"
+     ]
+    },
+    {
+     "n": 40,
+     "text": "The reactions people called most popular and most effective were finding the song, or distracting themselves with other music or words.",
+     "queries": [
+      "reading book sofa",
+      "friends talking",
+      "man reading"
+     ]
+    },
+    {
+     "n": 41,
+     "text": "That may sound odd after everything we just saw, but remember, the loop is usually a short piece \u2013 and these are people's own reports, not a lab test.",
+     "queries": [
+      "surprised woman",
+      "woman shrugging",
+      "raised eyebrows"
+     ]
+    },
+    {
+     "n": 43,
+     "text": "And if a friend always has a song stuck in their head, send this to them.",
+     "queries": [
+      "friends laughing",
+      "friends cafe",
+      "women laughing"
+     ]
+    },
+    {
+     "n": 29,
+     "text": "That may be what you felt at the start: you could still hear \"milk\", and you still know what milk is, but the two stopped connecting so easily.",
+     "queries": [
+      "pouring milk coffee",
+      "man shrugging",
+      "milk glass"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "Now hum a few notes of a song that's been stuck in your head lately, and notice how easily it plays, even though you're not trying to remember anything.",
+     "queries": [
+      "woman humming",
+      "humming",
+      "man singing quietly"
+     ]
+    }
+   ]
+  }
+ ]
+}
