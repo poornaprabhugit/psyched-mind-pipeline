@@ -1,0 +1,349 @@
+{
+ "id": "T05",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Write one word over and over",
+   "candidates": [
+    {
+     "pixabay_id": 33237,
+     "url": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_small.jpg",
+     "page": "https://pixabay.com/videos/id-33237/",
+     "tags": "antique-map, old-map, cartography, geography, historical, vintage, parchment, paper, coastline, boundary, route, line, inscription, handwriting, sepia, brown, close-up, detail, mapmaking, exploration, navigation, camera-pan, map-texture",
+     "duration": 12,
+     "query": "handwriting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 136269,
+     "url": "https://cdn.pixabay.com/video/2022/10/24/136269-764387693_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/24/136269-764387693_small.jpg",
+     "page": "https://pixabay.com/videos/id-136269/",
+     "tags": "whiteboard, hand, writing, marker, red-marker, handwriting, marketing, branding, brand-strategy, brand-identity, brand-voice, personality, character, expressive, planning, brainstorming, business, communication, diagram, close-up, office",
+     "duration": 22,
+     "query": "handwriting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 136279,
+     "url": "https://cdn.pixabay.com/video/2022/10/24/136279-764387723_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/24/136279-764387723_small.jpg",
+     "page": "https://pixabay.com/videos/id-136279/",
+     "tags": "whiteboard, marker, handwriting, hand, writing, planning, brainstorming, business, strategy, diagram, note, presentation, idea, workflow, close-up, red, office, organization, project, communication, concept",
+     "duration": 8,
+     "query": "handwriting",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131992,
+     "url": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_small.jpg",
+     "page": "https://pixabay.com/videos/id-131992/",
+     "tags": "ballpoint pen, pen, writing, ink, paper, blank paper, stationery, office, study, education, desk, close-up, shallow depth of field, focus, black, blue, white, horizontal, still life, schoolwork, work tool",
+     "duration": 9,
+     "query": "writing pen paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 87050,
+     "url": "https://cdn.pixabay.com/video/2021/08/31/87050-601076258_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/31/87050-601076258_small.jpg",
+     "page": "https://pixabay.com/videos/id-87050/",
+     "tags": "dip pen, pen nib, ink, handwriting, writing, paper, calligraphy, letter, hand, close-up, vintage, document, script, stationery, black ink, penmanship, correspondence, writer, warm light, writing instrument",
+     "duration": 18,
+     "query": "writing pen paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 151255,
+     "url": "https://cdn.pixabay.com/video/2023/02/19/151255-800360216_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/19/151255-800360216_small.jpg",
+     "page": "https://pixabay.com/videos/id-151255/",
+     "tags": "writing, handwriting, hand, pen, notebook, journal, paper, cursive, lettering, note, calligraphy, close-up, stationery, write, text, ink, page, note-taking, green pen, dotted paper",
+     "duration": 21,
+     "query": "writing pen paper",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "laptop, keyboard, typing, hand, computer, technology, work, office, internet, writing, data-entry, close-up, notebook computer, silver, black, screen, input, productivity, digital, key press",
+     "duration": 18,
+     "query": "notebook writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 87593,
+     "url": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_small.jpg",
+     "page": "https://pixabay.com/videos/id-87593/",
+     "tags": "office, meeting, colleague, teamwork, collaboration, laptop, computer, document, paper, discussion, business, project, planning, work, professional, team, writing, reading, indoors, brick-wall",
+     "duration": 32,
+     "query": "notebook writing",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "students copying a word by hand",
+   "candidates": [
+    {
+     "pixabay_id": 140808,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140808-776043763_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140808-776043763_small.jpg",
+     "page": "https://pixabay.com/videos/id-140808/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "student writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 140806,
+     "url": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/28/140806-776043756_small.jpg",
+     "page": "https://pixabay.com/videos/id-140806/",
+     "tags": "student, read, book, study, write, library",
+     "duration": 16,
+     "query": "student writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 159030,
+     "url": "https://cdn.pixabay.com/video/2023/04/15/159030-818026301_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/15/159030-818026301_small.jpg",
+     "page": "https://pixabay.com/videos/id-159030/",
+     "tags": "student, study, teamwork, collaboration, laptop, typing, keyboard, writing, pen, paper, notebook, book, document, research, education, university, desk, hand, computer, note-taking",
+     "duration": 31,
+     "query": "student writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130209,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_small.jpg",
+     "page": "https://pixabay.com/videos/id-130209/",
+     "tags": "woman, tablet, stylus, writing, note-taking, drawing, touchscreen, digital, technology, hand, sitting, creativity, productivity, work, indoor, shirt, close-up, mobile-device, electronic-pen, concentration",
+     "duration": 15,
+     "query": "woman writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130210,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_small.jpg",
+     "page": "https://pixabay.com/videos/id-130210/",
+     "tags": "woman, tablet, stylus, writing, digital note-taking, thinking, concentration, sitting, technology, touchscreen, office, work, business, creativity, learning, professional, window, urban, daylight, lifestyle",
+     "duration": 17,
+     "query": "woman writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106705,
+     "url": "https://cdn.pixabay.com/video/2022/02/04/106705-673786412_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/04/106705-673786412_small.jpg",
+     "page": "https://pixabay.com/videos/id-106705/",
+     "tags": "school, classroom, child, teacher, student, lesson, education, learning, elementary-school, writing, drawing, pencil, paper, desk, school-supply, concentration, supervision, group, indoor, globe, colorful, classwork, woman, color",
+     "duration": 21,
+     "query": "woman writing",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 128876,
+     "url": "https://cdn.pixabay.com/video/2022/08/23/128876-742397543_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/23/128876-742397543_small.jpg",
+     "page": "https://pixabay.com/videos/id-128876/",
+     "tags": "man, student, library, reading, book, writing, study, learning, education, notebook, bookshelf, desk, desk lamp, book stack, concentration, research, literature, page-turning, indoor, knowledge",
+     "duration": 13,
+     "query": "man writing desk",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 45303,
+     "url": "https://cdn.pixabay.com/video/2020/07/22/45303-443040968_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/22/45303-443040968_small.jpg",
+     "page": "https://pixabay.com/videos/id-45303/",
+     "tags": "Pakistan, police, officer, man, meeting, interview, office, desk, paperwork, document, uniform, flag, conversation, consultation, law-enforcement, government, administration, writing, indoor, seated",
+     "duration": 9,
+     "query": "man writing desk",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "it looked wrong",
+   "candidates": [
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, petal, stem, outdoor, sunlight, spring, gardening, botanical, close-up, gentle, floral",
+     "duration": 13,
+     "query": "confused woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24541,
+     "url": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_small.jpg",
+     "page": "https://pixabay.com/videos/id-24541/",
+     "tags": "beach, ocean, wave, shoreline, sand, summer, vacation, woman, man, dog, ball, play, animal, fetch, pet, sea, surf, coast, recreation, sunlight, outdoor, seascape",
+     "duration": 37,
+     "query": "confused woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, jogging, high-knees, fitness, home, living-room, indoor, exercise, sportswear, pink, energy, training, stamina, active-lifestyle, movement, window, sofa, houseplant",
+     "duration": 23,
+     "query": "confused woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181376,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_small.jpg",
+     "page": "https://pixabay.com/videos/id-181376/",
+     "tags": "boat, wooden-boat, man, fishing-boat, zille-boat, man-in-boat, paddling, lake, Hallstatt-lake, Hallstatt, Austria, Alps, mountain, forest, mountain-landscape, calm-water, reflection, shoreline, traditional-boat, alpine-lake, summer, wide-shot",
+     "duration": 15,
+     "query": "puzzled man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "man, walking, hiking, forest, woodland, trail, path, winter, frost, mist, fog, sunlight, sunbeam, silhouette, nature, landscape, solitude, outdoors, bare-tree, morning",
+     "duration": 14,
+     "query": "puzzled man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 46637,
+     "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_small.jpg",
+     "page": "https://pixabay.com/videos/id-46637/",
+     "tags": "man, silhouette, guitar, guitarist, musician, playing, acoustic guitar, suspension bridge, bridge, bridge lighting, dusk, twilight, sunset, evening, urban, bokeh, colorful light, seated, solitude, outdoors",
+     "duration": 24,
+     "query": "puzzled man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129251,
+     "url": "https://cdn.pixabay.com/video/2022/08/27/129251-743827334_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/27/129251-743827334_small.jpg",
+     "page": "https://pixabay.com/videos/id-129251/",
+     "tags": "woman, road, dubai, nature, landscape",
+     "duration": 6,
+     "query": "confused woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 445,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/445-136216234_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/445-136216234_small.jpg",
+     "page": "https://pixabay.com/videos/id-445/",
+     "tags": "yoga, woman, triangle-pose, stretching, fitness, exercise, mountain, rocky-landscape, red-rock, sandstone, outdoor, balance, flexibility, wellness, sunlight, blue-sky, scenic-view, nature, activewear, overlook",
+     "duration": 14,
+     "query": "confused woman",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "make a song stick",
+   "candidates": [
+    {
+     "pixabay_id": 264389,
+     "url": "https://cdn.pixabay.com/video/2025/03/13/264389_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/13/264389_small.jpg",
+     "page": "https://pixabay.com/videos/id-264389/",
+     "tags": "woman, dancer, dancing, headphone, sunglasses, costume, silver, metallic, sequin, glove, necklace, futuristic, performance, music, nightlife, studio, black-background, fashion, movement, disco",
+     "duration": 25,
+     "query": "woman headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 67823,
+     "url": "https://cdn.pixabay.com/video/2021/03/12/67823-523387001_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/12/67823-523387001_small.jpg",
+     "page": "https://pixabay.com/videos/id-67823/",
+     "tags": "woman, video editing, video editor, laptop, headphone, camera, camera lens, clapperboard, film production, desk, overhead view, workspace, post-production, digital video, office, notebook, smartphone, landline phone, pen, creative work",
+     "duration": 25,
+     "query": "woman headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 67825,
+     "url": "https://cdn.pixabay.com/video/2021/03/12/67825-523386992_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/12/67825-523386992_small.jpg",
+     "page": "https://pixabay.com/videos/id-67825/",
+     "tags": "woman, video editing, laptop, headphone, office, desk, computer, camera, camera lens, smartphone, notebook, pen, telephone, media production, postproduction, creative work, typing, screen, workplace, video editor",
+     "duration": 26,
+     "query": "woman headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 357054,
+     "url": "https://cdn.pixabay.com/video/2026/06/07/357054_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/06/07/357054_small.jpg",
+     "page": "https://pixabay.com/videos/id-357054/",
+     "tags": "song sparrow, sparrow, songbird, bird, wildlife, nature, perching, branch, tree, calling, singing, brown, green, plumage, birdwatching, avian, forest, outdoors, wild, small bird",
+     "duration": 13,
+     "query": "singing car",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 28544,
+     "url": "https://cdn.pixabay.com/video/2019/10/31/28544-370332703_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/31/28544-370332703_small.jpg",
+     "page": "https://pixabay.com/videos/id-28544/",
+     "tags": "vintage-car, speedster, roadster, sports-car, classic-car, silver, convertible, open-top, rear-engine, engine-bay, open-hood, automobile, wheel, tire, windshield, cockpit, headlight, walkaround, industrial-yard, sunlight",
+     "duration": 50,
+     "query": "singing car",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47001,
+     "url": "https://cdn.pixabay.com/video/2020/08/12/47001-450094848_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/12/47001-450094848_small.jpg",
+     "page": "https://pixabay.com/videos/id-47001/",
+     "tags": "bird, singing, branch, tree, nature, rain",
+     "duration": 11,
+     "query": "singing car",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 257851,
+     "url": "https://cdn.pixabay.com/video/2025/02/12/257851_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/02/12/257851_small.jpg",
+     "page": "https://pixabay.com/videos/id-257851/",
+     "tags": "woman, headphone, smartphone, music, listening, singing, swaying, smile, joy, relaxation, lifestyle, studio, pink-background, purple-clothing, red-hair, inflatable-chair, vertical-video, music-streaming, casual-style, entertainment",
+     "duration": 18,
+     "query": "woman headphones",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 161063,
+     "url": "https://cdn.pixabay.com/video/2023/04/30/161063-822582134_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/30/161063-822582134_small.jpg",
+     "page": "https://pixabay.com/videos/id-161063/",
+     "tags": "woman, headphone, earphone, music, listening, relaxation, park, tree, sitting, nature, outdoor, calm, eyes-closed, curly-hair, casual-clothing, wicker-basket, picnic, leisure, meditation, green, sunlight, wellness",
+     "duration": 10,
+     "query": "woman headphones",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
