@@ -1,0 +1,91 @@
+{
+ "id": "T03",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Replaying something awkward in bed may keep you awake longer.",
+   "candidates": [
+    {
+     "pixabay_id": 6970,
+     "url": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/01/6970-197914397_small.jpg",
+     "page": "https://pixabay.com/videos/id-6970/",
+     "tags": "lion, hagenbeck, yawning, big cat, to sunbathe, panthera leo, rock, majestic, zoo, awake",
+     "duration": 21,
+     "query": "awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 161178,
+     "url": "https://cdn.pixabay.com/video/2023/05/01/161178-822846940_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/01/161178-822846940_small.jpg",
+     "page": "https://pixabay.com/videos/id-161178/",
+     "tags": "Doronicum orientale, leopard's bane, yellow flower, flower, blooming, garden, flora, nature, yellow, daisy-like flower, close-up, shallow depth of field, bokeh, spring, sunlight, petal, pollen, ornamental plant, green background, flowering plant, flower bed",
+     "duration": 40,
+     "query": "awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149481,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149481-796105914_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149481-796105914_small.jpg",
+     "page": "https://pixabay.com/videos/id-149481/",
+     "tags": "couple, romance, man, woman, strawberry, feeding, bed, breakfast in bed, champagne, dessert, cake, fruit, wineglass, playful, intimacy, relaxation, celebration, brunch, love, cuddle, interior, bright, romantic date",
+     "duration": 10,
+     "query": "awake bed",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 111252,
+     "url": "https://cdn.pixabay.com/video/2022/03/19/111252-690770644_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/19/111252-690770644_small.jpg",
+     "page": "https://pixabay.com/videos/id-111252/",
+     "tags": "dog, pet, dog bed, resting, waking, stretching, lying, panting, playful, indoor, home, companion, animal, small dog, white, black, pink, colorful, collar, tongue, relaxing",
+     "duration": 23,
+     "query": "lying bed night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 15305,
+     "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_small.jpg",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "tags": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+     "duration": 15,
+     "query": "lying bed night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 179207,
+     "url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_small.jpg",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "tags": "cow, cattle, pasture, meadow, grass, lying, resting, herd, farm animal, brown-and-white, dairy cow, forest, mountain, countryside, rural, livestock, nature, landscape, outdoors, calm",
+     "duration": 14,
+     "query": "lying bed night",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130210,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130210-748134185_small.jpg",
+     "page": "https://pixabay.com/videos/id-130210/",
+     "tags": "woman, tablet, stylus, writing, digital note-taking, thinking, concentration, sitting, technology, touchscreen, office, work, business, creativity, learning, professional, window, urban, daylight, lifestyle",
+     "duration": 17,
+     "query": "woman bed thinking",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 245204,
+     "url": "https://cdn.pixabay.com/video/2024/12/06/245204_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/06/245204_small.jpg",
+     "page": "https://pixabay.com/videos/id-245204/",
+     "tags": "pregnancy, pregnant woman, maternity, mother-to-be, belly, unborn baby, motherhood, gentle touch, caress, bedroom, bed, underwear, intimacy, tenderness, care, anticipation, calm, natural light, close-up, family",
+     "duration": 7,
+     "query": "woman bed thinking",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
