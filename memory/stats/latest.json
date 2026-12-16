@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-16T02:27:16.375827+00:00",
+ "collected_at": "2026-12-16T07:34:30.670407+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "14757",
+   "viewCount": "14766",
    "subscriberCount": "14",
    "hiddenSubscriberCount": false,
    "videoCount": "79"
@@ -124,7 +124,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "187",
+    "viewCount": "190",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -304,7 +304,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "96",
+    "viewCount": "97",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1453,7 +1453,7 @@
  "traffic_sources": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 13554,
+   "views": 13553,
    "averageViewDuration": 16
   },
   {
@@ -1463,7 +1463,7 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 134,
+   "views": 135,
    "averageViewDuration": 64
   },
   {
