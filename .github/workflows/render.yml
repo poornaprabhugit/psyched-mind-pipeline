@@ -60,12 +60,17 @@ jobs:
           mkdir -p out
           cp mpt_api.log "out/${{ matrix.id }}_api.log" || true
           find mpt/storage/tasks -name "*.log" -exec cp {} out/ \; 2>/dev/null || true
-      - uses: actions/upload-artifact@v4
+      # 18 Dec 2026: artifact storage quota was hit (renders lost at upload) → each render job pushes its
+      # output to its own branch results/<batch>-part-<id>; the collect job merges them. No artifacts.
+      - name: Publish this video to a part branch
         if: always()
-        with:
-          name: video-${{ matrix.id }}
-          path: out/
-          retention-days: 7
+        run: |
+          b="results/${{ needs.plan.outputs.batch }}-part-${{ matrix.id }}"
+          mkdir -p out && cd out
+          git init -q -b "$b"
+          git config user.name "pipeline-bot"; git config user.email "pipeline@users.noreply.github.com"
+          git add -A && git commit -qm "part ${{ matrix.id }}" || exit 0
+          for i in 1 2 3; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$b" && break; sleep 10; done
 
   collect:
     needs: [plan, render]
@@ -75,10 +80,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: repo
-      - uses: actions/download-artifact@v4
-        with:
-          path: out
-          merge-multiple: true
+      - name: Gather the part branches
+        run: |
+          mkdir -p out
+          for id in $(echo '${{ needs.plan.outputs.ids }}' | python3 -c "import json,sys;print(' '.join(json.load(sys.stdin)))"); do
+            b="results/${{ needs.plan.outputs.batch }}-part-$id"
+            if git clone -q --depth 1 -b "$b" "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "part_$id" 2>/dev/null; then
+              rm -rf "part_$id/.git"; cp -r "part_$id"/. out/; rm -rf "part_$id"
+            else echo "missing part $id"; fi
+          done
       - name: Join long-video segments (if render.json has "long")
         run: |
           f="repo/${{ needs.plan.outputs.file }}"
