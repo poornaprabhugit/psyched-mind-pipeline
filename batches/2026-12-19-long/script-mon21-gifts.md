@@ -5,7 +5,7 @@
 **Tied Shorts (Related video = this long, set right after it goes public Mon 21 12:00):** T01 Mon 21 one gift each for two people (Steffel & LeBoeuf 2014) · T02 Tue 22 favorite-store card vs a card that works anywhere (Steffel, Williams & LeBoeuf 2015) · T03 Wed 23 bouquet in bloom vs in bud (Yang & Urminsky 2018) · T04 Thu 24 regifting (Adams, Flynn & Norton 2012) · T05 Fri 25 gift cards and treats (Helion & Gilovich 2014). None of them is a main study here.
 **First 10 s continue the Shorts' question** ("why do givers keep picking for the moment of opening, not for the person?").
 **Studies (main):** Flynn & Adams 2009 (price) · Baskin, Wakslak, Trope & Novemsky 2014 (desirability vs feasibility) · Galak, Givi & Williams 2016 (moment of exchange vs ownership – the answer) · Chan & Mogilner 2017 (experiential gifts → closer). Supporting: Waldfogel 1993 (L8b, full text). Bridging line only: Hsee 1998. All new to the channel except Hsee (memory/facts.md, topics_log.md checked).
-**Source levels (honest):** Galak 2016 = author manuscript, full text. Chan & Mogilner = full text of the 2014 dissertation version + published abstract (no numbers used in VO). Flynn & Adams, Baskin = abstract only → no numbers, no study details beyond the abstract in the VO. The restaurant example (L14) is OUR illustration ("think of…"), not presented as a study condition.
+**Source levels (honest):** Galak 2016 = author manuscript, full text. Chan & Mogilner = full text of the 2014 dissertation version + published abstract (one number in VO, L26b, said as "an early version of that research"). Flynn & Adams, Baskin = abstract only → no numbers, no study details beyond the abstract in the VO. The restaurant example (L14) is OUR illustration ("think of…"), not presented as a study condition.
 **Safety:** research findings about how people tend to judge gifts; never advice; correlational/self-report findings → "reported", "linked"; lab → "may". $ amounts only. Everyday gift moments that work in the US, India and the UK (birthdays, holidays, weddings, Diwali/Christmas-neutral wording: "a gift", "the holidays").
 **Voice:** Christopher, voice_rate 1.0, tighten_gap 0.85 (until the new voice is picked). Flowing sentences, ≤ 1 deliberate fragment per line. Promise 21 words.
 
@@ -17,7 +17,7 @@
 **Promise (L2, 21 words):** "Here's why the gift that feels best to give often isn't the one people love to get – and what they value instead."
 
 **Title variants (20)**
-1. Why the Gift You Love Giving Isn't the One They Love Getting – 59 · **option A (claim-led)**
+1. **Why the Gift You Love Giving Isn't the One They Love Getting** – 59 · RECOMMENDED · option A (claim-led)
 2. Why People Don't Love the Gifts We're Proud to Give – 51
 3. How to Pick a Gift They'll Actually Love (Gift Psychology) – 57 · **option C (search words: "how to pick a gift", "gift psychology")**
 4. Gift Psychology: Why Your Best Gift Might Land Flat – 50
@@ -40,29 +40,29 @@
 **Test & compare:** A (#1) + thumb A vs B (#7) + thumb B. C (#3) kept as the search-word fallback for re-packaging.
 
 **Thumbnails (≤ 4 words)**
-- **A – stock frame (tools/thumbs_stock.py):** an adult opening a wrapped box with a polite, slightly frozen smile (warm indoor light, no logos, no children). Text **"POLITE SMILE?"** (white) + small gold **"the gift gap"**. Frame from the L1/L19 clip once picked.
+- **A – stock frame (tools/thumbs_stock.py):** an adult opening a wrapped box with a polite, slightly frozen smile (warm indoor light, no logos, no children). Text **"WOW vs USED"** (white, "USED" gold). Frame from the L1/L19 clip once picked.
 - **B – drawn black/gold:** two boxes on black – a huge box with a big gold bow labeled **"WOW"**, and a small plain box with a gold check labeled **"USED"**. No other words.
 
 ## 2 · Re-hook check (times at ~155 wpm incl. 2 s per chapter opener – reset from the render)
 | Mark | Time | Type | Paid off at |
 |---|---|---|---|
 | [PROMISE 0:09] | 0:09 | promise in the title's words | ch 1–4 |
-| L4 | 0:24 | do-it-now – picture a gift you gave: their face, or a month later? | L5 + L19 |
-| L10 | 1:36 | question – if not price, why the impressive gift? | ch 2 |
-| L16 | 2:31 | twist + question – caring people still miss; why? | ch 3 |
-| L23 | 3:45 | question – what keeps working after the opening? | ch 4 |
-| L27 | 4:26 | answer to the open question | – |
-| L30 | 4:56 | [TRY TODAY] | – |
-Gaps (recomputed with code, 155 wpm + 2 s per chapter opener): 24 → 72 → 55 → 74 → 41 → 30 s – none over 90 s. Total ≈ 5:33 + 6 s end card ≈ 5:39. Subscribe ask L22 at 3:35 (≈ 64%), right after the biggest twist L21 (3:26). Share ask L32 at the end.
+| L4 | 0:24 | do-it-now – their face at the opening, or them using it a month later? (2 s hold) | L5 + L19 |
+| L10 | 1:31 | question – if a higher price doesn't buy thanks, why the impressive gift? | ch 2 |
+| L16 | 2:40 | question – why do caring people keep choosing this? one review has an answer | ch 3 |
+| L23 | 3:50 | question – what keeps working after the opening? | ch 4 |
+| L27 | 4:28 | answer to the open question | – |
+| L30 | 4:55 | [TRY TODAY] | – |
+Gaps (recomputed with code after the review fixes, 155 wpm + 2 s per chapter opener + 2 s hold at L4): 24 → 67 → 69 → 70 → 38 → 27 s – none over 90 s. Total ≈ 5:27 + 6 s end card ≈ 5:33. Subscribe ask L22 at 3:40 (≈ 67%), right after the biggest twist L21 (3:31). Share ask L32 at 5:15.
 
 ## 3 · Chapters (estimated)
 0:00 The gift in your hands
-0:44 1 · The price trap
-1:43 2 · Two different gifts
-2:40 3 · The moment of opening
-3:43 4 · What keeps working
-4:26 The answer
-4:56 One thing to try
+0:43 1 · The price trap
+1:39 2 · Two different gifts
+2:47 3 · The moment of opening
+3:48 4 · What keeps working
+4:28 The answer
+4:55 One thing to try
 
 ## 4 · Script
 Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KIT scene. Every stock pick follows the CLIP RULES in batches/2026-12-19/scripts.md (no children – gift-opening clips with kids are the #1 risk here; no readable screens; NO brand logos on boxes, bags, gift cards, store fronts; no CGI/3D gift renders; places that fit the line – homes and shops that could be US/India/UK).
@@ -78,114 +78,123 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 **L3** `0:18` It starts with a moment you can probably see right now – the wrapping paper coming off.
 &nbsp;&nbsp;🎞 "hands tearing wrapping paper close up" · "adult unwrapping present at home"
 
-**L4** `0:24` So try this: think of a gift you gave this year, and notice what you pictured first – their face as they opened it, or them using it a month later?  **[RE-HOOK – do-it-now]**
+**L4** `0:24` So think of a gift you gave this year – did you picture their face as they opened it, or them using it a month later?  **[RE-HOOK – do-it-now]** _(hold the card ~2 s after the line so the viewer can answer)_
 &nbsp;&nbsp;🎬 card_live("PICTURE IT", "Their face at the opening?", sub="or them using it a month later?") – the two lines light up one after the other
 
-**L5** `0:36` If it was the face, you're in good company, and gift researchers think that small habit explains a lot of gifts that miss.
+**L5** `0:36` If it was the face, you're in good company – researchers think this habit helps explain why some gifts miss.
 &nbsp;&nbsp;🎞 "woman smiling opening gift" · "man watching friend open present"
 
-### 1 · The price trap (0:44)
+### 1 · The price trap (0:43)
 
-**L6** `0:46` Start with the easiest thing to change: how much you spend.
+**L6** `0:45` Start with the easiest thing to change: how much you spend.
 &nbsp;&nbsp;🎬 chapter_opener(1, "The price trap")
 
-**L7** `0:51` Across three studies, people giving gifts expected that the more they spent, the more the gift would be appreciated, because a pricier gift seems more thoughtful.
+**L7** `0:49` Across three studies, people giving gifts expected that the more they spent, the more the gift would be appreciated, because a pricier gift seems more thoughtful.
 &nbsp;&nbsp;🎬 DIAGRAM: GIVER line – "$" rises → "appreciation" rises (gold) · src "Flynn & Adams, 2009"
 
-**L8** `1:01` But people receiving gifts reported no such link – in their answers, a more expensive gift didn't come with more thanks.
+**L8** `0:59` But people receiving gifts reported no such link – in their answers, a more expensive gift didn't come with more thanks.
 &nbsp;&nbsp;🎬 DIAGRAM (same axes): RECEIVER line – flat (white) · labels "GIVERS expect" / "RECEIVERS report" (no made-up values – shape only)
 
-**L8b** `1:08` And in a classic survey of holiday gifts, students valued the gifts they got at less than the givers had paid – gifts from aunts, uncles and grandparents at about two-thirds of the price, while gifts from friends came close to full price.
+**L8b** `1:07` In a classic holiday survey, Yale students valued gifts from aunts, uncles and grandparents at only about two-thirds of what was paid.
 &nbsp;&nbsp;🎬 DIAGRAM: two bars "GRANDPARENTS / AUNTS & UNCLES ≈ 63–64% of the price" (white) vs "FRIENDS ≈ 99%" (gold) · src "Waldfogel, 1993 · Yale students"
 
-**L9** `1:25` Price can even mislead the other way – in an older study, a forty-five-dollar scarf seemed more generous than a fifty-five-dollar coat, because forty-five is a lot for a scarf.
+**L8c** `1:16` Gifts from friends, though, came close to full price.
+&nbsp;&nbsp;🎬 same bars – FRIENDS ≈ 99% (gold) appears
+
+**L9** `1:19` Even a cheaper gift can look more generous – in an older study, a forty-five-dollar scarf beat a fifty-five-dollar coat – but that's about how the giver looks, not how the receiver feels.
 &nbsp;&nbsp;🎬 small card "$45 scarf vs $55 coat → the scarf seemed more generous" · src "Hsee, 1998" (bridging line – the breakout's study, not a main study)
 
-**L10** `1:36` So if price isn't what people value most, why do we keep reaching for the impressive gift?  **[RE-HOOK – question]**
-&nbsp;&nbsp;🎞 "woman looking at expensive gift in shop window" · "man reaching for gift box on shelf"
+**L10** `1:31` So if a higher price doesn't seem to buy more thanks, why do we keep reaching for the impressive gift?  **[RE-HOOK – question]**
+&nbsp;&nbsp;🎞 "hands lifting large gift box with big bow" · "woman carrying big wrapped box at home" (no shop signage)
 
-### 2 · Two different gifts (1:43)
+### 2 · Two different gifts (1:39)
 
-**L11** `1:45` One team found that givers and receivers judge the very same gift on different things.
+**L11** `1:41` One team found that givers and receivers judge the very same gift on different things.
 &nbsp;&nbsp;🎬 chapter_opener(2, "Two different gifts", then=card_live("STUDIES · GIVERS vs RECEIVERS", "same gift, judged differently", src="Baskin et al., 2014"))
 
-**L12** `1:50` Givers lean toward how good a gift is – the nicest version, the most exciting option – and researchers call that desirability.
+**L12** `1:47` Givers lean toward how good a gift is – the nicest version, the most exciting option – and researchers call that desirability.
 &nbsp;&nbsp;🎬 DIAGRAM: scale, left pan "DESIRABLE – how good it is" (gold) tips down for GIVER
 
-**L13** `1:58` Receivers care more about how easy it is to use – whether they'll have the time, the space or a reason to use it – and that's called feasibility.
+**L13** `1:54` Receivers care more about how easy a gift is to use – and that's called feasibility.
 &nbsp;&nbsp;🎬 DIAGRAM (same scale): right pan "FEASIBLE – how easy to use" tips down for RECEIVER
 
-**L14** `2:09` Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home – one sounds better, and the other is the one that gets used.
+**L14** `2:00` Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home – one sounds better, and the other is the one that gets used.
 &nbsp;&nbsp;🎞 "couple eating at fancy restaurant" · "friends eating at casual neighborhood restaurant" (no readable signage) + 🎬 small card "1 hour away vs 5 minutes away" – OUR illustration, no study numbers
 
-**L15** `2:22` And the giver usually doesn't see the gap – the studies found givers believed they were choosing what would make the other person happiest.
+**L15** `2:14` And the giver usually doesn't see the gap – the studies found givers believed they were choosing what would make the other person happiest.
 &nbsp;&nbsp;🎞 "man confidently paying at shop counter" (no card brand visible) · "woman wrapping gift happily at table"
 
-**L16** `2:31` So why would kind, careful people keep making this choice? Because they're judging a different moment than the person they're buying for.  **[RE-HOOK – twist + question]**
-&nbsp;&nbsp;🎞 "woman thinking while holding wrapped gift" · "man looking at gift box on table"
+**L15b** `2:23` It shows up in small choices too – people buying for two friends often pick different gifts, even when one gift would suit both.
+&nbsp;&nbsp;🎬 mini-card "2 friends → different gifts" · src "Steffel & LeBoeuf, 2014" – ties T01
 
-### 3 · The moment of opening (2:40)
+**L15c** `2:32` And most givers choose a card for someone's favorite store, while most receivers would rather have one that works anywhere.
+&nbsp;&nbsp;🎬 mini-card "GIVERS 65% favorite-store card · RECEIVERS 26%" · src "Steffel et al., 2015 (working paper)" – ties T02
 
-**L17** `2:42` In a review of gift research, three psychologists put it like this: givers mostly focus on the moment of exchange, the second the paper comes off.
+**L16** `2:40` So why would kind, careful people keep making these choices? One review of gift research has a simple answer.  **[RE-HOOK – twist + question]**
+&nbsp;&nbsp;🎞 "hands tying ribbon on gift box close up" · "woman writing gift tag at table"
+
+### 3 · The moment of opening (2:47)
+
+**L17** `2:49` In a review of gift research, three psychologists put it like this: givers mostly focus on the moment of exchange, the second the paper comes off.
 &nbsp;&nbsp;🎬 chapter_opener(3, "The moment of opening", then=card_live("REVIEW OF GIFT RESEARCH", "GIVERS: the moment of exchange", src="Galak, Givi & Williams, 2016"))
 
-**L18** `2:52` Receivers mostly focus on how much the gift will be worth to them through all the time they own it.
+**L18** `2:59` Receivers mostly focus on how much the gift will be worth to them through all the time they own it.
 &nbsp;&nbsp;🎬 DIAGRAM: timeline – a bright dot "OPENING" (giver, gold) followed by a long line "MONTHS OF OWNING IT" (receiver, white)
 
-**L19** `3:00` That opening moment is short, and it's the part you get to see – the surprise, the smile, the "you shouldn't have."
+**L19** `3:07` That opening moment is short, and it's the part you get to see – the surprise, the smile, the thank-you.
 &nbsp;&nbsp;🎞 "woman surprised opening gift" · "friends laughing as gift is opened"
 
-**L20** `3:08` Everything after it happens when you're not around – the gift used every morning, or quietly put in a drawer.
+**L20** `3:14` Everything after it happens when you're not around – the gift used every morning, or quietly put in a drawer.
 &nbsp;&nbsp;🎞 "hands putting box into drawer" · "man using new coffee mug in morning kitchen" (no logo)
 
-**L20b** `3:15` The review's authors point to a fix that sounds obvious but rarely happens – thinking about how the gift will be valued once the wrapping paper comes off.
+**L20b** `3:21` The review's authors suggest givers might choose differently if they thought about how the gift will be valued once the wrapping paper comes off.
 &nbsp;&nbsp;🎞 "crumpled wrapping paper on floor after gifts" · "woman folding wrapping paper smiling"
 
-**L21** `3:26` So the gift that wins the moment of opening can lose the months after it, and the giver may never see the difference.  **[biggest twist]**
+**L21** `3:31` So the gift that wins the moment of opening may lose the months after it – and the giver may never see the difference.  **[biggest twist]**
 &nbsp;&nbsp;🎬 DIAGRAM (same timeline): the "OPENING" dot flashes gold, the long line fades → small text "the part givers rarely see"
 
-**L22** `3:35` Quick thing: if this is useful, tap subscribe – every week we take one everyday habit and check it against the research.  **[ASK – subscribe, ≤ 8 s]**
+**L22** `3:40` Quick thing: if this is useful, tap subscribe – every week we take one everyday habit and check it against the research.  **[ASK – subscribe, ≤ 8 s]**
 &nbsp;&nbsp;🎬 subscribe_bell() – small lower third, 6 s
 
-### 4 · What keeps working (3:43)
+### 4 · What keeps working (3:48)
 
-**L23** `3:45` So what kind of gift keeps working long after the opening?  **[RE-HOOK – question]**
+**L23** `3:50` So what kind of gift keeps working long after the opening?  **[RE-HOOK – question]**
 &nbsp;&nbsp;🎬 chapter_opener(4, "What keeps working")
 
-**L24** `3:49` In a set of studies, people who received an experience – a concert, a class, a meal out – said they felt closer to the giver than people who received a thing.
+**L24** `3:54` In a set of studies, people who received an experience – a concert, a class, a meal out – said they felt closer to the giver than people who received a thing.
 &nbsp;&nbsp;🎬 card_live("STUDIES · EXPERIENCE vs THING", "experience → felt closer to the giver", src="Chan & Mogilner, 2017") · then 🎞 "adults at cooking class together" · "friends at outdoor concert at night"
 
-**L25** `4:01` That held even when they used the gift on their own, without the giver there.
+**L25** `4:06` That held even when they used the gift on their own, without the giver there.
 &nbsp;&nbsp;🎞 "woman alone at pottery class" · "man alone at movie theater seat" (no screen content)
 
-**L26** `4:06` And the closeness seemed to come from the feelings while using the gift, not while opening it – the effect was small, but it points the same way.
+**L26** `4:11` And the closeness was linked to feelings while using the gift, not while opening it – though that effect was small.
 &nbsp;&nbsp;🎬 DIAGRAM (same timeline as L18): the long "OWNING IT" line lights up gold this time · "feelings while using it"
 
-**L26b** `4:17` Yet when the same researchers asked givers about the last gift they'd given, nearly eight in ten had picked a thing, not an experience.
+**L26b** `4:19` In an early version of that research, a survey of givers found nearly eight in ten had last given a thing, not an experience.
 &nbsp;&nbsp;🎬 card_live("LAST GIFT GIVEN", "≈ 8 in 10: a thing", sub="survey of 219 givers") · src "Chan, 2014 (dissertation version)"
 
-**L27** `4:26` Back to our question: why is the gift you're proudest to give often not the one they're happiest to get?
+**L27** `4:28` Back to our question: why is the gift you're proudest to give often not the one they're happiest to get?
 &nbsp;&nbsp;🎬 card_live("THE ANSWER", "Proud to give ≠ happy to get")
 
-**L28** `4:34` Because you're picturing one moment, and they live with the gift for months – price, "wow" and surprise shine at the opening, while ease, use and good memories show up later.
+**L28** `4:36` Because givers may picture one moment while receivers live with the gift for months – wow and surprise shine at the opening, while ease, use and good memories show up later.
 &nbsp;&nbsp;🎬 DIAGRAM recap: "OPENING: price · wow · surprise" (gold) | "MONTHS AFTER: ease · use · memories" (white)
 
-**L29** `4:45` That's also why a forty-dollar class can beat a forty-dollar sweater for some people, and why the gift on their list rarely feels boring once they're using it.
+**L29** `4:48` So for some people, a forty-dollar class may leave a longer-lasting feeling of closeness than a forty-dollar sweater.
 &nbsp;&nbsp;🎞 "woman at yoga class smiling" · "hands folding sweater on bed" (no labels)
-&nbsp;&nbsp;_Note: "can … for some people" = hedged (Chan & Mogilner effect small); the wish-list clause is a plain observation, not a study claim (Gino & Flynn 2011 deliberately NOT used – data concerns, see scripts.md)._
+&nbsp;&nbsp;_Note: hedged ("may", "for some people") – Chan & Mogilner effect small; our illustration. Gino & Flynn 2011 deliberately NOT used (data concerns)._
 
-### 5 · One thing to try (4:56)
+### 5 · One thing to try (4:55)
 
-**L30** `4:56` If you want to try it, here's one idea: before you buy, picture the gift a month from now – in their kitchen, their bag or their week – and ask whether it's still doing something there.  **[TRY TODAY]**
+**L30** `4:55` If you want an idea to test, picture the gift a month from now – in their kitchen, their bag or their week – and see whether it still seems useful there.  **[TRY TODAY]**
 &nbsp;&nbsp;🎬 card_live("TRY TODAY", "Picture the gift a month from now.", sub="still doing something there?")
 
-**L31** `5:10` These are patterns in how people tend to judge gifts, not rules – some people love a big surprise, and you know yours best.
+**L31** `5:06` These are patterns in how people tend to judge gifts, not rules – some people love a big surprise, and you know yours best.
 &nbsp;&nbsp;🎞 "two adult friends hugging after gift" · "couple smiling at home holidays"
 
-**L32** `5:19` And if you know someone stuck on a last-minute gift, send this to them.  **[ASK – share]**
+**L32** `5:15` And if you know someone stuck on a last-minute gift, send this to them.  **[ASK – share]**
 &nbsp;&nbsp;🎞 "woman shopping for gifts in busy store evening" · "man walking with shopping bags street" (no logos)
 
-**L33** `5:24` A gift is one fresh start, and on Saturday we look at another – why some New Year's resolutions last, and the kind that does.
+**L33** `5:21` Next, a different kind of fresh start – on Saturday, why some New Year's resolutions last.
 &nbsp;&nbsp;🎬 END CARD: dark frame + "Thanks for watching" only (no placeholder boxes); lower two-thirds clear for Subscribe + long 12 "Why Songs Get Stuck in Your Head (and Words Sound Weird)" until the resolutions video is public (then swap). Hold 5–6 s.
 
 **Length:** see the word count in batches/2026-12-19/scripts.md (counted with code) – target 5–7 min at ~155 wpm incl. chapter holds and the 5–6 s end card.
@@ -199,12 +208,12 @@ Why do the gifts we're proudest to give so often land flat? Gift research points
 
 Chapters
 0:00 The gift in your hands
-0:44 1 · The price trap
-1:43 2 · Two different gifts
-2:40 3 · The moment of opening
-3:43 4 · What keeps working
-4:26 The answer
-4:56 One thing to try
+0:43 1 · The price trap
+1:39 2 · Two different gifts
+2:47 3 · The moment of opening
+3:48 4 · What keeps working
+4:28 The answer
+4:55 One thing to try
 
 Sources
 - Flynn, F. J., & Adams, G. S. (2009). Money can't buy love: Asymmetric beliefs about gift price and feelings of appreciation. Journal of Experimental Social Psychology, 45(2), 404–409. https://doi.org/10.1016/j.jesp.2008.11.003
@@ -212,6 +221,9 @@ Sources
 - Galak, J., Givi, J., & Williams, E. F. (2016). Why certain gifts are great to give but not to get: A framework for understanding errors in gift giving. Current Directions in Psychological Science, 25(6), 380–385. https://doi.org/10.1177/0963721416656937
 - Chan, C., & Mogilner, C. (2017). Experiential gifts foster stronger social relationships than material gifts. Journal of Consumer Research, 43(6), 913–931. https://doi.org/10.1093/jcr/ucw067
 - Waldfogel, J. (1993). The deadweight loss of Christmas. American Economic Review, 83(5), 1328–1336.
+- Chan, C. (2014). Doctoral dissertation, The Wharton School, University of Pennsylvania – Essay 2 (early version of Chan & Mogilner 2017). https://core.ac.uk/download/76388833.pdf
+- Steffel, M., & LeBoeuf, R. A. (2014). Overindividuation in gift giving. Journal of Consumer Research, 40(6), 1167–1180. https://doi.org/10.1086/674199
+- Steffel, M., Williams, E. F., & LeBoeuf, R. A. (2015). Overly specific gift giving [Working paper].
 - Hsee, C. K. (1998). Less is better: When low-value options are valued more highly than high-value options. Journal of Behavioral Decision Making, 11(2), 107–121.
 
 This video explains research findings about how people judge gifts. It is not advice.

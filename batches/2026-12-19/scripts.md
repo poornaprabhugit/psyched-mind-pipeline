@@ -14,13 +14,13 @@ _Written Fri 18 Dec 2026, 13:34–~17:30 Amsterdam (scheduled weekly batch). SCR
 ## Schedule
 | Day (16:00) | ID | Topic | Filter | Linked long → open question the long answers | Related link live | Prediction |
 |---|---|---|---|---|---|---|
-| Mon 21 | **T01** | Buying for two friends → the gifts drift apart | b + c | Gift long (Mon) → "Why do givers drift from what people want?" | live (Mon 12:00) | medium |
-| Tue 22 | **T02** | Favorite-store gift card vs a card that works anywhere | b + c | Gift long → "Why does the personal gift feel better to give than to get?" | live | high |
-| Wed 23 | **T03** | Bouquet in full bloom vs bigger one in bud (reaction-seeking) | b + c | Gift long → "What kind of gift keeps working after the smile?" | live | medium |
-| Thu 24 | **T04** | Regifting – the giver minds less than you fear | b + c | Gift long → "Why do we worry about that one moment?" | live | medium |
-| Fri 25 | **T05** | Gift cards get spent on treats | b + c | Gift long → "Why do some gifts get used, and others don't?" | live | medium |
-| Sat 26 | **T06** | "I don't" vs "I can't" | b + c | Resolutions long (Sat) → "Should a resolution be about stopping at all?" | live (Sat 12:00) | medium |
-| Sun 27 | **T07** | Future you feels like someone else | a + b | Resolutions long → "How do you write a resolution future you keeps?" | live | medium |
+| Mon 21 | **T01** | Buying for two friends → the gifts drift apart | b + c | Gift long (Mon) → "What pulls givers away from what people want?" (long L11–L17) | live (Mon 12:00) | medium |
+| Tue 22 | **T02** | Favorite-store gift card vs a card that works anywhere | b + c | Gift long → "Why does the personal gift feel better to give than to get?" (L12–L18; L15b names the card finding) | live | high |
+| Wed 23 | **T03** | Bouquet in full bloom vs bigger one in bud (reaction-seeking) | b + c | Gift long → "What kind of gift keeps working after the smile?" (ch 4, L23–L28) | live | medium |
+| Thu 24 | **T04** | Regifting – the giver minds less than you fear | b + c | Gift long → "Why do we misjudge what others feel about gifts?" (L15–L18) | live | medium |
+| Fri 25 | **T05** | Gift cards get spent on treats | b + c | Gift long → "Which gifts keep getting used, and which end up in a drawer?" (L13, L20, ch 4) | live | medium |
+| Sat 26 | **T06** | "I don't" vs "I can't" | b + c | Resolutions long (Sat) → "Is a 'don't' goal even the best kind of resolution?" (ch 2) | live (Sat 12:00) | medium |
+| Sun 27 | **T07** | Future you feels like someone else | a + b | Resolutions long → "What kind of resolution do people follow a year later?" (L28–L29) | live | medium |
 
 **Go-live steps for the user:** Mon 21 right after 12:00 set Related video = long 13 on T01 (works while T01 is still scheduled); T02–T05 get it at upload. Sat 26 right after 12:00 set Related video = long 14 on T06; T07 at upload.
 
@@ -36,6 +36,7 @@ _Written Fri 18 Dec 2026, 13:34–~17:30 Amsterdam (scheduled weekly batch). SCR
 5. **Reject places or cultures that don't match the line** – homes, shops and streets that could be US/India/UK; no snow-and-reindeer kitsch on lines that aren't about Christmas; no recognizable landmark fireworks for a generic New Year line.
 6. Per-line queries below find the literal action first; no literal match → simpler filmable query → matching photo with slow zoom → never a generic "thinking person".
 7. Every clip used once on the channel (search.py skips earlier jobs).
+8. **Gift and shopping lines (review 18 Dec):** prefer hands-only, over-the-shoulder or back-of-head framing for unwrapping, paying and gift-card shots (fewer children, faces and logos); add "no logo" to gift-card, shopping-bag, bookstore, gym and guitar queries; no card-terminal screens.
 
 ## Common to all 7
 - **Pointer (last ~3 s, spoken + on-screen card "Full answer: video linked below ↓"):** "The full answer is in the video linked below." Same sentence on all 7 by design.
@@ -49,15 +50,15 @@ _Written Fri 18 Dec 2026, 13:34–~17:30 Amsterdam (scheduled weekly batch). SCR
 ## T01 · Mon 21 Dec 16:00 · linked: Mon long (gifts) · filter b + c · predicted medium
 **Title:** Why you give two friends different gifts 🎁
 **Hook card:** Two friends. Same gift, or different?
-**Script (67 words ≈ 24 s):**
-Buying for two friends, you may skip the gift one would like best, just to keep the gifts different. In one study, people picking a movie for one friend chose the one she'd like best eighty-six percent of the time, but picking for two friends, only forty-three percent did. So why do givers drift from what people want? The full answer is in the video linked below.
+**Script (64 words ≈ 23 s):**
+Two friends, one gift they'd both love – would you give it to both? In one study, people picking a movie for one friend chose the one she'd like best eighty-six percent of the time, but picking for two friends, only forty-three percent gave her that pick. So what pulls givers away from what people want? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | Buying for two friends, you may skip the gift one would like best, just to keep the gifts different. | woman choosing between two gifts in shop · man holding two wrapped presents · hands picking gift from shelf |
+| 1 | Two friends, one gift they'd both love – would you give it to both? | woman choosing between two gifts in shop · man holding two wrapped presents · hands picking gift from shelf |
 | 2 | In one study, people picking a movie for one friend chose the one she'd like best eighty-six percent of the time, | woman smiling holding wrapped gift · friend handing gift to woman |
-| 3 | but picking for two friends, only forty-three percent did. | two women opening gifts together · woman looking at two gift bags |
-| 4 | So why do givers drift from what people want? | woman thinking in store aisle holding gift · man looking at shelf undecided |
+| 3 | but picking for two friends, only forty-three percent gave her that pick. | two women opening gifts together · woman looking at two gift bags |
+| 4 | So what pulls givers away from what people want? | woman thinking in store aisle holding gift · man looking at shelf undecided |
 | 5 | The full answer is in the video linked below. | wrapped gifts on table · gift box with ribbon close up |
 
 **First clip:** an adult in a shop with two gifts, deciding (literal); hook card frame 1; 🟨 card on lines 2–3 "For 1 friend: 86% · For 2 friends: 43%". No DVD/movie cover visible (logo/brand rule).
@@ -71,12 +72,12 @@ Full video: Why the Gift You Love Giving Isn't the One They Love Getting.
 **Title:** Gift card for their favorite store? What people want 💳
 **Hook card:** Favorite-store card vs works-anywhere card?
 **Script (68 words ≈ 25 s):**
-Their favorite store's gift card, or a card that works anywhere – which would you buy? In one study, sixty-five percent of givers chose the favorite-store card, but only twenty-six percent of people receiving a card wanted that one, and most wanted the card that works anywhere. So why does the personal gift feel better to give than to get? The full answer is in the video linked below.
+Their favorite store's gift card, or a card that works anywhere – which would you buy? Asked to choose, sixty-five percent of givers picked the favorite-store card, but only twenty-six percent of people receiving a card wanted that one, and most wanted the card that works anywhere. So why does the personal gift feel better to give than to get? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
 | 1 | Their favorite store's gift card, or a card that works anywhere – which would you buy? | hand holding plain gift card · woman holding card in envelope · gift card on wrapped present |
-| 2 | In one study, sixty-five percent of givers chose the favorite-store card, | woman putting card into greeting card envelope · man writing greeting card at table |
+| 2 | Asked to choose, sixty-five percent of givers picked the favorite-store card, | woman putting card into greeting card envelope · man writing greeting card at table |
 | 3 | but only twenty-six percent of people receiving a card wanted that one, | woman opening envelope at home · man reading greeting card smiling |
 | 4 | and most wanted the card that works anywhere. | woman shopping in different stores street · shopping bags in hand walking |
 | 5 | So why does the personal gift feel better to give than to get? | woman thinking holding envelope · man looking at gift on table |
@@ -93,13 +94,13 @@ Full video: Why the Gift You Love Giving Isn't the One They Love Getting.
 ## T03 · Wed 23 Dec 16:00 · linked: Mon long (gifts) · filter b + c · predicted medium
 **Title:** Why givers pick the bouquet that blooms today 💐
 **Hook card:** Full bloom today, or more flowers later?
-**Script (63 words ≈ 23 s):**
-Given the choice, many givers pick a small bouquet in full bloom over a bigger one that opens in a few days. Researchers found givers often choose the gift that gets the biggest reaction at the opening over one people would enjoy more later. So what kind of gift keeps working after the smile? The full answer is in the video linked below.
+**Script (62 words ≈ 23 s):**
+A small bouquet in full bloom, or a bigger one still in bud – which would you give? In six studies, researchers found that givers often choose the gift that gets the biggest reaction at the opening over one people would enjoy more later. So what kind of gift keeps working after the smile? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | Given the choice, many givers pick a small bouquet in full bloom over a bigger one that opens in a few days. | roses in full bloom bouquet · rose buds bouquet close up · man holding bouquet of roses |
-| 2 | Researchers found givers often choose the gift that gets the biggest reaction at the opening | woman surprised receiving flowers · woman smiling opening gift |
+| 1 | A small bouquet in full bloom, or a bigger one still in bud – which would you give? | roses in full bloom bouquet · rose buds bouquet close up · man holding bouquet of roses |
+| 2 | In six studies, researchers found that givers often choose the gift that gets the biggest reaction at the opening | woman surprised receiving flowers · woman smiling opening gift |
 | 3 | over one people would enjoy more later. | flowers in vase on kitchen table · roses opening time lapse |
 | 4 | So what kind of gift keeps working after the smile? | woman smelling flowers in vase at home · couple at home with flowers |
 | 5 | The full answer is in the video linked below. | bouquet on table close up · wrapped gift with ribbon |
@@ -114,16 +115,16 @@ Full video: Why the Gift You Love Giving Isn't the One They Love Getting.
 ## T04 · Thu 24 Dec 16:00 · linked: Mon long (gifts) · filter b + c · predicted medium
 **Title:** Would they mind if you regifted? What a study found 🎁
 **Hook card:** Regifting: would the giver really mind?
-**Script (67 words ≈ 24 s):**
-Thinking of passing on a gift you'll never use? The giver may mind less than you fear. In one study about a fifty-dollar gift card, people imagining regifting expected the giver to be more offended than givers said they'd be, and a lab test with friends found the same gap. So why do we worry about that moment? The full answer is in the video linked below.
+**Script (69 words ≈ 25 s):**
+Thinking of passing on a gift you'll never use? The giver may mind less than you fear. In one study about a fifty-dollar gift card, people imagining regifting expected the original giver to be more offended than givers said they'd be, and a lab test with friends found the same. So why do we misjudge what others feel about gifts? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
 | 1 | Thinking of passing on a gift you'll never use? | woman rewrapping a gift at table · hands wrapping present close up · unopened gift box on shelf |
 | 2 | The giver may mind less than you fear. | woman smiling relaxed at home · two friends talking on sofa smiling |
-| 3 | In one study about a fifty-dollar gift card, people imagining regifting expected the giver to be more offended than givers said they'd be, | woman worried biting lip holding gift · man looking guilty holding present |
-| 4 | and a lab test with friends found the same gap. | three friends talking at table · friends exchanging gifts laughing |
-| 5 | So why do we worry about that moment? | woman thinking while wrapping gift · man pausing with wrapping paper |
+| 3 | In one study about a fifty-dollar gift card, people imagining regifting expected the original giver to be more offended than givers said they'd be, | woman worried biting lip holding gift · man looking guilty holding present |
+| 4 | and a lab test with friends found the same. | three friends talking at table · friends exchanging gifts laughing |
+| 5 | So why do we misjudge what others feel about gifts? | woman thinking while wrapping gift · man pausing with wrapping paper |
 | 6 | The full answer is in the video linked below. | wrapped gifts stacked on table · gift tag close up |
 
 **First clip:** hands re-wrapping a gift (literal); 🟨 card line 3 "Offense, 1–5: EXPECTED 2.7 · ACTUAL 1.9". No brand on the card or wrapping.
@@ -135,16 +136,16 @@ Full video: Why the Gift You Love Giving Isn't the One They Love Getting.
 
 ## T05 · Fri 25 Dec 16:00 · linked: Mon long (gifts) · filter b + c · predicted medium
 **Title:** Why gift cards get spent on treats 🛍️
-**Hook card:** $50 gift card vs $50 cash?
-**Script (69 words ≈ 25 s):**
-Got a gift card today? You may spend it on things you'd never buy with cash. In three studies, people were more likely to pay for treats with gift cards, and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards. So why do some gifts get used, and others don't? The full answer is in the video linked below.
+**Hook card:** Gift card or cash: which buys treats?
+**Script (68 words ≈ 25 s):**
+Got a gift card today? You may spend it differently than cash. In three studies, people were more likely to pay for treats with gift cards, and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards. So which gifts keep getting used, and which end up in a drawer? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | Got a gift card today? You may spend it on things you'd never buy with cash. | hand holding plain gift card · woman opening envelope with card · cash and card on table |
-| 2 | In three studies, people were more likely to pay for treats with gift cards, | woman buying chocolates in shop · man choosing perfume in store |
-| 3 | and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards. | students in bookstore browsing · paying at store counter card |
-| 4 | So why do some gifts get used, and others don't? | gift box in drawer · unopened gift on shelf dust |
+| 1 | Got a gift card today? You may spend it differently than cash. | hand holding plain gift card · woman opening envelope with card · cash and card on table |
+| 2 | In three studies, people were more likely to pay for treats with gift cards, | woman buying chocolates in small bakery (no brand) · hands choosing candle in shop (no labels) |
+| 3 | and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards. | adult students browsing bookstore shelves (no signage) · hands paying at counter (terminal screen not visible) |
+| 4 | So which gifts keep getting used, and which end up in a drawer? | gift box in drawer · unopened gift on shelf dust |
 | 5 | The full answer is in the video linked below. | wrapped gifts on table · gift with ribbon close up |
 
 **First clip:** a hand holding a plain card (no logo) – literal; 🟨 card line 2 "Gift card → more treats". Card terminal screens not readable; no store names.
@@ -157,15 +158,15 @@ Full video: Why the Gift You Love Giving Isn't the One They Love Getting.
 ## T06 · Sat 26 Dec 16:00 · linked: Sat long (resolutions) · filter b + c · predicted medium
 **Title:** "I don't" vs "I can't": the words behind a goal 🗣️
 **Hook card:** Say it: "I can't" vs "I don't"
-**Script (64 words ≈ 23 s):**
-Say it quietly: "I can't skip workouts," then "I don't skip workouts" – the second one may feel stronger. In a small ten-day study, eight of ten women who told themselves "I don't" stuck with their health goal, compared with one of ten who said "I can't." But should a resolution be about stopping at all? The full answer is in the video linked below.
+**Script (66 words ≈ 24 s):**
+Say it out loud: "I can't skip workouts," and now, "I don't skip workouts" – which one feels stronger? In a small ten-day study, eight of ten women who told themselves "I don't" stuck with their health goal, compared with one of ten who said "I can't." So is a "don't" goal even the best kind of resolution? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | Say it quietly: "I can't skip workouts," then "I don't skip workouts" – the second one may feel stronger. | woman talking to herself in mirror · man saying something quietly close up · woman tying running shoes at home |
+| 1 | Say it out loud: "I can't skip workouts," and now, "I don't skip workouts" – which one feels stronger? | woman talking to herself in mirror · man saying something quietly close up · woman tying running shoes at home |
 | 2 | In a small ten-day study, eight of ten women who told themselves "I don't" stuck with their health goal, | woman walking outdoors morning determined · woman stretching in living room |
 | 3 | compared with one of ten who said "I can't." | woman sitting on couch tired evening · woman sighing on sofa |
-| 4 | But should a resolution be about stopping at all? | hand writing in notebook close up · woman writing list at table |
+| 4 | So is a "don't" goal even the best kind of resolution? | hand writing in notebook close up · woman writing list at table |
 | 5 | The full answer is in the video linked below. | notebook and pen on table · open journal morning light |
 
 **First clip:** an adult saying something to themselves (mirror or close-up) – literal; 🟨 card line 2–3 "\"I DON'T\": 8 of 10 · \"I CAN'T\": 1 of 10 · (10 days, 30 women)". No gym logos; no fitness-tracker screens.
@@ -179,15 +180,15 @@ _"stuck with their health goal" = still pursuing it at day 10 (paper: persisted)
 ## T07 · Sun 27 Dec 16:00 · linked: Sat long (resolutions) · filter a + b · predicted medium
 **Title:** Why future you feels like a stranger 🪞
 **Hook card:** Picture yourself 10 years from now.
-**Script (68 words ≈ 25 s):**
-Picture yourself ten years from now – to part of your brain, that person may look like someone else. In brain scans, a region linked to thinking about yourself responded less to people's future selves than their present ones, and the bigger that drop, the more they chose smaller rewards now. So how do you write a resolution future you keeps? The full answer is in the video linked below.
+**Script (69 words ≈ 25 s):**
+Picture yourself ten years from now – part of your brain may treat that person like someone else. In brain scans, a region linked to thinking about yourself responded less to future selves than present ones, and in this small study, a bigger drop went with choosing smaller rewards now. So what kind of resolution do people follow a year later? The full answer is in the video linked below.
 
 | # | Line | Pixabay queries |
 |---|---|---|
-| 1 | Picture yourself ten years from now – to part of your brain, that person may look like someone else. | man looking at reflection in window · woman looking in mirror thoughtful · older man looking in mirror |
-| 2 | In brain scans, a region linked to thinking about yourself responded less to people's future selves than their present ones, | 🎬 code-drawn brain outline, one region glows bright for "NOW" and dimmer for "IN 10 YEARS" (motion-kit; NOT a stock MRI with readable screens) |
-| 3 | and the bigger that drop, the more they chose smaller rewards now. | hand taking cookie from jar · woman choosing dessert now |
-| 4 | So how do you write a resolution future you keeps? | woman writing in notebook new year · hand writing list close up |
+| 1 | Picture yourself ten years from now – part of your brain may treat that person like someone else. | man looking at reflection in window · woman looking in mirror thoughtful · older man looking in mirror |
+| 2 | In brain scans, a region linked to thinking about yourself responded less to future selves than present ones, | 🎬 code-drawn brain outline, one region glows bright for "NOW" and dimmer for "IN 10 YEARS" (motion-kit; NOT a stock MRI with readable screens) |
+| 3 | and in this small study, a bigger drop went with choosing smaller rewards now. | hand taking cookie from jar · woman choosing dessert now |
+| 4 | So what kind of resolution do people follow a year later? | woman writing in notebook new year · hand writing list close up |
 | 5 | The full answer is in the video linked below. | open notebook with pen morning · calendar page january |
 
 **First clip:** a person looking at their own reflection (literal "picture yourself"); line 2 = a 3 s code-drawn brain diagram (data line). Small 🟨 tag "small study · 18 people".
