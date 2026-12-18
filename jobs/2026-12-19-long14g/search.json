@@ -1,0 +1,112 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 10,
+     "text": "writing a resolution",
+     "queries": [
+      "writing notebook",
+      "new year"
+     ]
+    },
+    {
+     "n": 50,
+     "text": "hold on to that answer",
+     "queries": [
+      "woman thinking",
+      "man thinking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 75,
+     "text": "health, sleep, work",
+     "queries": [
+      "jogging park",
+      "woman sleeping"
+     ]
+    },
+    {
+     "n": 80,
+     "text": "keeping it through the year",
+     "queries": [
+      "calendar",
+      "marking calendar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 160,
+     "text": "strange: most help didn't do best",
+     "queries": [
+      "surprised woman",
+      "confused man"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 190,
+     "text": "too many steps",
+     "queries": [
+      "stress desk",
+      "paperwork"
+     ]
+    },
+    {
+     "n": 210,
+     "text": "one person in your corner",
+     "queries": [
+      "friends coffee",
+      "phone call"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 300,
+     "text": "kept for a year",
+     "queries": [
+      "happy woman window",
+      "morning coffee window"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 320,
+     "text": "writing resolutions this week",
+     "queries": [
+      "friends cafe",
+      "new year party"
+     ]
+    }
+   ]
+  }
+ ]
+}
