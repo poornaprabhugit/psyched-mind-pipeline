@@ -43,7 +43,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -98,7 +98,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -166,7 +166,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -227,7 +227,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -284,8 +284,7 @@
     {
      "text": "So for some people, a forty-dollar class may leave a longer-lasting feeling of closeness than a forty-dollar sweater.",
      "clips": [
-      "https://cdn.pixabay.com/video/2019/09/20/27090-361827449_large.mp4",
-      "https://cdn.pixabay.com/video/2015/09/29/856-140823922_large.mp4"
+      "https://cdn.pixabay.com/video/2019/09/20/27090-361827449_large.mp4"
      ]
     }
    ],
@@ -296,7 +295,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -339,7 +338,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -358,5 +357,5 @@
    "L5"
   ]
  },
- "note": "Long 13 gifts (Mon 21 Dec 12:00) – hybrid v6 animated cards (tools/scenes_mon21_v6.py), picks 18 Dec · re-run 18 Dec (artifact quota → part branches)"
+ "note": "Long 13 gifts (Mon 21 Dec 12:00) – hybrid v6 animated cards (tools/scenes_mon21_v6.py), picks 18 Dec"
 }

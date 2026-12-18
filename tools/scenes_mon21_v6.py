@@ -326,7 +326,7 @@ if __name__ == "__main__":
     BG = (17, 17, 20)
     for name, (draw, key) in SCENES.items():
         if only and name not in only: continue
-        T = dur_for(line_text(key)) + 1.5
+        T = len(line_text(key).split()) / 3.0 + 1.0  # measured 18 Dec: ~3.0 words/s at voice_rate 0.92 (rate 1.0 cut scenes short)
         if name == "end": T = 7.0
         band = os.path.join(out, f"_{name}_band.mp4"); full = os.path.join(out, f"{name}.mp4")
         render_scene(draw, T, band, bg=BG)

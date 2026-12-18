@@ -44,7 +44,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -105,7 +105,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -166,7 +166,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -221,7 +221,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -284,7 +284,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -320,7 +320,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -352,7 +352,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 1.0,
+    "voice_rate": 0.92,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }

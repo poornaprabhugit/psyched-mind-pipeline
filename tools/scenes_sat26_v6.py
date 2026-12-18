@@ -240,7 +240,7 @@ if __name__ == "__main__":
     BG = (17, 17, 20)
     for name, (draw, key) in SCENES.items():
         if only and name not in only: continue
-        T = 7.0 if key is None else dur_for(LINES[key]) + 1.5
+        T = 7.0 if key is None else len(LINES[key].split()) / 3.0 + 1.0  # ~3.0 words/s at voice_rate 0.92
         band = os.path.join(out, f"_{name}_band.mp4"); full = os.path.join(out, f"{name}.mp4")
         render_scene(draw, T, band, bg=BG)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", band, "-vf", f"pad=1920:1080:0:0:color=0x{BG[0]:02x}{BG[1]:02x}{BG[2]:02x},vignette=angle=PI/4.5",
