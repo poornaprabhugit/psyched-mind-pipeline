@@ -1,0 +1,91 @@
+{
+ "id": "L6",
+ "lines": [
+  {
+   "n": 320,
+   "text": "And if you know someone writing their resolutions this week, send this to them.",
+   "candidates": [
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, spitz, river, mountains, water, animal, pet, friend, nature",
+     "duration": 10,
+     "query": "two friends at cafe with notebooks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4740,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4740-179738694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4740-179738694_small.jpg",
+     "page": "https://pixabay.com/videos/id-4740/",
+     "tags": "puppy, dog, beach, sand, play, digging, leash, sunset, ocean, shoreline, animal, pet, canine, black-and-white, fluffy, sniffing, pawing, backlight, wave, outdoors, companion",
+     "duration": 15,
+     "query": "two friends at cafe with notebooks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109611,
+     "url": "https://cdn.pixabay.com/video/2022/03/04/109611-685086108_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/04/109611-685086108_small.jpg",
+     "page": "https://pixabay.com/videos/id-109611/",
+     "tags": "dog, puppy, pet, canine, friendly, animal, cute, friend, fun, mammal, playful, training, funny, domestic, outdoors, beach, sand, relaxation, companionship, joy",
+     "duration": 18,
+     "query": "two friends at cafe with notebooks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4727,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4727-179738642_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4727-179738642_small.jpg",
+     "page": "https://pixabay.com/videos/id-4727/",
+     "tags": "dog, running, park, grass, lawn, pet, canine, black-and-white, playful, outdoor, person, approach, low-angle, camera, recreation, companion, tree, green, sunlight, nature, animal, park-scene",
+     "duration": 16,
+     "query": "two friends at cafe with notebooks",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109817,
+     "url": "https://cdn.pixabay.com/video/2022/03/06/109817-685705725_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/06/109817-685705725_small.jpg",
+     "page": "https://pixabay.com/videos/id-109817/",
+     "tags": "dog, puppy, pet, canine, black-and-white, spotted, sitting, standing, walking, wagging-tail, playful, happy, panting, looking-at-camera, garden, grass, shrub, outdoors, sunlight, animal, nature",
+     "duration": 24,
+     "query": "woman smiling handing notebook to friend",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43559,
+     "url": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_small.jpg",
+     "page": "https://pixabay.com/videos/id-43559/",
+     "tags": "laptop, keyboard, typing, hand, computer, technology, work, office, internet, writing, data-entry, close-up, notebook computer, silver, black, screen, input, productivity, digital, key press",
+     "duration": 18,
+     "query": "woman smiling handing notebook to friend",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36724,
+     "url": "https://cdn.pixabay.com/video/2020/04/21/36724-412873613_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/21/36724-412873613_small.jpg",
+     "page": "https://pixabay.com/videos/id-36724/",
+     "tags": "child, playground, girl, boy, play, climbing, hanging, playground-equipment, climbing-frame, ring, outdoor, park, childhood, recreation, exercise, friendship, smile, movement, summer, sunlight, blue, orange",
+     "duration": 10,
+     "query": "woman smiling handing notebook to friend",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77623,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_small.jpg",
+     "page": "https://pixabay.com/videos/id-77623/",
+     "tags": "puppy, dog, golden retriever, pet, canine, animal, playing, rolling, lying, stick, chewing, grass, meadow, outdoors, nature, autumn, leaf, playful, cream-colored, fur",
+     "duration": 24,
+     "query": "two friends at cafe with notebooks",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
