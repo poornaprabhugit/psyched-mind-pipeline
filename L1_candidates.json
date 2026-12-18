@@ -1,0 +1,91 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 100,
+   "text": "So if a higher price doesn't seem to buy more thanks, why do we keep reaching for the impressive gift?",
+   "candidates": [
+    {
+     "pixabay_id": 106383,
+     "url": "https://cdn.pixabay.com/video/2022/02/02/106383-673007978_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/02/106383-673007978_small.jpg",
+     "page": "https://pixabay.com/videos/id-106383/",
+     "tags": "gift, candle, flame, heart, red, bow, gift-box, love, romance, Valentine's Day, celebration, anniversary, decoration, heart-pattern, black-background, low-light, still-life, candleholder, romantic, surprise",
+     "duration": 59,
+     "query": "hands lifting large gift box with big bow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 568,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/568-137189524_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/568-137189524_small.jpg",
+     "page": "https://pixabay.com/videos/id-568/",
+     "tags": "Christmas, gift, Christmas tree, ornament, bauble, ribbon, bow, tinsel, decoration, holiday, festive, gold, red, silver, close-up, indoors, celebration, seasonal, evergreen, wrapping paper, atmospheric",
+     "duration": 13,
+     "query": "hands lifting large gift box with big bow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13937,
+     "url": "https://cdn.pixabay.com/video/2018/01/25/13937-252799112_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/01/25/13937-252799112_small.jpg",
+     "page": "https://pixabay.com/videos/id-13937/",
+     "tags": "birthday, birthday cake, gift, gift box, candle, greeting card, birthday greeting, celebration, party, love, father, daddy, happy birthday, we love you, frosting, ribbon, present, decoration, close-up, festive, pink",
+     "duration": 11,
+     "query": "hands lifting large gift box with big bow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57082,
+     "url": "https://cdn.pixabay.com/video/2020/11/22/57082-482418214_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/22/57082-482418214_small.jpg",
+     "page": "https://pixabay.com/videos/id-57082/",
+     "tags": "drink, refreshment, glass, tumbler, hand, holding, wooden-table, indoor, close-up, liquid, dark-drink, red-sleeve, lifting, drinking, hospitality, cozy, tabletop, still-life, wood, hand-motion, home-atmosphere",
+     "duration": 10,
+     "query": "hands lifting large gift box with big bow",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 293085,
+     "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_small.jpg",
+     "page": "https://pixabay.com/videos/id-293085/",
+     "tags": "woman, cardio, workout, jogging, high-knees, fitness, home, living-room, indoor, exercise, sportswear, pink, energy, training, stamina, active-lifestyle, movement, window, sofa, houseplant",
+     "duration": 23,
+     "query": "woman carrying big wrapped box at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 18284,
+     "url": "https://cdn.pixabay.com/video/2018/09/18/18284-291012863_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/09/18/18284-291012863_small.jpg",
+     "page": "https://pixabay.com/videos/id-18284/",
+     "tags": "cat, short-haired cat, domestic cat, feline, pet, gray fur, amber eye, lying down, resting, head turn, looking away, alert, whisker, cat portrait, studio lighting, black background, short-haired, fluffy, animal, cute, golden eye",
+     "duration": 31,
+     "query": "woman carrying big wrapped box at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141481,
+     "url": "https://cdn.pixabay.com/video/2022/12/03/141481-777708178_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/03/141481-777708178_small.jpg",
+     "page": "https://pixabay.com/videos/id-141481/",
+     "tags": "work from home, woman, laptop, typing, work, remote work, home, interior, fan, vintage, electric fan, chair, window, daylight, computer, technology, productivity, concentration, business, home office",
+     "duration": 11,
+     "query": "woman carrying big wrapped box at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 89792,
+     "url": "https://cdn.pixabay.com/video/2021/09/26/89792-615423236_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/09/26/89792-615423236_small.jpg",
+     "page": "https://pixabay.com/videos/id-89792/",
+     "tags": "ant, insect, leaf-carrying ant, leafcutter ant, leaf, branch, thorn, cord, walking, leaf-carrying, foraging, colony, nature, wildlife, close-up, macro, green, tropical, forest, ecology, bokeh, movement",
+     "duration": 15,
+     "query": "woman carrying big wrapped box at home",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

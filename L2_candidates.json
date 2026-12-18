@@ -1,0 +1,263 @@
+{
+ "id": "L2",
+ "lines": [
+  {
+   "n": 140,
+   "text": "Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home \u2013 one sounds better, and the other may be the one that actually gets used.",
+   "candidates": [
+    {
+     "pixabay_id": 3625,
+     "url": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3625-172488382_small.jpg",
+     "page": "https://pixabay.com/videos/id-3625/",
+     "tags": "sushi, conveyor-belt-sushi, conveyor-belt, nigiri, salmon, shrimp, rice, Japanese-cuisine, seafood, raw-fish, restaurant, chef, plate, food, movement, dining, meal, food-preparation, gloved-hand, sushi-bar",
+     "duration": 17,
+     "query": "couple eating at fancy restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11691,
+     "url": "https://cdn.pixabay.com/video/2017/08/30/11691-231758938_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/30/11691-231758938_small.jpg",
+     "page": "https://pixabay.com/videos/id-11691/",
+     "tags": "chicken wing, chicken, glazed, sauce, pan, chopstick, cooking, stirring, plate, cabbage, parsley, food, meal, snack, meat, savory, close-up, homemade, roasted, garnish, glossy",
+     "duration": 31,
+     "query": "couple eating at fancy restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3904,
+     "url": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_small.jpg",
+     "page": "https://pixabay.com/videos/id-3904/",
+     "tags": "red squirrel, squirrel, wildlife, tree feeder, wooden feeder, feeding, nut, eating, bushy tail, red fur, tree trunk, woodland, garden, nature, mammal, rodent, close-up, perched, green foliage, outdoor",
+     "duration": 19,
+     "query": "couple eating at fancy restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1190,
+     "url": "https://cdn.pixabay.com/video/2015/10/27/1190-143842655_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/10/27/1190-143842655_small.jpg",
+     "page": "https://pixabay.com/videos/id-1190/",
+     "tags": "restaurant, dining-room, hotel, interior, table, chair, decor, modern, luxury, elegant, empty, dessert, chocolate-cake, strawberry, chocolate-sauce, plate, dining, hospitality, gourmet, red, restaurant-design",
+     "duration": 15,
+     "query": "couple eating at fancy restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 187690,
+     "url": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_small.jpg",
+     "page": "https://pixabay.com/videos/id-187690/",
+     "tags": "child, friend, running, alley, alleyway, neighborhood, house, pathway, group, play, outdoor, residential, urban, concrete, dirt-road, bucket, tracking-shot, movement, lively, narrow",
+     "duration": 19,
+     "query": "friends eating at casual neighborhood restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2104,
+     "url": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_small.jpg",
+     "page": "https://pixabay.com/videos/id-2104/",
+     "tags": "caterpillar, insect, butterfly, larva, milkweed, calotropis, leaf, feeding, chewing, wildlife, macro, close-up, nature, striped, yellow, black, white, tentacle, herbivore, plant",
+     "duration": 22,
+     "query": "friends eating at casual neighborhood restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4972,
+     "url": "https://cdn.pixabay.com/video/2016/09/06/4972-181688489_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/09/06/4972-181688489_small.jpg",
+     "page": "https://pixabay.com/videos/id-4972/",
+     "tags": "scrambled eggs, plate, cucumbers, food, fork, breakfast, nutrition, taste, knife, caf\u00e9, a restaurant, there is, hands, close-up",
+     "duration": 17,
+     "query": "friends eating at casual neighborhood restaurant",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 370568,
+     "url": "https://cdn.pixabay.com/video/2026/08/14/370568_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/08/14/370568_small.jpg",
+     "page": "https://pixabay.com/videos/id-370568/",
+     "tags": "outdoors, man, glasses, headband, beverage, conversation, casual, daytime, nature, tree, relaxed, tshirt, holding, gesture, expression, summer, social, friend, relaxation, greenery",
+     "duration": 11,
+     "query": "friends eating at casual neighborhood restaurant",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 150,
+   "text": "And the giver usually doesn't see the gap \u2013 the studies found givers believed they were choosing what would make the other person happiest.",
+   "candidates": [
+    {
+     "pixabay_id": 122229,
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/27/122229-724743685_small.jpg",
+     "page": "https://pixabay.com/videos/id-122229/",
+     "tags": "reading list at library, library, book, man, young, literary, read the book, read, learn, the student",
+     "duration": 7,
+     "query": "man confidently paying at shop counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 39767,
+     "url": "https://cdn.pixabay.com/video/2020/05/21/39767-423345461_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/21/39767-423345461_small.jpg",
+     "page": "https://pixabay.com/videos/id-39767/",
+     "tags": "barber shop, barber, haircut, hair clipper, hairstyling, beard, customer, barber chair, mirror, grooming, men's grooming, salon, haircutting, conversation, documentary, interior, doorway, man, curly hair, plaid shirt, green shirt",
+     "duration": 51,
+     "query": "man confidently paying at shop counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198887,
+     "url": "https://cdn.pixabay.com/video/2024/02/02/198887-909564506_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198887-909564506_small.jpg",
+     "page": "https://pixabay.com/videos/id-198887/",
+     "tags": "man, professional, businessman, lawyer, attorney, suit, tie, beard, confidence, arms-crossed, leadership, executive, office, workplace, coworker, team, corporate, portrait, glass-wall, business, authority",
+     "duration": 6,
+     "query": "man confidently paying at shop counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "man, walking, hiking, forest, woodland, trail, path, winter, frost, mist, fog, sunlight, sunbeam, silhouette, nature, landscape, solitude, outdoors, bare-tree, morning",
+     "duration": 14,
+     "query": "man confidently paying at shop counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 143324,
+     "url": "https://cdn.pixabay.com/video/2022/12/17/143324-782178556_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/17/143324-782178556_small.jpg",
+     "page": "https://pixabay.com/videos/id-143324/",
+     "tags": "honey, honey jar, beeswax, beeswax candle, candle, market stall, Christmas market, Advent, gift, gift wrapping, handmade, artisan, local produce, glass jar, bee, wax, festive, seasonal, food, product display",
+     "duration": 9,
+     "query": "woman wrapping gift happily at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13236,
+     "url": "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_small.jpg",
+     "page": "https://pixabay.com/videos/id-13236/",
+     "tags": "gift, wrapped-gift, gift-box, Christmas, holiday, wrapping-paper, ribbon, bow, red, green, gold, glitter, festive, decoration, beautiful wallpaper, still-life, stack, celebration, bauble, background, winter",
+     "duration": 15,
+     "query": "woman wrapping gift happily at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 95077,
+     "url": "https://cdn.pixabay.com/video/2021/11/08/95077-644716518_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/08/95077-644716518_small.jpg",
+     "page": "https://pixabay.com/videos/id-95077/",
+     "tags": "cat, tabby cat, domestic cat, sitting, looking at camera, garden, wooden table, portrait, feline, pet, whisker, striped fur, green-eyed, gray fur, outdoor, sunlight, bokeh, nature, calm, animal",
+     "duration": 56,
+     "query": "woman wrapping gift happily at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 94581,
+     "url": "https://cdn.pixabay.com/video/2021/11/04/94581-644694407_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/11/04/94581-644694407_small.jpg",
+     "page": "https://pixabay.com/videos/id-94581/",
+     "tags": "cat, tabby cat, domestic cat, pet, feline, animal, portrait, sitting, looking at camera, meowing, green eye, striped fur, whisker, ear, outdoors, garden, wooden table, bokeh, daylight, close-up",
+     "duration": 43,
+     "query": "woman wrapping gift happily at table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 160,
+   "text": "So why would kind, careful people keep making these choices? One review of gift research has a simple answer.",
+   "candidates": [
+    {
+     "pixabay_id": 217092,
+     "url": "https://cdn.pixabay.com/video/2024/06/17/217092_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/17/217092_small.jpg",
+     "page": "https://pixabay.com/videos/id-217092/",
+     "tags": "padlock, love-lock, chain, railing, fence, metal, rust, romance, love, commitment, hand, ribbon, orange-ribbon, close-up, camera-pan, colorful, travel, tourism, coast, Netherlands, Zandvoort, tradition",
+     "duration": 26,
+     "query": "hands tying ribbon on gift box close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11289,
+     "url": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/10/11289-229221023_small.jpg",
+     "page": "https://pixabay.com/videos/id-11289/",
+     "tags": "ring, jewelry, hand, finger, try-on, blue gemstone, gemstone, luxury, jewelry store, display, gold, silver, engagement ring, wedding, shopping, close-up, sparkle, elegant, precious stone, fashion, gift, ring display",
+     "duration": 8,
+     "query": "hands tying ribbon on gift box close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133900,
+     "url": "https://cdn.pixabay.com/video/2022/10/07/133900-758336565_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/07/133900-758336565_small.jpg",
+     "page": "https://pixabay.com/videos/id-133900/",
+     "tags": "physician, healthcare worker, woman, medical, stethoscope, glove, blue glove, putting on gloves, protective equipment, hygiene, hand, preparation, medical uniform, scrub, healthcare, medicine, professional, close-up, medical care, safety",
+     "duration": 11,
+     "query": "hands tying ribbon on gift box close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7954,
+     "url": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_small.jpg",
+     "page": "https://pixabay.com/videos/id-7954/",
+     "tags": "window, glass, hand, cloth, cleaning, wiping, polishing, smudge, dust, streak, black, dark, surface, close-up, household, maintenance, cleanliness, motion, dirt, home-care, glass-cleaning",
+     "duration": 30,
+     "query": "hands tying ribbon on gift box close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29337,
+     "url": "https://cdn.pixabay.com/video/2019/11/22/29337-374868359_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/22/29337-374868359_small.jpg",
+     "page": "https://pixabay.com/videos/id-29337/",
+     "tags": "wedding, table-setting, napkin, place-setting, table-decoration, welcome, greeting, paper-tag, twine, lace, hello, cutlery, fork, spoon, glass, greenery, pink, cream, close-up, elegant, celebration",
+     "duration": 21,
+     "query": "woman writing gift tag at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 78640,
+     "url": "https://cdn.pixabay.com/video/2021/06/23/78640-566794186_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/23/78640-566794186_small.jpg",
+     "page": "https://pixabay.com/videos/id-78640/",
+     "tags": "laptop, typing, hand, keyboard, computer, mug, cup, wooden-table, workspace, work, technology, office, home-office, remote-work, writing, productivity, close-up, digital, business, black",
+     "duration": 16,
+     "query": "woman writing gift tag at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 115001,
+     "url": "https://cdn.pixabay.com/video/2022/04/25/115001-703067625_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/25/115001-703067625_small.jpg",
+     "page": "https://pixabay.com/videos/id-115001/",
+     "tags": "calf, cow, cattle, pasture, meadow, grass, farm, livestock, agriculture, rural, landscape, animal, brown, standing, looking-at-camera, ear-tag, sunny, green, woodpile, forest, blue-sky, grazing-land, calm",
+     "duration": 10,
+     "query": "woman writing gift tag at table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 175030,
+     "url": "https://cdn.pixabay.com/video/2023/08/07/175030-852559055_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/08/07/175030-852559055_small.jpg",
+     "page": "https://pixabay.com/videos/id-175030/",
+     "tags": "goat, domestic goat, livestock, farm animal, mammal, ruminant, animal, close-up, portrait, curious, ear tag, brown, wooden fence, animal enclosure, farm, outdoor, herd, nature, looking at camera, hoofed animal",
+     "duration": 17,
+     "query": "woman writing gift tag at table",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
