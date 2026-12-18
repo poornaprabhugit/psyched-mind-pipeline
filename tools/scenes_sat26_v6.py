@@ -31,10 +31,10 @@ def stopstart(t, T, d, im, c):
     kicker(d, c, "YOUR RESOLUTION", t)
     a1 = ease((t - 0.3) / 0.4); a2 = ease((t - 1.6) / 0.4)
     p1 = 1 + 0.05 * math.sin(t * 5) if 0.3 < t < 1.6 else 1
-    text(d, (620, 430), "STOPPING", int(110 * p1), c.fade(WHITE, a1)); text(d, (620, 550), "something?", 48, c.fade(GREY, a1), b=False)
+    text(d, (560, 430), "STOPPING", int(90 * p1), c.fade(WHITE, a1)); text(d, (560, 550), "something?", 48, c.fade(GREY, a1), b=False)
     text(d, (W // 2, 440), "or", 60, c.fade(GREY, a2))
     p2 = 1 + 0.05 * math.sin(t * 5) if t > 1.6 else 1
-    text(d, (1300, 430), "STARTING", int(110 * p2), c.fade(GOLD, a2)); text(d, (1300, 550), "something?", 48, c.fade(GREY, a2), b=False)
+    text(d, (1360, 430), "STARTING", int(90 * p2), c.fade(GOLD, a2)); text(d, (1360, 550), "something?", 48, c.fade(GREY, a2), b=False)
 
 
 def study(t, T, d, im, c):
@@ -69,7 +69,7 @@ def monthly(answered):
         x0, x1, y0, y1 = 360, 1560, 220, 680
         def xy(i, v): return x0 + (x1 - x0) * i / 11, y1 - (y1 - y0) * (v - 40) / 60
         for i in range(12): text(d, (x0 + (x1 - x0) * i / 11, y1 + 40), "JFMAMJJASOND"[i], 32, c.fade(GREY, 1), b=False)
-        p = 1.0 if answered else ease_io((t - 0.3) / 3.0) * 11
+        p = 11.0 if answered else ease_io((t - 0.3) / 3.0) * 11
         pts = [xy(i, v) for i, v in enumerate(MONTHS)]
         for i in range(11):
             f = clamp(p - i)
@@ -117,7 +117,7 @@ def twothirds(t, T, d, im, c):
     kicker(d, c, "MAIN RESOLUTION", t)
     for k in range(3):
         a = back((t - 0.3 - k * 0.4) / 0.5); col = GOLD if k < 2 else WHITE
-        if a > 0: person(d, 760 + k * 200, 470, 9 * clamp(a), c.fade(col, clamp(a)))
+        if a > 0: person(d, 680 + k * 280, 470, 8 * clamp(a), c.fade(col, clamp(a)))
     words_in(d, c, (W // 2, 700), "nearly 2 in 3 wrote a START goal", 60, t, 1.6, 0.8, GOLD)
 
 
@@ -125,8 +125,8 @@ def small(t, T, d, im, c):
     bars(min(t, 2.6) + 0.0 * t, T, d, im, c)
     sa = back((t - 2.0) / 0.5)
     if sa > 0:
-        d.rounded_rectangle((W // 2 - 520, 120, W // 2 + 520, 200), 18, outline=c.fade(GOLD, clamp(sa)), width=4, fill=c.bg)
-        text(d, (W // 2, 160), "SMALL EFFECT · PEOPLE CHOSE THEIR GOALS · A LINK, NOT PROOF", 32, c.fade(GOLD, clamp(sa)))
+        d.rounded_rectangle((W // 2 - 640, 770, W // 2 + 640, 850), 18, outline=c.fade(GOLD, clamp(sa)), width=4, fill=c.bg)
+        text(d, (W // 2, 810), "SMALL EFFECT · PEOPLE CHOSE THEIR GOALS · A LINK, NOT PROOF", 32, c.fade(GOLD, clamp(sa)))
 
 
 def groups(t, T, d, im, c):
@@ -149,8 +149,7 @@ def gbars(tag=False):
             d.rounded_rectangle((x - 110, 680 - h, x + 110, 680), 14, fill=c.fade(col, a))
             text(d, (x, 640 - h), f"{count(t, t0, 1.0, 0, v):.1f}%", 50, c.fade(col, a)); text(d, (x, 730), lab, 40, c.fade(col, a))
         if not tag and t > 2.8:
-            person(d, 960, 245 + 4 * math.sin(t * 3), 4, c.fade(GOLD, ease((t - 2.8) / 0.4)))
-            text(d, (1040, 245), "+ one supporter", 36, c.fade(GOLD, ease((t - 2.8) / 0.4)), b=False, anchor="lm")
+            words_in(d, c, (W // 2, 810), "some support = name one person to support you", 42, t, 2.8, 0.8, GOLD, b=False)
         if tag:
             sa = back((t - 1.6) / 0.5)
             if sa > 0:
@@ -208,9 +207,10 @@ def recap(t, T, d, im, c):
 
 def tryit(t, T, d, im, c):
     kicker(d, c, "ONE IDEA TO TEST", t)
-    note(d, c, W // 2, 450, 0.9, ease(t / 0.4), lines=("STOP …", "START + enjoy"), strike=(t - 1.0) / 0.8)
+    note(d, c, 860, 450, 0.9, ease(t / 0.4), strike=(t - 1.0) / 0.8)
+    words_in(d, c, (860, 760), "something you'd enjoy", 46, t, 1.8, 0.8, GOLD, b=False)
     a = ease((t - 2.8) / 0.4)
-    person(d, 1500, 470, 8, c.fade(GOLD, a)); text(d, (1500, 600), "tell one person", 40, c.fade(GOLD, a), b=False)
+    person(d, 1500, 430, 8, c.fade(GOLD, a)); text(d, (1500, 640), "tell one person", 40, c.fade(GOLD, a), b=False)
 
 
 def end(t, T, d, im, c):

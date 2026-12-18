@@ -1,0 +1,376 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "Your first word",
+   "chapter": "Your first word",
+   "lines": [
+    {
+     "text": "It's the last week of the year, and you're about to write a resolution – stop staying up so late, stop spending so much on takeout, stop scrolling in bed.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_large.mp4",
+      "https://cdn.pixabay.com/video/2023/03/13/154586-808119408_large.mp4"
+     ]
+    },
+    {
+     "text": "Here's what a year-long study of over a thousand New Year's resolutions found about the ones that last – and what seems to set them apart.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/title.mp4"
+     ]
+    },
+    {
+     "text": "And the first clue may be in what kind of goal you wrote.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2025/04/17/272623_large.mp4"
+     ]
+    },
+    {
+     "text": "So think of one resolution for next year – is it about stopping something, or starting something?",
+     "clips": [
+      "repo:assets/2026-12-19-long14/stopstart.mp4"
+     ]
+    },
+    {
+     "text": "Hold on to that answer – it was linked to how people did.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/04/30/37620-414754443_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "A year of resolutions",
+   "chapter": "A year of resolutions",
+   "lines": [
+    {
+     "text": "In the last week of December, researchers in Sweden invited people to sign up and share their New Year's resolution, through social media, TV morning shows and university websites.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/ch1.mp4"
+     ]
+    },
+    {
+     "text": "More than a thousand people took part, and the most common resolutions were about physical health, weight and eating habits.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/cats.mp4"
+     ]
+    },
+    {
+     "text": "And the topic didn't seem to decide much – the researchers found no clear differences between health, weight, eating, personal growth or sleep resolutions.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/06/09/215946_large.mp4",
+      "https://cdn.pixabay.com/video/2024/06/09/216019_medium.mp4"
+     ]
+    },
+    {
+     "text": "Throughout the year they were asked how well they were keeping it, on a scale from zero to a hundred percent, and seventy or more counted as success.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/03/01/66667-519813683_medium.mp4"
+     ]
+    },
+    {
+     "text": "In January, about nine in ten of the people who answered said they were on track, and by December that had fallen.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/monthly.mp4"
+     ]
+    },
+    {
+     "text": "Fewer people answered as the year went on, so the ones still answering may have been the more motivated ones.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/answered.mp4"
+     ]
+    },
+    {
+     "text": "So after a full year, fifty-five percent of those still answering said they'd kept their resolution – but who were they?",
+     "clips": [
+      "repo:assets/2026-12-19-long14/55.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L2",
+   "subject": "Start or stop",
+   "chapter": "Start or stop",
+   "lines": [
+    {
+     "text": "Remember your answer, because the researchers sorted every resolution the same way.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/ch2.mp4"
+     ]
+    },
+    {
+     "text": "Some were approach goals, about starting or doing more of something, like walking after dinner, and some were avoidance goals, about stopping something, like sitting on the couch all evening.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/09/16/231762_large.mp4",
+      "https://cdn.pixabay.com/video/2025/04/17/272632_large.mp4"
+     ]
+    },
+    {
+     "text": "After a year, fifty-nine percent of the \"start\" people said they'd succeeded, compared with forty-seven percent of the \"stop\" people.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/bars.mp4"
+     ]
+    },
+    {
+     "text": "Nearly two in three people had written a \"start\" goal as their main resolution, so if yours is about stopping, you're in the smaller group.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/two.mp4"
+     ]
+    },
+    {
+     "text": "Statisticians call that a small effect, and people chose their own goals, so it shows a link, not proof that the wording itself did it.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/small.mp4"
+     ]
+    },
+    {
+     "text": "One reading that fits is simple: a \"stop\" goal tells you what not to do, but a \"start\" goal gives you something to do instead – that part is our reading, not a measured result.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/08/10/11284-229221013_large.mp4"
+     ]
+    },
+    {
+     "text": "Here's where it gets strange, though: the people who got the most help didn't do the best.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/08/29/129504-744385610_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L3",
+   "subject": "More help, less success?",
+   "chapter": "More help, less success?",
+   "lines": [
+    {
+     "text": "The researchers had split people into three groups – one got only basic information, one got some support, and one got extra help with setting goals.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/ch3.mp4"
+     ]
+    },
+    {
+     "text": "The \"some support\" group, who were asked to name a person to support them through the year, did the best overall, while the group with the most help didn't do better than the basic group.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/gbars.mp4"
+     ]
+    },
+    {
+     "text": "The extended group got extra goal-setting steps and interim goals along the way, and the researchers suggest the extra steps may simply have been too much.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/04/01/22515-328940117_large.mp4",
+      "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_medium.mp4"
+     ]
+    },
+    {
+     "text": "Notice that group was even told to write \"start\" goals – so the \"start\" finding may partly reflect the kind of people who choose them, not just the wording.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/gtag.mp4"
+     ]
+    },
+    {
+     "text": "Quick thing: if this is useful, tap subscribe – every week we take one everyday habit and check it against the research.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/sub.mp4"
+     ]
+    },
+    {
+     "text": "So a simple goal and one person in your corner may matter more than a perfect plan – but there's one more piece, and it's about how the goal feels.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/09/26/233393_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L4",
+   "subject": "The part you enjoy",
+   "chapter": "The part you enjoy",
+   "lines": [
+    {
+     "text": "In another study of New Year's resolutions, what predicted whether people were still sticking with them wasn't the long-term payoff of the goal.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/ch4.mp4"
+     ]
+    },
+    {
+     "text": "It was how much they enjoyed working on it right now – the walk itself, not the health it might bring next year.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/08/16/85303-590730574_medium.mp4",
+      "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_large.mp4"
+     ]
+    },
+    {
+     "text": "A newer study followed people's resolutions in the US for a whole year and found the same pattern, and it held in a study in China too.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/us.mp4"
+     ]
+    },
+    {
+     "text": "It even showed up in a two-week study that counted the steps people actually walked, not just what they said.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.mp4",
+      "https://cdn.pixabay.com/video/2016/08/22/4757-179739319_large.mp4"
+     ]
+    },
+    {
+     "text": "And when the researchers made a goal more fun to pursue, people stuck with it more – so enjoyment seems to play a real part, not just appear alongside success.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4"
+     ]
+    },
+    {
+     "text": "That may fit the \"start\" finding – it's easier to enjoy doing something than not doing it – though that's our reading again.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/07/24/45445-443133766_large.mp4",
+      "https://cdn.pixabay.com/video/2020/06/07/41392-429396709_large.mp4"
+     ]
+    },
+    {
+     "text": "It doesn't mean importance is useless – importance may shape what you choose, while enjoyment may be what keeps you going.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/arrows.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L5",
+   "subject": "The answer",
+   "chapter": "The answer",
+   "lines": [
+    {
+     "text": "Back to our question: why do some New Year's resolutions last while others fade?",
+     "clips": [
+      "repo:assets/2026-12-19-long14/answer.mp4"
+     ]
+    },
+    {
+     "text": "In these studies, the resolutions that lasted were more often linked to starting something, a little support, and enjoying the pursuit right now.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/recap.mp4"
+     ]
+    },
+    {
+     "text": "And in this study, more than half of the people still answering said they'd kept theirs for a year – though they were volunteers, so it isn't a number for everyone.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2023/10/08/184131-872701391_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L6",
+   "subject": "One thing to try",
+   "chapter": "One thing to try",
+   "lines": [
+    {
+     "text": "If you want an idea to test, try writing one resolution as something you'd start and enjoy, and tell one person about it – nothing here proves it will work for you.",
+     "clips": [
+      "repo:assets/2026-12-19-long14/try.mp4"
+     ]
+    },
+    {
+     "text": "And if you know someone writing their resolutions this week, send this to them.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/02/19/21534-318978111_medium.mp4",
+      "https://cdn.pixabay.com/video/2022/03/10/110366-688648551_large.mp4",
+      "repo:assets/2026-12-19-long14/end.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "long": {
+  "id": "long14",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6"
+  ]
+ },
+ "note": "Long 14 resolutions (Sat 26 Dec 12:00) – hybrid v6 animated cards (tools/scenes_sat26_v6.py), picks 18 Dec"
+}
