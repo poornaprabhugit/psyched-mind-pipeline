@@ -1,0 +1,365 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "subject": "The gift in your hands",
+   "chapter": "The gift in your hands",
+   "lines": [
+    {
+     "text": "You're in a store with two gifts in your hands – one looks amazing in the box, and the other is the thing they'd actually use.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/12/21/143786-784138271_large.mp4",
+      "https://cdn.pixabay.com/video/2022/07/27/125771-735656044_large.mp4"
+     ]
+    },
+    {
+     "text": "Here's why the gift that feels best to give often isn't the one people love to get – and what they value instead.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/title.mp4"
+     ]
+    },
+    {
+     "text": "It starts with a moment you can probably see right now – the wrapping paper coming off.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_large.mp4"
+     ]
+    },
+    {
+     "text": "So think of a gift you gave this year – did you picture their face as they opened it, or them using it a month later?",
+     "clips": [
+      "repo:assets/2026-12-19-long13/picture.mp4"
+     ]
+    },
+    {
+     "text": "If it was the face, you're in good company – researchers think this habit helps explain why some gifts miss.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/09/15/50017-459915445_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L1",
+   "subject": "The price trap",
+   "chapter": "The price trap",
+   "lines": [
+    {
+     "text": "Start with the easiest thing to change: how much you spend.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/ch1.mp4"
+     ]
+    },
+    {
+     "text": "Across three studies, people giving gifts expected that the more they spent, the more the gift would be appreciated, because a pricier gift seems more thoughtful.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/giver.mp4"
+     ]
+    },
+    {
+     "text": "But people receiving gifts reported no such link – in their answers, a more expensive gift didn't come with more thanks.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/receiver.mp4"
+     ]
+    },
+    {
+     "text": "In a classic holiday survey, Yale students valued gifts from aunts, uncles and grandparents at only about two-thirds of what was paid. Gifts from friends, though, came close to full price.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/wald.mp4"
+     ]
+    },
+    {
+     "text": "Even a cheaper gift can look more generous – in an older study, a forty-five-dollar scarf beat a fifty-five-dollar coat – but that's about how the giver looks, not how the receiver feels.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/scarf.mp4"
+     ]
+    },
+    {
+     "text": "So if a higher price doesn't seem to buy more thanks, why do we keep reaching for the impressive gift?",
+     "clips": [
+      "https://cdn.pixabay.com/video/2026/11/11/388457_large.mp4",
+      "https://cdn.pixabay.com/video/2019/06/21/24571-344258644_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L2",
+   "subject": "Two different gifts",
+   "chapter": "Two different gifts",
+   "lines": [
+    {
+     "text": "One team found that givers and receivers judge the very same gift on different things.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/ch2.mp4"
+     ]
+    },
+    {
+     "text": "Givers lean toward how good a gift is – the nicest version, the most exciting option – and researchers call that desirability.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/sg.mp4"
+     ]
+    },
+    {
+     "text": "Receivers care more about how easy a gift is to use – and that's called feasibility.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/sr.mp4"
+     ]
+    },
+    {
+     "text": "Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home – one sounds better, and the other may be the one that actually gets used.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_large.mp4",
+      "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_large.mp4",
+      "repo:assets/2026-12-19-long13/drive.mp4"
+     ]
+    },
+    {
+     "text": "And the giver usually doesn't see the gap – the studies found givers believed they were choosing what would make the other person happiest.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2022/11/26/140515-775376197_large.mp4"
+     ]
+    },
+    {
+     "text": "It shows up in small choices too – people buying for two friends often pick different gifts, even when one gift would suit both.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/two.mp4"
+     ]
+    },
+    {
+     "text": "And most givers choose a card for someone's favorite store, while most receivers would rather have one that works anywhere.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/cards.mp4"
+     ]
+    },
+    {
+     "text": "So why would kind, careful people keep making these choices? One review of gift research has a simple answer.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2021/10/26/93403-640240144_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L3",
+   "subject": "The moment of opening",
+   "chapter": "The moment of opening",
+   "lines": [
+    {
+     "text": "In a review of gift research, three psychologists put it like this: givers mostly focus on the moment of exchange, the second the paper comes off.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/ch3.mp4"
+     ]
+    },
+    {
+     "text": "Receivers mostly focus on how much the gift will be worth to them through all the time they own it.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/own.mp4"
+     ]
+    },
+    {
+     "text": "That opening moment is short, and it's the part you get to see – the surprise, the smile, the thank-you.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/09/15/50013-459915431_large.mp4"
+     ]
+    },
+    {
+     "text": "Everything after it happens when you're not around – the gift used every morning, or quietly put in a drawer.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/03/29/22451-328008631_large.mp4",
+      "https://cdn.pixabay.com/video/2020/05/04/38059-415315949_large.mp4"
+     ]
+    },
+    {
+     "text": "The review's authors suggest givers might choose differently if they thought about how the gift will be valued once the wrapping paper comes off.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2026/12/14/395577_large.mp4"
+     ]
+    },
+    {
+     "text": "So the gift that wins the moment of opening may lose the months after it – and the giver may never see the difference.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/flash.mp4"
+     ]
+    },
+    {
+     "text": "Quick thing: if this is useful, tap subscribe – every week we take one everyday habit and check it against the research.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/sub.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L4",
+   "subject": "What keeps working",
+   "chapter": "What keeps working",
+   "lines": [
+    {
+     "text": "So what kind of gift keeps working long after the opening?",
+     "clips": [
+      "repo:assets/2026-12-19-long13/ch4.mp4"
+     ]
+    },
+    {
+     "text": "In a set of studies, people who received an experience – a concert, a class, a meal out – said they felt closer to the giver than people who received a thing.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/exp.mp4",
+      "https://cdn.pixabay.com/video/2017/08/30/11720-231759062_large.mp4",
+      "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_large.mp4"
+     ]
+    },
+    {
+     "text": "That held even when they used the gift on their own, without the giver there.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2020/07/24/45455-443133824_large.mp4",
+      "https://cdn.pixabay.com/video/2020/07/24/45456-443133839_large.mp4"
+     ]
+    },
+    {
+     "text": "And the closeness was linked to feelings while using the gift, not while opening it – though that effect was small.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/use.mp4"
+     ]
+    },
+    {
+     "text": "In an early version of that research, a survey of givers found nearly eight in ten had last given a thing, not an experience.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/survey.mp4"
+     ]
+    },
+    {
+     "text": "Back to our question: why is the gift you're proudest to give often not the one they're happiest to get?",
+     "clips": [
+      "repo:assets/2026-12-19-long13/answer.mp4"
+     ]
+    },
+    {
+     "text": "Because givers may picture one moment while receivers live with the gift for months – wow and surprise shine at the opening, while ease, use and good memories show up later.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/recap.mp4"
+     ]
+    },
+    {
+     "text": "So for some people, a forty-dollar class may leave a longer-lasting feeling of closeness than a forty-dollar sweater.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2019/09/20/27090-361827449_large.mp4",
+      "https://cdn.pixabay.com/video/2015/09/29/856-140823922_large.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  },
+  {
+   "id": "L5",
+   "subject": "One thing to try",
+   "chapter": "One thing to try",
+   "lines": [
+    {
+     "text": "If you want an idea to test, picture the gift a month from now – in their kitchen, their bag or their week – and see whether it still seems useful there.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/try.mp4"
+     ]
+    },
+    {
+     "text": "These are patterns in how people tend to judge gifts, not rules – some people love a big surprise, and you know yours best.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2016/02/29/2301-157183628_large.mp4",
+      "https://cdn.pixabay.com/video/2023/01/30/148598-794221563_large.mp4"
+     ]
+    },
+    {
+     "text": "And if you know someone stuck on a last-minute gift, send this to them.",
+     "clips": [
+      "https://cdn.pixabay.com/video/2017/03/03/8124-207209004_large.mp4",
+      "https://cdn.pixabay.com/video/2017/06/17/10034-222013937_large.mp4"
+     ]
+    },
+    {
+     "text": "Next, a different kind of fresh start – on Saturday, why some New Year's resolutions last.",
+     "clips": [
+      "repo:assets/2026-12-19-long13/end.mp4"
+     ]
+    }
+   ],
+   "settings": {
+    "video_aspect": "16:9",
+    "video_clip_duration": 4,
+    "subtitle_position": "bottom",
+    "font_size": 64,
+    "bgm_type": "",
+    "bgm_volume": 0.0,
+    "voice_rate": 1.0,
+    "subtitle_display_mode": "sentence",
+    "subtitle_animation": "none"
+   }
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "long": {
+  "id": "long13",
+  "segments": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5"
+  ]
+ },
+ "note": "Long 13 gifts (Mon 21 Dec 12:00) – hybrid v6 animated cards (tools/scenes_mon21_v6.py), picks 18 Dec"
+}
