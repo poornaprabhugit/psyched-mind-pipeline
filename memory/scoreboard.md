@@ -369,3 +369,7 @@ _Stats 18 Dec 07:37 UTC (Analytics to ~15 Dec). Full report: batches/2026-12-19/
 - **Top 3 converters (≥ ~100 views):** photo 1.8/1k · S02 paid gym 1.5/1k · lost ticket 1.5/1k (1 sub each – noise). Shared: result-first opening, everyday act, stock, 17–20 s.
 - **Breakouts:** S01, S02 (16 Dec), S08 (18 Dec, inflated multiple) – phone/habit follow-up NOT planned in the repo; scarf → gift long Mon 21 Dec. Candidate: T01 195 (8.9× median 22; day 7 = 21 Dec).
 - **Long-video trial (05–12) evaluation:** impressions 103–466 on the 5 with Studio data → the 28 Nov stop rule (< ~100 impressions) does NOT fire; CTR 0.9–2.9%, avg viewed 15–34%, views 1–32, subs 0 on all; long 05–11 public watch time 42 min; Shorts→long click-through ≤ 0.4%. All < 300 views → "too early" by the pre-registered rule; format/slot/cadence changed mid-trial. Long 12 too new. Options 1/week + packaging fix · keep 2/week to 27 Dec then decide · pause long for 2–3 weeks → **user decides**.
+
+
+## Decided 18 Dec 2026 (user): batch 2026-12-19 scripts APPROVED
+- User approved the scripts for 21–27 Dec ("Yes approved", ~14:30 Amsterdam): long 13 Mon 21 gifts, long 14 Sat 26 resolutions, Shorts T01–T07 as delivered (T02 working-paper source not objected to – kept). Clip search started right after approval (jobs/2026-12-19-long13, -shorts, -long14). Open for the user: trial option 1/2/3, click-stage stop-rule diff, phone/habit breakout follow-ups, Studio numbers.

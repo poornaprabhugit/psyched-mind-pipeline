@@ -1,7 +1,7 @@
 # Long video 13 · MON 21 Dec 2026, 12:00 Amsterdam · HYBRID (stock story + motion-kit data) · Why the Gift You Love Giving Isn't the One They Love Getting
 
 **Why this video:** follow-up of the BREAKOUT Short "Why a cheaper gift can seem more generous" ($45 scarf vs $55 coat, Hsee 1998 – 872 views = 7.0× the median; user approved 11 Dec). Pre-Christmas. **Own story and own studies** – Hsee 1998 is NOT a main study (one bridging line only, L9); the scarf Short's script is not reused.
-**Status: SCRIPT – awaiting the user's approval (written Fri 18 Dec 2026). No clip search or render before approval.**
+**Status: APPROVED by the user 18 Dec 2026 – in production.**
 **Tied Shorts (Related video = this long, set right after it goes public Mon 21 12:00):** T01 Mon 21 one gift each for two people (Steffel & LeBoeuf 2014) · T02 Tue 22 favorite-store card vs a card that works anywhere (Steffel, Williams & LeBoeuf 2015) · T03 Wed 23 bouquet in bloom vs in bud (Yang & Urminsky 2018) · T04 Thu 24 regifting (Adams, Flynn & Norton 2012) · T05 Fri 25 gift cards and treats (Helion & Gilovich 2014). None of them is a main study here.
 **First 10 s continue the Shorts' question** ("why do givers keep picking for the moment of opening, not for the person?").
 **Studies (main):** Flynn & Adams 2009 (price) · Baskin, Wakslak, Trope & Novemsky 2014 (desirability vs feasibility) · Galak, Givi & Williams 2016 (moment of exchange vs ownership – the answer) · Chan & Mogilner 2017 (experiential gifts → closer). Supporting: Waldfogel 1993 (L8b, full text). Bridging line only: Hsee 1998. All new to the channel except Hsee (memory/facts.md, topics_log.md checked).

@@ -1,0 +1,162 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 10,
+     "text": "You're in a store with two gifts in your hands – one looks amazing in the box, and the other is the thing they'd actually use.",
+     "queries": [
+      "woman holding two gift boxes in store deciding",
+      "man comparing two products in shop",
+      "hands holding gift box in shop"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "It starts with a moment you can probably see right now – the wrapping paper coming off.",
+     "queries": [
+      "hands tearing wrapping paper close up",
+      "adult unwrapping present at home"
+     ]
+    },
+    {
+     "n": 50,
+     "text": "If it was the face, you're in good company – researchers think this habit helps explain why some gifts miss.",
+     "queries": [
+      "woman smiling opening gift",
+      "man watching friend open present"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 100,
+     "text": "So if a higher price doesn't seem to buy more thanks, why do we keep reaching for the impressive gift?",
+     "queries": [
+      "hands lifting large gift box with big bow",
+      "woman carrying big wrapped box at home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 140,
+     "text": "Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home – one sounds better, and the other may be the one that actually gets used.",
+     "queries": [
+      "couple eating at fancy restaurant",
+      "friends eating at casual neighborhood restaurant"
+     ]
+    },
+    {
+     "n": 150,
+     "text": "And the giver usually doesn't see the gap – the studies found givers believed they were choosing what would make the other person happiest.",
+     "queries": [
+      "man confidently paying at shop counter",
+      "woman wrapping gift happily at table"
+     ]
+    },
+    {
+     "n": 160,
+     "text": "So why would kind, careful people keep making these choices? One review of gift research has a simple answer.",
+     "queries": [
+      "hands tying ribbon on gift box close up",
+      "woman writing gift tag at table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 190,
+     "text": "That opening moment is short, and it's the part you get to see – the surprise, the smile, the thank-you.",
+     "queries": [
+      "woman surprised opening gift",
+      "friends laughing as gift is opened"
+     ]
+    },
+    {
+     "n": 200,
+     "text": "Everything after it happens when you're not around – the gift used every morning, or quietly put in a drawer.",
+     "queries": [
+      "hands putting box into drawer",
+      "man using new coffee mug in morning kitchen"
+     ]
+    },
+    {
+     "n": 205,
+     "text": "The review's authors suggest givers might choose differently if they thought about how the gift will be valued once the wrapping paper comes off.",
+     "queries": [
+      "crumpled wrapping paper on floor after gifts",
+      "woman folding wrapping paper smiling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 240,
+     "text": "In a set of studies, people who received an experience – a concert, a class, a meal out – said they felt closer to the giver than people who received a thing.",
+     "queries": [
+      "adults at cooking class together",
+      "friends at outdoor concert at night"
+     ]
+    },
+    {
+     "n": 250,
+     "text": "That held even when they used the gift on their own, without the giver there.",
+     "queries": [
+      "woman alone at pottery class",
+      "man alone at movie theater seat"
+     ]
+    },
+    {
+     "n": 290,
+     "text": "So for some people, a forty-dollar class may leave a longer-lasting feeling of closeness than a forty-dollar sweater.",
+     "queries": [
+      "woman at yoga class smiling",
+      "hands folding sweater on bed",
+      "may"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 310,
+     "text": "These are patterns in how people tend to judge gifts, not rules – some people love a big surprise, and you know yours best.",
+     "queries": [
+      "two adult friends hugging after gift",
+      "couple smiling at home holidays"
+     ]
+    },
+    {
+     "n": 320,
+     "text": "And if you know someone stuck on a last-minute gift, send this to them.",
+     "queries": [
+      "woman shopping for gifts in busy store evening",
+      "man walking with shopping bags street"
+     ]
+    }
+   ]
+  }
+ ]
+}

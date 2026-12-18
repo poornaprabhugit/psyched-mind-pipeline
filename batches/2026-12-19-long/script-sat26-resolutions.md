@@ -1,7 +1,7 @@
 # Long video 14 · SAT 26 Dec 2026, 12:00 Amsterdam (one-off exception to Mon/Fri – Fri 25 is Christmas Day; user 11 Dec) · HYBRID · Why Some New Year's Resolutions Last (and the Kind That Does)
 
 **Why this video:** user approved 30 Nov – strategist brief research/trends/briefs/2026-11-28.md candidate #1 + watchlist #1 (resolution searches rise from ~26 Dec and peak 1 Jan in the US and UK). Habits science only.
-**Status: SCRIPT – awaiting the user's approval (written Fri 18 Dec 2026). No clip search or render before approval.**
+**Status: APPROVED by the user 18 Dec 2026 – in production.**
 **Skeptic rules kept:** approach-vs-avoidance effect is SMALL (V = 0.11) – never "doubled", said as "linked" (not randomized); 55% reported success at one year – never "most resolutions fail by February"; success is self-reported. Every number re-checked on the paper today (Oscarsson et al. 2020, full text, PMC7725288).
 **Tied Shorts (Related video = this long, set right after it goes public Sat 26 12:00):** T06 Sat 26 "I don't" vs "I can't" (Patrick & Hagtvedt 2012) · T07 Sun 27 future you feels like someone else (Ersner-Hershfield, Wimmer & Knutson 2009). Neither is a main study here.
 **First 10 s continue the Shorts' questions** ("should a resolution be about stopping at all?" / "how do you write one future you keeps?").
