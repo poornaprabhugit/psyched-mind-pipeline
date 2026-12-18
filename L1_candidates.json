@@ -1,0 +1,91 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 100,
+   "text": "reaching for the impressive gift",
+   "candidates": [
+    {
+     "pixabay_id": 11543,
+     "url": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_small.jpg",
+     "page": "https://pixabay.com/videos/id-11543/",
+     "tags": "music box, carousel, melody, peaceful, night, sleep, gift, toy, horses, dreamy, calm, elegant, bokeh, soothing, rotating, childhood, nostalgia, whimsical, decorative, silent",
+     "duration": 64,
+     "query": "big gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 113206,
+     "url": "https://cdn.pixabay.com/video/2022/04/07/113206-697220706_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/07/113206-697220706_small.jpg",
+     "page": "https://pixabay.com/videos/id-113206/",
+     "tags": "meerkat, mammal, wildlife, curiosity, exploration, play, interaction, cardboard-box, box, pushing, crawling, entering, sandy-ground, rock, enclosure, zoo, desert, sunlight, animal-behavior, cute, alert, box-play",
+     "duration": 13,
+     "query": "big gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 114145,
+     "url": "https://cdn.pixabay.com/video/2022/04/17/114145-700585495_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/17/114145-700585495_small.jpg",
+     "page": "https://pixabay.com/videos/id-114145/",
+     "tags": "lion, male lion, wildlife, wild animal, predator, mammal, feline, mane, resting, lying down, rock, rocky outcrop, savanna, nature, alertness, head turn, blue sky, dry grass, daylight, African wildlife",
+     "duration": 15,
+     "query": "big gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198477,
+     "url": "https://cdn.pixabay.com/video/2024/01/29/198477-907598465_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/01/29/198477-907598465_small.jpg",
+     "page": "https://pixabay.com/videos/id-198477/",
+     "tags": "ferris wheel, singapore, flyer, casino, asia, clouds, big city, skyline, building, skyscraper, architecture, night, lighting, sunset, cityscape, urban, metropolis, landmark, modern",
+     "duration": 11,
+     "query": "big gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24571,
+     "url": "https://cdn.pixabay.com/video/2019/06/21/24571-344258644_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/06/21/24571-344258644_small.jpg",
+     "page": "https://pixabay.com/videos/id-24571/",
+     "tags": "ring, sapphire, diamond, jewelry, engagement, wedding, gemstone, silver, white-gold, oval-cut, side-stone, luxury, elegance, bridal, accessory, satin, white, macro, close-up, rotation, sparkle, precious",
+     "duration": 50,
+     "query": "luxury gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19253,
+     "url": "https://cdn.pixabay.com/video/2018/11/10/19253-300109077_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/10/19253-300109077_small.jpg",
+     "page": "https://pixabay.com/videos/id-19253/",
+     "tags": "gold, ring, golden, diamond, diamonds, jewelry, jewellery, wedding, marry, love, marriage, romance, woman, ornament, engagement, romantic, symbol, relationship, feelings, affection, luxury, present, gift, anniversary",
+     "duration": 18,
+     "query": "luxury gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 93405,
+     "url": "https://cdn.pixabay.com/video/2021/10/26/93405-640240148_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/26/93405-640240148_small.jpg",
+     "page": "https://pixabay.com/videos/id-93405/",
+     "tags": "Christmas, Christmas tree, holiday decoration, gift, ornament, bauble, evergreen, festive, gold, pink, silver, chandelier, mirror, mantel, interior, luxury, elegant, candle, winter, New Year",
+     "duration": 34,
+     "query": "luxury gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19252,
+     "url": "https://cdn.pixabay.com/video/2018/11/10/19252-300109072_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/10/19252-300109072_small.jpg",
+     "page": "https://pixabay.com/videos/id-19252/",
+     "tags": "bracelet, jewelry, charm, bead, glass bead, silver, purple, flower, ornate, accessory, fashion, luxury, gift, close-up, macro, product, advertising, elegant, teal, lighting",
+     "duration": 48,
+     "query": "luxury gift",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
