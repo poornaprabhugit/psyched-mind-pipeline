@@ -1,0 +1,435 @@
+{
+ "id": "T05",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Got a gift card today? You may spend it differently than cash.",
+   "candidates": [
+    {
+     "pixabay_id": 421,
+     "url": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_small.jpg",
+     "page": "https://pixabay.com/videos/id-421/",
+     "tags": "wedding, bride, groom, hand, wedding ring, ring, marriage, love, couple, holding hands, touch, commitment, romance, lace, wedding dress, close-up, stone, wedding ceremony, together, promise",
+     "duration": 5,
+     "query": "hand holding plain gift card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57082,
+     "url": "https://cdn.pixabay.com/video/2020/11/22/57082-482418214_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/22/57082-482418214_small.jpg",
+     "page": "https://pixabay.com/videos/id-57082/",
+     "tags": "drink, refreshment, glass, tumbler, hand, holding, wooden-table, indoor, close-up, liquid, dark-drink, red-sleeve, lifting, drinking, hospitality, cozy, tabletop, still-life, wood, hand-motion, home-atmosphere",
+     "duration": 10,
+     "query": "hand holding plain gift card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3974,
+     "url": "https://cdn.pixabay.com/video/2016/07/23/3974-176000794_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/07/23/3974-176000794_small.jpg",
+     "page": "https://pixabay.com/videos/id-3974/",
+     "tags": "couple, walking, hand-in-hand, romance, alley, cobblestone, old-town, historic, architecture, stone-wall, archway, evening, warm-light, street, travel, tourism, pedestrian, back-view, evening-walk, couple-walking, european-town, night-light, urban-scene",
+     "duration": 25,
+     "query": "hand holding plain gift card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 379250,
+     "url": "https://cdn.pixabay.com/video/2026/09/27/379250_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/27/379250_small.jpg",
+     "page": "https://pixabay.com/videos/id-379250/",
+     "tags": "bellflower, blossom, nature, bloom, flower, purple, petals, timelapse, garden, growth, stem, opening, beautiful, flora, spring, vibrant, botany, closeup, natural, horticulture",
+     "duration": 27,
+     "query": "woman opening envelope with card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 352857,
+     "url": "https://cdn.pixabay.com/video/2026/05/15/352857_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/05/15/352857_small.jpg",
+     "page": "https://pixabay.com/videos/id-352857/",
+     "tags": "poppy, flower, bud, blossom, flowering, opening, timelapse, plant, nature, red, orange, stem, petal, close-up, black-background, growth, spring, ornamental, macro, botanical",
+     "duration": 57,
+     "query": "woman opening envelope with card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 270913,
+     "url": "https://cdn.pixabay.com/video/2025/04/08/270913_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/08/270913_small.jpg",
+     "page": "https://pixabay.com/videos/id-270913/",
+     "tags": "magnolia, magnolia-bud, flower-bud, flower, blooming, opening, spring, early-blooming, plant, nature, pink, black-background, close-up, time-lapse, botanical, petal, branch, growth, flowering-plant, isolated, floral",
+     "duration": 13,
+     "query": "woman opening envelope with card",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184536,
+     "url": "https://cdn.pixabay.com/video/2023/10/11/184536-873554738_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/11/184536-873554738_small.jpg",
+     "page": "https://pixabay.com/videos/id-184536/",
+     "tags": "money, cash, currency, earnings, payments, reward, invest, finance, exchange, economy, investment, business",
+     "duration": 16,
+     "query": "cash and card on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 119,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/119-135736472_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/119-135736472_small.jpg",
+     "page": "https://pixabay.com/videos/id-119/",
+     "tags": "coin, spinning, wobbling, coin-toss, money, currency, finance, chance, decision, gambling, metal, golden, round, edge, white-background, reflection, motion-blur, close-up, minimalism, landing, heads-or-tails",
+     "duration": 15,
+     "query": "cash and card on table",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "In three studies, people were more likely to pay for treats with gift cards,",
+   "candidates": [
+    {
+     "pixabay_id": 106378,
+     "url": "https://cdn.pixabay.com/video/2022/02/02/106378-673007963_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/02/106378-673007963_small.jpg",
+     "page": "https://pixabay.com/videos/id-106378/",
+     "tags": "cupcake, chocolate, candle, star, flame, birthday, celebration, dessert, cake, sweet, baking, bakery, pink, purple, black background, isolated, darkness, close-up, flicker, party, minimalism",
+     "duration": 34,
+     "query": "woman buying chocolates in small bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21723,
+     "url": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_small.jpg",
+     "page": "https://pixabay.com/videos/id-21723/",
+     "tags": "robin, bird, forest, nature, spring, flying, feathers, animal, wildlife, perched, moss, woodland, brown, green, songbird, wing, avifauna, small, outdoors, watching",
+     "duration": 21,
+     "query": "woman buying chocolates in small bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29886,
+     "url": "https://cdn.pixabay.com/video/2019/12/06/29886-378294346_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/06/29886-378294346_small.jpg",
+     "page": "https://pixabay.com/videos/id-29886/",
+     "tags": "real estate, laptop, browsing, internet, property-search, property-listing, house, map, keyboard, computer, screen, home-buying, home-sale, interior, bathroom, garden, online, digital, listing, home, search",
+     "duration": 24,
+     "query": "woman buying chocolates in small bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 147,
+     "url": "https://cdn.pixabay.com/video/2015/08/08/147-135737356_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/08/147-135737356_small.jpg",
+     "page": "https://pixabay.com/videos/id-147/",
+     "tags": "tomatoes, red, vegetables, fruit, food, hand, grab, vegetable market, ripe, healthy, plants, bunch, buying, shopping",
+     "duration": 15,
+     "query": "woman buying chocolates in small bakery",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 143419,
+     "url": "https://cdn.pixabay.com/video/2022/12/18/143419-782363231_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/18/143419-782363231_small.jpg",
+     "page": "https://pixabay.com/videos/id-143419/",
+     "tags": "candle, lighting, flame, burning, matchstick, light, candlelight, Christmas, Advent, warmth, glow, wax, illumination, darkness, festive, tranquility, ritual, soothing, match, extinguishing",
+     "duration": 30,
+     "query": "hands choosing candle in shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 234918,
+     "url": "https://cdn.pixabay.com/video/2024/10/06/234918_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/10/06/234918_small.jpg",
+     "page": "https://pixabay.com/videos/id-234918/",
+     "tags": "candle, candlelight, flame, match, lighting, hand, pumpkin, gourd, autumn, fall, leaf, decor, seasonal-decor, living-room, home, interior, coffee-table, wicker-chair, sunlight, cozy, warmth, rustic, wax, close-up",
+     "duration": 14,
+     "query": "hands choosing candle in shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 192011,
+     "url": "https://cdn.pixabay.com/video/2023/12/04/192011-891324244_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/12/04/192011-891324244_small.jpg",
+     "page": "https://pixabay.com/videos/id-192011/",
+     "tags": "candle, red candle, flame, fire, candlelight, burning, wick, flicker, glow, darkness, black background, isolated, minimalism, wax, warm light, night scene, close-up, candle flame, low light, ambience",
+     "duration": 30,
+     "query": "hands choosing candle in shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141440,
+     "url": "https://cdn.pixabay.com/video/2022/12/02/141440-777708125_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/02/141440-777708125_small.jpg",
+     "page": "https://pixabay.com/videos/id-141440/",
+     "tags": "flame, candle, fire, light",
+     "duration": 44,
+     "query": "hands choosing candle in shop",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards.",
+   "candidates": [
+    {
+     "pixabay_id": 39888,
+     "url": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_small.jpg",
+     "page": "https://pixabay.com/videos/id-39888/",
+     "tags": "book, bookstore, book-fair, bookshelf, book-stack, book-browsing, customer, bookseller, shopping, literature, publishing, education, knowledge, reading, trade-show, exhibition, paper, indoor, conversation, retail",
+     "duration": 10,
+     "query": "adult students browsing bookstore shelves",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 818,
+     "url": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_small.jpg",
+     "page": "https://pixabay.com/videos/id-818/",
+     "tags": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+     "duration": 11,
+     "query": "adult students browsing bookstore shelves",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 38918,
+     "url": "https://cdn.pixabay.com/video/2020/05/12/38918-418897629_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/12/38918-418897629_small.jpg",
+     "page": "https://pixabay.com/videos/id-38918/",
+     "tags": "library, books, reading, literature, shelves, education, knowledge, study, quiet, study-space, stacks, learning, information, novels, book-lovers, interior, pages, academic, bookstore, research",
+     "duration": 7,
+     "query": "adult students browsing bookstore shelves",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 244242,
+     "url": "https://cdn.pixabay.com/video/2024/12/01/244242_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/01/244242_small.jpg",
+     "page": "https://pixabay.com/videos/id-244242/",
+     "tags": "African elephant, elephant, elephant calf, herd, wildlife, desert, dune, sand, savanna, arid landscape, family, protection, tusk, trunk, mammal, nature, walking, African wilderness, scrubland, brown, mother elephant",
+     "duration": 16,
+     "query": "adult students browsing bookstore shelves",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 207991,
+     "url": "https://cdn.pixabay.com/video/2024/04/15/207991_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/15/207991_small.jpg",
+     "page": "https://pixabay.com/videos/id-207991/",
+     "tags": "bread, bun, bread roll, food, snack, kitchen, counter, cutting board, serving, arranging, hand, bakery, homemade, breakfast, fresh, indoor, window, jar, spice, meal preparation",
+     "duration": 6,
+     "query": "hands paying at counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7243,
+     "url": "https://cdn.pixabay.com/video/2017/01/12/7243-199191000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/12/7243-199191000_small.jpg",
+     "page": "https://pixabay.com/videos/id-7243/",
+     "tags": "analog timer, gauge, dial, clock, countdown, pointer, mechanism, instrument, wiring, circuit, red light, indicator, rotation, close-up, vintage, industrial, time, number, twenty-four, suspense, electronic device, moving pointer",
+     "duration": 55,
+     "query": "hands paying at counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 58142,
+     "url": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_small.jpg",
+     "page": "https://pixabay.com/videos/id-58142/",
+     "tags": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, petal, stem, outdoor, sunlight, spring, gardening, botanical, close-up, gentle, floral",
+     "duration": 13,
+     "query": "hands paying at counter",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7954,
+     "url": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_small.jpg",
+     "page": "https://pixabay.com/videos/id-7954/",
+     "tags": "window, glass, hand, cloth, cleaning, wiping, polishing, smudge, dust, streak, black, dark, surface, close-up, household, maintenance, cleanliness, motion, dirt, home-care, glass-cleaning",
+     "duration": 30,
+     "query": "hands paying at counter",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "So which gifts keep getting used, and which end up in a drawer?",
+   "candidates": [
+    {
+     "pixabay_id": 113206,
+     "url": "https://cdn.pixabay.com/video/2022/04/07/113206-697220706_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/07/113206-697220706_small.jpg",
+     "page": "https://pixabay.com/videos/id-113206/",
+     "tags": "meerkat, mammal, wildlife, curiosity, exploration, play, interaction, cardboard-box, box, pushing, crawling, entering, sandy-ground, rock, enclosure, zoo, desert, sunlight, animal-behavior, cute, alert, box-play",
+     "duration": 13,
+     "query": "gift box in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 244378,
+     "url": "https://cdn.pixabay.com/video/2024/12/02/244378_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/02/244378_small.jpg",
+     "page": "https://pixabay.com/videos/id-244378/",
+     "tags": "eagle, bird, raptor, bird-of-prey, wildlife, nature, flight, soaring, gliding, flying, wing, wide-wing, sky, blue-sky, silhouette, brown-plumage, airborne, circling, freedom, wild, flying-raptor",
+     "duration": 29,
+     "query": "gift box in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 27794,
+     "url": "https://cdn.pixabay.com/video/2019/10/11/27794-365891117_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/10/11/27794-365891117_small.jpg",
+     "page": "https://pixabay.com/videos/id-27794/",
+     "tags": "ink, water, liquid, diffusion, swirl, flow, plume, stream, abstract, monochrome, black, white, macro, slow-motion, motion, fluid-art, beautiful wallpaper, background, texture, high-contrast, ink-in-water, smoke-like",
+     "duration": 20,
+     "query": "gift box in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3323,
+     "url": "https://cdn.pixabay.com/video/2016/05/30/3323-168690009_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/30/3323-168690009_small.jpg",
+     "page": "https://pixabay.com/videos/id-3323/",
+     "tags": "jewelry, jewelry box, trinket box, earring, necklace, bracelet, ring, gemstone, rhinestone, silver, accessory, fashion, luxury, ornament, treasure, collection, close-up, macro, sparkle, white background",
+     "duration": 33,
+     "query": "gift box in drawer",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 386858,
+     "url": "https://cdn.pixabay.com/video/2026/11/03/386858_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/03/386858_small.jpg",
+     "page": "https://pixabay.com/videos/id-386858/",
+     "tags": "horses, galloping, herd, wildlife, river, outdoors, dust, freedom, nature, natural, running, mammals, landscape, rural, water, majestic, adventure, countryside, dynamic, travel",
+     "duration": 16,
+     "query": "unopened gift on shelf dust",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 232561,
+     "url": "https://cdn.pixabay.com/video/2024/09/21/232561_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/21/232561_small.jpg",
+     "page": "https://pixabay.com/videos/id-232561/",
+     "tags": "tractor, field, wheat, harvest, combine, agriculture, grain, farming, summer, machine, technology, equipment, landscape, crop, dust, rural, cultivation, mechanical, drone",
+     "duration": 19,
+     "query": "unopened gift on shelf dust",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 213487,
+     "url": "https://cdn.pixabay.com/video/2024/05/24/213487_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/24/213487_small.jpg",
+     "page": "https://pixabay.com/videos/id-213487/",
+     "tags": "excavator, demolition, destruction, construction-machinery, rubble, debris, dust, building, collapse, wreckage, construction-site, heavy-equipment, hydraulic-arm, bucket, concrete, brick, crushing, demolition-site, high-angle, urban, dust-cloud, demolishing",
+     "duration": 5,
+     "query": "unopened gift on shelf dust",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198398,
+     "url": "https://cdn.pixabay.com/video/2024/01/28/198398-907598330_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/01/28/198398-907598330_small.jpg",
+     "page": "https://pixabay.com/videos/id-198398/",
+     "tags": "wisent, grass, sand, dust, horns, eyes, flies",
+     "duration": 5,
+     "query": "unopened gift on shelf dust",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "The full answer is in the video linked below.",
+   "candidates": [
+    {
+     "pixabay_id": 217092,
+     "url": "https://cdn.pixabay.com/video/2024/06/17/217092_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/17/217092_small.jpg",
+     "page": "https://pixabay.com/videos/id-217092/",
+     "tags": "padlock, love-lock, chain, railing, fence, metal, rust, romance, love, commitment, hand, ribbon, orange-ribbon, close-up, camera-pan, colorful, travel, tourism, coast, Netherlands, Zandvoort, tradition",
+     "duration": 26,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216273,
+     "url": "https://cdn.pixabay.com/video/2024/06/11/216273_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/11/216273_small.jpg",
+     "page": "https://pixabay.com/videos/id-216273/",
+     "tags": "ribbon eel, blue ribbon eel, moray eel, fish, marine life, underwater, ocean, coral reef, reef, crevice, emerging, open mouth, tropical, Solomon Islands, South Pacific, blue, yellow, wildlife, close-up, sea animal",
+     "duration": 11,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200157,
+     "url": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_small.jpg",
+     "page": "https://pixabay.com/videos/id-200157/",
+     "tags": "cook, meal, food, carbohydrates, raw, nourishment, dough, flour, baked goods, pasta, pasta machine",
+     "duration": 17,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 217098,
+     "url": "https://cdn.pixabay.com/video/2024/06/17/217098_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/17/217098_small.jpg",
+     "page": "https://pixabay.com/videos/id-217098/",
+     "tags": "padlock, love-lock, chain, heart, love, romance, commitment, relationship, ribbon, wind, swaying, close-up, metal, rust, colorful, pink, purple, outdoor, travel, tradition",
+     "duration": 33,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138130,
+     "url": "https://cdn.pixabay.com/video/2022/11/07/138130-768307892_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/07/138130-768307892_small.jpg",
+     "page": "https://pixabay.com/videos/id-138130/",
+     "tags": "Christmas, candle, Christmas bauble, fir branch, Christmas decoration, flame, snowfall, bokeh, festive, winter, still life, cookie, heart shape, red ribbon, white, warm light, close-up, holiday, evergreen, dark background, light effect",
+     "duration": 18,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 217104,
+     "url": "https://cdn.pixabay.com/video/2024/06/17/217104_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/17/217104_small.jpg",
+     "page": "https://pixabay.com/videos/id-217104/",
+     "tags": "padlock, love-lock, railing, metal, rust, chain, ribbon, wind, sea, coast, ocean, romance, love, promise, couple, travel, tourism, souvenir, seaside, blue, pink, weathered, close-up",
+     "duration": 46,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 212557,
+     "url": "https://cdn.pixabay.com/video/2024/05/19/212557_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/05/19/212557_small.jpg",
+     "page": "https://pixabay.com/videos/id-212557/",
+     "tags": "hat, sunhat, straw-hat, wide-brimmed-hat, ribbon, bow, fashion, accessory, headwear, hat-display, market, shop, woven, summer, sun-protection, tourism, souvenir, beige, white, brown, close-up, outdoor",
+     "duration": 21,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22634,
+     "url": "https://cdn.pixabay.com/video/2019/04/06/22634-328940142_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/06/22634-328940142_small.jpg",
+     "page": "https://pixabay.com/videos/id-22634/",
+     "tags": "ranunculus, Persian buttercup, flower, blooming, timelapse, macro, close-up, yellow, petal, leaf, green, botanical, flora, plant, nature, growth, spring, blossom, garden, opening, rosette",
+     "duration": 26,
+     "query": "gift with ribbon close up",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

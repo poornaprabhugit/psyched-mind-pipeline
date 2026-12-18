@@ -1,0 +1,435 @@
+{
+ "id": "T03",
+ "lines": [
+  {
+   "n": 1,
+   "text": "A small bouquet in full bloom, or a bigger one still in bud \u2013 which would you give?",
+   "candidates": [
+    {
+     "pixabay_id": 3654,
+     "url": "https://cdn.pixabay.com/video/2016/06/29/3654-173062443_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/06/29/3654-173062443_small.jpg",
+     "page": "https://pixabay.com/videos/id-3654/",
+     "tags": "rose, flower, blossom, orange, rose flower, red, petal, leaf, plant, garden, nature, close-up, botanical, ornamental, shrub, blooming, vibrant, outdoors, beauty, romantic, foliage",
+     "duration": 13,
+     "query": "roses in full bloom bouquet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 189020,
+     "url": "https://cdn.pixabay.com/video/2023/11/13/189020-884234925_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/13/189020-884234925_small.jpg",
+     "page": "https://pixabay.com/videos/id-189020/",
+     "tags": "white rose, rose, bridal bouquet, bouquet, flower, wedding, bride, marriage, ceremony, floral arrangement, greenery, rose flower, foliage, olive branch, close-up, romance, elegance, ivory, white, celebration, love",
+     "duration": 15,
+     "query": "roses in full bloom bouquet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 182810,
+     "url": "https://cdn.pixabay.com/video/2023/09/29/182810-869773948_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/29/182810-869773948_small.jpg",
+     "page": "https://pixabay.com/videos/id-182810/",
+     "tags": "flower, bouquet, bridal bouquet, rose, pink rose, white rose, gypsophila, baby's breath, greenery, floral arrangement, wedding, bride, romantic, close-up, macro, soft focus, white, pink, green, rose flower, wedding decoration, spring",
+     "duration": 13,
+     "query": "roses in full bloom bouquet",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 223927,
+     "url": "https://cdn.pixabay.com/video/2024/07/30/223927_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/30/223927_small.jpg",
+     "page": "https://pixabay.com/videos/id-223927/",
+     "tags": "rose, rose flower, flower, orange, blossom, bloom, rose bush, bud, petal, leaf, foliage, garden, botanical, nature, close-up, macro, yellow, green, stem, flowering, horticulture",
+     "duration": 45,
+     "query": "rose buds bouquet close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138339,
+     "url": "https://cdn.pixabay.com/video/2022/11/09/138339-769163848_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/09/138339-769163848_small.jpg",
+     "page": "https://pixabay.com/videos/id-138339/",
+     "tags": "rose, white rose, flower, rose flower, bloom, blossom, petal, flower bud, leaf, foliage, stem, plant, garden, nature, botanical, floral, close-up, white, green, dark background, ornamental plant, rose bush",
+     "duration": 10,
+     "query": "rose buds bouquet close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 222604,
+     "url": "https://cdn.pixabay.com/video/2024/07/23/222604_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/23/222604_small.jpg",
+     "page": "https://pixabay.com/videos/id-222604/",
+     "tags": "yellow rose, rose, flower, blossom, bloom, flower bud, petal, leaf, stem, garden, nature, flora, plant, botanical, close-up, macro, spring, summer, green, rose flower, blue",
+     "duration": 12,
+     "query": "rose buds bouquet close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 145816,
+     "url": "https://cdn.pixabay.com/video/2023/01/09/145816-787718535_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/09/145816-787718535_small.jpg",
+     "page": "https://pixabay.com/videos/id-145816/",
+     "tags": "rose, flower, bouquet, multicolored, red, pink, yellow, white, green, rose flower, backlight, sunset, sunlight, dusk, nature, garden, floral, romantic, close-up, rotation, bokeh",
+     "duration": 40,
+     "query": "man holding bouquet of roses",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 162122,
+     "url": "https://cdn.pixabay.com/video/2023/05/08/162122-824931956_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/05/08/162122-824931956_small.jpg",
+     "page": "https://pixabay.com/videos/id-162122/",
+     "tags": "bouquet, rose flower, rose, red, carnation, hydrangea, chrysanthemum, gerbera, statice, berry, flower, floral-arrangement, close-up, colorful, blossom, nature, decoration, gift, romantic, macro, camera-pan",
+     "duration": 43,
+     "query": "man holding bouquet of roses",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "In six studies, researchers found that givers often choose the gift that gets the biggest reaction at the opening",
+   "candidates": [
+    {
+     "pixabay_id": 62828,
+     "url": "https://cdn.pixabay.com/video/2021/01/25/62828-505080376_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/25/62828-505080376_small.jpg",
+     "page": "https://pixabay.com/videos/id-62828/",
+     "tags": "woman, flower, rose, romantic, emotional, celebration, valentine's day, red, plant, romance, beautiful, hair, beauty, model, pose, human, portrait, rose flower, young",
+     "duration": 58,
+     "query": "woman surprised receiving flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62862,
+     "url": "https://cdn.pixabay.com/video/2021/01/25/62862-505080410_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/25/62862-505080410_small.jpg",
+     "page": "https://pixabay.com/videos/id-62862/",
+     "tags": "woman, flower, rose, romantic, emotional, celebration, valentine's day, red, plant, romance, beautiful, hair, beauty, model, pose, human, portrait, rose flower, young",
+     "duration": 48,
+     "query": "woman surprised receiving flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62826,
+     "url": "https://cdn.pixabay.com/video/2021/01/25/62826-505080387_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/25/62826-505080387_small.jpg",
+     "page": "https://pixabay.com/videos/id-62826/",
+     "tags": "woman, flower, rose, romantic, emotional, celebration, valentine's day, red, plant, romance, beautiful, hair, beauty, model, pose, rose flower, human, portrait, young",
+     "duration": 36,
+     "query": "woman surprised receiving flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62852,
+     "url": "https://cdn.pixabay.com/video/2021/01/25/62852-505080400_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/25/62852-505080400_small.jpg",
+     "page": "https://pixabay.com/videos/id-62852/",
+     "tags": "woman, flower, rose, mask, romantic, emotional, rose flower, celebration, valentine's day, red, plant, romance, beautiful, hair, beauty, model, pose, human, portrait, young",
+     "duration": 46,
+     "query": "woman surprised receiving flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50016,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_small.jpg",
+     "page": "https://pixabay.com/videos/id-50016/",
+     "tags": "gift, box, couple, man, woman, handover, surprise, smile, happiness, park, outdoors, table, tree, grass, red-shirt, black-jacket, striped-shirt, opening, meeting, romance, daylight",
+     "duration": 13,
+     "query": "woman smiling opening gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50014,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50014-459915432_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50014-459915432_small.jpg",
+     "page": "https://pixabay.com/videos/id-50014/",
+     "tags": "couple, gift, surprise, gift-box, box, opening, reaction, man, woman, park, picnic-table, birthday, anniversary, celebration, smile, happiness, relationship, outdoors, sitting, excitement, romantic",
+     "duration": 18,
+     "query": "woman smiling opening gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 171116,
+     "url": "https://cdn.pixabay.com/video/2023/07/11/171116-844787898_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/11/171116-844787898_small.jpg",
+     "page": "https://pixabay.com/videos/id-171116/",
+     "tags": "woman, joy, smile, running, walking, cow, livestock, pasture, meadow, grassland, countryside, farm, forest, summer, nature, outdoors, freedom, blue dress, sunlight, grazing",
+     "duration": 15,
+     "query": "woman smiling opening gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10808,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10808-226624942_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10808-226624942_small.jpg",
+     "page": "https://pixabay.com/videos/id-10808/",
+     "tags": "woman, viewpoint, mountain, valley, landscape, countryside, overlook, wind, skirt, curly-hair, back-view, standing, travel, freedom, summer, sky, cloud, village, nature, panorama, scenic, joy, hilly, summer-dress",
+     "duration": 14,
+     "query": "woman smiling opening gift",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "over one people would enjoy more later.",
+   "candidates": [
+    {
+     "pixabay_id": 12418,
+     "url": "https://cdn.pixabay.com/video/2017/10/10/12418-238795704_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/10/10/12418-238795704_small.jpg",
+     "page": "https://pixabay.com/videos/id-12418/",
+     "tags": "window, rowan, rowan berry, autumn, foliage, still life, table lamp, fruit, grape, peach, plum, flower, bouquet, vase, interior, home decor, red, green, nature, static shot",
+     "duration": 12,
+     "query": "flowers in vase on kitchen table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 204490,
+     "url": "https://cdn.pixabay.com/video/2024/03/17/204490-924763711_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/17/204490-924763711_small.jpg",
+     "page": "https://pixabay.com/videos/id-204490/",
+     "tags": "strawberry, fruit, food, plate, bowl, table, hand, serving, arranging, fresh, red, green, spring, kitchen, home, placemat, wooden-table, decoration, close-up, healthy-food",
+     "duration": 7,
+     "query": "flowers in vase on kitchen table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 254753,
+     "url": "https://cdn.pixabay.com/video/2025/01/26/254753_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/26/254753_small.jpg",
+     "page": "https://pixabay.com/videos/id-254753/",
+     "tags": "bread dough, dough ball, bread roll, baking, home baking, loaf pan, egg wash, pastry brush, flour, wheat flour, baker, yellow apron, hand, bowl, wooden board, kitchen, food preparation, homemade, raw dough, cooking, ingredient",
+     "duration": 10,
+     "query": "flowers in vase on kitchen table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 363828,
+     "url": "https://cdn.pixabay.com/video/2026/07/13/363828_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/13/363828_small.jpg",
+     "page": "https://pixabay.com/videos/id-363828/",
+     "tags": "family, multigenerational, conversation, dining table, home, kitchen, grandfather, girl, adult man, senior man, togetherness, intergenerational, tea, mug, cookie, seated, listening, discussion, indoor, daylight, lifestyle, family meal",
+     "duration": 7,
+     "query": "flowers in vase on kitchen table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 190332,
+     "url": "https://cdn.pixabay.com/video/2023/11/23/190332-887815676_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/23/190332-887815676_small.jpg",
+     "page": "https://pixabay.com/videos/id-190332/",
+     "tags": "sky, cloud, cloudscape, sunset, mountain, landscape, nature, time-lapse, evening, twilight, horizon, dramatic, moving-cloud, blue, orange, silhouette, valley, wilderness, scenery, wide-angle",
+     "duration": 14,
+     "query": "roses opening time lapse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2142,
+     "url": "https://cdn.pixabay.com/video/2016/02/13/2142-155246338_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/02/13/2142-155246338_small.jpg",
+     "page": "https://pixabay.com/videos/id-2142/",
+     "tags": "cloud, cumulus, cumulonimbus, sky, blue, white, cloudscape, time-lapse, weather, nature, beautiful wallpaper, daylight, atmosphere, cloud-formation, movement, towering, fluffy, sunlight, scenic, background",
+     "duration": 36,
+     "query": "roses opening time lapse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22761,
+     "url": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/11/22761-330176876_small.jpg",
+     "page": "https://pixabay.com/videos/id-22761/",
+     "tags": "bud, leaf, sprouting, blossoming, timelapse, unfolding, branch, growth, nature, spring, renewal, green, natural, plant, development, budding, life, season, time-lapse, botanical",
+     "duration": 47,
+     "query": "roses opening time lapse",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 24105,
+     "url": "https://cdn.pixabay.com/video/2019/05/31/24105-340394810_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/05/31/24105-340394810_small.jpg",
+     "page": "https://pixabay.com/videos/id-24105/",
+     "tags": "flower, scabious, bloom, blossom, plant, wildflower, purple, green, petal, flower-head, time-lapse, growth, botanical, macro, top-down, symmetry, inflorescence, bud, opening, isolated, cream-background, studio",
+     "duration": 29,
+     "query": "roses opening time lapse",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "So what kind of gift keeps working after the smile?",
+   "candidates": [
+    {
+     "pixabay_id": 132131,
+     "url": "https://cdn.pixabay.com/video/2022/09/21/132131-752320595_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/21/132131-752320595_small.jpg",
+     "page": "https://pixabay.com/videos/id-132131/",
+     "tags": "carnation, flower, red, bouquet, vase, glass, rain, raindrop, window, windowsill, indoor, cut-flower, water, beautiful wallpaper, reflection, greenery, background, rainy-day, still-life, home, romance",
+     "duration": 60,
+     "query": "woman smelling flowers in vase at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 36721,
+     "url": "https://cdn.pixabay.com/video/2020/04/21/36721-412873588_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/21/36721-412873588_small.jpg",
+     "page": "https://pixabay.com/videos/id-36721/",
+     "tags": "girl, daffodil, flower, field, smelling, spring, outdoors, red coat, braid, nature, yellow, white, green, sunlight, close-up, serenity, botany, blooming, fragrance, portrait",
+     "duration": 16,
+     "query": "woman smelling flowers in vase at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25230,
+     "url": "https://cdn.pixabay.com/video/2019/07/14/25230-349020656_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/14/25230-349020656_small.jpg",
+     "page": "https://pixabay.com/videos/id-25230/",
+     "tags": "bird, blue bird, olive bird, fruit, feeding, wildlife, tree trunk, perch, tropical forest, nature, close-up, beak, plumage, fruit feeder, forest background, blue, green, yellow, interaction, bird at fruit, birds in nature",
+     "duration": 15,
+     "query": "woman smelling flowers in vase at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 363862,
+     "url": "https://cdn.pixabay.com/video/2026/07/13/363862_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/13/363862_small.jpg",
+     "page": "https://pixabay.com/videos/id-363862/",
+     "tags": "couple, card game, playing card, home, dining table, living room, indoor, leisure, conversation, woman, man, eyeglasses, smartphone, flower, wooden table, companionship, hand, window, domestic life, embroidered vest",
+     "duration": 17,
+     "query": "woman smelling flowers in vase at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149475,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_small.jpg",
+     "page": "https://pixabay.com/videos/id-149475/",
+     "tags": "couple, lovers, strawberry, smiling, joy, romance, together, relationship, couch, relaxation, happy, affection, playful, home, casual, intimacy, bonding, closeup, interaction, interaction",
+     "duration": 10,
+     "query": "couple at home with flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 148594,
+     "url": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_small.jpg",
+     "page": "https://pixabay.com/videos/id-148594/",
+     "tags": "campfire, evening, nature, forest, autumn, romance, love, tea, outdoors, dusk, silhouette, warmth, cozy, reflection, lake, twilight, tranquility, couple, serene, peaceful",
+     "duration": 20,
+     "query": "couple at home with flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 42420,
+     "url": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_small.jpg",
+     "page": "https://pixabay.com/videos/id-42420/",
+     "tags": "nature, rain, plant, water, jar, greenery, window, raindrops, glass, indoors, home, soothing, calm, botany, natural-light, organic, fresh, minimalism, serene, growth",
+     "duration": 26,
+     "query": "couple at home with flowers",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 229275,
+     "url": "https://cdn.pixabay.com/video/2024/09/01/229275_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/01/229275_small.jpg",
+     "page": "https://pixabay.com/videos/id-229275/",
+     "tags": "woman, couple, same-sex couple, romance, affection, kiss, picnic, lakeside, lake, forest, nature, outdoors, white blouse, book, blanket, sitting, embrace, candid, relationship, summer, lifestyle",
+     "duration": 46,
+     "query": "couple at home with flowers",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "The full answer is in the video linked below.",
+   "candidates": [
+    {
+     "pixabay_id": 152801,
+     "url": "https://cdn.pixabay.com/video/2023/03/01/152801-803733122_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/01/152801-803733122_small.jpg",
+     "page": "https://pixabay.com/videos/id-152801/",
+     "tags": "rain, rainfall, raindrop, water, asphalt, road, pavement, ground, splash, puddle, wet, storm, downpour, weather, precipitation, close-up, texture, ripple, outdoor, gray, rain falling on wet pavement",
+     "duration": 15,
+     "query": "bouquet on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 200139,
+     "url": "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/11/200139-912119482_small.jpg",
+     "page": "https://pixabay.com/videos/id-200139/",
+     "tags": "outdoor-dining, table-setting, dining-table, vineyard, winery, wine-barrel, wine-glass, rose flower, floral-centerpiece, rose, bouquet, candle, tablecloth, napkin, plate, cutlery, chair, banquet, celebration, elegant, rustic, garden",
+     "duration": 6,
+     "query": "bouquet on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 119064,
+     "url": "https://cdn.pixabay.com/video/2022/06/02/119064-716960408_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/02/119064-716960408_small.jpg",
+     "page": "https://pixabay.com/videos/id-119064/",
+     "tags": "rain, raindrop, ripple, water, puddle, rainfall, splash, surface, ring, wet, weather, nature, outdoor, close-up, texture, reflection, movement, gray, tranquil, drop, rain on water, circular ripple",
+     "duration": 23,
+     "query": "bouquet on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149938,
+     "url": "https://cdn.pixabay.com/video/2023/02/09/149938-797491652_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/09/149938-797491652_small.jpg",
+     "page": "https://pixabay.com/videos/id-149938/",
+     "tags": "tea, teapot, teacup, saucer, pouring, biscuit, cookie, lilac, flower, bouquet, glass, amber, pink, white, still-life, afternoon-tea, refreshment, table, hand",
+     "duration": 5,
+     "query": "bouquet on table close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 13236,
+     "url": "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_small.jpg",
+     "page": "https://pixabay.com/videos/id-13236/",
+     "tags": "gift, wrapped-gift, gift-box, Christmas, holiday, wrapping-paper, ribbon, bow, red, green, gold, glitter, festive, decoration, beautiful wallpaper, still-life, stack, celebration, bauble, background, winter",
+     "duration": 15,
+     "query": "wrapped gift with ribbon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186794,
+     "url": "https://cdn.pixabay.com/video/2023/10/28/186794-879050032_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/28/186794-879050032_small.jpg",
+     "page": "https://pixabay.com/videos/id-186794/",
+     "tags": "woman, Christmas tree, ornament, decorating, gift, wrapped present, Christmas, festive, sweater, winterwear, red, bauble, indoors, kneeling, garland, Christmas lights, ribbon, cozy, celebration",
+     "duration": 17,
+     "query": "wrapped gift with ribbon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 387368,
+     "url": "https://cdn.pixabay.com/video/2026/11/05/387368_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/05/387368_small.jpg",
+     "page": "https://pixabay.com/videos/id-387368/",
+     "tags": "christmas tree, gifts, wrapped presents, fireplace, holiday decorations, cozy, festive, warmth, twinkling lights, ornaments, ribbons, christmas mood, holiday season, winter, christmas celebration, home decor, fire, candle light, ambience, christmas",
+     "duration": 8,
+     "query": "wrapped gift with ribbon",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 388457,
+     "url": "https://cdn.pixabay.com/video/2026/11/11/388457_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/11/388457_small.jpg",
+     "page": "https://pixabay.com/videos/id-388457/",
+     "tags": "christmas, gift, wrapping, ribbon, bow, holiday, hands, tying, satin, box, festive, packaging, evergreen, tree, cozy, winter, luxury, retail, seasonal, decoration",
+     "duration": 10,
+     "query": "wrapped gift with ribbon",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

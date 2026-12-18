@@ -1,0 +1,385 @@
+{
+ "id": "T06",
+ "lines": [
+  {
+   "n": 1,
+   "text": "Say it out loud: \"I can't skip workouts,\" and now, \"I don't skip workouts\" \u2013 which one feels stronger?",
+   "candidates": [
+    {
+     "pixabay_id": 199294,
+     "url": "https://cdn.pixabay.com/video/2024/02/04/199294-909903183_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/04/199294-909903183_small.jpg",
+     "page": "https://pixabay.com/videos/id-199294/",
+     "tags": "wetland, marsh, heathland, forest, drone, aerial, autumn, landscape, water, reflection, pine, birch, tree, nature, overcast, tranquil, floodplain, moorland, flyover, nature reserve",
+     "duration": 14,
+     "query": "woman talking to herself in mirror",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 25028,
+     "url": "https://cdn.pixabay.com/video/2019/07/07/25028-347024110_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/07/07/25028-347024110_small.jpg",
+     "page": "https://pixabay.com/videos/id-25028/",
+     "tags": "woman, brunette, pearl necklace, jewelry, earring, white dress, mirror, vanity, grooming, getting ready, hair, hairstyle, elegance, fashion, beauty, reflection, dressing room, portrait, blowing kiss, cinematic lighting",
+     "duration": 67,
+     "query": "woman talking to herself in mirror",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 209634,
+     "url": "https://cdn.pixabay.com/video/2024/04/27/209634_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/27/209634_small.jpg",
+     "page": "https://pixabay.com/videos/id-209634/",
+     "tags": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-treatment, face, cream, towel, turban, bowl, green, mirror, home, wellness, spa, cleansing, relaxation",
+     "duration": 9,
+     "query": "woman talking to herself in mirror",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62551,
+     "url": "https://cdn.pixabay.com/video/2021/01/21/62551-504654640_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/21/62551-504654640_small.jpg",
+     "page": "https://pixabay.com/videos/id-62551/",
+     "tags": "man, adult man, bald, beard, sparkler, celebration, birthday, party, portrait, face, gaze, contemplative, solitude, spark, flame, light, red light, blue light, dark background, close-up, night",
+     "duration": 60,
+     "query": "man saying something quietly close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44438,
+     "url": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/11/44438-439384296_small.jpg",
+     "page": "https://pixabay.com/videos/id-44438/",
+     "tags": "man, shirtless, portrait, face, facial expression, gaze, looking, eye contact, looking away, serious, thoughtful, indoor, room, mirror, wardrobe, towel, bare chest, upper body, close-up, head-and-shoulders, neutral expression",
+     "duration": 12,
+     "query": "man saying something quietly close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 73535,
+     "url": "https://cdn.pixabay.com/video/2021/05/08/73535-548642358_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/08/73535-548642358_small.jpg",
+     "page": "https://pixabay.com/videos/id-73535/",
+     "tags": "man, craftsman, woodworking, wood, workshop, handmade, handwork, board, sanding, tool, craftsmanship, production, work, hand, white shirt, cap, worker, woodworker, workwear, storage, close-up",
+     "duration": 8,
+     "query": "man saying something quietly close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21782,
+     "url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_small.jpg",
+     "page": "https://pixabay.com/videos/id-21782/",
+     "tags": "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, urban, bicycle, cyclist, motion, low-angle, close-up, shadow, storefront, commute, crowd, street-life",
+     "duration": 44,
+     "query": "woman tying running shoes at home",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 160702,
+     "url": "https://cdn.pixabay.com/video/2023/04/27/160702-821895633_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/04/27/160702-821895633_small.jpg",
+     "page": "https://pixabay.com/videos/id-160702/",
+     "tags": "runner, running, jogging, woman, fitness, exercise, sport, forest, pine, tree, forest-trail, trail, nature, outdoors, running-form, healthy-lifestyle, grass, sunlight, cardio, endurance",
+     "duration": 9,
+     "query": "woman tying running shoes at home",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "In a small ten-day study, eight of ten women who told themselves \"I don't\" stuck with their health goal,",
+   "candidates": [
+    {
+     "pixabay_id": 109277,
+     "url": "https://cdn.pixabay.com/video/2022/03/01/109277-683573065_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/01/109277-683573065_small.jpg",
+     "page": "https://pixabay.com/videos/id-109277/",
+     "tags": "man, hiker, walking, forest, fog, mist, sunrise, dawn, trail, silhouette, backlight, pine tree, woodland, nature, solitude, outdoors, morning, landscape, peaceful, dirt path",
+     "duration": 28,
+     "query": "woman walking outdoors morning determined",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 63241,
+     "url": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_small.jpg",
+     "page": "https://pixabay.com/videos/id-63241/",
+     "tags": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protection, medical, quarantine, coronavirus, concept, care, protective, person, sick, happiness, young adult, protect, covid-19",
+     "duration": 21,
+     "query": "woman walking outdoors morning determined",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 313145,
+     "url": "https://cdn.pixabay.com/video/2025/10/31/313145_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/10/31/313145_small.jpg",
+     "page": "https://pixabay.com/videos/id-313145/",
+     "tags": "fog, mist, autumn, landscape, nature, morning, sunlight, forest, autumn-foliage, hill, valley, mountain, sunrise, cloud, time-lapse, rural, scenic, golden-light, Switzerland, deciduous-forest",
+     "duration": 28,
+     "query": "woman walking outdoors morning determined",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 218954,
+     "url": "https://cdn.pixabay.com/video/2024/07/01/218954_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/01/218954_small.jpg",
+     "page": "https://pixabay.com/videos/id-218954/",
+     "tags": "man, walking, wooden-pier, lake, forest, mist, mountain, landscape, nature, boardwalk, railing, tree-canopy, silhouette, back-view, solitude, tranquility, morning, outdoor, foggy, wooden-deck, travel, person",
+     "duration": 21,
+     "query": "woman walking outdoors morning determined",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20269,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20269-308335571_small.jpg",
+     "page": "https://pixabay.com/videos/id-20269/",
+     "tags": "ruins, house, burnt, burned, building, living room",
+     "duration": 13,
+     "query": "woman stretching in living room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 20267,
+     "url": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/12/26/20267-308335560_small.jpg",
+     "page": "https://pixabay.com/videos/id-20267/",
+     "tags": "abandoned building, ruin, house, interior, room, living room, debris, rubble, decay, overgrown, vegetation, window, sunlight, dilapidated, fire damage, wood, floor, neglect, empty, soot",
+     "duration": 18,
+     "query": "woman stretching in living room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35009,
+     "url": "https://cdn.pixabay.com/video/2020/04/04/35009-405620783_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/04/35009-405620783_small.jpg",
+     "page": "https://pixabay.com/videos/id-35009/",
+     "tags": "woman, stretching, yoga, exercise, fitness, workout, flexibility, seated-stretch, leg-stretch, forward-bend, yoga-mat, garden, outdoor, grass, patio, wellness, sportswear, curly-hair, pink, home-workout",
+     "duration": 17,
+     "query": "woman stretching in living room",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 363823,
+     "url": "https://cdn.pixabay.com/video/2026/07/13/363823_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/07/13/363823_small.jpg",
+     "page": "https://pixabay.com/videos/id-363823/",
+     "tags": "family, multigenerational, home, living room, conversation, coffee, breakfast, happy, togetherness, laughter, casual, interaction, indoor, mugs, relationships, community, bonding, gathering, table, flowers",
+     "duration": 9,
+     "query": "woman stretching in living room",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "compared with one of ten who said \"I can't.\"",
+   "candidates": [
+    {
+     "pixabay_id": 272632,
+     "url": "https://cdn.pixabay.com/video/2025/04/17/272632_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/04/17/272632_small.jpg",
+     "page": "https://pixabay.com/videos/id-272632/",
+     "tags": "man, sadness, loneliness, stress, anxiety, hoodie, sofa, sitting, pensive, worried, introspection, mental-health, emotional-distress, living-room, indoors, clasped-hands, casualwear, auburn-hair, white-sneaker, portrait",
+     "duration": 11,
+     "query": "woman sitting on couch tired evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61701,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61701-500316054_small.jpg",
+     "page": "https://pixabay.com/videos/id-61701/",
+     "tags": "woman, television, chocolate-spread, hazelnut-spread, jar, snack, blanket, couch, home, indoors, evening, dim-light, portrait, close-up, watching, relaxation, comfort-food, sweet, hand, contemplation",
+     "duration": 10,
+     "query": "woman sitting on couch tired evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117749,
+     "url": "https://cdn.pixabay.com/video/2022/05/22/117749-713017125_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/22/117749-713017125_small.jpg",
+     "page": "https://pixabay.com/videos/id-117749/",
+     "tags": "macaque, Barbary macaque, monkey, primate, yawning, sleepy, tired, tree, branch, forest, wildlife, animal, sitting, fur, nature, mammal, yawn, woodland, green foliage, brown fur",
+     "duration": 21,
+     "query": "woman sitting on couch tired evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 61705,
+     "url": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_small.jpg",
+     "page": "https://pixabay.com/videos/id-61705/",
+     "tags": "woman, chocolate-hazelnut-spread, hazelnut, chocolate, spoon, jar, eating, tasting, snack, dessert, sweet, indulgence, comfort-food, home, indoors, evening, dim-light, close-up, portrait, casual, craving, relaxation",
+     "duration": 24,
+     "query": "woman sitting on couch tired evening",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 129543,
+     "url": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_small.jpg",
+     "page": "https://pixabay.com/videos/id-129543/",
+     "tags": "cat, pet, house, home, sofa, cute, adorable, animal",
+     "duration": 15,
+     "query": "woman sighing on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 133900,
+     "url": "https://cdn.pixabay.com/video/2022/10/07/133900-758336565_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/10/07/133900-758336565_small.jpg",
+     "page": "https://pixabay.com/videos/id-133900/",
+     "tags": "physician, healthcare worker, woman, medical, stethoscope, glove, blue glove, putting on gloves, protective equipment, hygiene, hand, preparation, medical uniform, scrub, healthcare, medicine, professional, close-up, medical care, safety",
+     "duration": 11,
+     "query": "woman sighing on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 154222,
+     "url": "https://cdn.pixabay.com/video/2023/03/11/154222-807166890_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/03/11/154222-807166890_small.jpg",
+     "page": "https://pixabay.com/videos/id-154222/",
+     "tags": "Pomeranian, dog, pet, canine, fluffy, animal, orange, cream, sitting, sofa, cushion, indoors, home, cute, companion, panting, tongue, white, relaxed, domestic-animal",
+     "duration": 9,
+     "query": "woman sighing on sofa",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 65530,
+     "url": "https://cdn.pixabay.com/video/2021/02/17/65530-514501932_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/02/17/65530-514501932_small.jpg",
+     "page": "https://pixabay.com/videos/id-65530/",
+     "tags": "dog, pet, animal, lying, sofa, couch, portrait, close-up, brown, fur, sleepy, relaxed, gaze, eye, indoors, home, companion, mammal, canine, cushion, head, cute",
+     "duration": 21,
+     "query": "woman sighing on sofa",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "So is a \"don't\" goal even the best kind of resolution?",
+   "candidates": [
+    {
+     "pixabay_id": 6378,
+     "url": "https://cdn.pixabay.com/video/2016/11/15/6378-191636243_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6378-191636243_small.jpg",
+     "page": "https://pixabay.com/videos/id-6378/",
+     "tags": "silhouette, hand, laptop, touchpad, computer, keyboard, clicking, browsing, technology, office, cityscape, window, skyscraper, urban, business, work, internet, digital, close-up, backlit",
+     "duration": 15,
+     "query": "hand writing in notebook close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 44857,
+     "url": "https://cdn.pixabay.com/video/2020/07/16/44857-440261056_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/07/16/44857-440261056_small.jpg",
+     "page": "https://pixabay.com/videos/id-44857/",
+     "tags": "keyboard, typing, hand, finger, laptop, computer, technology, input, text, work, office, close-up, macro, key, black, digital, communication, data, hardware, writing, touch, focus",
+     "duration": 12,
+     "query": "hand writing in notebook close up",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 62524,
+     "url": "https://cdn.pixabay.com/video/2021/01/20/62524-504239033_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/01/20/62524-504239033_small.jpg",
+     "page": "https://pixabay.com/videos/id-62524/",
+     "tags": "child, drawing, colored pencil, pencil, sketchbook, hand, creativity, art, girl, sun, flower, blue, red, imagination, play, learning, close-up, spiral notebook, coloring, childhood",
+     "duration": 20,
+     "query": "hand writing in notebook close up",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "The full answer is in the video linked below.",
+   "candidates": [
+    {
+     "pixabay_id": 107242,
+     "url": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_small.jpg",
+     "page": "https://pixabay.com/videos/id-107242/",
+     "tags": "ink, ink bottle, fountain pen, dip pen, pen nib, glass, bottle, writing, stationery, vintage, retro, macro, close-up, dipping, ink refill, liquid, amber, black, still life, warm light",
+     "duration": 9,
+     "query": "notebook and pen on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 26537,
+     "url": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_small.jpg",
+     "page": "https://pixabay.com/videos/id-26537/",
+     "tags": "live video production, live broadcast, video switcher, broadcast monitor, multiview, control room, operator, laptop, computer, monitor, keyboard, mixing console, media, event, livestream, production control, digital, heart symbol, screen, night setting",
+     "duration": 18,
+     "query": "notebook and pen on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 144680,
+     "url": "https://cdn.pixabay.com/video/2022/12/29/144680-785139954_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/29/144680-785139954_small.jpg",
+     "page": "https://pixabay.com/videos/id-144680/",
+     "tags": "pigeon, bird, to walk, get away, fly, pens",
+     "duration": 22,
+     "query": "notebook and pen on table",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 188595,
+     "url": "https://cdn.pixabay.com/video/2023/11/10/188595-883402169_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/11/10/188595-883402169_small.jpg",
+     "page": "https://pixabay.com/videos/id-188595/",
+     "tags": "mountain, lake, autumn, autumn foliage, reflection, calm water, morning light, mist, landscape, Japan, Togakushi, mountain range, forest, scenic, nature, tranquility, timelapse, blue sky, shoreline",
+     "duration": 21,
+     "query": "open journal morning light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138891,
+     "url": "https://cdn.pixabay.com/video/2022/11/13/138891-770540401_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/13/138891-770540401_small.jpg",
+     "page": "https://pixabay.com/videos/id-138891/",
+     "tags": "bird, flock, flight, flying, circling, soaring, silhouette, sky, open-sky, wildlife, nature, freedom, bird-silhouette, overcast, white, minimalism, motion, outdoor, avian, negative-space",
+     "duration": 45,
+     "query": "open journal morning light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 382582,
+     "url": "https://cdn.pixabay.com/video/2026/10/14/382582_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/10/14/382582_small.jpg",
+     "page": "https://pixabay.com/videos/id-382582/",
+     "tags": "netherlands, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest, tranquility, serene, magical, glistening, green, shadows, bark, peaceful",
+     "duration": 12,
+     "query": "open journal morning light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 203449,
+     "url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_small.jpg",
+     "page": "https://pixabay.com/videos/id-203449/",
+     "tags": "forest, conifer, tree, sunlight, sunbeam, woodland, moss, evergreen, nature, wilderness, shadow, canopy, morning, green, dark, old-growth, tranquility, backlight, sun, foliage, ray",
+     "duration": 15,
+     "query": "open journal morning light",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7102,
+     "url": "https://cdn.pixabay.com/video/2017/01/07/7102-198553608_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/01/07/7102-198553608_small.jpg",
+     "page": "https://pixabay.com/videos/id-7102/",
+     "tags": "fog, mist, fog bank, cloud inversion, valley, winter landscape, frost, hill, forest, evergreen, tree, sunrise, dawn, rural, Swiss Jura, nature, atmosphere, drifting, landscape, cold",
+     "duration": 25,
+     "query": "open journal morning light",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
