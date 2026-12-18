@@ -1,0 +1,35 @@
+{
+ "videos": [
+  {
+   "id": "t03",
+   "subject": "Why givers pick the bouquet that blooms today 💐",
+   "script": "A small bouquet in full bloom, or a bigger one still in bud – which would you give? In six studies, researchers found that givers often choose the gift that gets the biggest reaction at the opening over one people would enjoy more later. So what kind of gift keeps working after the smile? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/05/08/162122-824931956_large.mp4",
+    "https://cdn.pixabay.com/video/2023/01/09/145816-787718535_medium.mp4",
+    "https://cdn.pixabay.com/video/2021/01/25/62861-505080404_medium.mp4",
+    "https://cdn.pixabay.com/video/2022/09/21/132131-752320595_large.mp4",
+    "https://cdn.pixabay.com/video/2016/06/29/3654-173062443_large.mp4",
+    "https://cdn.pixabay.com/video/2021/01/25/62828-505080376_medium.mp4",
+    "https://cdn.pixabay.com/video/2019/11/10/28920-372617869_large.mp4"
+   ],
+   "hook_text": "Full bloom today, or more flowers later?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "clean_variant": true,
+ "note": "T03 re-run (MPT clone timed out 18 Dec)"
+}
