@@ -1,0 +1,349 @@
+{
+ "id": "T01",
+ "lines": [
+  {
+   "n": 1,
+   "text": "two friends one gift",
+   "candidates": [
+    {
+     "pixabay_id": 11543,
+     "url": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_small.jpg",
+     "page": "https://pixabay.com/videos/id-11543/",
+     "tags": "music box, carousel, melody, peaceful, night, sleep, gift, toy, horses, dreamy, calm, elegant, bokeh, soothing, rotating, childhood, nostalgia, whimsical, decorative, silent",
+     "duration": 64,
+     "query": "gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 568,
+     "url": "https://cdn.pixabay.com/video/2015/08/24/568-137189524_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/24/568-137189524_small.jpg",
+     "page": "https://pixabay.com/videos/id-568/",
+     "tags": "Christmas, gift, Christmas tree, ornament, bauble, ribbon, bow, tinsel, decoration, holiday, festive, gold, red, silver, close-up, indoors, celebration, seasonal, evergreen, wrapping paper, atmospheric",
+     "duration": 13,
+     "query": "gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106382,
+     "url": "https://cdn.pixabay.com/video/2022/02/02/106382-673007973_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/02/106382-673007973_small.jpg",
+     "page": "https://pixabay.com/videos/id-106382/",
+     "tags": "heart-shaped box, gift, gift box, red bow, sparkler, spark, celebration, surprise, love, romance, Valentine's Day, anniversary, birthday, dark background, black, flame, glow, still life, festive, romantic, close-up",
+     "duration": 23,
+     "query": "gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106383,
+     "url": "https://cdn.pixabay.com/video/2022/02/02/106383-673007978_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/02/106383-673007978_small.jpg",
+     "page": "https://pixabay.com/videos/id-106383/",
+     "tags": "gift, candle, flame, heart, red, bow, gift-box, love, romance, Valentine's Day, celebration, anniversary, decoration, heart-pattern, black-background, low-light, still-life, candleholder, romantic, surprise",
+     "duration": 59,
+     "query": "gift box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34411,
+     "url": "https://cdn.pixabay.com/video/2020/03/27/34411-402333375_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/03/27/34411-402333375_small.jpg",
+     "page": "https://pixabay.com/videos/id-34411/",
+     "tags": "concert, audience, crowd, dance, music, man, woman, people, night, outdoor, festival, live music, party, enjoyment, head movement, close-up, glasses, black clothing, swaying, concert crowd",
+     "duration": 17,
+     "query": "two women",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 120679,
+     "url": "https://cdn.pixabay.com/video/2022/06/18/120679-721759754_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/06/18/120679-721759754_small.jpg",
+     "page": "https://pixabay.com/videos/id-120679/",
+     "tags": "running, race, outdoors, daylight, group, fitness, exercise, marathon, event, sport, athlete, health, lifestyle, motivation, team, competition, active, participants, men, women",
+     "duration": 29,
+     "query": "two women",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 49816,
+     "url": "https://cdn.pixabay.com/video/2020/09/13/49816-458438881_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/13/49816-458438881_small.jpg",
+     "page": "https://pixabay.com/videos/id-49816/",
+     "tags": "pregnancy, pregnant-woman, doctor, gynecologist, consultation, prenatal-care, clinic, healthcare, patient, maternity, abdomen, clipboard, medical-form, conversation, medical-advice, appointment, white-coat, sitting, checkup, expectant-mother",
+     "duration": 15,
+     "query": "two women",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 201,
+     "url": "https://cdn.pixabay.com/video/2015/08/10/201-135847376_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/201-135847376_small.jpg",
+     "page": "https://pixabay.com/videos/id-201/",
+     "tags": "people, crowd, blur, bokeh, out-of-focus, men, women, walking, station, pedestrians, public-transport, city, busy, motion, movement, urban, daily-life, gathering, commuters, transit",
+     "duration": 38,
+     "query": "two women",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "picking for one friend",
+   "candidates": [
+    {
+     "pixabay_id": 233397,
+     "url": "https://cdn.pixabay.com/video/2024/09/26/233397_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/09/26/233397_small.jpg",
+     "page": "https://pixabay.com/videos/id-233397/",
+     "tags": "rose, flower, bouquet, red, gift, hand, giving, couple, love, romance, relationship, affection, gesture, surprise, indoor, home, close-up, floral, stem, tenderness",
+     "duration": 10,
+     "query": "giving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50015,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50015-459915438_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50015-459915438_small.jpg",
+     "page": "https://pixabay.com/videos/id-50015/",
+     "tags": "gift, present, gift box, couple, man, woman, giving, receiving, surprise, smile, happiness, celebration, park, outdoors, table, package, conversation, exchange, joy, friendship, daylight",
+     "duration": 9,
+     "query": "giving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50013,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50013-459915431_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50013-459915431_small.jpg",
+     "page": "https://pixabay.com/videos/id-50013/",
+     "tags": "gift, gift box, surprise, couple, woman, man, giving, receiving, happiness, smile, gratitude, reaction, park, outdoor, picnic table, relationship, present, casual, daylight, celebration",
+     "duration": 14,
+     "query": "giving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 186532,
+     "url": "https://cdn.pixabay.com/video/2023/10/26/186532-878145230_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/26/186532-878145230_small.jpg",
+     "page": "https://pixabay.com/videos/id-186532/",
+     "tags": "Christmas, woman, Santa hat, gift, present, giving, smile, Christmas tree, evergreen, ornament, light, celebration, holiday, home, living room, festive, cozy, decoration, close-up, indoor",
+     "duration": 10,
+     "query": "giving gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 137614,
+     "url": "https://cdn.pixabay.com/video/2022/11/03/137614-767056227_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/03/137614-767056227_small.jpg",
+     "page": "https://pixabay.com/videos/id-137614/",
+     "tags": "cat, British Shorthair, candle, flame, candlelight, Christmas, Advent, festive, Christmas decoration, gift, gift wrap, cozy, warm light, bokeh, home, pet, brown, head turn, animal, sitting, evening",
+     "duration": 8,
+     "query": "friends gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, spitz, river, mountains, water, animal, pet, friend, nature",
+     "duration": 10,
+     "query": "friends gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4740,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4740-179738694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4740-179738694_small.jpg",
+     "page": "https://pixabay.com/videos/id-4740/",
+     "tags": "puppy, dog, beach, sand, play, digging, leash, sunset, ocean, shoreline, animal, pet, canine, black-and-white, fluffy, sniffing, pawing, backlight, wave, outdoors, companion",
+     "duration": 15,
+     "query": "friends gift",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109611,
+     "url": "https://cdn.pixabay.com/video/2022/03/04/109611-685086108_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/04/109611-685086108_small.jpg",
+     "page": "https://pixabay.com/videos/id-109611/",
+     "tags": "dog, puppy, pet, canine, friendly, animal, cute, friend, fun, mammal, playful, training, funny, domestic, outdoors, beach, sand, relaxation, companionship, joy",
+     "duration": 18,
+     "query": "friends gift",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "picking for two friends",
+   "candidates": [
+    {
+     "pixabay_id": 186537,
+     "url": "https://cdn.pixabay.com/video/2023/10/26/186537-878842341_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/26/186537-878842341_small.jpg",
+     "page": "https://pixabay.com/videos/id-186537/",
+     "tags": "woman, Christmas, Santa-hat, gift, gift-box, unwrapping, surprise, smile, joy, celebration, holiday, Christmas-tree, ornament, ribbon, red, home, living-room, festive, lifestyle, excitement, Christmas-spirit",
+     "duration": 19,
+     "query": "christmas gifts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 247208,
+     "url": "https://cdn.pixabay.com/video/2024/12/17/247208_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/12/17/247208_small.jpg",
+     "page": "https://pixabay.com/videos/id-247208/",
+     "tags": "Christmas, Christmas tree, star ornament, wooden ornament, decoration, Christmas decoration, Christmas light, fairy light, fir, branch, winter, festive, bokeh, close-up, shallow depth of field, rustic, warm light, red ornament, reindeer, forest, seasonal",
+     "duration": 7,
+     "query": "christmas gifts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 143324,
+     "url": "https://cdn.pixabay.com/video/2022/12/17/143324-782178556_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/17/143324-782178556_small.jpg",
+     "page": "https://pixabay.com/videos/id-143324/",
+     "tags": "honey, honey jar, beeswax, beeswax candle, candle, market stall, Christmas market, Advent, gift, gift wrapping, handmade, artisan, local produce, glass jar, bee, wax, festive, seasonal, food, product display",
+     "duration": 9,
+     "query": "christmas gifts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57582,
+     "url": "https://cdn.pixabay.com/video/2020/11/27/57582-486227464_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/27/57582-486227464_small.jpg",
+     "page": "https://pixabay.com/videos/id-57582/",
+     "tags": "christmas, new year, decoration, ornament, furniture, present, santa claus, decorative, cute, out, snow, beautiful, gifts, holiday, winter, celebration, december, religion, christian, culture, happiness, season, tradition",
+     "duration": 29,
+     "query": "christmas gifts",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4727,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4727-179738642_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4727-179738642_small.jpg",
+     "page": "https://pixabay.com/videos/id-4727/",
+     "tags": "dog, running, park, grass, lawn, pet, canine, black-and-white, playful, outdoor, person, approach, low-angle, camera, recreation, companion, tree, green, sunlight, nature, animal, park-scene",
+     "duration": 16,
+     "query": "friends christmas",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77623,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77623-562965796_small.jpg",
+     "page": "https://pixabay.com/videos/id-77623/",
+     "tags": "puppy, dog, golden retriever, pet, canine, animal, playing, rolling, lying, stick, chewing, grass, meadow, outdoors, nature, autumn, leaf, playful, cream-colored, fur",
+     "duration": 24,
+     "query": "friends christmas",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109817,
+     "url": "https://cdn.pixabay.com/video/2022/03/06/109817-685705725_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/06/109817-685705725_small.jpg",
+     "page": "https://pixabay.com/videos/id-109817/",
+     "tags": "dog, puppy, pet, canine, black-and-white, spotted, sitting, standing, walking, wagging-tail, playful, happy, panting, looking-at-camera, garden, grass, shrub, outdoors, sunlight, animal, nature",
+     "duration": 24,
+     "query": "friends christmas",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 77626,
+     "url": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/06/14/77626-562965806_small.jpg",
+     "page": "https://pixabay.com/videos/id-77626/",
+     "tags": "dog, terrier, Jack Russell terrier, pet, animal, field, dandelion, flower, yellow, harness, sniffing, sitting, looking at camera, outdoors, nature, spring, grass, portrait, close-up, playful",
+     "duration": 8,
+     "query": "friends christmas",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "what pulls givers away",
+   "candidates": [
+    {
+     "pixabay_id": 1753,
+     "url": "https://cdn.pixabay.com/video/2015/12/24/1753-149965380_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/24/1753-149965380_small.jpg",
+     "page": "https://pixabay.com/videos/id-1753/",
+     "tags": "Christmas tree, shopping mall, Christmas decoration, Christmas, shopper, shopping, Christmas market, market stall, ornament, light, snowflake, star, interior, retail, walking, crowd, festive, winter, glass architecture, gift, store, hanging decoration",
+     "duration": 14,
+     "query": "gift shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 388479,
+     "url": "https://cdn.pixabay.com/video/2026/11/11/388479_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/11/11/388479_small.jpg",
+     "page": "https://pixabay.com/videos/id-388479/",
+     "tags": "christmas, delivery, gift, parcel, holiday, doorstep, shopping, ribbon, festive, wreath, door, hands, packaging, winter, retail, lights, porch, evergreen, december, seasonal",
+     "duration": 10,
+     "query": "gift shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 266074,
+     "url": "https://cdn.pixabay.com/video/2025/03/20/266074_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/03/20/266074_small.jpg",
+     "page": "https://pixabay.com/videos/id-266074/",
+     "tags": "ring, jewelry, panther, feline, silver, gemstone, black, green, eye, chain, luxury, accessory, close-up, rotation, turntable, studio lighting, red background, red, precious, craftsmanship, design",
+     "duration": 19,
+     "query": "gift shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 48686,
+     "url": "https://cdn.pixabay.com/video/2020/08/31/48686-454879693_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/31/48686-454879693_small.jpg",
+     "page": "https://pixabay.com/videos/id-48686/",
+     "tags": "Barcelona, Spain, street, alley, old town, architecture, building, facade, balcony, urban, narrow street, Catalonia, travel, tourism, shop, tobacco shop, red awning, streetlamp, sunlight, Tabacs",
+     "duration": 19,
+     "query": "gift shop",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35841,
+     "url": "https://cdn.pixabay.com/video/2020/04/12/35841-408600447_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/12/35841-408600447_small.jpg",
+     "page": "https://pixabay.com/videos/id-35841/",
+     "tags": "Nha Trang, Vietnam, street-market, vendor, woman, fruit, mango, dragon-fruit, cart, street, market, produce, shopping, commerce, local-market, sidewalk, Asia, travel, tourism, urban, fresh",
+     "duration": 6,
+     "query": "shopping woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 22602,
+     "url": "https://cdn.pixabay.com/video/2019/04/05/22602-328624865_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/04/05/22602-328624865_small.jpg",
+     "page": "https://pixabay.com/videos/id-22602/",
+     "tags": "woman, brown dress, skirt, fashion, clothing store, apparel, belt, sleeve, hemline, fabric, twirl, movement, outfit, boutique, retail, wardrobe, close-up, brown, feminine style, garment, fashion display",
+     "duration": 10,
+     "query": "shopping woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 34728,
+     "url": "https://cdn.pixabay.com/video/2020/04/01/34728-403777528_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/01/34728-403777528_small.jpg",
+     "page": "https://pixabay.com/videos/id-34728/",
+     "tags": "woman, model, shopping cart, sunglasses, beanie, hoodie, t-shirt, fashion, streetwear, parking lot, playful, carefree, posing, sitting, standing, outdoors, sunlight, urban, text, black, blue, Who cares?",
+     "duration": 10,
+     "query": "shopping woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 67462,
+     "url": "https://cdn.pixabay.com/video/2021/03/09/67462-522170642_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/09/67462-522170642_small.jpg",
+     "page": "https://pixabay.com/videos/id-67462/",
+     "tags": "woman, conversation, bicycle, street market, market stall, pedestrian, sidewalk, shopping, outdoors, urban, passerby, headscarf, pink jacket, blue coat, brown jacket, vendor, standing, walking, casual clothing, evergreen tree",
+     "duration": 23,
+     "query": "shopping woman",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
