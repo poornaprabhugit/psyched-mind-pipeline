@@ -1,0 +1,31 @@
+{
+ "videos": [
+  {
+   "id": "t05",
+   "subject": "Why gift cards get spent on treats 🛍️",
+   "script": "Got a gift card today? You may spend it differently than cash. In three studies, people were more likely to pay for treats with gift cards, and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards. So which gifts keep getting used, and which end up in a drawer? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2024/07/20/222120_medium.mp4",
+    "https://cdn.pixabay.com/video/2022/12/06/141836-778906834_large.mp4",
+    "https://cdn.pixabay.com/video/2022/11/26/140589-775389281_medium.mp4"
+   ],
+   "hook_text": "Gift card or cash: which buys treats?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "clean_variant": true,
+ "note": "T05 v2: book-fair clip with readable Cyrillic titles removed"
+}
