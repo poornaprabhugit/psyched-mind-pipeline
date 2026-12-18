@@ -1,0 +1,90 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 30,
+     "text": "what kind of goal you wrote",
+     "queries": [
+      "hand writing list",
+      "writing journal"
+     ]
+    },
+    {
+     "n": 50,
+     "text": "hold on to that answer",
+     "queries": [
+      "woman nodding",
+      "man smiling thinking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 80,
+     "text": "rate how well, zero to hundred",
+     "queries": [
+      "checklist",
+      "tick box"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 160,
+     "text": "strange twist",
+     "queries": [
+      "surprised woman",
+      "raised eyebrows"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 190,
+     "text": "too many extra steps",
+     "queries": [
+      "stack of papers",
+      "overwhelmed"
+     ]
+    },
+    {
+     "n": 210,
+     "text": "one person in your corner",
+     "queries": [
+      "friends talking",
+      "friend support"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 300,
+     "text": "kept it for a year",
+     "queries": [
+      "woman smiling journal",
+      "calendar december"
+     ]
+    }
+   ]
+  }
+ ]
+}
