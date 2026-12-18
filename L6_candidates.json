@@ -1,0 +1,91 @@
+{
+ "id": "L6",
+ "lines": [
+  {
+   "n": 320,
+   "text": "writing resolutions this week",
+   "candidates": [
+    {
+     "pixabay_id": 130172,
+     "url": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/04/130172-746395226_small.jpg",
+     "page": "https://pixabay.com/videos/id-130172/",
+     "tags": "dog, spitz, river, mountains, water, animal, pet, friend, nature",
+     "duration": 10,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4740,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4740-179738694_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4740-179738694_small.jpg",
+     "page": "https://pixabay.com/videos/id-4740/",
+     "tags": "puppy, dog, beach, sand, play, digging, leash, sunset, ocean, shoreline, animal, pet, canine, black-and-white, fluffy, sniffing, pawing, backlight, wave, outdoors, companion",
+     "duration": 15,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 109611,
+     "url": "https://cdn.pixabay.com/video/2022/03/04/109611-685086108_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/04/109611-685086108_small.jpg",
+     "page": "https://pixabay.com/videos/id-109611/",
+     "tags": "dog, puppy, pet, canine, friendly, animal, cute, friend, fun, mammal, playful, training, funny, domestic, outdoors, beach, sand, relaxation, companionship, joy",
+     "duration": 18,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 4727,
+     "url": "https://cdn.pixabay.com/video/2016/08/22/4727-179738642_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/08/22/4727-179738642_small.jpg",
+     "page": "https://pixabay.com/videos/id-4727/",
+     "tags": "dog, running, park, grass, lawn, pet, canine, black-and-white, playful, outdoor, person, approach, low-angle, camera, recreation, companion, tree, green, sunlight, nature, animal, park-scene",
+     "duration": 16,
+     "query": "friends cafe",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 110366,
+     "url": "https://cdn.pixabay.com/video/2022/03/10/110366-688648551_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/03/10/110366-688648551_small.jpg",
+     "page": "https://pixabay.com/videos/id-110366/",
+     "tags": "sparkler, spark, fire, flame, light, smoke, darkness, night, celebration, party, festive, birthday, new year, holiday, ignition, burning, close-up, black background, glowing, pyrotechnic, silver",
+     "duration": 25,
+     "query": "new year party",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1346,
+     "url": "https://cdn.pixabay.com/video/2015/11/18/1346-146176436_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/11/18/1346-146176436_small.jpg",
+     "page": "https://pixabay.com/videos/id-1346/",
+     "tags": "firework, night, sky, burst, sparkle, smoke, celebration, festival, holiday, light, bright, white, gold, green, outdoor, pyrotechnic, explosion, streak, glowing, firework display",
+     "duration": 17,
+     "query": "new year party",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 21534,
+     "url": "https://cdn.pixabay.com/video/2019/02/19/21534-318978111_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/02/19/21534-318978111_small.jpg",
+     "page": "https://pixabay.com/videos/id-21534/",
+     "tags": "sparkler, hand, person, spark, flame, firework, celebration, party, new-year, christmas, festive, night, darkness, glow, light, golden, close-up, bokeh, burning, handheld, flash",
+     "duration": 32,
+     "query": "new year party",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181408,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181408-866575732_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181408-866575732_small.jpg",
+     "page": "https://pixabay.com/videos/id-181408/",
+     "tags": "New Year, Twenty twenty-four, Number candle, Candle, Cupcake, Cake, Flame, Celebration, Party, Festive, Holiday, Red, Glowing, Night, Close-up, Bokeh, Dessert, Christmas, Decoration, Anniversary",
+     "duration": 59,
+     "query": "new year party",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

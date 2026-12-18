@@ -1,0 +1,91 @@
+{
+ "id": "L2",
+ "lines": [
+  {
+   "n": 160,
+   "text": "strange: most help didn't do best",
+   "candidates": [
+    {
+     "pixabay_id": 73714,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73714-549547415_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73714-549547415_small.jpg",
+     "page": "https://pixabay.com/videos/id-73714/",
+     "tags": "woman, portrait, face, close-up, red-light, expression, surprise, smile, eye, makeup, darkness, shadow, dramatic-lighting, looking-at-camera, emotion, headshot, cinematic, eerie, female, facial-expression",
+     "duration": 26,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50016,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50016-459915440_small.jpg",
+     "page": "https://pixabay.com/videos/id-50016/",
+     "tags": "gift, box, couple, man, woman, handover, surprise, smile, happiness, park, outdoors, table, tree, grass, red-shirt, black-jacket, striped-shirt, opening, meeting, romance, daylight",
+     "duration": 13,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50294,
+     "url": "https://cdn.pixabay.com/video/2020/09/19/50294-460401309_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/19/50294-460401309_small.jpg",
+     "page": "https://pixabay.com/videos/id-50294/",
+     "tags": "marriage-proposal, engagement, couple, woman, man, kneeling, ring, romance, love, happy, smile, surprise, relationship, park, bridge, outdoors, romantic, proposal, park-bench, commitment, outdoor-scene",
+     "duration": 14,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50017,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50017-459915445_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50017-459915445_small.jpg",
+     "page": "https://pixabay.com/videos/id-50017/",
+     "tags": "gift, gift-box, surprise, woman, man, couple, excitement, joy, smile, covered-eyes, reveal, park, outdoors, picnic-table, celebration, relationship, red-shirt, black-jacket, sitting, reaction, young-adult, happy, park-bench",
+     "duration": 12,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 117690,
+     "url": "https://cdn.pixabay.com/video/2022/05/21/117690-713035933_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/21/117690-713035933_small.jpg",
+     "page": "https://pixabay.com/videos/id-117690/",
+     "tags": "cloud, storm cloud, sky, dark, gloomy, ominous, storm, weather, overcast, turbulent, moving cloud, wind, gray, black, dramatic, atmosphere, cloudscape, rain cloud, nature, cumulonimbus",
+     "duration": 15,
+     "query": "confused man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 181376,
+     "url": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/09/20/181376-866506956_small.jpg",
+     "page": "https://pixabay.com/videos/id-181376/",
+     "tags": "boat, wooden-boat, man, fishing-boat, zille-boat, man-in-boat, paddling, lake, Hallstatt-lake, Hallstatt, Austria, Alps, mountain, forest, mountain-landscape, calm-water, reflection, shoreline, traditional-boat, alpine-lake, summer, wide-shot",
+     "duration": 15,
+     "query": "confused man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 282995,
+     "url": "https://cdn.pixabay.com/video/2025/06/01/282995_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/06/01/282995_small.jpg",
+     "page": "https://pixabay.com/videos/id-282995/",
+     "tags": "man, walking, hiking, forest, woodland, trail, path, winter, frost, mist, fog, sunlight, sunbeam, silhouette, nature, landscape, solitude, outdoors, bare-tree, morning",
+     "duration": 14,
+     "query": "confused man",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 253997,
+     "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_small.jpg",
+     "page": "https://pixabay.com/videos/id-253997/",
+     "tags": "father, daughter, child, family, parent, hug, kiss, affection, love, bonding, winter, cold-weather, coat, beanie, scarf, outdoors, portrait, carrying, tenderness, smile",
+     "duration": 8,
+     "query": "confused man",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+1105 clips used in earlier videos are skipped
+L0 L10: 8 candidates
+L0 L50: 8 candidates
+L1 L75: 8 candidates
+L1 L80: 8 candidates
+L2 L160: 8 candidates
+L3 L190: 8 candidates
+L3 L210: 8 candidates
+L5 L300: 8 candidates
+L6 L320: 8 candidates

@@ -1,0 +1,177 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 75,
+   "text": "health, sleep, work",
+   "candidates": [
+    {
+     "pixabay_id": 215946,
+     "url": "https://cdn.pixabay.com/video/2024/06/09/215946_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/09/215946_small.jpg",
+     "page": "https://pixabay.com/videos/id-215946/",
+     "tags": "woman, runner, running, jogging, fitness, exercise, athlete, sport, outdoors, park, running path, sportswear, activewear, tree, greenery, sunlight, spring, healthy lifestyle, side view, endurance, movement",
+     "duration": 5,
+     "query": "jogging park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 216019,
+     "url": "https://cdn.pixabay.com/video/2024/06/09/216019_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/06/09/216019_small.jpg",
+     "page": "https://pixabay.com/videos/id-216019/",
+     "tags": "canicross, animal, dog, woman, runner, running, park, trail, drone, aerial, sport, exercise, harness, husky, tree, pet, grass, nature, landscape, jogging, summer",
+     "duration": 10,
+     "query": "jogging park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 8153,
+     "url": "https://cdn.pixabay.com/video/2017/03/04/8153-207209119_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/03/04/8153-207209119_small.jpg",
+     "page": "https://pixabay.com/videos/id-8153/",
+     "tags": "runner, jogging, running, winter, snow, park, Dresden, Saxony, Germany, Gro\u00dfer Garten, bench, tree, path, exercise, training, outdoor, yellow jacket, cold, urban park, jogger, snow-covered",
+     "duration": 12,
+     "query": "jogging park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 7621,
+     "url": "https://cdn.pixabay.com/video/2017/02/01/7621-202267666_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/02/01/7621-202267666_small.jpg",
+     "page": "https://pixabay.com/videos/id-7621/",
+     "tags": "park, pedestrian, walking, jogging, pathway, outdoors, urban park, people, sportswear, blue shirt, red shoe, grass, sidewalk, overpass, motion blur, shallow-focus, bokeh, defocused, recreation, daylight",
+     "duration": 17,
+     "query": "jogging park",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 47159,
+     "url": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_small.jpg",
+     "page": "https://pixabay.com/videos/id-47159/",
+     "tags": "coronavirus, mask, quarantine, pandemic, health, infection, covid-19, virus, woman, isolation, sick, covid, hygiene, protection, illness, portrait, sad, stress, sleep, night",
+     "duration": 22,
+     "query": "woman sleeping",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 382957,
+     "url": "https://cdn.pixabay.com/video/2026/10/15/382957_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/10/15/382957_small.jpg",
+     "page": "https://pixabay.com/videos/id-382957/",
+     "tags": "building, terrace, balcony, windows, doors, parapet, railings, swing, woman, child, play, happiness, family, mom, baby, mother, together, sleep, rested",
+     "duration": 7,
+     "query": "woman sleeping",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 35733,
+     "url": "https://cdn.pixabay.com/video/2020/04/11/35733-407701799_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/04/11/35733-407701799_small.jpg",
+     "page": "https://pixabay.com/videos/id-35733/",
+     "tags": "cat, kitty, sleep, kitten, pet, animal, cute, adorable, sleeping, young, little, sweet, calm, resting, feline, domestic, nap, relaxing, striped, furry",
+     "duration": 8,
+     "query": "woman sleeping",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 138220,
+     "url": "https://cdn.pixabay.com/video/2022/11/08/138220-769485907_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/11/08/138220-769485907_small.jpg",
+     "page": "https://pixabay.com/videos/id-138220/",
+     "tags": "cat, sleeping, pet, animal, adorable, cute",
+     "duration": 11,
+     "query": "woman sleeping",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "text": "keeping it through the year",
+   "candidates": [
+    {
+     "pixabay_id": 29884,
+     "url": "https://cdn.pixabay.com/video/2019/12/06/29884-378294331_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/12/06/29884-378294331_small.jpg",
+     "page": "https://pixabay.com/videos/id-29884/",
+     "tags": "travel, tablet, airplane, flight, airfare, booking, itinerary, map, road-map, coffee, cup, vacation, tourism, destination, search, touchscreen, calendar, route, transportation, top-down",
+     "duration": 61,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 141768,
+     "url": "https://cdn.pixabay.com/video/2022/12/05/141768-778335176_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/12/05/141768-778335176_small.jpg",
+     "page": "https://pixabay.com/videos/id-141768/",
+     "tags": "Christmas, toy train, miniature, wooden village, advent calendar, locomotive, railway, carriage, red, green, warm light, holiday decoration, winter, movement, archway, house, close-up, festive, rotating platform, wooden",
+     "duration": 21,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 66667,
+     "url": "https://cdn.pixabay.com/video/2021/03/01/66667-519813683_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/03/01/66667-519813683_small.jpg",
+     "page": "https://pixabay.com/videos/id-66667/",
+     "tags": "man, businessman, office, computer, monitor, keyboard, typing, desk, suit, beard, professional, work, calendar, pen, stationery, focused, workplace, business, digital, communication, keyboard work",
+     "duration": 20,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 83436,
+     "url": "https://cdn.pixabay.com/video/2021/08/01/83436-584711032_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/08/01/83436-584711032_small.jpg",
+     "page": "https://pixabay.com/videos/id-83436/",
+     "tags": "astronomical clock, Prague, Czech Republic, medieval, Gothic architecture, historic landmark, old town hall, clock face, zodiac, calendar, time, stone facade, ornate, tourism, travel, Europe, city, historic building, camera tilt, moon",
+     "duration": 11,
+     "query": "calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 94110,
+     "url": "https://cdn.pixabay.com/video/2021/10/31/94110-643067548_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/10/31/94110-643067548_small.jpg",
+     "page": "https://pixabay.com/videos/id-94110/",
+     "tags": "car, red car, drifting, tire mark, skid mark, asphalt, road, overhead view, aerial view, circular motion, driving, vehicle, stunt driving, motorsport, lane marking, rubber, turn, donut drift, road surface, controlled slide",
+     "duration": 19,
+     "query": "marking calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 220452,
+     "url": "https://cdn.pixabay.com/video/2024/07/10/220452_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/10/220452_small.jpg",
+     "page": "https://pixabay.com/videos/id-220452/",
+     "tags": "intersection, road, traffic, car, motorcycle, vehicle, aerial, drone, night, city, urban, crosswalk, lane, road-marking, traffic-flow, transportation, street, overhead, Vietnam, streetlight",
+     "duration": 15,
+     "query": "marking calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 198784,
+     "url": "https://cdn.pixabay.com/video/2024/02/01/198784-908857527_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/02/01/198784-908857527_small.jpg",
+     "page": "https://pixabay.com/videos/id-198784/",
+     "tags": "snowdrop, flower, spring, white, early-bloomer, close-up, nature, plant, petal, green-marking, stem, leaf, garden, wildflower, sunlight, bokeh, macro, delicate, bulb, blossom",
+     "duration": 21,
+     "query": "marking calendar",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 220480,
+     "url": "https://cdn.pixabay.com/video/2024/07/10/220480_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/07/10/220480_small.jpg",
+     "page": "https://pixabay.com/videos/id-220480/",
+     "tags": "aerial-view, road, highway, traffic, car, motorcycle, scooter, city, Vietnam, river, urban, skyline, building, commute, transportation, drone, overcast, asphalt, road-marking, direction-arrow",
+     "duration": 14,
+     "query": "marking calendar",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

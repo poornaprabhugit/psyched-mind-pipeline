@@ -1,0 +1,91 @@
+{
+ "id": "L5",
+ "lines": [
+  {
+   "n": 300,
+   "text": "kept for a year",
+   "candidates": [
+    {
+     "pixabay_id": 251224,
+     "url": "https://cdn.pixabay.com/video/2025/01/07/251224_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2025/01/07/251224_small.jpg",
+     "page": "https://pixabay.com/videos/id-251224/",
+     "tags": "morning, woman, home, young, beautiful",
+     "duration": 5,
+     "query": "happy woman window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184539,
+     "url": "https://cdn.pixabay.com/video/2023/10/11/184539-873554744_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/11/184539-873554744_small.jpg",
+     "page": "https://pixabay.com/videos/id-184539/",
+     "tags": "woman, tree, bark, happy, sunlight, countryside, person, outdoors, garden",
+     "duration": 15,
+     "query": "happy woman window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 537,
+     "url": "https://cdn.pixabay.com/video/2015/08/23/537-137078188_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/08/23/537-137078188_small.jpg",
+     "page": "https://pixabay.com/videos/id-537/",
+     "tags": "marriage proposal, couple, man, woman, silhouette, beach, ocean, sea, sunset, romance, love, engagement, kneeling, shoreline, twilight, horizon, relationship, wedding, hand, sky",
+     "duration": 7,
+     "query": "happy woman window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 149481,
+     "url": "https://cdn.pixabay.com/video/2023/02/05/149481-796105914_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/02/05/149481-796105914_small.jpg",
+     "page": "https://pixabay.com/videos/id-149481/",
+     "tags": "couple, romance, man, woman, strawberry, feeding, bed, breakfast in bed, champagne, dessert, cake, fruit, wineglass, playful, intimacy, relaxation, celebration, brunch, love, cuddle, interior, bright, romantic date",
+     "duration": 10,
+     "query": "happy woman window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 184131,
+     "url": "https://cdn.pixabay.com/video/2023/10/08/184131-872701391_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/08/184131-872701391_small.jpg",
+     "page": "https://pixabay.com/videos/id-184131/",
+     "tags": "coffee, mug, cup, open-book, blanket, reading, cozy, relaxation, warm-drink, home, window, close-up, still-life, soft-light, comfort, page, lifestyle, calm, morning, natural-light",
+     "duration": 20,
+     "query": "morning coffee window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 375457,
+     "url": "https://cdn.pixabay.com/video/2026/09/10/375457_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2026/09/10/375457_small.jpg",
+     "page": "https://pixabay.com/videos/id-375457/",
+     "tags": "work, laptop, business, study, coffee, technology, macbook, workspace, remote, cozy, window, morning, cup, interior, home, relaxation, focus, productivity, office, cafe",
+     "duration": 10,
+     "query": "morning coffee window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 1631,
+     "url": "https://cdn.pixabay.com/video/2015/12/11/1631-148614389_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1631-148614389_small.jpg",
+     "page": "https://pixabay.com/videos/id-1631/",
+     "tags": "espresso, coffee, coffee machine, espresso machine, coffee stream, double espresso, brewing, extraction, crema, glass, glass cup, beverage, caffeine, hot drink, automatic, appliance, close-up, chrome, brown, pouring",
+     "duration": 20,
+     "query": "morning coffee window",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 208000,
+     "url": "https://cdn.pixabay.com/video/2024/04/15/208000_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2024/04/15/208000_small.jpg",
+     "page": "https://pixabay.com/videos/id-208000/",
+     "tags": "coffee, pour-over coffee, coffee brewing, coffee dripper, paper filter, glass carafe, hand, coffee equipment, kitchen, countertop, manual brewing, specialty coffee, barista, preparation, filter coffee, minimalism, indoors, scale, stainless steel, morning routine",
+     "duration": 9,
+     "query": "morning coffee window",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
