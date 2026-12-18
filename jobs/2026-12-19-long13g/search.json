@@ -1,0 +1,160 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 10,
+     "text": "two gifts in a store",
+     "queries": [
+      "gift shopping",
+      "christmas shopping"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "wrapping paper coming off",
+     "queries": [
+      "unwrapping gift",
+      "opening present"
+     ]
+    },
+    {
+     "n": 50,
+     "text": "face as they opened it",
+     "queries": [
+      "opening gift smile",
+      "gift surprise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 100,
+     "text": "reaching for the impressive gift",
+     "queries": [
+      "big gift box",
+      "luxury gift"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 140,
+     "text": "famous restaurant vs nearby place",
+     "queries": [
+      "restaurant dinner",
+      "fine dining"
+     ]
+    },
+    {
+     "n": 150,
+     "text": "giver confident",
+     "queries": [
+      "wrapping gift",
+      "gift wrapping"
+     ]
+    },
+    {
+     "n": 160,
+     "text": "why careful people choose",
+     "queries": [
+      "gift ribbon",
+      "christmas presents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 190,
+     "text": "surprise, smile, thank-you",
+     "queries": [
+      "happy surprise gift",
+      "woman receiving gift"
+     ]
+    },
+    {
+     "n": 200,
+     "text": "gift put in a drawer",
+     "queries": [
+      "closing drawer",
+      "drawer"
+     ]
+    },
+    {
+     "n": 205,
+     "text": "once the wrapping paper comes off",
+     "queries": [
+      "wrapping paper",
+      "torn paper"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 240,
+     "text": "concert, class, meal out",
+     "queries": [
+      "concert crowd",
+      "cooking class"
+     ]
+    },
+    {
+     "n": 250,
+     "text": "used the gift on their own",
+     "queries": [
+      "pottery",
+      "painting class"
+     ]
+    },
+    {
+     "n": 290,
+     "text": "class vs sweater",
+     "queries": [
+      "sweater",
+      "knitted sweater"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 310,
+     "text": "some people love a big surprise",
+     "queries": [
+      "hug friends",
+      "friends hugging"
+     ]
+    },
+    {
+     "n": 320,
+     "text": "last-minute gift",
+     "queries": [
+      "shopping bags",
+      "christmas market"
+     ]
+    }
+   ]
+  }
+ ]
+}
