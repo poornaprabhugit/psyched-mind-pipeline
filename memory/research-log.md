@@ -98,3 +98,16 @@ Doc: https://claude.ai/artifact/D5T761tdtjDStuY8mu3KYw
 - Inauthentic-content policy: unchanged since July 2026. Shorts, Related video, Test & compare, AI-voice disclosure: no change found.
 - Not reached: Creator Insider videos, X/community posts, Help Center YPP page (fetch blocked). Search depth: standard only.
 **Upload compliance: OK** (manual Studio uploads; own scripts/studies, every clip used once, code-drawn cards; "Altered content: No" stays right – standard TTS voice, real stock, drawn lips are clearly animated).
+
+
+## 2026-12-18 – weekly check (batch 2026-12-19)
+**What changed (11–18 Dec): nothing that affects a narrated real-stock psychology channel.**
+- 12 Dec (YouTube Insider video; reported by PPC Land 15 Dec): Creator Insider renamed **YouTube Insider**; Ask Studio can generate new thumbnails for older videos ("this month", desktop, eligible channels); multi-language audio for all channels with advanced features; likeness detection restated (7 Dec). Optional tools, no rule change. https://ppc.land/youtubes-ask-studio-now-redraws-thumbnails-for-a-channels-old-videos/ · https://blog.youtube/inside-youtube/welcome-youtube-insider/ (9 Dec)
+- YouTube Official Blog: only post dated 11–18 Dec = Rosalía Popcast livestream (14 Dec) – nothing on Shorts/YPP/policy. https://blog.youtube/?hl=en
+- Policy updates page: newest entries Nov 2026 (TV co-views in public view counts from 16 Nov; GenAI labels for YouTube Music) – no December item. https://support.google.com/youtube/answer/10008196
+- Creator updates page: newest entry May 2026. https://support.google.com/youtube/answer/9072033
+- Monetization/inauthentic content: unchanged since July 2026; third-party timeline (updated 10 Dec) lists only the 4 Dec AI-music payout change. https://air.io/en/monetization/youtube-monetization-policy-changes-2026-a-complete-dated-timeline
+- AI/altered-content disclosure Help page: no change since May 2026. https://support.google.com/youtube/answer/14328491
+- Older, re-seen (not new): 1 Oct 2026 "Prioritizing original content on Shorts" (re-uploads of other creators' videos lose reach; original narrated Shorts not targeted). https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/
+- Not reached: the Insider videos themselves (only via PPC Land). Search depth: standard.
+**Upload compliance: OK** (manual Studio uploads; own scripts/studies, every clip used once; "Altered content: No" stays right).
