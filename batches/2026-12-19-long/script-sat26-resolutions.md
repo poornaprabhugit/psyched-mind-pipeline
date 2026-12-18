@@ -109,7 +109,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 
 ### 2 · Start or stop (1:43)
 
-**L11** `1:45` Remember your first word, because the researchers sorted every resolution the same way.
+**L11** `1:45` Remember your answer, because the researchers sorted every resolution the same way.
 &nbsp;&nbsp;🎬 chapter_opener(2, "Start or stop")
 
 **L12** `1:50` Some were approach goals, about starting or doing more of something, like walking after dinner, and some were avoidance goals, about stopping something, like sitting on the couch all evening.
@@ -118,7 +118,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 **L13** `2:02` After a year, fifty-nine percent of the "start" people said they'd succeeded, compared with forty-seven percent of the "stop" people.
 &nbsp;&nbsp;🎬 DIAGRAM: two bars "START 58.9%" (gold) vs "STOP 47.1%" (white) · src "N = 730 who answered"
 
-**L13b** `2:09` Nearly two in three people had written a "start" goal as their main resolution, so if yours begins with "stop", you're in the smaller group.
+**L13b** `2:09` Nearly two in three people had written a "start" goal as their main resolution, so if yours is about stopping, you're in the smaller group.
 &nbsp;&nbsp;🎬 card_live("MAIN RESOLUTION", "≈ 2 in 3 wrote a START goal", sub="64.5%")
 
 **L14** `2:19` Statisticians call that a small effect, and people chose their own goals, so it shows a link, not proof that the wording itself did it.
@@ -138,7 +138,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 **L18** `3:00` The "some support" group, who were asked to name a person to support them through the year, did the best overall, while the group with the most help didn't do better than the basic group.  **[biggest twist]**
 &nbsp;&nbsp;🎬 DIAGRAM: three bars, averages across the year "SOME SUPPORT 62.3%" (gold) · "BASIC 55.9%" · "EXTENDED 52.5%" · note "average across all check-ins"
 
-**L19** `3:14` The extended group even got goal-setting tips, including writing "start" goals, and interim goals along the way – and the researchers suggest the extra steps may simply have been too much.
+**L19** `3:14` The extended group got extra goal-setting steps and interim goals along the way, and the researchers suggest the extra steps may simply have been too much.
 &nbsp;&nbsp;🎞 "pile of papers on desk overwhelmed woman" · "man rubbing forehead at desk with many notes"
 
 **L19b** `3:25` Notice that group was even told to write "start" goals – so the "start" finding may partly reflect the kind of people who choose them, not just the wording.
@@ -195,7 +195,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 &nbsp;&nbsp;🎬 then END CARD: dark frame + "Thanks for watching" only (no placeholder boxes); lower two-thirds clear for Subscribe + long 13 (gifts). Hold 5–6 s, no outro line (review: a third ask after the share ask).
 
 
-**Length:** counted with code in batches/2026-12-19/scripts.md.
+**Length:** ≈ 5:50 incl. chapter holds, the L4 hold and the end card (counted with code – see §2).
 
 ## 5 · On-screen layer to build (after approval)
 - Motion-kit (new tools/scenes_sat26_v5.py): L2 title · L4 STOP/START card · L6/L11/L17/L22 chapter openers + study cards · L7 categories bars · L9 monthly line (real values) · L10 55% card · L13–L14 start/stop bars + "link, not cause" tag · L18 three-group bars · L20 subscribe_bell · L24 US + China card · L27 two arrows · L28 answer card · L29 recap ticks · L31 TRY TODAY (STOP crossed out → START) · L33 end card.

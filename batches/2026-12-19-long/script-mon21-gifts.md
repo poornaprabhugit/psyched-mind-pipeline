@@ -118,7 +118,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 **L13** `1:54` Receivers care more about how easy a gift is to use – and that's called feasibility.
 &nbsp;&nbsp;🎬 DIAGRAM (same scale): right pan "FEASIBLE – how easy to use" tips down for RECEIVER
 
-**L14** `2:00` Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home – one sounds better, and the other is the one that gets used.
+**L14** `2:00` Think of a gift card for a famous restaurant an hour's drive away, next to one for a good place five minutes from home – one sounds better, and the other may be the one that actually gets used.
 &nbsp;&nbsp;🎞 "couple eating at fancy restaurant" · "friends eating at casual neighborhood restaurant" (no readable signage) + 🎬 small card "1 hour away vs 5 minutes away" – OUR illustration, no study numbers
 
 **L15** `2:14` And the giver usually doesn't see the gap – the studies found givers believed they were choosing what would make the other person happiest.
@@ -197,7 +197,7 @@ Legend: **L#** · `m:ss` · 🎞 STOCK (2–3 Pixabay queries) · 🎬 MOTION-KI
 **L33** `5:21` Next, a different kind of fresh start – on Saturday, why some New Year's resolutions last.
 &nbsp;&nbsp;🎬 END CARD: dark frame + "Thanks for watching" only (no placeholder boxes); lower two-thirds clear for Subscribe + long 12 "Why Songs Get Stuck in Your Head (and Words Sound Weird)" until the resolutions video is public (then swap). Hold 5–6 s.
 
-**Length:** see the word count in batches/2026-12-19/scripts.md (counted with code) – target 5–7 min at ~155 wpm incl. chapter holds and the 5–6 s end card.
+**Length:** ~880 words ≈ 5:33 incl. chapter holds, the L4 hold and the end card (counted with code – see §2).
 
 ## 5 · On-screen layer to build (after approval)
 - Motion-kit (new tools/scenes_mon21_v5.py, look of tools/scenes_*_v5.py): L2 title · L4 picture-it card · L6/L11/L17/L23 chapter openers + study cards · L7–L8 giver vs receiver lines (shape only) · L9 scarf/coat card · L12–L13 desirability/feasibility scale · L14 small "1 hour vs 5 minutes" card · L18/L21/L26 opening-dot + ownership timeline · L22 subscribe_bell · L24 experience card · L27 answer card · L28 recap · L30 TRY TODAY · L33 end card.
