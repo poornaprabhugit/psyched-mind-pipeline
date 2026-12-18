@@ -1,0 +1,187 @@
+{
+ "videos": [
+  {
+   "id": "t01",
+   "subject": "Why you give two friends different gifts 🎁",
+   "script": "Two friends, one gift they'd both love – would you give it to both? In one study, people picking a movie for one friend chose the one she'd like best eighty-six percent of the time, but picking for two friends, only forty-three percent gave her that pick. So what pulls givers away from what people want? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/10/26/186532-878145230_large.mp4",
+    "https://cdn.pixabay.com/video/2023/10/26/186537-878842341_medium.mp4",
+    "https://cdn.pixabay.com/video/2026/11/11/388479_large.mp4",
+    "https://cdn.pixabay.com/video/2015/12/24/1753-149965380_large.mp4",
+    "https://cdn.pixabay.com/video/2015/08/24/568-137189524_large.mp4"
+   ],
+   "hook_text": "Two friends. Same gift, or different?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t02",
+   "subject": "Gift card for their favorite store? What people want 💳",
+   "script": "Their favorite store's gift card, or a card that works anywhere – which would you buy? Asked to choose, sixty-five percent of givers picked the favorite-store card, but only twenty-six percent of people receiving a card wanted that one, and most wanted the card that works anywhere. So why does the personal gift feel better to give than to get? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2017/12/05/13236-246463985_medium.mp4",
+    "https://cdn.pixabay.com/video/2023/10/28/186794-879050032_large.mp4",
+    "https://cdn.pixabay.com/video/2020/01/28/31661-387972250_large.mp4",
+    "https://cdn.pixabay.com/video/2021/12/06/99862-654330810_large.mp4"
+   ],
+   "hook_text": "Favorite-store card vs works-anywhere card?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t03",
+   "subject": "Why givers pick the bouquet that blooms today 💐",
+   "script": "A small bouquet in full bloom, or a bigger one still in bud – which would you give? In six studies, researchers found that givers often choose the gift that gets the biggest reaction at the opening over one people would enjoy more later. So what kind of gift keeps working after the smile? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/05/08/162122-824931956_large.mp4",
+    "https://cdn.pixabay.com/video/2023/01/09/145816-787718535_medium.mp4",
+    "https://cdn.pixabay.com/video/2021/01/25/62861-505080404_medium.mp4",
+    "https://cdn.pixabay.com/video/2022/09/21/132131-752320595_large.mp4",
+    "https://cdn.pixabay.com/video/2016/06/29/3654-173062443_large.mp4",
+    "https://cdn.pixabay.com/video/2021/01/25/62828-505080376_medium.mp4",
+    "https://cdn.pixabay.com/video/2019/11/10/28920-372617869_large.mp4"
+   ],
+   "hook_text": "Full bloom today, or more flowers later?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t04",
+   "subject": "Would they mind if you regifted? What a study found 🎁",
+   "script": "Thinking of passing on a gift you'll never use? The giver may mind less than you fear. In one study about a fifty-dollar gift card, people imagining regifting expected the original giver to be more offended than givers said they'd be, and a lab test with friends found the same. So why do we misjudge what others feel about gifts? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2026/11/05/387368_large.mp4",
+    "https://cdn.pixabay.com/video/2020/10/02/51343-464603428_large.mp4",
+    "https://cdn.pixabay.com/video/2025/04/17/272653_large.mp4",
+    "https://cdn.pixabay.com/video/2020/06/20/42694-432087092_large.mp4",
+    "https://cdn.pixabay.com/video/2016/09/21/5340-183628964_large.mp4",
+    "https://cdn.pixabay.com/video/2025/12/24/324129_large.mp4"
+   ],
+   "hook_text": "Regifting: would the giver really mind?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t05",
+   "subject": "Why gift cards get spent on treats 🛍️",
+   "script": "Got a gift card today? You may spend it differently than cash. In three studies, people were more likely to pay for treats with gift cards, and at a campus bookstore, shoppers spent a bigger share on fun things with gift cards than with credit cards. So which gifts keep getting used, and which end up in a drawer? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2024/07/20/222120_medium.mp4",
+    "https://cdn.pixabay.com/video/2022/12/06/141836-778906834_large.mp4",
+    "https://cdn.pixabay.com/video/2022/11/26/140589-775389281_medium.mp4",
+    "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.mp4"
+   ],
+   "hook_text": "Gift card or cash: which buys treats?",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t06",
+   "subject": "\"I don't\" vs \"I can't\": the words behind a goal 🗣️",
+   "script": "Say it out loud: \"I can't skip workouts,\" and now, \"I don't skip workouts\" – which one feels stronger? In a small ten-day study, eight of ten women who told themselves \"I don't\" stuck with their health goal, compared with one of ten who said \"I can't.\" So is a \"don't\" goal even the best kind of resolution? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2019/07/07/25028-347024110_large.mp4",
+    "https://cdn.pixabay.com/video/2023/04/27/160702-821895633_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4",
+    "https://cdn.pixabay.com/video/2025/04/17/272648_large.mp4",
+    "https://cdn.pixabay.com/video/2022/10/08/134017-758543913_large.mp4"
+   ],
+   "hook_text": "Say it: \"I can't\" vs \"I don't\"",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t07",
+   "subject": "Why future you feels like a stranger 🪞",
+   "script": "Picture yourself ten years from now – part of your brain may treat that person like someone else. In brain scans, a region linked to thinking about yourself responded less to future selves than present ones, and in this small study, a bigger drop went with choosing smaller rewards now. So what kind of resolution do people follow a year later? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2020/05/26/40205-425288272_large.mp4",
+    "https://cdn.pixabay.com/video/2021/02/09/64729-510542342_large.mp4",
+    "https://cdn.pixabay.com/video/2019/07/07/25040-347958017_medium.mp4",
+    "https://cdn.pixabay.com/video/2025/01/16/252951_large.mp4",
+    "https://cdn.pixabay.com/video/2024/10/29/238823_large.mp4",
+    "https://cdn.pixabay.com/video/2017/04/25/8851-215589092_large.mp4",
+    "https://cdn.pixabay.com/video/2020/03/25/34258-400974049_large.mp4",
+    "https://cdn.pixabay.com/video/2015/08/24/555-137120251_large.mp4"
+   ],
+   "hook_text": "Picture yourself 10 years from now.",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 1.0,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "clean_variant": true,
+ "note": "T01–T07 (Mon 21–Sun 27 Dec 16:00), tied Shorts; no bgm (Content ID claim 15 Dec)"
+}
