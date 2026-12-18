@@ -1,0 +1,91 @@
+{
+ "id": "L1",
+ "lines": [
+  {
+   "n": 80,
+   "text": "rate how well, zero to hundred",
+   "candidates": [
+    {
+     "pixabay_id": 113206,
+     "url": "https://cdn.pixabay.com/video/2022/04/07/113206-697220706_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/04/07/113206-697220706_small.jpg",
+     "page": "https://pixabay.com/videos/id-113206/",
+     "tags": "meerkat, mammal, wildlife, curiosity, exploration, play, interaction, cardboard-box, box, pushing, crawling, entering, sandy-ground, rock, enclosure, zoo, desert, sunlight, animal-behavior, cute, alert, box-play",
+     "duration": 13,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 106382,
+     "url": "https://cdn.pixabay.com/video/2022/02/02/106382-673007973_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/02/106382-673007973_small.jpg",
+     "page": "https://pixabay.com/videos/id-106382/",
+     "tags": "heart-shaped box, gift, gift box, red bow, sparkler, spark, celebration, surprise, love, romance, Valentine's Day, anniversary, birthday, dark background, black, flame, glow, still life, festive, romantic, close-up",
+     "duration": 23,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 11543,
+     "url": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/08/23/11543-231232163_small.jpg",
+     "page": "https://pixabay.com/videos/id-11543/",
+     "tags": "music box, carousel, melody, peaceful, night, sleep, gift, toy, horses, dreamy, calm, elegant, bokeh, soothing, rotating, childhood, nostalgia, whimsical, decorative, silent",
+     "duration": 64,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 3323,
+     "url": "https://cdn.pixabay.com/video/2016/05/30/3323-168690009_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/05/30/3323-168690009_small.jpg",
+     "page": "https://pixabay.com/videos/id-3323/",
+     "tags": "jewelry, jewelry box, trinket box, earring, necklace, bracelet, ring, gemstone, rhinestone, silver, accessory, fashion, luxury, ornament, treasure, collection, close-up, macro, sparkle, white background",
+     "duration": 33,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10360,
+     "url": "https://cdn.pixabay.com/video/2017/06/29/10360-224234513_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/06/29/10360-224234513_small.jpg",
+     "page": "https://pixabay.com/videos/id-10360/",
+     "tags": "aquarium, bubble, water, underwater, blue, tank, life, bright, colorful, slow, motion, happy, box, holiday",
+     "duration": 29,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 43236,
+     "url": "https://cdn.pixabay.com/video/2020/06/27/43236-435970494_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/06/27/43236-435970494_small.jpg",
+     "page": "https://pixabay.com/videos/id-43236/",
+     "tags": "tea ceremony, teapot, clay teapot, tea mat, prayer beads, Buddhist beads, sutra, Heart Sutra, Buddhism, Zen, Chinese culture, calligraphy, wooden box, bonsai, branch, bud, meditation, close-up, slow pan, still life",
+     "duration": 37,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 118648,
+     "url": "https://cdn.pixabay.com/video/2022/05/29/118648-715427099_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/29/118648-715427099_small.jpg",
+     "page": "https://pixabay.com/videos/id-118648/",
+     "tags": "chick, chicken, poultry, bird, livestock, farm-animal, flock, huddling, pecking, fluff, beak, yellow, black, white, gray, cardboard-box, bedding, farm, close-up, young-animal",
+     "duration": 59,
+     "query": "tick box",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 2543,
+     "url": "https://cdn.pixabay.com/video/2016/03/21/2543-159935547_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2016/03/21/2543-159935547_small.jpg",
+     "page": "https://pixabay.com/videos/id-2543/",
+     "tags": "blue tit, bird house, pecking, bird, blue, nature, wildlife, house, wild, nest, season, wood, outdoor, box, garden, small, nesting, breeding, uk, cute",
+     "duration": 37,
+     "query": "tick box",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

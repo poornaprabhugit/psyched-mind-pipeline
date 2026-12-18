@@ -1,0 +1,91 @@
+{
+ "id": "L5",
+ "lines": [
+  {
+   "n": 300,
+   "text": "kept it for a year",
+   "candidates": [
+    {
+     "pixabay_id": 171116,
+     "url": "https://cdn.pixabay.com/video/2023/07/11/171116-844787898_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/07/11/171116-844787898_small.jpg",
+     "page": "https://pixabay.com/videos/id-171116/",
+     "tags": "woman, joy, smile, running, walking, cow, livestock, pasture, meadow, grassland, countryside, farm, forest, summer, nature, outdoors, freedom, blue dress, sunlight, grazing",
+     "duration": 15,
+     "query": "woman smiling journal",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 10808,
+     "url": "https://cdn.pixabay.com/video/2017/07/23/10808-226624942_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10808-226624942_small.jpg",
+     "page": "https://pixabay.com/videos/id-10808/",
+     "tags": "woman, viewpoint, mountain, valley, landscape, countryside, overlook, wind, skirt, curly-hair, back-view, standing, travel, freedom, summer, sky, cloud, village, nature, panorama, scenic, joy, hilly, summer-dress",
+     "duration": 14,
+     "query": "woman smiling journal",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 116433,
+     "url": "https://cdn.pixabay.com/video/2022/05/09/116433-708008197_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/05/09/116433-708008197_small.jpg",
+     "page": "https://pixabay.com/videos/id-116433/",
+     "tags": "woman, dancer, dance, smile, blonde, long-hair, red-trousers, T-shirt, casual-clothing, urban, city, street, railing, outdoors, fashion, joy, energetic, movement, lifestyle, surfing",
+     "duration": 28,
+     "query": "woman smiling journal",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 40289,
+     "url": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_small.jpg",
+     "page": "https://pixabay.com/videos/id-40289/",
+     "tags": "infinity pool, swimming pool, woman, inflatable ring, swimming, floating, relaxation, vacation, resort, tropical, ocean, seascape, turquoise, water, leisure, summer, umbrella, tree, reflection, luxury, travel, sunny",
+     "duration": 39,
+     "query": "woman smiling journal",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 29314,
+     "url": "https://cdn.pixabay.com/video/2019/11/21/29314-374760999_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2019/11/21/29314-374760999_small.jpg",
+     "page": "https://pixabay.com/videos/id-29314/",
+     "tags": "snowfall, winter, snow, cold, snowflakes, white, nature, christmas, weather, frost, december, trees, landscape, blizzard, wintry, pine, forest, serene, alpine, peaceful",
+     "duration": 50,
+     "query": "calendar december",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 60784,
+     "url": "https://cdn.pixabay.com/video/2020/12/31/60784-496654956_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/12/31/60784-496654956_small.jpg",
+     "page": "https://pixabay.com/videos/id-60784/",
+     "tags": "sapins, forest, fog, snowy, winter, wintry, cold, december, frozen, idyllic, switzerland, schaffhausen, black forest, landscape",
+     "duration": 16,
+     "query": "calendar december",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 19621,
+     "url": "https://cdn.pixabay.com/video/2018/11/29/19621-304070519_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2018/11/29/19621-304070519_small.jpg",
+     "page": "https://pixabay.com/videos/id-19621/",
+     "tags": "candle, flame, fire, wick, wax, red, glow, light, darkness, black-background, flicker, burning, close-up, still-life, candlelight, melted-wax, decoration, romantic, night, calm",
+     "duration": 36,
+     "query": "calendar december",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 57582,
+     "url": "https://cdn.pixabay.com/video/2020/11/27/57582-486227464_medium.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/11/27/57582-486227464_small.jpg",
+     "page": "https://pixabay.com/videos/id-57582/",
+     "tags": "christmas, new year, decoration, ornament, furniture, present, santa claus, decorative, cute, out, snow, beautiful, gifts, holiday, winter, celebration, december, religion, christian, culture, happiness, season, tradition",
+     "duration": 29,
+     "query": "calendar december",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

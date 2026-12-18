@@ -1,0 +1,91 @@
+{
+ "id": "L2",
+ "lines": [
+  {
+   "n": 160,
+   "text": "strange twist",
+   "candidates": [
+    {
+     "pixabay_id": 73714,
+     "url": "https://cdn.pixabay.com/video/2021/05/10/73714-549547415_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/05/10/73714-549547415_small.jpg",
+     "page": "https://pixabay.com/videos/id-73714/",
+     "tags": "woman, portrait, face, close-up, red-light, expression, surprise, smile, eye, makeup, darkness, shadow, dramatic-lighting, looking-at-camera, emotion, headshot, cinematic, eerie, female, facial-expression",
+     "duration": 26,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50294,
+     "url": "https://cdn.pixabay.com/video/2020/09/19/50294-460401309_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/19/50294-460401309_small.jpg",
+     "page": "https://pixabay.com/videos/id-50294/",
+     "tags": "marriage-proposal, engagement, couple, woman, man, kneeling, ring, romance, love, happy, smile, surprise, relationship, park, bridge, outdoors, romantic, proposal, park-bench, commitment, outdoor-scene",
+     "duration": 14,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50015,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50015-459915438_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50015-459915438_small.jpg",
+     "page": "https://pixabay.com/videos/id-50015/",
+     "tags": "gift, present, gift box, couple, man, woman, giving, receiving, surprise, smile, happiness, celebration, park, outdoors, table, package, conversation, exchange, joy, friendship, daylight",
+     "duration": 9,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 50018,
+     "url": "https://cdn.pixabay.com/video/2020/09/15/50018-459915449_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2020/09/15/50018-459915449_small.jpg",
+     "page": "https://pixabay.com/videos/id-50018/",
+     "tags": "gift, present, surprise, couple, man, woman, cardboard-box, gift-box, open, reaction, astonishment, outdoor, park, picnic-table, celebration, relationship, casual, daytime, grass, anticipation",
+     "duration": 9,
+     "query": "surprised woman",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 80615,
+     "url": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2021/07/07/80615-572853662_small.jpg",
+     "page": "https://pixabay.com/videos/id-80615/",
+     "tags": "eye, eyelid, eyeshadow, makeup, woman, face, eyebrow, eyelash, eyeliner, mascara, beauty, cosmetics, skin, close-up, portrait, pink, purple, black hair, eye makeup, glamour, iris",
+     "duration": 6,
+     "query": "raised eyebrows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 107635,
+     "url": "https://cdn.pixabay.com/video/2022/02/13/107635-678971100_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/02/13/107635-678971100_small.jpg",
+     "page": "https://pixabay.com/videos/id-107635/",
+     "tags": "rain, man, heavy rain, downpour, rainfall, raise arm, outdoors, water, wet, silhouette, storm, freedom, joy, standing, blue, night, motion blur, cinematic, soaking, arm",
+     "duration": 32,
+     "query": "raised eyebrows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 183449,
+     "url": "https://cdn.pixabay.com/video/2023/10/04/183449-871250602_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2023/10/04/183449-871250602_small.jpg",
+     "page": "https://pixabay.com/videos/id-183449/",
+     "tags": "person, hand, reaching, raised-hand, tree, leaf, tree-canopy, sunlight, nature, outdoors, bokeh, green, back-view, arm, white-shirt, forest, foliage, connection, contemplation, environment, shallow-depth-of-field",
+     "duration": 14,
+     "query": "raised eyebrows",
+     "kind": "video"
+    },
+    {
+     "pixabay_id": 131517,
+     "url": "https://cdn.pixabay.com/video/2022/09/16/131517-750742257_large.mp4",
+     "thumb": "https://cdn.pixabay.com/video/2022/09/16/131517-750742257_small.jpg",
+     "page": "https://pixabay.com/videos/id-131517/",
+     "tags": "elephant, trunk, tusk, mammal, wildlife, animal, raised-trunk, enclosure, zoo, sand, barrier, dusty, gray, close-up, overhead-view, standing, alert, ear, wrinkled-skin, captivity",
+     "duration": 8,
+     "query": "raised eyebrows",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
