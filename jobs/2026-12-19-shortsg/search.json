@@ -1,0 +1,279 @@
+{
+ "videos": [
+  {
+   "id": "T01",
+   "lines": [
+    {
+     "n": 1,
+     "text": "two friends one gift",
+     "queries": [
+      "gift box",
+      "two women"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "picking for one friend",
+     "queries": [
+      "giving gift",
+      "friends gift"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "picking for two friends",
+     "queries": [
+      "christmas gifts",
+      "friends christmas"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "what pulls givers away",
+     "queries": [
+      "gift shop",
+      "shopping woman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T02",
+   "lines": [
+    {
+     "n": 1,
+     "text": "gift card",
+     "queries": [
+      "gift card",
+      "card envelope"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "givers chose favorite-store card",
+     "queries": [
+      "greeting card",
+      "writing card"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "receiving a card",
+     "queries": [
+      "opening envelope",
+      "reading card"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "card that works anywhere",
+     "queries": [
+      "shopping street",
+      "shopping mall"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "personal gift",
+     "queries": [
+      "wrapped gift",
+      "gift tag"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T03",
+   "lines": [
+    {
+     "n": 1,
+     "text": "bouquet in bloom vs bud",
+     "queries": [
+      "roses bouquet",
+      "rose bud"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "biggest reaction at opening",
+     "queries": [
+      "receiving flowers",
+      "flowers gift"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "enjoy more later",
+     "queries": [
+      "flowers vase",
+      "blooming rose"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "after the smile",
+     "queries": [
+      "smelling flowers",
+      "woman flowers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T04",
+   "lines": [
+    {
+     "n": 1,
+     "text": "passing on a gift",
+     "queries": [
+      "wrapping gift",
+      "gift wrapping"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "giver may mind less",
+     "queries": [
+      "friends talking",
+      "friends laughing"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "imagining regifting",
+     "queries": [
+      "worried woman",
+      "thinking woman"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "lab test with friends",
+     "queries": [
+      "friends table",
+      "friends coffee"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "misjudge feelings",
+     "queries": [
+      "christmas presents",
+      "gift ribbon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T05",
+   "lines": [
+    {
+     "n": 1,
+     "text": "gift card today",
+     "queries": [
+      "gift card",
+      "credit card"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "treats",
+     "queries": [
+      "chocolate shop",
+      "bakery"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "campus bookstore",
+     "queries": [
+      "bookstore",
+      "paying card"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "gifts used or in a drawer",
+     "queries": [
+      "drawer",
+      "unopened gift"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T06",
+   "lines": [
+    {
+     "n": 1,
+     "text": "say it out loud",
+     "queries": [
+      "woman mirror",
+      "talking to herself"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "stuck with health goal",
+     "queries": [
+      "woman running",
+      "morning walk"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "I can't",
+     "queries": [
+      "tired couch",
+      "woman sofa"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "resolution",
+     "queries": [
+      "writing notebook",
+      "new year"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T07",
+   "lines": [
+    {
+     "n": 1,
+     "text": "future self",
+     "queries": [
+      "mirror reflection",
+      "man mirror"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "smaller rewards now",
+     "queries": [
+      "cookie jar",
+      "dessert"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "resolution a year later",
+     "queries": [
+      "calendar",
+      "writing journal"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "full answer",
+     "queries": [
+      "notebook pen",
+      "new year"
+     ]
+    }
+   ]
+  }
+ ]
+}
