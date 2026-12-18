@@ -1,0 +1,176 @@
+{
+ "videos": [
+  {
+   "id": "L0",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 10,
+     "text": "It's the last week of the year, and you're about to write a resolution – stop staying up so late, stop spending so much on takeout, stop scrolling in bed.",
+     "queries": [
+      "woman writing in notebook at kitchen table winter morning",
+      "man writing list at desk by window",
+      "hand writing in notebook close up"
+     ]
+    },
+    {
+     "n": 30,
+     "text": "And the first clue may be in what kind of goal you wrote.",
+     "queries": [
+      "close up pen on notebook page",
+      "notebook open on table with coffee"
+     ]
+    },
+    {
+     "n": 50,
+     "text": "Hold on to that answer – it was linked to how people did.",
+     "queries": [
+      "woman pausing while writing thinking",
+      "man tapping pen on notebook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 75,
+     "text": "And the topic didn't seem to decide much – the researchers found no clear differences between health, weight, eating, personal growth or sleep resolutions.",
+     "queries": [
+      "woman jogging in park morning",
+      "man reading in bed evening lamp",
+      "woman working at laptop at home"
+     ]
+    },
+    {
+     "n": 80,
+     "text": "Throughout the year they were asked how well they were keeping it, on a scale from zero to a hundred percent, and seventy or more counted as success.",
+     "queries": [
+      "woman checking calendar on wall",
+      "man marking notebook page"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 120,
+     "text": "Some were approach goals, about starting or doing more of something, like walking after dinner, and some were avoidance goals, about stopping something, like sitting on the couch all evening.",
+     "queries": [
+      "couple walking in neighborhood evening",
+      "man sitting on couch at night"
+     ]
+    },
+    {
+     "n": 150,
+     "text": "One reading that fits is simple: a \"stop\" goal tells you what not to do, but a \"start\" goal gives you something to do instead – that part is our reading, not a measured result.",
+     "queries": [
+      "woman putting phone away and opening book in bed",
+      "man lacing walking shoes at door"
+     ]
+    },
+    {
+     "n": 160,
+     "text": "Here's where it gets strange, though: the people who got the most help didn't do the best.",
+     "queries": [
+      "woman raising eyebrows surprised",
+      "man looking puzzled at notebook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 190,
+     "text": "The extended group got extra goal-setting steps and interim goals along the way, and the researchers suggest the extra steps may simply have been too much.",
+     "queries": [
+      "pile of papers on desk overwhelmed woman",
+      "man rubbing forehead at desk with many notes"
+     ]
+    },
+    {
+     "n": 210,
+     "text": "So a simple goal and one person in your corner may matter more than a perfect plan – but there's one more piece, and it's about how the goal feels.",
+     "queries": [
+      "two friends talking over coffee",
+      "woman on phone call smiling at home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 230,
+     "text": "It was how much they enjoyed working on it right now – the walk itself, not the health it might bring next year.",
+     "queries": [
+      "woman enjoying walk in park smiling",
+      "man cooking happily in kitchen"
+     ]
+    },
+    {
+     "n": 245,
+     "text": "It even showed up in a two-week study that counted the steps people actually walked, not just what they said.",
+     "queries": [
+      "feet walking on sidewalk close up",
+      "woman walking city street morning"
+     ]
+    },
+    {
+     "n": 250,
+     "text": "And when the researchers made a goal more fun to pursue, people stuck with it more – so enjoyment seems to play a real part, not just appear alongside success.",
+     "queries": [
+      "friends laughing during group exercise class",
+      "woman dancing in living room"
+     ]
+    },
+    {
+     "n": 260,
+     "text": "That may fit the \"start\" finding – it's easier to enjoy doing something than not doing it – though that's our reading again.",
+     "queries": [
+      "man playing guitar at home",
+      "woman painting at table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 300,
+     "text": "And in this study, more than half of the people still answering said they'd kept theirs for a year – though they were volunteers, so it isn't a number for everyone.",
+     "queries": [
+      "woman smiling writing in journal January",
+      "man smiling looking out window morning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "aspect": "16:9",
+   "lines": [
+    {
+     "n": 320,
+     "text": "And if you know someone writing their resolutions this week, send this to them.",
+     "queries": [
+      "two friends at cafe with notebooks",
+      "woman smiling handing notebook to friend"
+     ]
+    }
+   ]
+  }
+ ]
+}
