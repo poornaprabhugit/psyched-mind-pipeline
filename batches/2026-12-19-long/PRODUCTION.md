@@ -10,3 +10,9 @@ Approved by the user 18 Dec (~14:30 Amsterdam). User asked 18 Dec "Are you creat
 
 ## Long 13 picks (first search; line n = script line × 10)
 L10 → 10-2 (woman, Santa hat, red gift box) · L50 → 50-0 / 50-1 (man hands gift box to woman, park) · L150 → 150-5 (stacked wrapped gifts) · L190 → 190-2 (woman smiling with a rose) · L200 → 200-5 / 200-7 (morning mug) · L240 → 240-0 (couple on bench, closeness), 240-1 (adult group class) · L250 → 250-2 (pottery hands, alone) · L290 → 290-2 (yoga class hall) · L310 → 310-6 (couple at fair) · L320 → 320-2 (London shopping street), 320-4 (man with shopping bags). Rejected: animals, landscapes, Nutella (brand), kids (190-4), letterboxed 100-1, birthday-cake render 100-2.
+
+## Log
+- 18 Dec ~23:50 – first render runs (Shorts + long 13) rendered fine but **failed at upload: GitHub artifact storage quota hit** ("Usage is recalculated every 6-12 hours"). Fix: .github/workflows/render.yml now pushes each rendered video to its own branch `results/<job>-part-<id>`; the collect job clones those and publishes `results/<job>-render` as before (no artifacts). Old runs cancelled; Shorts + long 13 re-run.
+- Long 14: Jev clip check flagged 7 single-clip lines (< 1.5) → one gap round (jobs/2026-12-19-long14g2) → re-picked L3, L5, L8, L16, L19, L21, L30 → render started (jobs/2026-12-19-long14r).
+- Shorts: number cards are a post-render overlay (tools/shorts_cards.py, black on #FFE600 at h·0.20 while the study line is spoken; timing from word position).
+- Next: when results land → finish_long + post_v5 for both longs (end card, chime), shorts_cards for T01–T07, own frame-grid check, one adversarial video review (Sonnet) per item, one fix round, deliver.
