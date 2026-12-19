@@ -8,7 +8,7 @@
     {
      "text": "You're in a store with two gifts in your hands – one looks amazing in the box, and the other is the thing they'd actually use.",
      "clips": [
-      "https://cdn.pixabay.com/video/2022/07/27/125771-735656044_large.mp4"
+      "repo:assets/2026-12-19-long13/twobox.mp4"
      ]
     },
     {
@@ -43,7 +43,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 0.92,
+    "voice_rate": 0.88,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -86,7 +86,6 @@
     {
      "text": "So if a higher price doesn't seem to buy more thanks, why do we keep reaching for the impressive gift?",
      "clips": [
-      "https://cdn.pixabay.com/video/2026/11/11/388457_large.mp4",
       "https://cdn.pixabay.com/video/2019/06/21/24571-344258644_large.mp4"
      ]
     }
@@ -98,7 +97,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 0.92,
+    "voice_rate": 0.88,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -166,7 +165,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 0.92,
+    "voice_rate": 0.88,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -204,7 +203,7 @@
     {
      "text": "The review's authors suggest givers might choose differently if they thought about how the gift will be valued once the wrapping paper comes off.",
      "clips": [
-      "https://cdn.pixabay.com/video/2026/12/14/395577_large.mp4"
+      "https://cdn.pixabay.com/video/2020/01/11/31161-384523267_large.mp4"
      ]
     },
     {
@@ -227,7 +226,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 0.92,
+    "voice_rate": 0.88,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -295,7 +294,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 0.92,
+    "voice_rate": 0.88,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
@@ -338,7 +337,7 @@
     "font_size": 64,
     "bgm_type": "",
     "bgm_volume": 0.0,
-    "voice_rate": 0.92,
+    "voice_rate": 0.88,
     "subtitle_display_mode": "sentence",
     "subtitle_animation": "none"
    }
