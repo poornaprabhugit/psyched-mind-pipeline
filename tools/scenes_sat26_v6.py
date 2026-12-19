@@ -155,7 +155,7 @@ def gbars(tag=False):
             if sa > 0:
                 d.rounded_rectangle((1360 - 300, 150, 1360 + 300, 250), 16, outline=c.fade(GOLD, clamp(sa)), width=4, fill=c.bg)
                 text(d, (1360, 200), "told to write START goals", 36, c.fade(GOLD, clamp(sa)))
-            words_in(d, c, (W // 2, 810), "the wording alone isn't the whole story", 44, t, 2.6, 0.8, WHITE, b=False)
+            words_in(d, c, (W // 2, 110), "the wording alone isn't the whole story", 44, t, 2.6, 0.8, WHITE, b=False)
     return draw
 
 
@@ -240,7 +240,7 @@ if __name__ == "__main__":
     BG = (17, 17, 20)
     for name, (draw, key) in SCENES.items():
         if only and name not in only: continue
-        T = 7.0 if key is None else len(LINES[key].split()) / 3.0 + 1.0  # ~3.0 words/s at voice_rate 0.92
+        T = 7.0 if key is None else len(LINES[key].split()) / 2.75 + 1.8 + (1.8 if name.startswith('ch') else 0)  # voice 0.88; never shorter than the line (MPT loops)
         band = os.path.join(out, f"_{name}_band.mp4"); full = os.path.join(out, f"{name}.mp4")
         render_scene(draw, T, band, bg=BG)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", band, "-vf", f"pad=1920:1080:0:0:color=0x{BG[0]:02x}{BG[1]:02x}{BG[2]:02x},vignette=angle=PI/4.5",

@@ -2,7 +2,7 @@
 import json, re
 S = "batches/2026-12-19-long/script-mon21-gifts.md"; A = "assets/2026-12-19-long13"
 P = json.load(open("jobs/2026-12-19-long13r/picks.json"))
-SC = {"L2": ["title"], "L4": ["picture"], "L6": ["ch1"], "L7": ["giver"], "L8": ["receiver"], "L8b": ["wald"], "L9": ["scarf"],
+SC = {"L1": ["twobox"], "L2": ["title"], "L4": ["picture"], "L6": ["ch1"], "L7": ["giver"], "L8": ["receiver"], "L8b": ["wald"], "L9": ["scarf"],
       "L11": ["ch2"], "L12": ["sg"], "L13": ["sr"], "L14": ["@", "drive"], "L15b": ["two"], "L15c": ["cards"], "L17": ["ch3"],
       "L18": ["own"], "L21": ["flash"], "L22": ["sub"], "L23": ["ch4"], "L24": ["exp", "@"], "L26": ["use"], "L26b": ["survey"],
       "L27": ["answer"], "L28": ["recap"], "L30": ["try"], "L33": ["end"]}
@@ -23,7 +23,7 @@ for ln in s.splitlines():
     assert clips, lid
     cur["lines"].append({"text": txt, "clips": clips})
 st = {"video_aspect": "16:9", "video_clip_duration": 4, "subtitle_position": "bottom", "font_size": 64, "bgm_type": "", "bgm_volume": 0.0,
-      "voice_rate": 0.92, "subtitle_display_mode": "sentence", "subtitle_animation": "none"}
+      "voice_rate": 0.88, "subtitle_display_mode": "sentence", "subtitle_animation": "none"}
 for v in segs: v["settings"] = st
 job = {"videos": segs, "tighten": True, "tighten_gap": 0.85, "long": {"id": "long13", "segments": [v["id"] for v in segs]},
        "note": "Long 13 gifts (Mon 21 Dec 12:00) – hybrid v6 animated cards (tools/scenes_mon21_v6.py), picks 18 Dec"}

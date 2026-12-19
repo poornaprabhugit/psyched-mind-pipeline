@@ -48,6 +48,17 @@ def title(t, T, d, im, c):
     words_in(d, c, (W // 2, 790), "what people value instead", 44, t, 2.6, 0.8, GREY, b=False)
 
 
+def twobox(t, T, d, im, c):
+    a1 = ease((t - 0.2) / 0.5); a2 = ease((t - 1.2) / 0.5)
+    box(d, c, 640, 470, 1.25 + 0.03 * math.sin(t * 3), a1, lid=0.08 * math.sin(t * 2) + 0.08)
+    for k in range(8):  # sparkles around the impressive one
+        ang = t * 0.8 + k * 0.785; x, y = 640 + 230 * math.cos(ang), 430 + 180 * math.sin(ang)
+        d.ellipse((x - 6, y - 6, x + 6, y + 6), fill=c.fade(GOLD, a1 * (0.5 + 0.5 * math.sin(t * 4 + k))))
+    text(d, (640, 760), "looks amazing", 44, c.fade(GOLD, a1), b=False)
+    box(d, c, 1300, 520, 0.7, a2, col=WHITE, bow=False)
+    text(d, (1300, 760), "they'd actually use", 44, c.fade(WHITE, a2), b=False)
+
+
 def picture(t, T, d, im, c):
     kicker(d, c, "PICTURE A GIFT YOU GAVE THIS YEAR", t)
     a1 = ease((t - 0.3) / 0.5); a2 = ease((t - 2.4) / 0.5)
@@ -305,7 +316,7 @@ for k, b in BASE.items(): S[k] = stretched(S[k], b)
 
 # scene name → (draw, script line, voice share): chapter openers wrap the first content scene of a chapter
 SCENES = {
-    "title": (S["title"], "L2"), "picture": (S["picture"], "L4"),
+    "twobox": (stretched(twobox, 2.4), "L1"), "title": (S["title"], "L2"), "picture": (S["picture"], "L4"),
     "ch1": (chapter_opener("01", "The price trap", stretched(ch1, 2.0), hold=1.8), "L6"),
     "giver": (S["giver"], "L7"), "receiver": (S["receiver"], "L8"), "wald": (S["wald"], "L8b+L8c"), "scarf": (S["scarf"], "L9"),
     "ch2": (chapter_opener("02", "Two different gifts", S["study2"], hold=1.8), "L11"),
@@ -326,7 +337,7 @@ if __name__ == "__main__":
     BG = (17, 17, 20)
     for name, (draw, key) in SCENES.items():
         if only and name not in only: continue
-        T = len(line_text(key).split()) / 3.0 + 1.0  # measured 18 Dec: ~3.0 words/s at voice_rate 0.92 (rate 1.0 cut scenes short)
+        T = len(line_text(key).split()) / 2.75 + 1.8 + (1.8 if name.startswith('ch') else 0)  # 19 Dec: voice 0.88 (~2.85 w/s); a scene shorter than its line LOOPS in MPT
         if name == "end": T = 7.0
         band = os.path.join(out, f"_{name}_band.mp4"); full = os.path.join(out, f"{name}.mp4")
         render_scene(draw, T, band, bg=BG)
