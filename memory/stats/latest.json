@@ -1,16 +1,31 @@
 {
- "collected_at": "2026-12-18T12:57:13.313353+00:00",
+ "collected_at": "2026-12-19T12:26:46.230265+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "14811",
+   "viewCount": "14820",
    "subscriberCount": "14",
    "hiddenSubscriberCount": false,
-   "videoCount": "82"
+   "videoCount": "83"
   }
  },
  "videos": [
+  {
+   "id": "t7xr_mGQwO8",
+   "title": "Write a word 30 times \u2013 it can start to look wrong \u270d\ufe0f",
+   "published": "2026-12-18T15:00:29Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "103",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "C4O78fXbFtM",
    "title": "Why Songs Get Stuck in Your Head (and Words Sound Weird)",
@@ -19,7 +34,7 @@
    "publish_at": null,
    "duration": "PT5M48S",
    "statistics": {
-    "viewCount": "0",
+    "viewCount": "2",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -34,7 +49,7 @@
    "publish_at": null,
    "duration": "PT22S",
    "statistics": {
-    "viewCount": "20",
+    "viewCount": "21",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -49,7 +64,7 @@
    "publish_at": null,
    "duration": "PT20S",
    "statistics": {
-    "viewCount": "8",
+    "viewCount": "9",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -102,21 +117,6 @@
    }
   },
   {
-   "id": "t7xr_mGQwO8",
-   "title": "Write a word 30 times \u2013 it can start to look wrong \u270d\ufe0f",
-   "published": "2026-12-15T11:56:53Z",
-   "privacy": "private",
-   "publish_at": "2026-12-18T15:00:00Z",
-   "duration": "PT22S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
    "id": "gFWbJg7HSdc",
    "title": "Can you see light with your eyes closed? \ud83d\udc41\ufe0f",
    "published": "2026-12-14T15:00:32Z",
@@ -124,7 +124,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "195",
+    "viewCount": "196",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -139,7 +139,7 @@
    "publish_at": null,
    "duration": "PT4M54S",
    "statistics": {
-    "viewCount": "1",
+    "viewCount": "2",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -259,7 +259,7 @@
    "publish_at": null,
    "duration": "PT4M58S",
    "statistics": {
-    "viewCount": "16",
+    "viewCount": "17",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -274,7 +274,7 @@
    "publish_at": null,
    "duration": "PT18S",
    "statistics": {
-    "viewCount": "168",
+    "viewCount": "169",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -304,7 +304,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "98",
+    "viewCount": "99",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -709,7 +709,7 @@
    "publish_at": null,
    "duration": "PT20S",
    "statistics": {
-    "viewCount": "1401",
+    "viewCount": "1402",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -872,6 +872,18 @@
    "subscribersGained": 0
   },
   {
+   "video": "gFWbJg7HSdc",
+   "views": 194,
+   "engagedViews": 65,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 60.3,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "5X7N03P5aYw",
    "views": 192,
    "engagedViews": 35,
@@ -884,20 +896,8 @@
    "subscribersGained": 0
   },
   {
-   "video": "gFWbJg7HSdc",
-   "views": 192,
-   "engagedViews": 63,
-   "estimatedMinutesWatched": 15,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 60.04999999999999,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "1uU2Np1L9gg",
-   "views": 167,
+   "views": 168,
    "engagedViews": 38,
    "estimatedMinutesWatched": 9,
    "averageViewDuration": 10,
@@ -969,11 +969,11 @@
   },
   {
    "video": "IeWpyvOMLHo",
-   "views": 97,
-   "engagedViews": 25,
-   "estimatedMinutesWatched": 10,
+   "views": 98,
+   "engagedViews": 26,
+   "estimatedMinutesWatched": 11,
    "averageViewDuration": 22,
-   "averageViewPercentage": 120.98,
+   "averageViewPercentage": 119.41999999999999,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -1221,11 +1221,23 @@
   },
   {
    "video": "_RlAxB8NL3I",
-   "views": 8,
+   "views": 9,
    "engagedViews": 0,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 0,
    "averageViewPercentage": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "kGEb0l4nGLw",
+   "views": 8,
+   "engagedViews": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 30,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -1487,7 +1499,7 @@
   },
   {
    "day": "2026-12-14",
-   "views": 209,
+   "views": 207,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 16
   },
@@ -1496,17 +1508,23 @@
    "views": 28,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 1
+  },
+  {
+   "day": "2026-12-16",
+   "views": 15,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 1
   }
  ],
  "traffic_sources": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 13747,
+   "views": 13755,
    "averageViewDuration": 16
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 623,
+   "views": 630,
    "averageViewDuration": 13
   },
   {
@@ -1689,6 +1707,7 @@
   }
  ],
  "countries_by_video": {
+  "t7xr_mGQwO8": [],
   "gFWbJg7HSdc": [],
   "5X7N03P5aYw": [
    {
