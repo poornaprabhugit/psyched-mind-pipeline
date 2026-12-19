@@ -4,7 +4,7 @@ Timing: word position in the script × spoken length (video length − end hold)
 Usage: python tools/shorts_cards.py <in.mp4> <id> <out.mp4>"""
 import json, os, re, subprocess, sys
 
-SCRIPTS = os.path.join(os.path.dirname(__file__), "..", "jobs/2026-12-19-shortsr/render.json")
+SCRIPTS = os.path.join(os.path.dirname(__file__), "..", "jobs/2026-12-19-shortsr2/render.json")
 # id: (first words of the span start, first words of the span end (exclusive), [card lines])
 CARDS = {
     "t01": ("In one study", "So what pulls", ["1 FRIEND: 86% got her best pick", "2 FRIENDS: only 43%"]),

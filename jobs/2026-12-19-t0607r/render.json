@@ -1,0 +1,58 @@
+{
+ "videos": [
+  {
+   "id": "t06",
+   "subject": "\"I don't\" vs \"I can't\": the words behind a goal 🗣️",
+   "script": "Say it out loud: \"I can't skip workouts,\" and now, \"I don't skip workouts\" – which one feels stronger? In a small ten-day study, eight of ten women who told themselves \"I don't\" stuck with their health goal, compared with one of ten who said \"I can't.\" So is a \"don't\" goal even the best kind of resolution? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2023/04/27/160702-821895633_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4",
+    "https://cdn.pixabay.com/video/2025/04/17/272648_large.mp4"
+   ],
+   "hook_text": "Say it: \"I can't\" vs \"I don't\"",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 0.92,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  },
+  {
+   "id": "t07",
+   "subject": "Why future you feels like a stranger 🪞",
+   "script": "Picture yourself ten years from now – part of your brain may treat that person like someone else. In brain scans, a region linked to thinking about yourself responded less to future selves than present ones, and in this small study, a bigger drop went with choosing smaller rewards now. So what kind of resolution do people follow a year later? The full answer is in the video linked below.",
+   "clips": [
+    "https://cdn.pixabay.com/video/2020/05/26/40205-425288272_large.mp4",
+    "https://cdn.pixabay.com/video/2021/02/09/64729-510542342_large.mp4",
+    "https://cdn.pixabay.com/video/2019/07/07/25040-347958017_medium.mp4",
+    "repo:assets/2026-12-19-shorts/t07_brain.mp4",
+    "https://cdn.pixabay.com/video/2025/01/16/252951_large.mp4",
+    "https://cdn.pixabay.com/video/2020/03/25/34258-400974049_large.mp4",
+    "https://cdn.pixabay.com/video/2024/10/29/238823_large.mp4"
+   ],
+   "hook_text": "Picture yourself 10 years from now.",
+   "cta_text": "Full answer: video linked below ↓",
+   "fast_open": {
+    "clips": 3,
+    "seconds": 1.5
+   },
+   "settings": {
+    "voice_rate": 0.92,
+    "bgm_type": "",
+    "bgm_volume": 0.0
+   },
+   "follow_text": "Like & subscribe for a new brain fact every day",
+   "follow_text_clean": "Follow for a new brain fact every day"
+  }
+ ],
+ "tighten": true,
+ "tighten_gap": 0.85,
+ "clean_variant": true,
+ "note": "T06 v3 (intimate couple clip out) + T07 v3 (brain drawing moved to the brain-scan line)"
+}
