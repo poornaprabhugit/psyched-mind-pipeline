@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T07:34:45.763250+00:00",
+ "collected_at": "2026-12-20T12:32:49.173832+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
@@ -19,7 +19,7 @@
    "publish_at": null,
    "duration": "PT21S",
    "statistics": {
-    "viewCount": "624",
+    "viewCount": "625",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -34,7 +34,7 @@
    "publish_at": null,
    "duration": "PT22S",
    "statistics": {
-    "viewCount": "211",
+    "viewCount": "308",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -124,7 +124,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "199",
+    "viewCount": "200",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -184,7 +184,7 @@
    "publish_at": null,
    "duration": "PT5M17S",
    "statistics": {
-    "viewCount": "2",
+    "viewCount": "3",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
