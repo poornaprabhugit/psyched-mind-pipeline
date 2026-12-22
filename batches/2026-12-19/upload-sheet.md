@@ -1,6 +1,6 @@
 # Upload sheet – batch 2026-12-19 (Mon 21 – Sun 27 Dec 2026)
 
-**Same settings for every video:** Education · not made for kids · English · Altered/synthetic content **No** (real stock footage + our own code-drawn graphics + standard AI narrator) · paid promotion No · tags as plain phrases. Shorts: playlist "Psychology that moves you", Related video = the long video named below, description names the long video (links in Shorts descriptions aren't clickable).
+**Same settings for every video:** Education · not made for kids · English · Altered/synthetic content **Yes** (user, 22 Dec – AI narrator voice; disclose on every upload from now on) · paid promotion No · tags as plain phrases. Shorts: playlist "Psychology that moves you", Related video = the long video named below, description names the long video (links in Shorts descriptions aren't clickable).
 
 ## C1 · Long 13 – public **Mon 21 Dec 12:00** (GMT+1)
 - **File:** `C1 Mon21 1200 long13 gifts.mp4` (5:10, 1920×1080, −14.1 LUFS; v3 after one review fix round)
