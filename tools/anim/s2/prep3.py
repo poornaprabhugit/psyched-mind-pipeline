@@ -1,17 +1,19 @@
 """prep3.py [fake] – join the separately recorded lines with timed pauses -> /tmp/voice.wav, words.js"""
 import json,subprocess,sys,numpy as np
-D='/home/claude/psyched-mind-pipeline/';J='2026-12-22-regift-v3';R=48000;fake=len(sys.argv)>1
-GAP=dict(hook=.35,**{'pass':.12},walk=.75,hurt=.25,closet=1.5,test=.28,front=.35,scale=.25,guess=.4,said=.6,why=.22,say=.3,yours=.5,ring=.45,go=.6,who=.8,fin=.0)
+D='/home/claude/psyched-mind-pipeline/';J='2026-12-22-regift-v3';J4='2026-12-22-regift-v4';R=48000;fake=len(sys.argv)>1
+GAP=dict(hook=.35,**{'pass':.12},walk=.75,hurt=.25,closet=1.45,test=.2,front=.35,scale=.25,guess=.15,said=.6,why=.22,say=.3,yours=.5,ring=.45,go=.6,who=.4,fin=.0)
 import re;n=lambda s:re.sub('[^a-z0-9]','',s.lower())
 t=.0;out=[];lines={};A=[]
+new={i['id']:i for i in json.load(open(D+f'jobs/{J4}/voice.json'))['items']}
 for it in json.load(open(D+f'jobs/{J}/voice.json'))['items']:
+    src=J4 if it['id'] in new else J;it=new.get(it['id'],it)
     i=it['id'];txt=it['text'].split()
     if fake:
         x=.05;W=[]
         for w in txt:d=.14+.04*len(w);W.append((w,x,x+d));x+=d+(.3 if w[-1] in '.?!,' else .02)
         a=np.zeros(int(x*R),np.float32);s0=0
     else:
-        P=D+f'assets/voice/{J}/{i}';a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',P+'.mp3','-ac','1','-ar',str(R),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+        P=D+f'assets/voice/{src}/{i}';a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',P+'.mp3','-ac','1','-ar',str(R),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
         B=json.load(open(P+'.words.json'));W=[];k=0
         for w in txt:
             if not n(w):continue

@@ -49,9 +49,11 @@ function head(k,o,ph){const p=HUM.P[k.p],[lx,ly]=o.look||[0,0],b=o.brow||0,m=o.m
  if(o.tears)for(const q of [-1,1])for(let i=0;i<5;i++){const u=((T*1.6+i/5)%1);el(q*(48+u*85),8-Math.sin(u*3.1)*60+u*130,12,15,'#7fd6ff',4)}}
 function tag(x,y,s,r,to,from,o={}){at(x,y,s,r,()=>{pl([[-150,0],[-105,-85],[190,-85],[190,85],[-105,85]],o.f||'#FFF6DE',8);el(-104,0,15,15,O,0);tx('TO: '+to,48,-34,48,O);tx('FROM: '+from,48,32,48,o.hot||'#D8283C')})}
 function candle(x,y,s,r=0,o={}){at(x,y,s,r,()=>{if(o.glow){const g=c.createRadialGradient(0,-60,20,0,-60,260);g.addColorStop(0,'rgba(255,225,120,.75)');g.addColorStop(1,'rgba(255,225,120,0)');c.fillStyle=g;c.fillRect(-260,-320,520,520)}
- rr(-62,-118,124,132,18,'#FFE9F0',8);rr(-70,-136,140,30,10,'#C9A227',7);
- for(const [w,s2] of [[30,O],[18,'#E0263F']]){ln([[0,-118],[0,10]],w-6,s2)}rr(-62,-70,124,52,0,'#FF8FB3',6);tx('VANILLA',0,-43,28,'#fff');
- c.beginPath();c.moveTo(0,-140);c.bezierCurveTo(-85,-205,-85,-115,0,-140);c.bezierCurveTo(85,-205,85,-115,0,-140);fs('#E0263F',7);el(0,-142,15,13,'#E0263F',6)})}
+ // glass jar candle with wick and flame + gift bow
+ rr(-64,-126,128,140,26,'#FBE7F0',8);c.save();c.beginPath();c.roundRect(-58,-120,116,128,20);c.clip();c.fillStyle='#FFB3CC';c.fillRect(-60,-88,120,110);c.beginPath();c.ellipse(0,-88,60,12,0,0,7);c.fillStyle='#FFD3E1';c.fill();c.fillStyle='rgba(255,255,255,.55)';c.fillRect(-46,-114,13,116);c.restore();
+ ln([[0,-88],[0,-134]],8,O);const f=Math.sin(T*17+x*.1)*4;c.beginPath();c.moveTo(f,-212);c.quadraticCurveTo(34,-160,0,-132);c.quadraticCurveTo(-34,-160,f,-212);fs('#FFB52E',7);c.beginPath();c.moveTo(f*.6,-180);c.quadraticCurveTo(14,-152,0,-140);c.quadraticCurveTo(-14,-152,f*.6,-180);fs('#FFF3B0',0);
+ rr(-64,-58,128,46,0,'#E0263F',6);tx('VANILLA',0,-33,30,'#fff');
+ c.beginPath();c.moveTo(0,-62);c.bezierCurveTo(-62,-104,-62,-36,0,-62);c.bezierCurveTo(62,-104,62,-36,0,-62);fs('#E0263F',6);el(0,-62,11,10,'#E0263F',5)})}
 const gift=(x,y,s,f,rb,r=0)=>at(x,y,s,r,()=>{rr(-80,-120,160,120,10,f,8);c.fillStyle=rb;c.fillRect(-14,-116,28,112);rr(-92,-146,184,38,8,f,8);c.fillStyle=rb;c.fillRect(-14,-142,28,30);c.beginPath();c.moveTo(0,-148);c.bezierCurveTo(-75,-215,-75,-130,0,-148);c.bezierCurveTo(75,-215,75,-130,0,-148);fs(rb,7)});
 const wall=(a,b,fl,y=1290)=>{const g=c.createLinearGradient(0,0,0,y);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(-200,-200,W+400,H+400);c.fillStyle=fl;c.fillRect(-200,y,W+400,H);ln([[-200,y],[W+200,y]],9,O)};
 const pop=(x,y,k,f)=>k>0&&at(x,y,back(k),0,f);
@@ -61,4 +63,7 @@ const spr=(t,f=15,d=6)=>t<=0?0:1-Math.exp(-t*d)*Math.cos(t*f);
 const bump=(t,d=.4)=>t>0&&t<d?Math.sin(t/d*Math.PI):0;
 HUM.P.gran={skin:'#C48A62',skinD:'#A06C48',hair:'#D9D9E3',shirt:'#8E5AA8',shirtD:'#744790',lip:'#8A3A44',iris:'#2A1A12',style:'man'};
 const pill=(s,x,y,f,col='#fff',z=64,w)=>{c.font=z+'px Anton';w=w||c.measureText(s).width+70;rr(x-w/2,y-z*.82,w,z*1.64,z*.4,f,9);tx(s,x,y+3,z,col)};
-function book(x,y,s,r,f,a,b){at(x,y,s,r,()=>{rr(-95,-250,190,250,10,f,8);c.fillStyle='rgba(0,0,0,.18)';c.fillRect(-91,-246,22,242);tx(a,10,-185,42,'#fff');tx(b,10,-60,30,'#fff');c.beginPath();c.arc(10,-120,30,0,7);fs('rgba(255,255,255,.35)',0)})}
+function book(x,y,s,r,f,a,b,disc){at(x,y,s,r,()=>{rr(-105,-250,210,250,10,f,8);if(disc){c.fillStyle='rgba(0,0,0,.25)';c.fillRect(-101,-246,16,242);el(4,-128,58,58,'#E9EEF5',6);el(4,-128,58,58,'rgba(120,200,255,.35)',0);el(4,-128,15,15,f,5)}else{c.fillStyle='rgba(255,255,255,.9)';c.fillRect(-78,-172,156,92);for(let q=0;q<3;q++){c.fillStyle='rgba(0,0,0,.25)';c.fillRect(-62,-156+q*24,q==2?80:124,10)}}
+ const fit=(t,yy,z)=>{c.font=z+'px Anton';const w=c.measureText(t).width;tx(t,4,yy,Math.min(z,z*172/w),'#fff')};fit(a,-212,46);fit(b,-36,40)})}
+function scissors(x,y,s,o,r=0){at(x,y,s,r,()=>{for(const q of [-1,1])at(0,0,1,q*o,()=>{pl([[-6,-9*1],[92,-3],[98,4],[-6,10]],'#E9EEF5',5);ln([[-6,0],[-34,q*13]],15,'#E0263F');c.beginPath();c.ellipse(-60,q*24,27,20,q*.3,0,7);fs(0,19,O);c.beginPath();c.ellipse(-60,q*24,27,20,q*.3,0,7);fs(0,10,'#E0263F')});el(0,0,7,7,'#C9A227',4)})}
+function ringbox(x,y,s,r=0){at(x,y,s,r,()=>{pl([[-92,-60],[92,-60],[78,-178],[-78,-178]],'#5A3FD6',8);pl([[-66,-70],[66,-70],[58,-160],[-58,-160]],'#F2ECFF',0);c.beginPath();c.arc(0,-66,44,Math.PI*1.0,0);fs(0,24,O);c.beginPath();c.arc(0,-66,44,Math.PI*1.0,0);fs(0,13,'#FFC72E');pl([[-28,-128],[28,-128],[38,-148],[20,-168],[-20,-168],[-38,-148]],'#A9ECFF',7);ln([[-38,-148],[38,-148]],4,O);rr(-92,-62,184,84,12,'#7A5CFF',8);for(const q of [-1,1])ln([[q*62,-172-10],[q*78,-205]],6,'#fff');ln([[0,-190],[0,-222]],6,'#fff')})}
