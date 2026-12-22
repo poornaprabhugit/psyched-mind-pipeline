@@ -55,7 +55,7 @@ def upload_one(token, v, video_dir):
     path = os.path.join(video_dir, v["file"])
     size = os.path.getsize(path)
     status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
-              "containsSyntheticMedia": bool(v.get("synthetic", False))}
+              "containsSyntheticMedia": bool(v.get("synthetic", True))  # user 22 Dec: disclose AI on every upload}
     if v.get("publish_at"):
         status["publishAt"] = v["publish_at"]
     meta = {"snippet": {"title": v["title"][:100], "description": v.get("description", "")[:5000],
