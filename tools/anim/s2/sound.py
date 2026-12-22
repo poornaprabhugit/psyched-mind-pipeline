@@ -35,11 +35,16 @@ add(fx,S['first']+.55,thud(65),.8)
 for j,k in enumerate((60,64,67,72)):add(fx,S['END']-1.25+j*.1,pluck(m(k),1.2),.3)
 add(fx,S['END']-.4,whoosh(.4,600,5000),.4)
 add(fx,S['imag'],popp(450),.4);add(fx,S['guess'],popp(330),.5)
+def crash():t=T(1.1);return bp(rg.normal(size=len(t)),200,4500)*np.exp(-t*5)*(.6+.4*np.sin(t*70))
+add(fx,S['burst'],crash(),1.3);add(fx,S['burst'],thud(60),1.1)
+for k in range(9):add(fx,S['burst']+.2+k*.07,thud(90+(k*53)%90),.5)
+add(fx,S['burst']+.86,pluck(m(91),.5),.45)
+add(fx,S['fin']+.05,whoosh(.35),.35);add(fx,S['fin']+.35,popp(480),.4);add(fx,S['keep'],popp(560),.45);add(fx,S['pas2'],popp(700),.45);add(fx,S['END']-.95,rise(300,520,.5),.25)
 # bed: plucked, bouncy, minor tension -> major release after "Why"
 b=60/112;t=0;i=0
 A_=[(45,57,60,64),(41,57,60,65),(43,55,59,62),(40,56,59,64)];B_=[(48,60,64,67),(43,59,62,67),(45,60,64,69),(41,60,65,69)]
-while t<S['who']-.1:
-    if t>=S['b']:
+while t<S['END']-.3:
+    if S['b']<=t<S['who']-.1 and not S['burst']-.05<t<S['r'] or t>=S['fin']:
         ch=(B_ if t>=S['why'] else A_)[(i//8)%4];s=i%8
         if s in(0,4):add(mu,t,pluck(m(ch[0]),.7),.9)
         if s in(2,5,6):add(mu,t,sum(pluck(m(q),.3) for q in ch[1:]),.26)

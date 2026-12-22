@@ -1,0 +1,34 @@
+"""prep3.py [fake] – join the separately recorded lines with timed pauses -> /tmp/voice.wav, words.js"""
+import json,subprocess,sys,numpy as np
+D='/home/claude/psyched-mind-pipeline/';J='2026-12-22-regift-v3';R=48000;fake=len(sys.argv)>1
+GAP=dict(hook=.35,**{'pass':.12},walk=.75,hurt=.25,closet=1.5,test=.28,front=.35,scale=.25,guess=.4,said=.6,why=.22,say=.3,yours=.5,ring=.45,go=.6,who=.8,fin=.0)
+import re;n=lambda s:re.sub('[^a-z0-9]','',s.lower())
+t=.0;out=[];lines={};A=[]
+for it in json.load(open(D+f'jobs/{J}/voice.json'))['items']:
+    i=it['id'];txt=it['text'].split()
+    if fake:
+        x=.05;W=[]
+        for w in txt:d=.14+.04*len(w);W.append((w,x,x+d));x+=d+(.3 if w[-1] in '.?!,' else .02)
+        a=np.zeros(int(x*R),np.float32);s0=0
+    else:
+        P=D+f'assets/voice/{J}/{i}';a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',P+'.mp3','-ac','1','-ar',str(R),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+        B=json.load(open(P+'.words.json'));W=[];k=0
+        for w in txt:
+            if not n(w):continue
+            s='';st=B[k]['start']
+            while s!=n(w):s+=n(B[k]['w']);e=B[k]['end'];k+=1;assert n(w).startswith(s),(i,w,s)
+            W.append((w,st,e))
+        s0=max(0,W[0][1]-.04);e0=W[-1][2]+.16;a=a[int(s0*R):int(e0*R)].copy();f=int(.05*R);a[-f:]*=np.linspace(1,0,f)
+    lines[i]=round(t,3)
+    for w,s,e in W:out.append(dict(w=w,id=i,start=round(t+s-s0,3),end=round(t+e-s0,3)))
+    if not fake:
+        v=a[np.abs(a)>.02];a=a*(.11/np.sqrt((v**2).mean()))
+    A.append((t,a));last=out[-1]['end']
+    if i=='closet':lines['burst']=round(last+.12,3)
+    t=last+.1+GAP[i]
+lines['hook']=0;lines['END']=round(last+1.0,3)
+o=np.zeros(int((lines['END']+.2)*R),np.float32)
+for s,a in A:q=int(s*R);a=a[:len(o)-q];o[q:q+len(a)]+=a
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(R),'-ac','1','-i','-','/tmp/voice.wav'],input=np.clip(o,-1,1).tobytes(),check=True)
+open('words.js','w').write('const TEXT=%s,WORDS=%s,LINES=%s;'%(json.dumps(' '.join(w['w'] for w in out)),json.dumps(out),json.dumps(lines)))
+sp=sum(w['end']-w['start'] for w in out);print(len(out),'words',lines['END'],'s; overall wpm',round(len(out)/lines['END']*60))

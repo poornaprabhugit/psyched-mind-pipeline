@@ -2,7 +2,7 @@
 import sys,base64,subprocess,json,math,os
 from multiprocessing import Process
 from playwright.sync_api import sync_playwright
-D=os.path.dirname(os.path.abspath(__file__));PG='file://'+D+'/regift.html'
+D=os.path.dirname(os.path.abspath(__file__));PG='file://'+D+'/'+os.environ.get('PAGE','regift3.html')
 def op(p):
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--allow-file-access-from-files']);g=b.new_page();g.on('pageerror',lambda e:print('ERR',e));g.goto(PG);g.wait_for_function('window.READY');return b,g
 fr=lambda g,t:base64.b64decode(g.evaluate("t=>{draw(t);return v.toDataURL('image/jpeg',.93).split(',')[1]}",t))

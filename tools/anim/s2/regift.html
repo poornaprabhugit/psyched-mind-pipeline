@@ -2,7 +2,7 @@
 c=v.getContext('2d',{alpha:false});
 const nw=s=>s.toLowerCase().replace(/[^a-z0-9]/g,''),WW=WORDS.map(w=>nw(w.w));const MISS=[];
 function A(ph,n=1){const q=ph.split(' ').map(nw);for(let i=0;i<=WW.length-q.length;i++)if(q.every((x,j)=>x==WW[i+j])&&--n==0)return WORDS[i].start;MISS.push(ph);return 0}
-const S={a:0,b:A('the person'),h:A("you're sure"),cl:A('so the candle'),r:A('but researchers'),two:A('two point seven'),they:A('they said'),g:A('the givers themselves'),one:A('one point nine'),real:A('then they tried'),same:A('same thing'),why:A('why'),yours:A('yours to keep'),pass:A('or to pass'),sm:A('these were'),but:A('but that candle'),safe:A('it might be'),who:A('and who knows'),may:A("maybe you"),first:A('first owner'),others:A('all the others'),imag:A('who imagined'),guess:A('guessed'),cldoor:A('closet')+.15,lot:A('a lot less'),stamp:A("it's your")+.25,END:WORDS.at(-1).end+1.9};
+const S={a:0,b:A('the person'),h:A("you're sure"),cl:A('so the candle'),r:A('but researchers'),two:A('two point seven'),they:A('they said'),g:A('the givers themselves'),one:A('one point nine'),real:A('then they tried'),same:A('same thing'),why:A('why'),yours:A('yours to keep'),pass:A('or to pass'),sm:A('these were'),but:A('but that candle'),safe:A('it might be'),who:A('and who knows'),may:A("maybe you"),first:A('first owner'),others:A('all the others'),burst:BURST,imag:A('who imagined'),guess:A('guessed'),cldoor:A('closet')+.15,lot:A('a lot less'),stamp:A("it's your")+.25,fin:A('oh and this'),keep:A('keep it'),pas2:A('pass it on'),END:WORDS.at(-1).end+1.1};
 function party(){wall('#143C5C','#1F6A80','#8A4B34');
  for(let i=0;i<9;i++){const x=i*140-20,y=300+Math.sin(i*1.9)*10+46*Math.sin((i%3)/2*3.14);el(x,y,19,25,['#FFD21F','#FF6B5E','#7BE0A0','#B69CFF'][i%4],6)}
  cu([-60,300],[540,420],[1140,300],5,O);
@@ -34,10 +34,10 @@ const SC=[
    c.save();c.beginPath();c.ellipse(0,0,330,265,0,0,7);c.clip();who('maya',0,470,1.1,{mouth:'cry',brow:-1.1,lid:.75,tears:1,tilt:Math.sin(T*9)*.05,look:[0,-.1]});c.restore()});
   el(455,985,34,28,'#fff',8);el(395,1065,20,17,'#fff',7);who('sam',300,1400,1.3,{look:[.7,-1],brow:-1.1,mouth:'sad',sweat:1,L:[-20,-300],R:[40,-300],hold:()=>candle(-30,-10,.95)})}],
  // 3 closet
- [S.cl,t=>{const d=S.r-S.cl,cz=A('closet')-S.cl,al=A('all the others')-S.cl;closetBox();const go=io(P(t,.1,cz-.1));candle(mix(300,560,go),mix(1050,1236,go),1.15,.2*(1-go));const shut=out(P(t,cz+.15,.22));doors(shut?1-shut:1);
+ [S.cl,t=>{const d=S.r-S.cl,cz=A('closet')-S.cl,al=A('all the others')-S.cl;closetBox();const bt=S.burst-S.cl;if(t>=bt)return burst(t-bt);const go=io(P(t,.1,cz-.1));candle(mix(300,560,go),mix(1050,1236,go),1.15,.2*(1-go));const shut=out(P(t,cz+.15,.22));doors(shut?1-shut:1);
   const jolt=t>al?Math.abs(Math.sin((t-al)*16))*Math.exp(-(t-al)*2.2)*26:0;if(shut>=1){for(let i=0;i<4;i++){const u=P(t,al+i*.05,.35);if(u>0&&u<1)ln([[240-i*20-u*50,600+i*160],[205-i*20-u*50,590+i*160]],9,O)}}
   const lean=io(P(t,cz+.2,.3));who('sam',mix(170,560+0,lean)+jolt,1420,1.25,{look:lean<.5?[.8,-.2]:[Math.sin(t*5)*.8,-.2],brow:-.8,mouth:lean<.5?'flat':'grin',sweat:lean>.5,L:lean<.5?[-110,-190]:[-205,-400],R:lean<.5?[mix(100,205,go),mix(-280,-240,go)]:[205,-400]});
-  tx('PEOPLE ALSO ASK',-999,0,1)}],
+  }],
  // 4 both sides
  [S.r,t=>{split(t,out(P(t,0,.4)),0,0)}],
  [S.real,t=>{wall('#0F8F83','#2CC2AE','#5A3A6B');const d=S.same-S.real,u=io(P(t,.35,1.1)),u2=io(P(t,1.75,1.0)),xs=[215,540,865];
@@ -48,7 +48,7 @@ const SC=[
   gift(gx,gy+60,1.0,'#FFD21F','#E0263F',.1*Math.sin(t*6));
   ['GAVE IT','PASSED IT ON','GOT IT'].forEach((s,i)=>pop(xs[i],490,P(t,[.1,1.0,2.3][i],.3),()=>{rr(-150,-46,300,92,20,['#FFF6DE','#FFF6DE','#FFF6DE'][i],8);tx(s,0,3,i==1?48:54,O)}))}],
  [S.same,t=>{wall('#0F8F83','#2CC2AE','#5A3A6B');const e=A('expected')-S.same;const lo=A('a lot less')-S.same;
-  who('maya',540,1370,1.25,{look:[t<lo?.7:0,t<lo?-.2:.1],lid:.25,mouth:'smile',up:t>lo?10:0,tilt:.06*Math.sin(t*4),L:[-60,-285],R:[mix(130,185,.5+.5*Math.sin(t*9)),mix(-180,-430,out(P(t,lo-.2,.3)))]});at(462,1030,1.1,0,()=>{rr(-46,-60,92,80,12,'#fff',8);cu([-46,-44],[-84,-22],[-46,-2],12,O);for(const q of [-14,14])cu([q,-76],[q+12*Math.sin(t*4),-100],[q,-126],6,'rgba(255,255,255,.8)')});
+  who('maya',540,1370,1.25,{look:[t<lo?.7:0,t<lo?-.2:.1],lid:.25,mouth:'smile',up:t>lo?10:0,tilt:.06*Math.sin(t*4),L:[-60,-285],R:[mix(130,185,.5+.5*Math.sin(t*9)),mix(-180,-430,out(P(t,lo-.2,.3)))]});at(462,1030,1.1,0,()=>{rr(-46,-60,92,80,12,'#fff',8);cu([-46,-44],[-84,-22],[-46,-2],12,O);tx('#1 GIVER',0,-20,24,'#E0263F');for(const q of [-14,14])cu([q,-76],[q+12*Math.sin(t*4),-100],[q,-126],6,'rgba(255,255,255,.8)')});
   pop(290,400,P(t,.1,.3),()=>{rr(-205,-105,410,210,28,'#FFF6DE',9);tx('EXPECTED',0,-52,52,O);tx('2.6',0,34,108,'#E0263F')});
   pop(790,400,P(t,lo,.3),()=>{rr(-205,-105,410,210,28,'#FFD21F',9);tx('ACTUAL',0,-52,52,O);tx('1.5',0,34,108,'#0F7A6F')})}],
  [S.why,t=>{const g=A("it's your")-S.why;c.fillStyle='#2F7FD6';c.fillRect(0,0,W,H);rays(540,860,'#4C9BEE',.8);
@@ -66,7 +66,20 @@ const SC=[
   const L=[['ARJUN','MAYA'],['MAYA','LEO'],['LEO','ARJUN']],p1=io(P(t,m-.15,.4)),p2=io(P(t,f+.1,.4));
   const z=1+.09*out(P(t,f+.3,.3));at(540,400,z,0,()=>{for(let i=2;i>=0;i--){const p=i==0?p1:i==1?p2:0;if(p>=1)continue;if(i==2&&p1<=0)continue;at(-20-p*700,-p*260,1,-p*1.1,()=>tag(0,0,2.25,-.03,L[i][0],L[i][1],{f:['#FFF6DE','#D7F5EA','#FFE0E6'][i],hot:i==2?'#6A3DFF':'#D8283C'}))}});
   const sh=p2>=1?Math.sin(t*45)*7*Math.exp(-(t-f-.5)*1.5):0;who('sam',540+sh,1430,1.15,{look:[0,p2>=1?0:-.9],big:p2>=1?1.35:1.05,mouth:p2>=1?'o':'flat',mo:p2>=1?.5:0,brow:-.7*p2,up:16*p2,L:[-150,-330+p1*0],R:[150,-330]})}],
+ [S.fin,t=>{const k=S.keep-S.fin,p=S.pas2-S.fin,E=S.END-S.fin,st=io(P(t,E-.95,.6)),inn=back(P(t,.05,.4));c.fillStyle='#FFC72E';c.fillRect(0,0,W,H);rays(540,900,'#FFDD6B',.9);
+  who('maya',mix(-200,185,inn),1330,1.12,{look:[.7,.1],mouth:'grin',up:8,tilt:.07+.04*Math.sin(t*5),L:[-60,-250]});
+  who('zoe',mix(1280,895,inn),1330,1.12,{look:st>0?[-.9,.5]:[-.7,.1],mouth:st>.2?'grin':'smile',up:st>0?16:6,tilt:-.07-.04*Math.sin(t*5+1),L:[mix(-120,-165,st),mix(-190,-250,st)]});
+  who('sam',540,1420,1.3,{look:st>.35?[.95,.4]:[0,.05],mouth:st>.35?'flat':'grin',brow:st>.35?.7:0,lid:st>.35?.3:0,up:st>.35?0:8,L:[-70,-225],R:[70,-225]});
+  candle(mix(540,712,st),mix(1140,1080,st)+Math.sin(t*6)*4,1.5*(1+.12*back(P(t,.1,.35))),.12*st);
+  pop(530,205,P(t,.35,.3),()=>tag(-30,0,1.45,.04*Math.sin(t*3)-.02,'YOU','US'));
+  pop(268,460,P(t,k,.28),()=>{rr(-215,-88,430,176,26,'#7A5CFF',10);tx('KEEP IT',0,-28,82,'#fff');tx('like + follow',0,48,46,'#FFE58A',0,'Inter Display ExtraBold')});
+  pop(800,460,P(t,p,.28),()=>{rr(-215,-88,430,176,26,'#E0263F',10);tx('PASS IT ON',0,-28,82,'#fff');tx('share',0,48,46,'#FFE58A',0,'Inter Display ExtraBold')})}],
 ];
+const JUNK=[];{const K=['g','c','g','g','c','g','c'],col=['#39B7C9','#FF6B5E','#7BE0A0','#7A5CFF','#FFD21F','#FF9EC7'];let i=0;for(const [y,n,x0,dx] of [[1462,6,150,150],[1345,5,235,150],[1235,2,235,600]])for(let j=0;j<n;j++,i++)JUNK.push({k:K[i%7],c:col[i%6],r:['#fff','#E0263F','#FFD21F'][i%3],x:x0+j*dx,y,x0:360+(i*97)%360,y0:560+(i*171)%560,d:.03*i,a:((i*37)%17-8)*.035})}
+function burst(t){const j=Math.exp(-t*7)*Math.sin(t*60)*22;at(j,j*.6,1,0,()=>{closetBox();const w=out(P(t,0,.16));for(const q of [0,1]){const x=q?795:285;c.save();c.translate(x,0);c.scale((q?1:-1)*mix(-1,.42,w),1);rr(0,475,255,780,6,'#D9824A',9);rr(46,540,163,280,6,'#C46F3B',6);rr(46,870,163,300,6,'#C46F3B',6);c.restore()}
+ const dn=io(P(t,.05,.3)),cl2=P(t,.62,.25);c.save();c.beginPath();c.rect(-200,-200,1500,1630+20*(1-dn)*20);c.clip();who('sam',560,mix(1420,1625,dn),1.25,{look:t<.95?[0,-1]:[0,.05],big:t<.8?1.35:1,mouth:t<.8?'o':'flat',mo:.5,up:t<.8?14:0,lid:t>.95?.35:0,L:[-205,-400],R:[205,-400]});c.restore();
+ for(const g of JUNK){const u=P(t,g.d,.42),x=mix(g.x0,g.x,out(u)),y=mix(g.y0,g.y,u*u)-Math.sin(u*3.14)*170;(g.k=='g'?gift:null)?gift(x,y,1.05,g.c,g.r,g.a+(1-u)*3*(g.a>0?1:-1)):candle(x,y,1.05,g.a+(1-u)*3*(g.a>0?1:-1))}
+ if(cl2>0)candle(560+Math.sin(t*7)*5*Math.exp(-(t-.8)*2),mix(200,860,cl2*cl2),.95,.08*Math.sin(t*9)*Math.exp(-(t-.85)*2.5))})}
 function split(t,op){const off2=t=>out(P(t,A('who imagined')-S.r,.3))*(1-P(t,A('from one to five')-S.r-1.6,.25));c.fillStyle='#CFC4FF';c.fillRect(0,0,W,H);c.fillStyle='#A8EBDD';c.fillRect(540,0,540,H);ln([[540,0],[540,H]],10,O);
  const tw=S.two-S.r,gv=S.g-S.r,on=S.one-S.r,im=A('from one to five')-S.r;
  const k1=out(P(t,tw,.6)),k2=out(P(t,on,.6)),dn=io(P(t,im-1.4,.6));

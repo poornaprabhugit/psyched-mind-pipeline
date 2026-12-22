@@ -27,6 +27,12 @@ async def main():
     cfg = json.load(open(sys.argv[1])); out = sys.argv[2]
     os.makedirs(out, exist_ok=True)
     for it in cfg["items"]:
-        await one(it, cfg, out)
+        for n in range(8):  # the free service sometimes drops the connection – wait and retry
+            try:
+                await one(it, cfg, out); break
+            except Exception as e:
+                print(it["id"], "retry", n + 1, type(e).__name__, flush=True)
+                if n == 7: raise
+                await asyncio.sleep(3 + 4 * n)
 
 asyncio.run(main())

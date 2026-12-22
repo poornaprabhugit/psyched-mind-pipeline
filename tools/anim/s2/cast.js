@@ -20,8 +20,8 @@ function arm(sx,sy,hx,hy,k,bend){const L=Math.max(98,Math.hypot(hx-sx,hy-sy)/2+3
 // o: L,R hand targets (local, feet at 0,0), look[-1..1,-1..1], brow, mouth, lid, tilt, bob, hold(fn at R hand), back(draw arms behind)
 function who(n,x,y,s,o={}){const k=CAST[n],ph=n.length*1.7+n.charCodeAt(0),br=Math.sin(T*2.2+ph)*5;
  at(x,y,o.flip?[-s,s]:s,0,()=>{
-  el(0,4,130,20,'rgba(20,10,40,.22)',0);
-  for(const q of [-44,44]){ln([[q,-140],[q+(o.step||0)*Math.sign(q),-34]],58,k.leg);c.beginPath();c.ellipse(q+10,-6,46,24,0,Math.PI,0);c.closePath();fs('#F6F1E7',0);c.fillStyle='rgba(20,10,40,.35)';c.fillRect(q-36,-9,92,7)}
+  const J=o.jump||0,sq=o.sq||0,wk=o.walk!=null?Math.sin(o.walk*6.283):0;el(0,4,130*(1-J/500),20*(1-J/500),'rgba(20,10,40,.22)',0);c.translate(0,-J-Math.abs(wk)*14);c.scale(1+sq,1-sq);c.rotate((o.lean||0)+wk*.035);
+  for(const q of [-44,44]){c.save();if(wk){c.translate(q*(1-.5*Math.abs(wk)),-140);c.rotate(wk*.42*Math.sign(q));c.translate(-q,140)}ln([[q,-140],[q+(o.step||0)*Math.sign(q),-34]],58,k.leg);c.beginPath();c.ellipse(q+10,-6,46,24,0,Math.PI,0);c.closePath();fs('#F6F1E7',0);c.fillStyle='rgba(20,10,40,.35)';c.fillRect(q-36,-9,92,7);c.restore()}
   const L=o.L||[-122,-185],R=o.R||[122,-185];
   c.save();c.translate(0,br*.5);
   if(o.back)arm(-92,-335,L[0],L[1],k,1);
@@ -56,3 +56,9 @@ const gift=(x,y,s,f,rb,r=0)=>at(x,y,s,r,()=>{rr(-80,-120,160,120,10,f,8);c.fillS
 const wall=(a,b,fl,y=1290)=>{const g=c.createLinearGradient(0,0,0,y);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(-200,-200,W+400,H+400);c.fillStyle=fl;c.fillRect(-200,y,W+400,H);ln([[-200,y],[W+200,y]],9,O)};
 const pop=(x,y,k,f)=>k>0&&at(x,y,back(k),0,f);
 const rays=(x,y,col,a=.35)=>{c.save();c.globalAlpha=a;c.fillStyle=col;for(let i=0;i<14;i++){const q=i/14*6.283+T*.15;c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(q)*1800,y+Math.sin(q)*1800);c.lineTo(x+Math.cos(q+.224)*1800,y+Math.sin(q+.224)*1800);c.fill()}c.restore()};
+
+const spr=(t,f=15,d=6)=>t<=0?0:1-Math.exp(-t*d)*Math.cos(t*f);
+const bump=(t,d=.4)=>t>0&&t<d?Math.sin(t/d*Math.PI):0;
+HUM.P.gran={skin:'#C48A62',skinD:'#A06C48',hair:'#D9D9E3',shirt:'#8E5AA8',shirtD:'#744790',lip:'#8A3A44',iris:'#2A1A12',style:'man'};
+const pill=(s,x,y,f,col='#fff',z=64,w)=>{c.font=z+'px Anton';w=w||c.measureText(s).width+70;rr(x-w/2,y-z*.82,w,z*1.64,z*.4,f,9);tx(s,x,y+3,z,col)};
+function book(x,y,s,r,f,a,b){at(x,y,s,r,()=>{rr(-95,-250,190,250,10,f,8);c.fillStyle='rgba(0,0,0,.18)';c.fillRect(-91,-246,22,242);tx(a,10,-185,42,'#fff');tx(b,10,-60,30,'#fff');c.beginPath();c.arc(10,-120,30,0,7);fs('rgba(255,255,255,.35)',0)})}
