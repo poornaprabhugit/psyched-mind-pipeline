@@ -1,0 +1,78 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "hook",
+   "text": "The person you're hiding this from... may not even mind.",
+   "rate": "-20%",
+   "pitch": "-2Hz"
+  },
+  {
+   "id": "pass",
+   "text": "Maya gave this candle to Arjun. Now he's giving it to Leo.",
+   "rate": "-18%",
+   "pitch": "+1Hz"
+  },
+  {
+   "id": "walk",
+   "text": "And Maya just walked in.",
+   "rate": "-28%",
+   "pitch": "-5Hz"
+  },
+  {
+   "id": "hurt",
+   "text": "He's sure she'd be hurt.",
+   "rate": "-26%",
+   "pitch": "-3Hz"
+  },
+  {
+   "id": "closet",
+   "text": "So into the closet it goes, with all the others.",
+   "rate": "-24%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "test",
+   "text": "Researchers tested this with real friends... and really bad gifts.",
+   "rate": "-18%",
+   "pitch": "+2Hz"
+  },
+  {
+   "id": "front",
+   "text": "Each gift was passed on, right in front of the giver.",
+   "rate": "-24%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "say",
+   "text": "One reason: regifters thought the giver had more of a say.",
+   "rate": "-22%",
+   "pitch": "-1Hz"
+  },
+  {
+   "id": "yours",
+   "text": "But to the givers? It's your gift now.",
+   "rate": "-23%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "ring",
+   "text": "It's a small study, so don't bet grandma's ring on it.",
+   "rate": "-24%",
+   "pitch": "+1Hz"
+  },
+  {
+   "id": "go",
+   "text": "But that candle in your closet? Let it go.",
+   "rate": "-24%",
+   "pitch": "+2Hz"
+  },
+  {
+   "id": "who",
+   "text": "And who knows... maybe you weren't its first owner either.",
+   "rate": "-20%",
+   "pitch": "-1Hz"
+  }
+ ]
+}
