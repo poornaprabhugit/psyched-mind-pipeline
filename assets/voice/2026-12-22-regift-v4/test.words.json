@@ -1,0 +1,52 @@
+[
+{
+"w": "Researchers",
+"start": 0.1,
+"end": 0.938
+},
+{
+"w": "tested",
+"start": 0.954,
+"end": 1.441
+},
+{
+"w": "this",
+"start": 1.457,
+"end": 1.624
+},
+{
+"w": "with",
+"start": 1.64,
+"end": 1.838
+},
+{
+"w": "real",
+"start": 1.853,
+"end": 2.158
+},
+{
+"w": "friends",
+"start": 2.173,
+"end": 2.89
+},
+{
+"w": "and",
+"start": 3.149,
+"end": 3.347
+},
+{
+"w": "really",
+"start": 3.362,
+"end": 3.728
+},
+{
+"w": "bad",
+"start": 3.743,
+"end": 4.048
+},
+{
+"w": "gifts",
+"start": 4.063,
+"end": 4.658
+}
+]
