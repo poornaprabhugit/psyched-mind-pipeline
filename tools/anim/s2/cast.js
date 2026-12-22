@@ -24,7 +24,7 @@ function who(n,x,y,s,o={}){const k=CAST[n],ph=n.length*1.7+n.charCodeAt(0),br=Ma
   for(const q of [-44,44]){c.save();if(wk){c.translate(q*(1-.5*Math.abs(wk)),-140);c.rotate(wk*.42*Math.sign(q));c.translate(-q,140)}ln([[q,-140],[q+(o.step||0)*Math.sign(q),-34]],58,k.leg);c.beginPath();c.ellipse(q+10,-6,46,24,0,Math.PI,0);c.closePath();fs('#F6F1E7',0);c.fillStyle='rgba(20,10,40,.35)';c.fillRect(q-36,-9,92,7);c.restore()}
   const L=o.L||[-122,-185],R=o.R||[122,-185];
   c.save();c.translate(0,br*.5);
-  if(o.back)arm(-92,-335,L[0],L[1],k,1);
+  if(o.back||o.behind)arm(-92,-335,L[0],L[1],k,1);
   const body=()=>{c.beginPath();c.moveTo(-106,-118);c.lineTo(-114,-320);c.quadraticCurveTo(-112,-384,-52,-390);c.lineTo(52,-390);c.quadraticCurveTo(112,-384,114,-320);c.lineTo(106,-118);c.closePath()};
   body();fs(k.top,0);c.save();c.clip();
   if(n=='maya'){c.fillStyle='rgba(255,255,255,.85)';for(let i=0;i<4;i++)c.fillRect(-130,-322+i*58,260,16)}
@@ -34,7 +34,7 @@ function who(n,x,y,s,o={}){const k=CAST[n],ph=n.length*1.7+n.charCodeAt(0),br=Ma
   if(n=='sam'){ln([[-15,-362],[-19,-290]],5,k.topD);ln([[15,-362],[19,-290]],5,k.topD);c.beginPath();c.roundRect(-58,-226,116,66,18);fs(k.topD,0)}
   c.beginPath();c.roundRect(-25,-436,50,58,14);fs(HUM.P[k.p].skinD,0);
   at(0,-512+br*.5,1.1,(o.tilt||0)+Math.sin(T*1.3+ph)*.018,()=>{head(k,o,ph)});
-  if(!o.back)arm(-92,-335,L[0],L[1],k,1);
+  if(!o.back&&!o.behind)arm(-92,-335,L[0],L[1],k,1);
   if(o.hold){const L2=R;at(L2[0],L2[1],1,0,o.hold)}
   arm(92,-335,R[0],R[1],k,-1);c.restore()})}
 function head(k,o,ph){const p=HUM.P[k.p],[lx,ly]=o.look||[0,0],b=o.brow||0,m=o.mouth||'smile',big=o.big||1;HUM.set(c,T+ph);
