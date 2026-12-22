@@ -23,5 +23,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add assets/voice
-          git commit -m "voice tracks for $(ls -t assets/voice | head -1)" || exit 0
-          git pull --rebase -q && git push
+          git diff --cached --quiet && exit 0
+          # copy the new files onto the latest main (a rebase on this large repo took ~7 minutes)
+          git diff --cached --name-only > /tmp/new.txt
+          tar cf /tmp/new.tar -T /tmp/new.txt
+          for i in 1 2 3 4; do
+            git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD && tar xf /tmp/new.tar && git add assets/voice
+            git commit -qm "voice tracks: $(head -1 /tmp/new.txt | cut -d/ -f3)" && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
