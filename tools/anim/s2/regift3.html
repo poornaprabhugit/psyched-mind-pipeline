@@ -74,8 +74,8 @@ const SC=[
    if(t>gu){ln([[X(v1),430],[X(v1),640]],14,O);pill('EXPECTED '+v1.toFixed(1),X(v1)+95,350,'#E0263F','#fff',86)}
    if(t>sa){ln([[X(v2),560],[X(v2),640]],14,O);pill('REAL '+v2.toFixed(1),X(v2)+30,520,'#0F7A6F','#fff',86)}
    const a=t-gu,b=t-sa;
-   who('sam',290,1440,.98,{look:[t<gu?.4:.1,-.9],big:a>0&&b<0?1.15:b>0?1.3:1,brow:b>0?0:-.8,up:b>0?16:0,mouth:b>0?'o':a>0?'wavy':'flat',mo:.4,sweat:a>0&&b<0,jump:46*bump(b-.1,.32),sq:b>.42?.08*Math.exp(-(b-.42)*8)*Math.cos((b-.42)*22):0,R:a>0&&b<0?[60,-455]:[110,-200],L:[-110,-200]});
-   who('maya',790,1440,.98,{look:b>0?[-.8,0]:[-.4,-.7],mouth:b>0?'smile':'flat',up:b>0?12:0,sq:-.02*bump(b,.4),tilt:.09*bump(b,.9),L:[mix(-120,-185,spr(b,12,7)),mix(-185,-330,spr(b,12,7))],R:[mix(120,185,spr(b,12,7)),mix(-185,-330,spr(b,12,7))]});src(1)}],
+   who('sam',290,1465,.92,{look:[t<gu?.4:.1,-.9],big:a>0&&b<0?1.15:b>0?1.3:1,brow:b>0?0:-.8,up:b>0?16:0,mouth:b>0?'o':a>0?'wavy':'flat',mo:.4,sweat:a>0&&b<0,jump:46*bump(b-.1,.32),sq:b>.42?.08*Math.exp(-(b-.42)*8)*Math.cos((b-.42)*22):0,R:a>0&&b<0?[60,-455]:[110,-200],L:[-110,-200]});
+   who('maya',790,1465,.92,{look:b>0?[-.8,0]:[-.4,-.7],mouth:b>0?'smile':'flat',up:b>0?12:0,sq:-.02*bump(b,.4),tilt:.09*bump(b,.9),L:[mix(-120,-185,spr(b,12,7)),mix(-185,-330,spr(b,12,7))],R:[mix(120,185,spr(b,12,7)),mix(-185,-330,spr(b,12,7))]});src(1)}],
  // 8 the reason: who still has a say
  [S.why,t=>{const sy=S.say-S.why,st=sy+w('say','still'),yo=S.yours-S.why,gf=yo+w('yours','gift'),cut=yo+w('yours','givers')+.15,q=t>cut;c.fillStyle='#2F7FD6';c.fillRect(0,0,W,H);rays(540,900,'#4C9BEE',.8);
    const tug=t>st&&!q?Math.max(0,Math.sin((t-st)*8)):0,cx=mix(640,560,tug)+(q?40*spr(t-cut,10,6):0),mh=[95,-300];
