@@ -1,16 +1,11 @@
 {
- "voice": "en-US-AndrewMultilingualNeural",
+ "voice": "en-US-AndrewNeural",
  "rate": "+8%",
  "volume": "+0%",
  "items": [
   {
    "id": "andrew",
    "text": "If you regift, this is the moment you dread. The person who gave it to you finds out. You're sure they'd be hurt. So the candle goes back in the closet, with all the others. But researchers checked both sides. People who imagined passing on a gift guessed how offended the giver would be, from one to five. They said two point seven. The givers themselves? Only one point nine. Then they tried it with real friends, and a gift that really got passed on. Same thing. The giver minded a lot less than expected. Why? Because to the giver, it's your gift now. Yours to keep, or to pass on. These were small studies. But that candle in your closet? It might be safe to let it go. And who knows. Maybe you weren't its first owner either."
-  },
-  {
-   "id": "ava",
-   "text": "If you regift, this is the moment you dread. The person who gave it to you finds out. You're sure they'd be hurt. So the candle goes back in the closet, with all the others. But researchers checked both sides. People who imagined passing on a gift guessed how offended the giver would be, from one to five. They said two point seven. The givers themselves? Only one point nine. Then they tried it with real friends, and a gift that really got passed on. Same thing. The giver minded a lot less than expected. Why? Because to the giver, it's your gift now. Yours to keep, or to pass on. These were small studies. But that candle in your closet? It might be safe to let it go. And who knows. Maybe you weren't its first owner either.",
-   "voice": "en-US-AvaMultilingualNeural"
   },
   {
    "id": "christopher",
