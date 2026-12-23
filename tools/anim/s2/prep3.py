@@ -21,6 +21,14 @@ for it in json.load(open(D+f'jobs/{J}/voice.json'))['items']:
             while s!=n(w):s+=n(B[k]['w']);e=B[k]['end'];k+=1;assert n(w).startswith(s),(i,w,s)
             W.append((w,st,e))
         s0=max(0,W[0][1]-.04);e0=W[-1][2]+.16;a=a[int(s0*R):int(e0*R)].copy();f=int(.05*R);a[-f:]*=np.linspace(1,0,f)
+    if not fake:  # shorten pauses inside a line to at most .34 s
+        cutt=0;W2=[W[0]]
+        for (w0,s1,e1),(w1,s2,e2) in zip(W,W[1:]):
+            g=s2-e1
+            if g>.34:
+                q=g-.34;x=int((e1-s0-cutt+.17)*R);y=x+int(q*R);f=240;l=a[:x].copy();r_=a[y:].copy();l[-f:]*=np.linspace(1,0,f);r_[:f]*=np.linspace(0,1,f);a=np.concatenate([l,r_]);cutt+=q
+            W2.append((w1,s2-cutt,e2-cutt))
+        W=W2
     lines[i]=round(t,3)
     for w,s,e in W:out.append(dict(w=w,id=i,start=round(t+s-s0,3),end=round(t+e-s0,3)))
     if not fake:

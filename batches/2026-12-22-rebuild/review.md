@@ -4,3 +4,4 @@
 - Not checked by anyone: how the voice sounds (owner listens).
 - Script as spoken: jobs/2026-12-22-regift-v3 + -v4 (v4 lines win). Render: tools/anim/s2 (prep3.py → render.py → sound3.py). Final 62.9 s, -14.2 LUFS.
 - 23 Dec (user feedback): voice re-recorded ~10% faster (lines ~160-200 wpm, shorter pauses, 55 s total); arms rebuilt with real shoulder/elbow/wrist. Final = T04-regift-short-v4.mp4. Lines: jobs/2026-12-23-regift-v5.
+- 23 Dec 13:30: v5 after Gemini's audio review of v3 (transcript = script, no misheard words). Voice AndrewMultilingual, choppy/clipped lines reworded, closet crash softened, bass thinned under the numbers. Measured pitch variation same as standard Andrew (3.4 st) -> real modulation needs a better voice service. Lines: jobs/2026-12-23-regift-v6 + v7.
