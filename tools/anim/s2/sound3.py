@@ -18,7 +18,7 @@ m=lambda n:440*2**((n-69)/12)
 
 W=json.loads(open('words.js').read().split('WORDS=')[1].split(',LINES=')[0]);nw=lambda x:''.join(q for q in x.lower() if q.isalnum())
 def w(i,x):return next(q['start'] for q in W if q['id']==i and nw(q['w'])==nw(x))
-def crash():t=T(1.1);return bp(rg.normal(size=len(t)),200,4500)*np.exp(-t*5)*(.6+.4*np.sin(t*70))
+def crash():t=T(1.1);return bp(rg.normal(size=len(t)),180,2200)*np.exp(-t*4)*np.minimum(1,t*18)*(.6+.4*np.sin(t*70))
 def snip():t=T(.09);x=bp(rg.normal(size=len(t)),3000,12000)*np.exp(-t*60);return x
 def step(f=150):t=T(.09);return np.sin(6.283*f*t)*np.exp(-t*45)
 def boing(f=190):t=T(.5);return np.sin(6.283*(f*t+9*np.sin(t*38)/6.283))*np.exp(-t*7)
@@ -35,7 +35,7 @@ for k in range(3):add(fx,S['closet']+k*.15,step(),.4)
 add(fx,d,thud(110),1.0)
 for k in range(12):
     if d+.8+k*.1<S['burst']:add(fx,d+.8+k*.1,thud(140+(k%3)*25),.28)
-add(fx,S['burst'],crash(),1.3);add(fx,S['burst'],thud(60),1.1)
+add(fx,S['burst'],crash(),.95);add(fx,S['burst'],thud(75),.6)
 for k in range(9):add(fx,S['burst']+.2+k*.07,thud(90+(k*53)%90),.5)
 add(fx,S['burst']+.86,pluck(m(91),.5),.45)
 add(fx,w('test','Researchers'),popp(420),.4);add(fx,w('test','real'),boing(260),.25)
@@ -65,7 +65,7 @@ A_=[(45,57,60,64),(41,57,60,65),(43,55,59,62),(40,56,59,64)];B_=[(48,60,64,67),(
 while t<S['END']-.3:
     if t>=S['b'] and not any(x<=t<y for x,y in mute):
         ch=(B_ if t>=S['said'] else A_)[(i//8)%4];s=i%8
-        if s in(0,4):add(mu,t,pluck(m(ch[0]),.7),.9)
+        if s in(0,4):add(mu,t,pluck(m(ch[0]),.7),.3 if S['scale']-.1<t<S['why'] else .9)
         if s in(2,5,6):add(mu,t,sum(pluck(m(q),.3) for q in ch[1:]),.26)
         if s in(1,3,7):add(mu,t,pluck(m(ch[1+(i*2+i//8)%3]+12),.25),.3)
         if s%2:add(mu,t,bp(rg.normal(size=int(.05*R)),6000,11000)*np.exp(-T(.05)*90),.25)

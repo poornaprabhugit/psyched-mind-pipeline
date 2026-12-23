@@ -1,7 +1,7 @@
 """prep3.py [fake] – join the separately recorded lines with timed pauses -> /tmp/voice.wav, words.js"""
 import json,subprocess,sys,numpy as np
-D='/home/claude/psyched-mind-pipeline/';J='2026-12-22-regift-v3';J4='2026-12-23-regift-v5';R=48000;fake=len(sys.argv)>1
-GAP=dict(hook=.22,**{'pass':.05},walk=.72,hurt=.12,closet=1.4,test=.12,front=.2,scale=.12,guess=.08,said=.4,why=.1,say=.15,yours=.32,ring=.25,go=.42,who=.3,fin=.0)
+D='/home/claude/psyched-mind-pipeline/';J='2026-12-23-regift-v6';J4='2026-12-23-regift-v7';R=48000;fake=len(sys.argv)>1
+GAP=dict(hook=.22,**{'pass':.05},walk=.72,hurt=.12,closet=1.4,test=.12,front=.2,scale=.12,guess=.08,said=.4,why=.1,say=.15,yours=.45,ring=.25,go=.42,who=.3,fin=.0)
 import re;n=lambda s:re.sub('[^a-z0-9]','',s.lower())
 t=.0;out=[];lines={};A=[]
 new={i['id']:i for i in json.load(open(D+f'jobs/{J4}/voice.json'))['items']}
