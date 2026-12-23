@@ -1,0 +1,108 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "hook",
+   "text": "The person you're hiding this from... may not even mind!",
+   "rate": "-10%",
+   "pitch": "-2Hz"
+  },
+  {
+   "id": "pass",
+   "text": "Maya gave this candle to Arjun, and now he's giving it to Leo.",
+   "rate": "-4%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "walk",
+   "text": "And Maya... just walked in.",
+   "rate": "-14%",
+   "pitch": "-6Hz"
+  },
+  {
+   "id": "hurt",
+   "text": "He's sure she'll be hurt.",
+   "rate": "-14%",
+   "pitch": "-3Hz"
+  },
+  {
+   "id": "closet",
+   "text": "So into the closet it goes, with all the others!",
+   "rate": "-8%",
+   "pitch": "+2Hz"
+  },
+  {
+   "id": "test",
+   "text": "Researchers tested this with real friends... and really bad gifts.",
+   "rate": "-3%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "front",
+   "text": "Each gift was passed on, right in front of the giver!",
+   "rate": "-8%",
+   "pitch": "+2Hz"
+  },
+  {
+   "id": "scale",
+   "text": "One means not offended at all, and five means extremely.",
+   "rate": "-2%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "guess",
+   "text": "Regifters expected a two point six.",
+   "rate": "-6%",
+   "pitch": "-3Hz"
+  },
+  {
+   "id": "said",
+   "text": "The givers said... one point five!",
+   "rate": "-6%",
+   "pitch": "+8Hz"
+  },
+  {
+   "id": "why",
+   "text": "So why the gap?",
+   "rate": "-8%",
+   "pitch": "+9Hz"
+  },
+  {
+   "id": "say",
+   "text": "One reason: regifters thought the giver had more of a say.",
+   "rate": "-4%",
+   "pitch": "-2Hz"
+  },
+  {
+   "id": "yours",
+   "text": "But to the givers? It's your gift now.",
+   "rate": "-8%",
+   "pitch": "+4Hz"
+  },
+  {
+   "id": "ring",
+   "text": "Now, it's a small study... so don't bet grandma's ring on it.",
+   "rate": "-10%",
+   "pitch": "-6Hz"
+  },
+  {
+   "id": "go",
+   "text": "But that candle in your closet? Let it go.",
+   "rate": "-10%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "who",
+   "text": "And who knows... maybe you weren't its first owner either.",
+   "rate": "-10%",
+   "pitch": "-5Hz"
+  },
+  {
+   "id": "fin",
+   "text": "Oh, and this one? It's for you! Keep it, or pass it on.",
+   "rate": "-4%",
+   "pitch": "+8Hz"
+  }
+ ]
+}
