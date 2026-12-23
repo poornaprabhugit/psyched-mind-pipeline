@@ -1,0 +1,60 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "pass",
+   "text": "Maya gave Arjun this candle. Now he's giving it to Leo...",
+   "rate": "-9%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "walk",
+   "text": "and Maya walks in!",
+   "rate": "-18%",
+   "pitch": "-4Hz"
+  },
+  {
+   "id": "test",
+   "text": "So researchers had real friends regift really bad gifts...",
+   "rate": "-10%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "front",
+   "text": "right in front of the giver!",
+   "rate": "-14%",
+   "pitch": "+2Hz"
+  },
+  {
+   "id": "scale",
+   "text": "How offended, from one to five?",
+   "rate": "-12%",
+   "pitch": "+4Hz"
+  },
+  {
+   "id": "guess",
+   "text": "Regifters expected two point six.",
+   "rate": "-8%",
+   "pitch": "-2Hz"
+  },
+  {
+   "id": "ring",
+   "text": "Small study, so don't bet grandma's ring on it.",
+   "rate": "-14%",
+   "pitch": "-5Hz"
+  },
+  {
+   "id": "who",
+   "text": "Plot twist: Leo gave it to Maya... and Arjun gave it to Leo!",
+   "rate": "-10%",
+   "pitch": "-1Hz"
+  },
+  {
+   "id": "fin",
+   "text": "So this one's for you! Keep it, or pass it on.",
+   "rate": "-20%",
+   "pitch": "+6Hz"
+  }
+ ]
+}
