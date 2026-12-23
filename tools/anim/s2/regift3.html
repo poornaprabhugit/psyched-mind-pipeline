@@ -105,9 +105,9 @@ const SC=[
    ringbox(mix(362,330,h),mix(1105,1125,h),1.15,-.06*h+(t>gr+.2?.02*Math.sin(t*40):0));
    pop(300,330,P(t,.05,.25),()=>{pill('SMALL STUDY',0,0,'#FFF6DE',O,84)})}],
  // 10 let it go
- [S.go,t=>{const l=w('go','Let'),u=io(P(t,l,1.3)),op=out(P(t,.15,.4));closetBox();doors(op);const x=mix(540,600,u)+Math.sin(t*4)*18*u,y=mix(1236,330,u);
+ [S.go,t=>{const l=w('go','Let'),u=io(P(t,l,1.3)),op=out(P(t,.15,.4));closetBox();if(u<=0)candle(540,1236,1.15,0,{glow:op>.6});doors(op);const x=mix(540,600,u)+Math.sin(t*4)*18*u,y=mix(1236,330,u);
    if(u>0)for(const s of [-1,1])at(x+s*70,y-70,1.1,s*(-.35+.45*Math.sin(t*22)),()=>{c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(s*60,-95,s*150,-70);c.quadraticCurveTo(s*125,-20,s*95,-12);c.quadraticCurveTo(s*55,25,0,20);c.closePath();fs('#fff',7)});
-   candle(x,y,mix(1.15,1.4,u),.05*Math.sin(t*4)*u,{glow:op>.6});
+   if(u>0)candle(x,y,mix(1.15,1.4,u),.05*Math.sin(t*4)*u,{glow:op>.6});
    who('sam',250,1440,1.25,{look:[.85,mix(-.05,-1,u)],mouth:u>.1?'smile':'o',up:10*op,brow:u>.3?-.7:0,lean:-.04*u,R:u>.1?[mix(150,50,P(t,l+.2,.3)),mix(-250,-300,P(t,l+.2,.3))]:[150,-250],L:[-110,-190]})}],
  // 11 the tag twist
  [S.who,t=>{const m=w('who','Leo'),f=w('who','Arjun');c.fillStyle='#2B2358';c.fillRect(0,0,W,H);rays(540,760,'#4B3FA8',.7);
