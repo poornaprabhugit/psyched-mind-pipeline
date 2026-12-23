@@ -11,3 +11,9 @@
 
 ## T05 gift card – 23 Dec
 Independent review: one-second test PASS, verdict FIX (1 High, 5 Medium, 7 Low; no wrong numbers). All 13 fixed in one round, checked by the maker only. preflight PASS (54.0 s). Build: `PAGE=giftcard.html`, `prep4.py 1.25 2026-12-23-giftcard-flow`, `sound4.py … giftcard.events.py`, `grid.sh page times out.jpg`.
+
+## Fact + standard check, 23 Dec ~22:45 (strategist chat; fresh adversarial reviewer, papers opened)
+- **T05 gift cards (built): PASS.** Numbers match Helion & Gilovich 2014 (38 students, 47% vs 76%; store 21% vs 52%). Frame 0 rendered and checked: question only ("GIFT CARD… FOR TOOTHPASTE?!"), no number before ~18 s. 126 words ≈ 43 s. Note for any re-render: line 5 "the same shoppers did it too" → "real shoppers who used both" (they were 332 store customers, not the 38 students). Pinned comment changed to an either/or question.
+- **T06 "I don't": PASS** after fixes – line 1 no longer reveals the winner; third group mentioned; either/or question before the follow gag. 121 words ≈ 41 s.
+- **T07 future you: PASS** – either/or question added. 125 words ≈ 43 s.
+- **Long 14 remake: FIX → applied** in claude/script-sat26-resolutions-v2.md: "checked in with most of the people every month" (basics group had only 3 check-ins); "the gap was small" (some help 62.3% vs basics 55.9%, significant); China study = Lunar New Year goals, one month; experiment line narrowed to the real Study 4 (app framed as fun → more use over 24 h); "a simple plan with one supporter, not a giant one". **Still open before render:** read Woolley, Giurge & Fishbach 2025 in full and confirm the Ns (facts.md has the abstract only). Medium: the thumbnail (Maya in color, others gray) hints at the answer.

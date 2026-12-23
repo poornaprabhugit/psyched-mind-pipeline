@@ -16,5 +16,5 @@
 
 **Description:** Gift cards can feel like "fun money". In a small lab store, 38 students spent 76% of their money on treat items when they had a gift card, vs 47% with cash. In six years of real campus-store purchases, the 332 shoppers who used both spent 52% of gift-card money in the fun departments, vs 21% of credit-card money. The store data show a pattern, not proof of cause.
 Source: Helion, C., & Gilovich, T. (2014). Gift cards and mental accounting: Green-lighting hedonic spending. Journal of Behavioral Decision Making, 27(4), 386–393. https://doi.org/10.1002/bdm.1813
-**Pinned comment:** What was the last thing you bought with a gift card? 👇
+**Pinned comment:** Gift card: treats or toothpaste? 👇 _(changed 23 Dec to an either/or question – outside feedback; no re-render needed. Was: "What was the last thing you bought with a gift card?")_
 **AI disclosure:** Yes.
