@@ -3,7 +3,7 @@ import json,subprocess,sys,re,numpy as np,parselmouth
 from parselmouth.praat import call
 D='/home/claude/psyched-mind-pipeline/';J='2026-12-23-regift-flow';R=48000;K=float(sys.argv[1]) if len(sys.argv)>1 else 1.3
 # silence after each line (s); None = keep the narrator's own pause
-GAP=dict(hook=.3,**{'pass':None},walk=.85,closet=1.42,test=None,front=.4,scale=None,guess=None,said=.5,say=None,yours=.45,ring=None,go=.6,who=.45,fin=0)
+GAP=dict(hook=.3,**{'pass':None},walk=.85,closet=1.12,test=None,front=.4,scale=None,guess=None,said=.5,say=None,yours=.45,ring=None,go=.6,who=.45,fin=0)
 SLOW=dict(front=1.35,hook=1.06,scale=1.06,yours=1.06)
 n=lambda s:re.sub('[^a-z0-9]','',s.lower())
 def sd(s):
