@@ -13,18 +13,22 @@ const cu=(a,b,d,w,s)=>{c.beginPath();c.moveTo(...a);c.quadraticCurveTo(...b,...d
 const tx=(s,x,y,z,f='#fff',o=0,font='Anton',al='center')=>{c.font=`${z}px "${font}"`;c.textAlign=al;c.textBaseline='middle';c.lineJoin='round';if(o){c.lineWidth=o;c.strokeStyle=O;c.strokeText(s,x,y)}c.fillStyle=f;c.fillText(s,x,y)};
 const CAST={sam:{p:'man',top:'#E8A93A',topD:'#C98A1F',skin:'#B07A52',leg:'#3A4B78'},maya:{p:'woman',top:'#FF7A6B',topD:'#E05A4D',skin:'#E5B48F',leg:'#46407A'},zoe:{p:'leo',top:'#2FA58C',topD:'#1F8470',skin:'#7A4B30',leg:'#4A4458'}};
 HUM.P.leo={skin:'#7A4B30',skinD:'#5F3821',hair:'#15100E',shirt:'#2FA58C',shirtD:'#1F8470',lip:'#5A2A22',iris:'#20130D',style:'man'};
-function arm(sx,sy,hx,hy,k,bend){const L=Math.max(98,Math.hypot(hx-sx,hy-sy)/2+3),dx=hx-sx,dy=hy-sy,d=Math.min(Math.hypot(dx,dy),L*2-2)||1,h=Math.sqrt(L*L-d*d/4),ux=dx/d||0,uy=dy/d||0;
- const ex=sx+ux*d/2-uy*h*bend,ey=sy+uy*d/2+ux*h*bend,fx=sx+ux*d,fy=sy+uy*d;
- for(const [w,s] of [[56,k.topD],[45,k.top]]){c.beginPath();c.moveTo(sx,sy);c.quadraticCurveTo(ex,ey,fx,fy);fs(0,w,s)}
- el(fx,fy,25,25,k.skin,0);return[fx,fy]}
+// two real bones: shoulder -> elbow -> wrist. The elbow always points down/outward, like a person's.
+function arm(sx,sy,hx,hy,k){const side=Math.sign(sx)||1,dx=hx-sx,dy=hy-sy,d=Math.max(1,Math.hypot(dx,dy)),B=Math.max(100,d/2+1.5),h=Math.sqrt(Math.max(0,B*B-d*d/4)),nx=-dy/d,ny=dx/d,mx=sx+dx/2,my=sy+dy/2;
+ const sc=q=>q*(nx*side+ny*.9),q=sc(1)>=sc(-1)?1:-1,ex=mx+nx*h*q,ey=my+ny*h*q;
+ const path=(w,s)=>{c.beginPath();c.moveTo(sx,sy);c.arcTo(ex,ey,hx,hy,26);c.lineTo(hx,hy);fs(0,w,s)};
+ path(58,k.topD);path(47,k.top);el(sx-side*4,sy+2,27,27,k.top,0);
+ const a=Math.atan2(hy-ey,hx-ex);at(hx,hy,1,a,()=>{rr(-20,-25,15,50,6,k.topD,0);el(9,0,25,23,k.skin,0);el(8,-side*19*(Math.cos(a)>=0?1:-1)*side,15,9,k.skin,0,-.5*(Math.cos(a)>=0?1:-1))});
+ return[hx,hy]}
 // o: L,R hand targets (local, feet at 0,0), look[-1..1,-1..1], brow, mouth, lid, tilt, bob, hold(fn at R hand), back(draw arms behind)
 function who(n,x,y,s,o={}){const k=CAST[n],ph=n.length*1.7+n.charCodeAt(0),br=Math.sin(T*2.2+ph)*5;
  at(x,y,o.flip?[-s,s]:s,0,()=>{
   const J=o.jump||0,sq=o.sq||0,wk=o.walk!=null?Math.sin(o.walk*6.283):0;el(0,4,130*(1-J/500),20*(1-J/500),'rgba(20,10,40,.22)',0);c.translate(0,-J-Math.abs(wk)*14);c.scale(1+sq,1-sq);c.rotate((o.lean||0)+wk*.035);
   for(const q of [-44,44]){c.save();if(wk){c.translate(q*(1-.5*Math.abs(wk)),-140);c.rotate(wk*.42*Math.sign(q));c.translate(-q,140)}ln([[q,-140],[q+(o.step||0)*Math.sign(q),-34]],58,k.leg);c.beginPath();c.ellipse(q+10,-6,46,24,0,Math.PI,0);c.closePath();fs('#F6F1E7',0);c.fillStyle='rgba(20,10,40,.35)';c.fillRect(q-36,-9,92,7);c.restore()}
-  const L=o.L||[-122,-185],R=o.R||[122,-185];
+  // resting hands hang down; hands on hips only when annoyed (brow > .5)
+  const rest=p=>(o.brow||0)<=.5&&Math.abs(p[0])>=100&&Math.abs(p[0])<=125&&p[1]>=-206&&p[1]<=-180?[Math.sign(p[0])*142,-150]:p,L=rest(o.L||[-122,-185]),R=rest(o.R||[122,-185]);
   c.save();c.translate(0,br*.5);
-  if(o.back||o.behind)arm(-92,-335,L[0],L[1],k,1);
+  if(o.back||o.behind)arm(-94,-338,L[0],L[1],k);
   const body=()=>{c.beginPath();c.moveTo(-106,-118);c.lineTo(-114,-320);c.quadraticCurveTo(-112,-384,-52,-390);c.lineTo(52,-390);c.quadraticCurveTo(112,-384,114,-320);c.lineTo(106,-118);c.closePath()};
   body();fs(k.top,0);c.save();c.clip();
   if(n=='maya'){c.fillStyle='rgba(255,255,255,.85)';for(let i=0;i<4;i++)c.fillRect(-130,-322+i*58,260,16)}
@@ -34,9 +38,9 @@ function who(n,x,y,s,o={}){const k=CAST[n],ph=n.length*1.7+n.charCodeAt(0),br=Ma
   if(n=='sam'){ln([[-15,-362],[-19,-290]],5,k.topD);ln([[15,-362],[19,-290]],5,k.topD);c.beginPath();c.roundRect(-58,-226,116,66,18);fs(k.topD,0)}
   c.beginPath();c.roundRect(-25,-436,50,58,14);fs(HUM.P[k.p].skinD,0);
   at(0,-512+br*.5,1.1,(o.tilt||0)+Math.sin(T*1.3+ph)*.018,()=>{head(k,o,ph)});
-  if(!o.back&&!o.behind)arm(-92,-335,L[0],L[1],k,1);
+  if(!o.back&&!o.behind)arm(-94,-338,L[0],L[1],k);
   if(o.hold){const L2=R;at(L2[0],L2[1],1,0,o.hold)}
-  arm(92,-335,R[0],R[1],k,-1);c.restore()})}
+  arm(94,-338,R[0],R[1],k);c.restore()})}
 function head(k,o,ph){const p=HUM.P[k.p],[lx,ly]=o.look||[0,0],b=o.brow||0,m=o.mouth||'smile',big=o.big||1;HUM.set(c,T+ph);
  const M={smile:[.8,0,1],flat:[0,0,.8],sad:[-.85,0,.85],o:[0,.75+(o.mo||0)*.3,.55],wavy:[-.45,.3,1],grin:[1,.55,1.12],cry:[-1,.7,1.05]}[m];
  const e={by:-(o.up||0)*.9+(b>0?b*7:b*2),ti:b>0?-b*13:-b*11,open:(1+(big-1)*1.5)*(1-(o.lid||0)),sq:m=='grin'?.35:m=='smile'?.12:0,cv:M[0],mo:M[1],mw:M[2],asym:0,sm:0,mx:lx*5};
