@@ -1,0 +1,115 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "A",
+   "text": "The person you're hiding this from... may not even mind!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "hook",
+     "The person you're hiding this from... may not even mind!"
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "text": "Maya gave Arjun this candle. Now, he's giving it to Leo... and Maya walks in! So, into the closet it goes... with all the others!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "pass",
+     "Maya gave Arjun this candle. Now, he's giving it to Leo..."
+    ],
+    [
+     "walk",
+     "and Maya walks in!"
+    ],
+    [
+     "closet",
+     "So, into the closet it goes... with all the others!"
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "text": "So, researchers had real friends regift... really bad gifts! Right in front of the giver.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "test",
+     "So, researchers had real friends regift... really bad gifts!"
+    ],
+    [
+     "front",
+     "Right in front of the giver."
+    ]
+   ]
+  },
+  {
+   "id": "D",
+   "text": "How offended were they, from one to five? Regifters expected... two point six. The givers said? One point five!",
+   "rate": "-6%",
+   "lines": [
+    [
+     "scale",
+     "How offended were they, from one to five?"
+    ],
+    [
+     "guess",
+     "Regifters expected... two point six."
+    ],
+    [
+     "said",
+     "The givers said? One point five!"
+    ]
+   ]
+  },
+  {
+   "id": "E",
+   "text": "One reason: regifters thought the giver had more of a say. But, to the givers? It's your gift now!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "say",
+     "One reason: regifters thought the giver had more of a say."
+    ],
+    [
+     "yours",
+     "But, to the givers? It's your gift now!"
+    ]
+   ]
+  },
+  {
+   "id": "F",
+   "text": "It's a small study, so... don't bet grandma's ring on it. But that candle, in your closet? Let it go!",
+   "rate": "-9%",
+   "lines": [
+    [
+     "ring",
+     "It's a small study, so... don't bet grandma's ring on it."
+    ],
+    [
+     "go",
+     "But that candle, in your closet? Let it go!"
+    ]
+   ]
+  },
+  {
+   "id": "G",
+   "text": "Plot twist! It was Arjun's candle, all along! So, this one's for you: keep it... or pass it on!",
+   "rate": "-9%",
+   "lines": [
+    [
+     "who",
+     "Plot twist! It was Arjun's candle, all along!"
+    ],
+    [
+     "fin",
+     "So, this one's for you: keep it... or pass it on!"
+    ]
+   ]
+  }
+ ]
+}

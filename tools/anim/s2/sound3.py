@@ -50,12 +50,13 @@ add(fx,S['ring'],popp(380),.35);gr=w('ring',"grandma's");add(fx,gr,thud(62),.8)
 for k in (57,60,63):add(fx,gr+.02,pluck(m(k),.9),.22)
 add(fx,gr+.35,whoosh(.3),.35);add(fx,S['go']+.15,whoosh(.4),.35)
 for k,z in enumerate((72,76,79,84,88,91)):add(fx,w('go','Let')+k*.1,pluck(m(z),1),.18)
-add(fx,w('who','Leo')-.1,scratch(),.5);add(fx,w('who','Arjun')+.1,scratch(),.55)
-f=w('who','Arjun')+.5
+add(fx,w('who',"Arjun's")-.12,scratch(),.55)
+f=w('who',"Arjun's")+.22
 for k in (57,63,66,69):add(fx,f,pluck(m(k),1.3),.3)
 add(fx,f,boing(170),.4);add(fx,f+.36,thud(70),.7)
 add(fx,S['fin']+.05,whoosh(.35),.35);add(fx,S['fin']+.35,popp(480),.4);add(fx,S['keep'],popp(560),.45);add(fx,S['pas2'],popp(700),.45);add(fx,S['pas2']+.55,pluck(m(84),.8),.3)
-S['b']=S['pass'];mute=[(q-.12,S['hurt']),(S['burst']-.05,S['test']),(S['said'],w('said','one')),(cu-.1,cu+.25),(gr,S['go']),(w('who','Leo')-.2,S['fin'])]
+S['b']=S['pass'];mute=[(q-.12,S['hurt']),(S['burst']-.05,S['test']),(S['said'],w('said','one')),(cu-.1,cu+.25),(gr,S['go']),(w('who',"Arjun's")-.2,S['fin'])]
+add(fx,S['hurt']-.85,whoosh(.35),.45)
 # bed: plucked, bouncy, minor tension -> major release after "Why"
 b=60/112;t=0;i=0
 A_=[(45,57,60,64),(41,57,60,65),(43,55,59,62),(40,56,59,64)];B_=[(48,60,64,67),(43,59,62,67),(45,60,64,69),(41,60,65,69)]
