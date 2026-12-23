@@ -1,0 +1,47 @@
+[
+{
+"w": "So",
+"start": 0.101,
+"end": 0.265
+},
+{
+"w": "researchers",
+"start": 0.265,
+"end": 0.846
+},
+{
+"w": "had",
+"start": 0.859,
+"end": 1.086
+},
+{
+"w": "real",
+"start": 1.099,
+"end": 1.401
+},
+{
+"w": "friends",
+"start": 1.401,
+"end": 1.78
+},
+{
+"w": "regift",
+"start": 1.78,
+"end": 2.361
+},
+{
+"w": "really",
+"start": 2.462,
+"end": 2.689
+},
+{
+"w": "bad",
+"start": 2.689,
+"end": 2.992
+},
+{
+"w": "gifts",
+"start": 2.992,
+"end": 3.523
+}
+]
