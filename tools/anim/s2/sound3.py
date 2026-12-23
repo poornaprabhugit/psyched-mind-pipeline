@@ -23,13 +23,11 @@ def snip():t=T(.09);x=bp(rg.normal(size=len(t)),3000,12000)*np.exp(-t*60);return
 def step(f=150):t=T(.09);return np.sin(6.283*f*t)*np.exp(-t*45)
 def boing(f=190):t=T(.5);return np.sin(6.283*(f*t+9*np.sin(t*38)/6.283))*np.exp(-t*7)
 for k in (58,64,67,70):add(fx,.02,pluck(m(k),1.1),.28)
-add(fx,0,thud(70),.6);add(fx,.12,whoosh(.3),.5)
-for k,z in enumerate((84,86,88,86,83)):add(fx,.65+k*.22,np.sin(6.283*m(z)*T(.17))*np.sin(np.pi*T(.17)/.17)**2,.10);add(fx,w('hook','may'),pluck(m(76),.7),.32)
+add(fx,0,thud(70),.6);add(fx,.7,whoosh(.3),.5)
+for k,z in enumerate((84,86,88,86,83)):add(fx,1.15+k*.2,np.sin(6.283*m(z)*T(.17))*np.sin(np.pi*T(.17)/.17)**2,.10);add(fx,w('hook','may'),pluck(m(76),.7),.32)
 g=w('pass','gave');add(fx,S['pass']+.02,popp(480),.4);add(fx,g,whoosh(.5,400,2200),.3);add(fx,w('pass','Arjun'),popp(560),.45);add(fx,w('pass','giving'),whoosh(.5,400,2200),.3);add(fx,w('pass','Leo'),popp(660),.45)
 for k in range(4):add(fx,w('pass','Arjun')+.3+k*.19,step(),.5);add(fx,S['walk']+.05+k*.19,step(170),.6)
-q=w('walk','walked');add(fx,q-.1,scratch(),.7);add(fx,q+.05,boing(),.45);add(fx,q+.42,thud(80),.7)
-add(fx,S['hurt'],popp(400),.45)
-for k,z in enumerate((72,70,68,65)):add(fx,w('hurt','hurt')+k*.15,pluck(m(z),.35),.17)
+q=w('walk','walks');add(fx,q-.1,scratch(),.7);add(fx,q+.05,boing(),.45);add(fx,q+.42,thud(80),.7)
 d=w('closet','closet')+.3
 for k in range(3):add(fx,S['closet']+k*.15,step(),.4)
 add(fx,d,thud(110),1.0)
@@ -38,27 +36,26 @@ for k in range(12):
 add(fx,S['burst'],crash(),.95);add(fx,S['burst'],thud(75),.6)
 for k in range(9):add(fx,S['burst']+.2+k*.07,thud(90+(k*53)%90),.5)
 add(fx,S['burst']+.86,pluck(m(91),.5),.45)
-add(fx,w('test','Researchers'),popp(420),.4);add(fx,w('test','real'),boing(260),.25)
+add(fx,w('test','researchers'),popp(420),.4);add(fx,w('test','real'),boing(260),.25)
 for k,z in enumerate((67,71,74)):add(fx,w('test','bad')-.12+k*.07,pluck(m(z),.5),.25)
 add(fx,w('test','gifts')+.3,boing(120),.4)
-add(fx,w('front','passed'),whoosh(.6,400,2000),.3);add(fx,w('front','right')+.12,thud(85),.6)
+add(fx,S['front'],whoosh(.6,400,2000),.3);add(fx,w('front','right')+.12,thud(85),.6)
 add(fx,w('scale','One'),popp(400),.35);add(fx,w('scale','Five'),popp(620),.35)
 add(fx,w('guess','two'),rise(260,640,.4),.28);add(fx,w('guess','two')+.4,pluck(m(75),.6),.35)
 for k in range(6):add(fx,S['said']+.1+k*.12,step(300),.18)
 add(fx,w('said','one'),pluck(m(72),.8),.35);add(fx,w('said','one')+.1,pluck(m(76),.8),.35);add(fx,w('said','one')+.2,pluck(m(79),1),.4)
-add(fx,S['why'],popp(500),.45)
 for k in range(2):add(fx,w('say','more')+k*.78,boing(230),.28)
 cu=w('yours','givers')+.15;add(fx,cu-.02,snip(),1.2);add(fx,cu+.07,snip(),1.4);add(fx,w('yours','gift'),thud(95),1.0)
 add(fx,S['ring'],popp(380),.35);gr=w('ring',"grandma's");add(fx,gr,thud(62),.8)
 for k in (57,60,63):add(fx,gr+.02,pluck(m(k),.9),.22)
 add(fx,gr+.35,whoosh(.3),.35);add(fx,S['go']+.15,whoosh(.4),.35)
 for k,z in enumerate((72,76,79,84,88,91)):add(fx,w('go','Let')+k*.1,pluck(m(z),1),.18)
-add(fx,w('who','maybe')-.1,scratch(),.5);add(fx,w('who','first')+.1,scratch(),.55)
-f=w('who','first')+.5
+add(fx,w('who','Leo')-.1,scratch(),.5);add(fx,w('who','Arjun')+.1,scratch(),.55)
+f=w('who','Arjun')+.5
 for k in (57,63,66,69):add(fx,f,pluck(m(k),1.3),.3)
 add(fx,f,boing(170),.4);add(fx,f+.36,thud(70),.7)
 add(fx,S['fin']+.05,whoosh(.35),.35);add(fx,S['fin']+.35,popp(480),.4);add(fx,S['keep'],popp(560),.45);add(fx,S['pas2'],popp(700),.45);add(fx,S['pas2']+.55,pluck(m(84),.8),.3)
-S['b']=S['pass'];mute=[(q-.12,S['hurt']),(S['burst']-.05,S['test']),(S['said'],w('said','one')),(cu-.1,cu+.25),(gr,S['go']),(w('who','maybe')-.2,S['fin'])]
+S['b']=S['pass'];mute=[(q-.12,S['hurt']),(S['burst']-.05,S['test']),(S['said'],w('said','one')),(cu-.1,cu+.25),(gr,S['go']),(w('who','Leo')-.2,S['fin'])]
 # bed: plucked, bouncy, minor tension -> major release after "Why"
 b=60/112;t=0;i=0
 A_=[(45,57,60,64),(41,57,60,65),(43,55,59,62),(40,56,59,64)];B_=[(48,60,64,67),(43,59,62,67),(45,60,64,69),(41,60,65,69)]

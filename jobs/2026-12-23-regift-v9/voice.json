@@ -1,0 +1,48 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "hook",
+   "text": "The person you're hiding this from... may not even mind!",
+   "rate": "-20%",
+   "pitch": "-2Hz"
+  },
+  {
+   "id": "walk",
+   "text": "and Maya walks in!",
+   "rate": "-27%",
+   "pitch": "-4Hz"
+  },
+  {
+   "id": "front",
+   "text": "right in front of the giver!",
+   "rate": "-34%",
+   "pitch": "+2Hz"
+  },
+  {
+   "id": "fin",
+   "text": "So this one's for you! Keep it, or pass it on.",
+   "rate": "-35%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "guess",
+   "text": "Regifters expected two point six.",
+   "rate": "+6%",
+   "pitch": "-2Hz"
+  },
+  {
+   "id": "test",
+   "text": "So researchers had real friends regift really bad gifts...",
+   "rate": "-1%",
+   "pitch": "+3Hz"
+  },
+  {
+   "id": "yours",
+   "text": "But to the givers? It's your gift now.",
+   "rate": "-20%",
+   "pitch": "+4Hz"
+  }
+ ]
+}

@@ -29,18 +29,18 @@ const card=(x,y,a,b,f)=>{rr(x-125,y-100,250,200,24,f,10);tx(a,x,y-52,54,'#fff');
 const hand=(x,y,s,wx,wy)=>[(wx-x)/s,(wy-y)/s];
 const SC=[
  // 1 hook: Arjun hides the candle, Maya is right behind him
- [S.hook,t=>{const m=w('hook','may'),z=1+.05*out(P(t,0,.4))+.04*P(t,.5,3),soft=P(t,m,.25),hd=io(P(t,.12,.3)),lk=io(P(t,.35,.35));at(540,900,z,0,()=>{c.translate(-540,-900);party();
+ [S.hook,t=>{const m=w('hook','may'),z=1+.05*out(P(t,0,.4))+.04*P(t,.5,3),soft=P(t,m,.25),hd=io(P(t,.7,.3)),lk=io(P(t,.85,.35));at(540,900,z,0,()=>{c.translate(-540,-900);party();
    const ax=440,gx=mix(ax+5,ax-212,hd),gy=mix(1125,1175,hd)-70*Math.sin(hd*3.14);
    const ma=()=>who('maya',mix(890,850,lk),1360,1.28,{look:[-.95,soft?.1:.75],brow:mix(.9,-.2,soft),mouth:soft>.5?'smile':'flat',lid:mix(.15,0,soft),up:soft*12,lean:-.02-.10*lk*(1-soft*.6),tilt:-.09*lk+soft*.12,L:[-70,-200],R:[mix(120,95,lk),mix(-185,-205,lk)]});ma();
    if(hd>.5)candle(gx,gy,1.25,-.12+.02*Math.sin(t*24));
-   who('sam',ax,1440,1.45,{look:t<.45?[.95,-.1]:t<m?[Math.sin(t*3.4)>0?-.7:.1,-.85]:[.95,-.1],big:t<.45?1.35:t<m?1.05:1.25,brow:t<.45?-1:-.6,up:14,mouth:t<.4?'wavy':'o',mo:t<m?-1.1:0,sweat:1,jump:36*bump(t-m,.3),lean:.03*Math.sin(t*4),
+   who('sam',ax,1440,1.45,{look:t<.95?[.95,-.1]:t<m?[Math.sin(t*3.4)>0?-.7:.1,-.85]:[.95,-.1],big:t<.95?1.35:t<m?1.05:1.25,brow:t<.95?-1:-.6,up:14,mouth:t<.95?'wavy':'o',mo:t<m?-1.1:0,sweat:1,jump:36*bump(t-m,.3),lean:.03*Math.sin(t*4),
      behind:hd>.5,L:hd>.5?hand(ax,1440,1.45,gx-6,gy+6):[-58,-250],R:hd<.5?[62,-250]:[100,-190]});
    if(hd<=.5)candle(gx,gy,1.25,.03*Math.sin(t*30));
-   if(t>.6&&t<m)for(let i=0;i<2;i++){const u=((t*1.1+i*.5)%1);c.save();c.globalAlpha=1-u;tx('♪',ax-185-u*60,850-u*110,74,'#fff',10,'DejaVu Sans');c.restore()}});
+   if(t>1.1&&t<m)for(let i=0;i<2;i++){const u=((t*1.1+i*.5)%1);c.save();c.globalAlpha=1-u;tx('♪',ax-185-u*60,850-u*110,74,'#fff',10,'DejaVu Sans');c.restore()}});
    at(540,300,1+.05*Math.exp(-t*6),-.015,()=>{rr(-490,-130,980,260,30,'#FFD21F',11);tx('HIDING A REGIFT?',0,-58,106,O);tx('THE GIVER MAY NOT MIND.',0,60,96,'#D8283C')})}],
  // 2 the chain, then Maya walks in
- [S.pass,t=>{const g=w('pass','gave'),aj=w('pass','Arjun'),gv=w('pass','giving'),lo=w('pass','Leo'),wk=S.walk-S.pass,wd=S.walk-S.pass+w('walk','walked');
-   const u=io(P(t,g,aj-g+.1)),u2=io(P(t,gv,lo-gv+.15)),lv=P(t,aj+.2,1.15),en=P(t,wk+.05,.7),fr=t-wd-.05,z=1+.10*out(P(t,wd,.25)),sn=io(P(t,S.hurt-S.pass-.62,.28)),cx=sn>0?mix(860,585,sn):u2>0?mix(540,860,u2):mix(330,540,u),cy=1120-110*Math.sin(3.1416*(u2>0?u2:u));
+ [S.pass,t=>{const g=w('pass','gave'),aj=w('pass','Arjun'),gv=w('pass','giving'),lo=w('pass','Leo'),wk=S.walk-S.pass,wd=S.walk-S.pass+w('walk','walks');
+   const u=io(P(t,g,aj-g+.1)),u2=io(P(t,gv,lo-gv+.15)),lv=P(t,w('pass','this'),.95),en=P(t,wk+.05,.7),fr=t-wd-.05,z=1+.10*out(P(t,wd,.25)),sn=io(P(t,S.hurt-S.pass-.62,.28)),cx=sn>0?mix(860,585,sn):u2>0?mix(540,860,u2):mix(330,540,u),cy=1120-110*Math.sin(3.1416*(u2>0?u2:u));
    at(540,900,z,0,()=>{c.translate(-540,-900);room();
    const mx=en>0?mix(-260,205,out(en)):mix(215,-300,io(lv));
    who('maya',mx,1330,1.05,{flip:0,walk:(lv>0&&lv<1)||(en>0&&en<1)?t*2.6:null,look:en>0?[.9,fr>0?.35:0]:u<1?[.9,.3]:[-.8,0],mouth:en>0?(fr>0?'flat':'smile'):'grin',brow:fr>0?.9:0,lid:fr>0?.25:0,R:en==0&&u<.75?hand(215,1330,1.05,cx-62,cy-30):lv>.05&&lv<1?[150+18*Math.sin(t*16),-560]:[120,-190],lean:u>0&&u<1?.05:0});
@@ -66,7 +66,7 @@ const SC=[
    if(up>0){const ty=mix(900,684,up);at(545,ty,1,.03*Math.sin(t*6),()=>{rr(-345,0,690,34,14,'#A5653C',8);book(-222,2,1.0*Math.min(1,up),-.05,'#8C6FD1','A DVD','NOBODY WANTS',1);book(0,2,1.0*Math.min(1,up),0,'#2F7FD6','RETIREE','MAGAZINE');book(222,2,1.0*Math.min(1,up),.05,'#E0564A','DIET','COOKBOOK')})}
    pop(545,390,P(t,rf,.25)*(1-P(t,bd-.35,.15)),()=>pill('REAL FRIENDS',0,0,'#7A5CFF','#fff',110));src(P(t,.2,.3))}],
  // 6 regifted right in front of the giver
- [S.front,t=>{const r1=w('front','passed'),fr=w('front','right'),u=io(P(t,r1-.25,1.0));room();const z=1+.07*io(P(t,fr,.6)),gx=mix(330,745,u),gy=1130-80*Math.sin(u*3.14);at(540,900,z,0,()=>{c.translate(-540,-900);
+ [S.front,t=>{const r1=.12,fr=w('front','right'),u=io(P(t,0,.75));room();const z=1+.07*io(P(t,fr,.6)),gx=mix(330,745,u),gy=1130-80*Math.sin(u*3.14);at(540,900,z,0,()=>{c.translate(-540,-900);
    who('maya',540,1245,1.08,{look:[mix(-.9,.9,u),mix(.75,t>fr+.5?0:.75,P(t,fr+.4,.2))],big:1.12,mouth:'flat',up:14*P(t,fr,.2),tilt:mix(-.07,.07,u),lean:mix(-.03,.03,u)});
    who('sam',205,1345,1.1,{look:t>fr?[.7,-.4]:[.95,.3],brow:-.8,mouth:'wavy',sweat:1,lean:.09*bump(t-r1+.25,1.0),L:[-115,-190],R:u<.62?hand(205,1345,1.1,gx-78,gy-60):[120,-200]});
    who('zoe',870,1345,1.1,{look:[t>fr?-.6:-.95,t>fr?-.4:.3],mouth:u>.8?'wavy':'smile',brow:u>.8?-.5:0,lean:-.07*bump(t-r1-.1,.9),L:u>.38?hand(870,1345,1.1,gx-60,gy-20):[-110,-190],R:u>.8?hand(870,1345,1.1,gx+80,gy-60):[115,-190]});
@@ -110,7 +110,7 @@ const SC=[
    candle(x,y,mix(1.15,1.4,u),.05*Math.sin(t*4)*u,{glow:op>.6});
    who('sam',250,1440,1.25,{look:[.85,mix(-.05,-1,u)],mouth:u>.1?'smile':'o',up:10*op,brow:u>.3?-.7:0,lean:-.04*u,R:u>.1?[mix(150,50,P(t,l+.2,.3)),mix(-250,-300,P(t,l+.2,.3))]:[150,-250],L:[-110,-190]})}],
  // 11 the tag twist
- [S.who,t=>{const m=w('who','maybe'),f=w('who','first');c.fillStyle='#2B2358';c.fillRect(0,0,W,H);rays(540,760,'#4B3FA8',.7);
+ [S.who,t=>{const m=w('who','Leo'),f=w('who','Arjun');c.fillStyle='#2B2358';c.fillRect(0,0,W,H);rays(540,760,'#4B3FA8',.7);
   const L=[['ARJUN','MAYA'],['MAYA','LEO'],['LEO','ARJUN']],p1=io(P(t,m-.1,.35)),p2=io(P(t,f+.1,.35)),hit=t-f-.42;
   const z=1+.08*out(P(t,f+.3,.25)),stp=t>f+.28?2:t>m+.08?1:0;cu([330,500],[250,900],[500,1130],7,'#fff');at(540,480,z,0,()=>{for(let i=2;i>=0;i--){const p=i==0?p1:i==1?p2:0;if(p>=1)continue;if(i==2&&p1<=0)continue;at(-20-p*700,-p*260,1,-p*1.1,()=>tag(0,0,2.25,-.03,L[i][0],L[i][1],{f:['#FFF6DE','#D7F5EA','#FFE0E6'][i],hot:i==2?'#6A3DFF':'#D8283C'}))}});
   pop(540,205,back(P(t,[0,m+.08,f+.28][stp],.22)),()=>pill(['THE TAG','BEFORE THAT','AND BEFORE THAT...'][stp],0,0,'#FFD21F',O,82));
@@ -122,7 +122,7 @@ const SC=[
   candle(mix(540,735,st),mix(1215,1140,st)+Math.sin(t*6)*4,mix(1.25,1.05,st)*(1+.12*back(P(t,.1,.35))),.04*st);if(st>.55)el(mix(540,735,st)+62,1112,25,25,'#7A4B30',0);if(st>0)el(mix(540,735,st)-62,1112,25,25,'#B07A52',0);
   pop(530,232,P(t,.2,.3),()=>tag(-30,0,1.35,.04*Math.sin(t*3)-.02,'YOU','US'));
   pop(268,452,P(t,k,.28),()=>{rr(-215,-88,430,176,26,'#7A5CFF',10);tx('KEEP IT',0,-28,82,'#fff');tx('like + follow',0,48,46,'#FFE58A',0,'Inter Display ExtraBold')});
-  pop(800,452,P(t,p,.28),()=>{rr(-215,-88,430,176,26,'#E0263F',10);tx('PASS IT ON',0,-28,82,'#fff');tx('share',0,48,46,'#FFE58A',0,'Inter Display ExtraBold')})}],
+  pop(800,452,P(t,p,.28),()=>{rr(-215,-88,430,176,26,'#E0263F',10);tx('PASS IT ON',0,-28,82,'#fff');tx('send to a friend',0,48,42,'#FFE58A',0,'Inter Display ExtraBold')})}],
 ];
 // captions: groups of <=4 words, active word yellow
 const G=[];{const sent=[];let g=[];WORDS.forEach((x,i)=>{g.push(i);const e=/[.?,!:]$/.test(x.w),last=!WORDS[i+1]||WORDS[i+1].id!=x.id;if(last||(e&&g.length>1)){sent.push(g);g=[]}});

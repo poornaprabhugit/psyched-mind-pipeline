@@ -1,5 +1,5 @@
 import json,subprocess,sys
-S=json.load(open('/tmp/i.json'))['S'];K=[k for k in ('hook','pass','walk','hurt','closet','burst','test','front','scale','guess','said','why','say','yours','ring','go','who','fin','END')]
+S=json.load(open('/tmp/i.json'))['S'];K=[k for k in ('hook','pass','walk','closet','burst','test','front','scale','guess','said','say','yours','ring','go','who','fin','END')]
 t=[]
 for a,b in zip(K,K[1:]):d=S[b]-S[a];t+=[S[a]+d*.3,S[a]+d*.8]
 t=[0]+[round(x,2) for x in t];subprocess.run(['python3','render.py','still',','.join(map(str,t))],stdout=subprocess.DEVNULL)

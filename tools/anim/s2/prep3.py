@@ -1,12 +1,14 @@
 """prep3.py [fake] – join the separately recorded lines with timed pauses -> /tmp/voice.wav, words.js"""
 import json,subprocess,sys,numpy as np
 D='/home/claude/psyched-mind-pipeline/';J='2026-12-23-regift-v6';J4='2026-12-23-regift-v7';R=48000;fake=len(sys.argv)>1
-GAP=dict(hook=.22,**{'pass':.05},walk=.72,hurt=.12,closet=1.4,test=.12,front=.2,scale=.12,guess=.08,said=.4,why=.1,say=.15,yours=.45,ring=.25,go=.42,who=.3,fin=.0)
+GAP=dict(hook=.15,**{'pass':.0},walk=.62,closet=1.3,test=.0,front=.3,scale=.1,guess=.12,said=.4,say=.12,yours=.3,ring=.2,go=.35,who=.55,fin=.0)
 import re;n=lambda s:re.sub('[^a-z0-9]','',s.lower())
 t=.0;out=[];lines={};A=[]
-new={i['id']:i for i in json.load(open(D+f'jobs/{J4}/voice.json'))['items']}
-for it in json.load(open(D+f'jobs/{J}/voice.json'))['items']:
-    src=J4 if it['id'] in new else J;it=new.get(it['id'],it)
+ORDER='hook pass walk closet test front scale guess said say yours ring go who fin'.split();SRC={}
+for jn in ('2026-12-23-regift-v6','2026-12-23-regift-v7','2026-12-23-regift-v8','2026-12-23-regift-v9'):
+    for q in json.load(open(D+f'jobs/{jn}/voice.json'))['items']:SRC[q['id']]=(jn,q)
+for oid in ORDER:
+    src,it=SRC[oid]
     i=it['id'];txt=it['text'].split()
     if fake:
         x=.05;W=[]
@@ -36,7 +38,7 @@ for it in json.load(open(D+f'jobs/{J}/voice.json'))['items']:
     A.append((t,a));last=out[-1]['end']
     if i=='closet':lines['burst']=round(last+.12,3)
     t=last+.1+GAP[i]
-lines['hook']=0;lines['END']=round(last+1.0,3)
+lines['hook']=0;lines['hurt']=lines['closet'];lines['why']=lines['say'];lines['END']=round(last+1.0,3)
 o=np.zeros(int((lines['END']+.2)*R),np.float32)
 for s,a in A:q=int(s*R);a=a[:len(o)-q];o[q:q+len(a)]+=a
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(R),'-ac','1','-i','-','/tmp/voice.wav'],input=np.clip(o,-1,1).tobytes(),check=True)
