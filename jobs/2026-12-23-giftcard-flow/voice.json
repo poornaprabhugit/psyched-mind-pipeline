@@ -1,0 +1,119 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "A",
+   "text": "Would you spend a gift card... on toothpaste? It feels wrong! Even though, it's just money.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "hook",
+     "Would you spend a gift card... on toothpaste?"
+    ],
+    [
+     "wrong",
+     "It feels wrong! Even though, it's just money."
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "text": "So, researchers opened a tiny store. Half the students got five extra dollars, in cash. The other half? A five-dollar gift card!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "store",
+     "So, researchers opened a tiny store."
+    ],
+    [
+     "cash",
+     "Half the students got five extra dollars, in cash."
+    ],
+    [
+     "card",
+     "The other half? A five-dollar gift card!"
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "text": "Same toothpaste. Same candy. With cash, about half the money went to treats. With a gift card? About three quarters!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "same",
+     "Same toothpaste. Same candy."
+    ],
+    [
+     "c47",
+     "With cash, about half the money went to treats."
+    ],
+    [
+     "c76",
+     "With a gift card? About three quarters!"
+    ]
+   ]
+  },
+  {
+   "id": "D",
+   "text": "That was only thirty-eight students. But at a real campus store, the same shoppers did it too: twenty-one percent on fun stuff, with a credit card... fifty-two, with a gift card!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "small",
+     "That was only thirty-eight students."
+    ],
+    [
+     "real",
+     "But at a real campus store, the same shoppers did it too:"
+    ],
+    [
+     "p21",
+     "twenty-one percent on fun stuff, with a credit card..."
+    ],
+    [
+     "p52",
+     "fifty-two, with a gift card!"
+    ]
+   ]
+  },
+  {
+   "id": "E",
+   "text": "One reason: a gift card feels like it has a job. And that job... is fun!",
+   "rate": "-9%",
+   "lines": [
+    [
+     "job",
+     "One reason: a gift card feels like it has a job."
+    ],
+    [
+     "fun",
+     "And that job... is fun!"
+    ]
+   ]
+  },
+  {
+   "id": "F",
+   "text": "So now, Arjun has great snacks... and terrible breath.",
+   "rate": "-12%",
+   "lines": [
+    [
+     "breath",
+     "So now, Arjun has great snacks... and terrible breath."
+    ]
+   ]
+  },
+  {
+   "id": "G",
+   "text": "Follow us! It's free. You won't even need the gift card.",
+   "rate": "-10%",
+   "lines": [
+    [
+     "fin",
+     "Follow us! It's free. You won't even need the gift card."
+    ]
+   ]
+  }
+ ]
+}
