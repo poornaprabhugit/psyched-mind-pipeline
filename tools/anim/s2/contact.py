@@ -1,7 +1,8 @@
 import json,subprocess,sys
-S=json.load(open('/tmp/i.json'))['S'];K=[k for k in ('hook','pass','walk','closet','burst','test','front','scale','guess','said','say','yours','ring','go','who','fin','END')]
+S=json.load(open('/tmp/i.json'))['S'];K=sorted((k for k in S if S[k]<S['END']),key=S.get)+['END']
 t=[]
 for a,b in zip(K,K[1:]):d=S[b]-S[a];t+=[S[a]+d*.3,S[a]+d*.8]
 t=[0]+[round(x,2) for x in t];subprocess.run(['python3','render.py','still',','.join(map(str,t))],stdout=subprocess.DEVNULL)
 fs=[f'/tmp/st_{x:05.2f}.jpg' for x in t]
+print(t)
 for i in (0,1):subprocess.run('cat '+' '.join(fs[i*18:i*18+19])+f' | ffmpeg -v error -y -f image2pipe -c:v mjpeg -i - -vf scale=300:-1,tile=7x3 -frames:v 1 /tmp/sheet{i}.jpg',shell=True)

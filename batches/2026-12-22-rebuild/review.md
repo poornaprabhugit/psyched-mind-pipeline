@@ -8,3 +8,6 @@
 - 23 Dec evening: v6 (50 s) after a third outside review: setup, scale and ending tightened, twist now spoken ('Plot twist: Leo gave it to Maya, and Arjun gave it to Leo'), 'share' -> 'send to a friend'. Not taken: 'tag error' (intended twist), '33 friends regifted' (11 did), 'social suicide' wording. Lines: jobs/2026-12-23-regift-v6..v9 (latest wins).
 - 23 Dec 19:40: v7 (52 s). Twist simplified ('It was Arjun's candle, all along!'), slower candle grab, voice recorded as 7 connected passages with speech punctuation (jobs/2026-12-23-regift-flow) + pitch movement widened x1.25 with PSOLA (tools/anim/s2/prep4.py): 4.55 -> 5.38 semitones SD. Passages alone did not change the SD. Use prep4.py for the next Shorts.
 - 23 Dec 19:35: v8 (51.5 s) after a fourth outside review: number cards centred on their pins (pins were already right), 'THE GIVER' label in the opening, no cropped waving arm, closet .3 s shorter. No further review rounds planned.
+
+## T05 gift card – 23 Dec
+Independent review: one-second test PASS, verdict FIX (1 High, 5 Medium, 7 Low; no wrong numbers). All 13 fixed in one round, checked by the maker only. preflight PASS (54.0 s). Build: `PAGE=giftcard.html`, `prep4.py 1.25 2026-12-23-giftcard-flow`, `sound4.py … giftcard.events.py`, `grid.sh page times out.jpg`.

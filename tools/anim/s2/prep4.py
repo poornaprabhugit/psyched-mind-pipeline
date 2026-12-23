@@ -1,10 +1,12 @@
 """prep4.py [expand=1.3] – connected voice passages -> wider pitch movement (PSOLA) -> per-line slices with timed pauses -> /tmp/voice.wav, words.js"""
 import json,subprocess,sys,re,numpy as np,parselmouth
 from parselmouth.praat import call
-D='/home/claude/psyched-mind-pipeline/';J='2026-12-23-regift-flow';R=48000;K=float(sys.argv[1]) if len(sys.argv)>1 else 1.3
+D='/home/claude/psyched-mind-pipeline/';J=sys.argv[2] if len(sys.argv)>2 else '2026-12-23-regift-flow';R=48000;K=float(sys.argv[1]) if len(sys.argv)>1 else 1.3
 # silence after each line (s); None = keep the narrator's own pause
 GAP=dict(hook=.3,**{'pass':None},walk=.85,closet=1.12,test=None,front=.4,scale=None,guess=None,said=.5,say=None,yours=.45,ring=None,go=.6,who=.45,fin=0)
 SLOW=dict(front=1.35,hook=1.06,scale=1.06,yours=1.06)
+import os
+if os.path.exists(D+f'jobs/{J}/timing.json'):_c=json.load(open(D+f'jobs/{J}/timing.json'));GAP=_c['gap'];SLOW=_c['slow']
 n=lambda s:re.sub('[^a-z0-9]','',s.lower())
 def sd(s):
     f=s.to_pitch(.01,70,400).selected_array['frequency'];f=f[f>0];q=12*np.log2(f/np.median(f));q=q[abs(q)<14];return q.std()
@@ -41,10 +43,11 @@ for it in json.load(open(D+f'jobs/{J}/voice.json'))['items']:
         W=W2
         lines[i]=round(t,3)
         for w,s,e in W:out.append(dict(w=w,id=i,start=round(t+s-s0,3),end=round(t+e-s0,3)))
-        A.append((t,b));last=out[-1]['end'];g=GAP[i]
+        A.append((t,b));last=out[-1]['end'];g=GAP.get(i)
         if i=='closet':lines['burst']=round(last+.12,3)
         t=last+(max(.15,min(.5,own)) if g is None else g)
-lines.update(hook=0,hurt=lines['closet'],why=lines['say'],END=round(last+.8,3))
+lines.update(hook=0,END=round(last+.8,3))
+if 'closet' in lines:lines.update(hurt=lines['closet'],why=lines['say'])
 o=np.zeros(int((lines['END']+.3)*R),np.float32)
 for s,b in A:q=int(s*R);b=b[:len(o)-q];o[q:q+len(b)]+=b
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(R),'-ac','1','-i','-','/tmp/voice.wav'],input=np.clip(o,-1,1).tobytes(),check=True)

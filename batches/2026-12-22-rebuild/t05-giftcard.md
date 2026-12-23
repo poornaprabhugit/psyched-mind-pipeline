@@ -1,4 +1,4 @@
-# T05 rebuild – Fri 25 Dec 16:00 – gift cards (DRAFT, waits for the user's OK)
+# T05 rebuild – Fri 25 Dec 16:00 – gift cards (script APPROVED by the user 23 Dec 20:22; video built 23 Dec)
 **Title:** Psychology of People Who Save Gift Cards for Treats 🛍️
 **On-screen hook:** GIFT CARD… FOR TOOTHPASTE?
 **Voice:** Andrew, connected passages (prep4.py). Cast: Arjun, Maya, Leo (cashier).
