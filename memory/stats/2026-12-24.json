@@ -1,0 +1,1853 @@
+{
+ "collected_at": "2026-12-24T14:01:52.811487+00:00",
+ "note": "Analytics data lags 1-3 days",
+ "channel": {
+  "title": "ThePsychedMindHQ",
+  "statistics": {
+   "viewCount": "17176",
+   "subscriberCount": "16",
+   "hiddenSubscriberCount": false,
+   "videoCount": "89"
+  }
+ },
+ "videos": [
+  {
+   "id": "w76ox3lmlhc",
+   "title": "Which Gift Is Heavier? Pick Before the Reveal \ud83c\udf81",
+   "published": "2026-12-24T12:22:48Z",
+   "privacy": "private",
+   "publish_at": "2026-12-25T15:00:00Z",
+   "duration": "PT23S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "BjXhFnCyAGs",
+   "title": "Why Your Memory Invents Details (Try the Word Test)",
+   "published": "2026-12-24T11:00:44Z",
+   "privacy": "private",
+   "publish_at": "2026-12-26T11:00:00Z",
+   "duration": "PT6M9S",
+   "statistics": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "NRC6vP01fQs",
+   "title": "One of These Words Was Never There \ud83e\udde0",
+   "published": "2026-12-24T10:59:02Z",
+   "privacy": "private",
+   "publish_at": "2026-12-26T15:00:00Z",
+   "duration": "PT26S",
+   "statistics": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "MwhKArLFsn0",
+   "title": "Which Gift Is Heavier? Pick Before the Reveal \ud83c\udf81",
+   "published": "2026-12-24T10:57:44Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT23S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "D6zJn8QIZJ0",
+   "title": "Say the Color, Not the Word \ud83c\udfa8",
+   "published": "2026-12-24T10:56:03Z",
+   "privacy": "private",
+   "publish_at": "2026-12-24T15:00:00Z",
+   "duration": "PT28S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "MrX3RU1TvC8",
+   "title": "Psychology of People Who Leave It to Future Me \ud83e\ude9e",
+   "published": "2026-12-24T09:06:37Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT53S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "YVdZgGN7f6Q",
+   "title": "Psychology of People Who Say \"I Don't\" \u270b",
+   "published": "2026-12-24T09:04:09Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT55S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "OfSGAdeEAiU",
+   "title": "Psychology of People Who Save Gift Cards for Treats \ud83d\udecd\ufe0f",
+   "published": "2026-12-24T08:39:06Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT55S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "FOxMxD21e4g",
+   "title": "Psychology of People Who Regift \ud83c\udf81",
+   "published": "2026-12-24T08:34:10Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT52S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "D3N9cmPXvN4",
+   "title": "Why givers pick the bouquet that blooms today \ud83d\udc90",
+   "published": "2026-12-23T15:00:27Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "24",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "qz-rbYNAzIU",
+   "title": "Gift card for their favorite store? What people want \ud83d\udcb3",
+   "published": "2026-12-22T15:00:22Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "6",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "xcv6V464RUI",
+   "title": "Why you give two friends different gifts \ud83c\udf81",
+   "published": "2026-12-22T11:20:01Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT23S",
+   "statistics": {
+    "viewCount": "164",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   }
+  },
+  {
+   "id": "7XNJK5Ykdvc",
+   "title": "Why the Gift You Love Giving Isn't the One They Love Getting",
+   "published": "2026-12-22T10:49:30Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT5M10S",
+   "statistics": {
+    "viewCount": "56",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   }
+  },
+  {
+   "id": "mMQHx50PP5Y",
+   "title": "Why Some New Year's Resolutions Last (and the Kind That Does)",
+   "published": "2026-12-22T10:41:53Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT5M23S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "LCumJMnmRok",
+   "title": "Why future you feels like a stranger \ud83e\ude9e",
+   "published": "2026-12-22T10:41:36Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT25S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "MvyBrsvy5I0",
+   "title": "\"I don't\" vs \"I can't\": the words behind a goal \ud83d\udde3\ufe0f",
+   "published": "2026-12-22T10:41:34Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT25S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "Q6j3-TnCYko",
+   "title": "Why gift cards get spent on treats \ud83d\udecd\ufe0f",
+   "published": "2026-12-22T10:41:31Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "RLJzIdhzRIo",
+   "title": "Would they mind if you regifted? What a study found \ud83c\udf81",
+   "published": "2026-12-22T10:41:27Z",
+   "privacy": "private",
+   "publish_at": null,
+   "duration": "PT25S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "yhoPO3oXV0c",
+   "title": "Watch these lips \u2013 what do you hear? \ud83d\udc44",
+   "published": "2026-12-20T15:00:09Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT27S",
+   "statistics": {
+    "viewCount": "1005",
+    "likeCount": "5",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "m29K4zJBZN0",
+   "title": "Why your voice sounds weird on a recording \ud83c\udf99\ufe0f",
+   "published": "2026-12-19T15:00:31Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "643",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "t7xr_mGQwO8",
+   "title": "Write a word 30 times \u2013 it can start to look wrong \u270d\ufe0f",
+   "published": "2026-12-18T15:00:29Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "438",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "C4O78fXbFtM",
+   "title": "Why Songs Get Stuck in Your Head (and Words Sound Weird)",
+   "published": "2026-12-18T11:00:01Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT5M48S",
+   "statistics": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "gWvCXGWcLTQ",
+   "title": "Tablet vs paper book before bed: what changed? \ud83d\udcd6",
+   "published": "2026-12-17T15:00:13Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "24",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "kGEb0l4nGLw",
+   "title": "Replaying the day in bed? What a study found \ud83c\udf19",
+   "published": "2026-12-16T15:00:07Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "9",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "_RlAxB8NL3I",
+   "title": "What one night with the light on does while you sleep \ud83d\udca1",
+   "published": "2026-12-15T15:00:06Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "9",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "gFWbJg7HSdc",
+   "title": "Can you see light with your eyes closed? \ud83d\udc41\ufe0f",
+   "published": "2026-12-14T15:00:32Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT19S",
+   "statistics": {
+    "viewCount": "202",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "5JvUkIi7p0o",
+   "title": "Why Sleeping With the TV On Feels Like Company",
+   "published": "2026-12-14T11:00:22Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT4M54S",
+   "statistics": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "5X7N03P5aYw",
+   "title": "Would a gray phone screen make you use it less? \u26ab",
+   "published": "2026-12-13T15:00:35Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "193",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "KLBZZRDbmjc",
+   "title": "Would you rather get a kiss now or in 3 days? \ud83d\udc8b",
+   "published": "2026-12-13T11:00:15Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "53",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "EqTxQjqgYcE",
+   "title": "Psychology of People Who Stay Up Late (Even When Tired)",
+   "published": "2026-12-12T17:00:22Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT5M17S",
+   "statistics": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "BX0tJ1rZnoU",
+   "title": "Why does talking about yourself feel so good? \ud83d\udde3\ufe0f",
+   "published": "2026-12-12T15:00:16Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "24",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "ndq0Qs673fo",
+   "title": "Why do you take less food with tongs than a spoon? \ud83e\udd57",
+   "published": "2026-12-12T11:00:28Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "138",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "ZrYt_F1YwDA",
+   "title": "Would checking email less make you less stressed? \ud83d\udce7",
+   "published": "2026-12-11T15:00:16Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT23S",
+   "statistics": {
+    "viewCount": "14",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "dLDKLGPXusk",
+   "title": "Why do you want to buy more when you're hungry? \ud83d\udecd\ufe0f",
+   "published": "2026-12-11T11:00:13Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "14",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "e0FdkCaqK6A",
+   "title": "Psychology of People Who Always Wait Until the Last Minute",
+   "published": "2026-12-10T17:00:08Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT4M58S",
+   "statistics": {
+    "viewCount": "25",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "1uU2Np1L9gg",
+   "title": "Does a phone on the table make your dinner less fun? \ud83c\udf7d\ufe0f",
+   "published": "2026-12-10T15:00:25Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT18S",
+   "statistics": {
+    "viewCount": "169",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "cpbiZVRolyc",
+   "title": "Can a prize make your kid like drawing less? \ud83c\udfa8",
+   "published": "2026-12-10T11:00:35Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "IeWpyvOMLHo",
+   "title": "What happens when you quit Facebook for 4 weeks? \ud83d\udcf5",
+   "published": "2026-12-09T15:00:34Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT19S",
+   "statistics": {
+    "viewCount": "99",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "A4W81qQEjyk",
+   "title": "Why do you grab cake when your mind is busy? \ud83c\udf70",
+   "published": "2026-12-09T11:00:38Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "57",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "kfuqj4kLIkE",
+   "title": "Does a Dopamine Detox Actually Work? (3 Studies)",
+   "published": "2026-12-08T17:00:20Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT4M53S",
+   "statistics": {
+    "viewCount": "8",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "vGLXm48b9iw",
+   "title": "Why do you enjoy chocolate more after a break? \ud83c\udf6b",
+   "published": "2026-12-08T15:00:04Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "75",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "HRTEGWWDQ14",
+   "title": "Why do you eat more when there's more variety? \ud83e\udd6a",
+   "published": "2026-12-08T11:00:15Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "222",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "13Ru0DIF5jY",
+   "title": "Can getting paid to work out make you keep going? \ud83c\udfcb\ufe0f",
+   "published": "2026-12-07T15:00:16Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT17S",
+   "statistics": {
+    "viewCount": "679",
+    "likeCount": "3",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "aieURViKykw",
+   "title": "How many times do you really check your phone? \ud83d\udcf1",
+   "published": "2026-12-07T11:00:18Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "898",
+    "likeCount": "5",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   }
+  },
+  {
+   "id": "Y_cr0oPihaQ",
+   "title": "What happens if you let a coin flip decide? \ud83e\ude99",
+   "published": "2026-12-06T15:00:29Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "295",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "JBORinJ_cL0",
+   "title": "Why chasing the best option can feel worse \ud83d\udd0d",
+   "published": "2026-12-06T11:00:23Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT18S",
+   "statistics": {
+    "viewCount": "59",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "dXNECsz5S50",
+   "title": "Why You Can't Stop Scrolling (Dopamine vs Habit)",
+   "published": "2026-12-05T17:00:12Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT5M15S",
+   "statistics": {
+    "viewCount": "15",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   }
+  },
+  {
+   "id": "dsDrRMKAfkY",
+   "title": "Why you change your order when friends go first \ud83c\udf7d\ufe0f",
+   "published": "2026-12-05T15:00:13Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT18S",
+   "statistics": {
+    "viewCount": "672",
+    "likeCount": "8",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "s7lS7zTNwa0",
+   "title": "Is it weird to send a thank-you note? \u2709\ufe0f",
+   "published": "2026-12-05T11:00:11Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "572",
+    "likeCount": "4",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "sOABxY6_arY",
+   "title": "Why a cheaper gift can seem more generous \ud83c\udf81",
+   "published": "2026-12-04T15:00:38Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT21S",
+   "statistics": {
+    "viewCount": "874",
+    "likeCount": "5",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  }
+ ],
+ "per_video": [
+  {
+   "video": "yhoPO3oXV0c",
+   "views": 1005,
+   "engagedViews": 702,
+   "estimatedMinutesWatched": 177,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 51.93,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 2
+  },
+  {
+   "video": "aieURViKykw",
+   "views": 898,
+   "engagedViews": 243,
+   "estimatedMinutesWatched": 55,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 43.75,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "sOABxY6_arY",
+   "views": 874,
+   "engagedViews": 362,
+   "estimatedMinutesWatched": 86,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 58.84,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "13Ru0DIF5jY",
+   "views": 679,
+   "engagedViews": 143,
+   "estimatedMinutesWatched": 47,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 81.05,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
+   "video": "dsDrRMKAfkY",
+   "views": 672,
+   "engagedViews": 203,
+   "estimatedMinutesWatched": 58,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 73.4,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "m29K4zJBZN0",
+   "views": 643,
+   "engagedViews": 124,
+   "estimatedMinutesWatched": 37,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 60.370000000000005,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "s7lS7zTNwa0",
+   "views": 572,
+   "engagedViews": 133,
+   "estimatedMinutesWatched": 41,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 62.74999999999999,
+   "likes": 4,
+   "comments": 0,
+   "shares": 2,
+   "subscribersGained": 0
+  },
+  {
+   "video": "t7xr_mGQwO8",
+   "views": 438,
+   "engagedViews": 190,
+   "estimatedMinutesWatched": 47,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 55.7,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "Y_cr0oPihaQ",
+   "views": 295,
+   "engagedViews": 40,
+   "estimatedMinutesWatched": 19,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 103.38000000000001,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "HRTEGWWDQ14",
+   "views": 222,
+   "engagedViews": 37,
+   "estimatedMinutesWatched": 325,
+   "averageViewDuration": 267,
+   "averageViewPercentage": 1213.87,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "gFWbJg7HSdc",
+   "views": 201,
+   "engagedViews": 67,
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 59.45,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "5X7N03P5aYw",
+   "views": 193,
+   "engagedViews": 35,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 43.69,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "1uU2Np1L9gg",
+   "views": 169,
+   "engagedViews": 39,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 59.28,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "ndq0Qs673fo",
+   "views": 138,
+   "engagedViews": 36,
+   "estimatedMinutesWatched": 12,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 74.96,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "IeWpyvOMLHo",
+   "views": 99,
+   "engagedViews": 27,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 115.79000000000002,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "vGLXm48b9iw",
+   "views": 75,
+   "engagedViews": 13,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 79.04,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "JBORinJ_cL0",
+   "views": 59,
+   "engagedViews": 13,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 96.77,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "A4W81qQEjyk",
+   "views": 57,
+   "engagedViews": 16,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 67.01,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "KLBZZRDbmjc",
+   "views": 53,
+   "engagedViews": 13,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 39.29,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
+   "video": "BX0tJ1rZnoU",
+   "views": 24,
+   "engagedViews": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 31.05,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "gWvCXGWcLTQ",
+   "views": 24,
+   "engagedViews": 3,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 102.01,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "e0FdkCaqK6A",
+   "views": 20,
+   "engagedViews": 9,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 54,
+   "averageViewPercentage": 18.29,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "dXNECsz5S50",
+   "views": 15,
+   "engagedViews": 8,
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 107,
+   "averageViewPercentage": 34.11,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "ZrYt_F1YwDA",
+   "views": 14,
+   "engagedViews": 2,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 94.78,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "dLDKLGPXusk",
+   "views": 14,
+   "engagedViews": 4,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 161.85,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "_RlAxB8NL3I",
+   "views": 9,
+   "engagedViews": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "kGEb0l4nGLw",
+   "views": 9,
+   "engagedViews": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 30,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "kfuqj4kLIkE",
+   "views": 8,
+   "engagedViews": 6,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 17.5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "C4O78fXbFtM",
+   "views": 3,
+   "engagedViews": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 1,
+   "averageViewPercentage": 0.32,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "EqTxQjqgYcE",
+   "views": 3,
+   "engagedViews": 3,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 58,
+   "averageViewPercentage": 18.51,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "5JvUkIi7p0o",
+   "views": 2,
+   "engagedViews": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 1.87,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  }
+ ],
+ "daily": [
+  {
+   "day": "2026-11-10",
+   "views": 33,
+   "subscribersGained": 3,
+   "estimatedMinutesWatched": 4
+  },
+  {
+   "day": "2026-11-11",
+   "views": 66,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 4
+  },
+  {
+   "day": "2026-11-12",
+   "views": 22,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 1
+  },
+  {
+   "day": "2026-11-13",
+   "views": 60,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 2
+  },
+  {
+   "day": "2026-11-14",
+   "views": 837,
+   "subscribersGained": 3,
+   "estimatedMinutesWatched": 52
+  },
+  {
+   "day": "2026-11-15",
+   "views": 46,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 8
+  },
+  {
+   "day": "2026-11-16",
+   "views": 45,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "day": "2026-11-17",
+   "views": 334,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 44
+  },
+  {
+   "day": "2026-11-18",
+   "views": 206,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 15
+  },
+  {
+   "day": "2026-11-19",
+   "views": 913,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 94
+  },
+  {
+   "day": "2026-11-20",
+   "views": 685,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 64
+  },
+  {
+   "day": "2026-11-21",
+   "views": 352,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 30
+  },
+  {
+   "day": "2026-11-22",
+   "views": 236,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 23
+  },
+  {
+   "day": "2026-11-23",
+   "views": 873,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 65
+  },
+  {
+   "day": "2026-11-24",
+   "views": 109,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 8
+  },
+  {
+   "day": "2026-11-25",
+   "views": 236,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 24
+  },
+  {
+   "day": "2026-11-26",
+   "views": 1532,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 204
+  },
+  {
+   "day": "2026-11-27",
+   "views": 357,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 33
+  },
+  {
+   "day": "2026-11-28",
+   "views": 1501,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 199
+  },
+  {
+   "day": "2026-11-29",
+   "views": 248,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 21
+  },
+  {
+   "day": "2026-11-30",
+   "views": 127,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 40
+  },
+  {
+   "day": "2026-12-01",
+   "views": 199,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 20
+  },
+  {
+   "day": "2026-12-02",
+   "views": 160,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 10
+  },
+  {
+   "day": "2026-12-03",
+   "views": 54,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 5
+  },
+  {
+   "day": "2026-12-04",
+   "views": 820,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 78
+  },
+  {
+   "day": "2026-12-05",
+   "views": 1393,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 129
+  },
+  {
+   "day": "2026-12-06",
+   "views": 410,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 32
+  },
+  {
+   "day": "2026-12-07",
+   "views": 1582,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 113
+  },
+  {
+   "day": "2026-12-08",
+   "views": 296,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 334
+  },
+  {
+   "day": "2026-12-09",
+   "views": 176,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 15
+  },
+  {
+   "day": "2026-12-10",
+   "views": 185,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 14
+  },
+  {
+   "day": "2026-12-11",
+   "views": 42,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 4
+  },
+  {
+   "day": "2026-12-12",
+   "views": 172,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 15
+  },
+  {
+   "day": "2026-12-13",
+   "views": 231,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 15
+  },
+  {
+   "day": "2026-12-14",
+   "views": 207,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 16
+  },
+  {
+   "day": "2026-12-15",
+   "views": 28,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 1
+  },
+  {
+   "day": "2026-12-16",
+   "views": 15,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 1
+  },
+  {
+   "day": "2026-12-17",
+   "views": 25,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 2
+  },
+  {
+   "day": "2026-12-18",
+   "views": 96,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 8
+  },
+  {
+   "day": "2026-12-19",
+   "views": 821,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 59
+  },
+  {
+   "day": "2026-12-20",
+   "views": 1188,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 199
+  },
+  {
+   "day": "2026-12-21",
+   "views": 16,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 2
+  }
+ ],
+ "traffic_sources": [
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 15769,
+   "averageViewDuration": 15
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 722,
+   "averageViewDuration": 14
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 137,
+   "averageViewDuration": 62
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 133,
+   "averageViewDuration": 12
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 68,
+   "averageViewDuration": 115
+  },
+  {
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 43,
+   "averageViewDuration": 51
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 33,
+   "averageViewDuration": 25
+  },
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 21,
+   "averageViewDuration": 40
+  },
+  {
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 5,
+   "averageViewDuration": 42
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 2,
+   "averageViewDuration": 36
+  }
+ ],
+ "countries": [
+  {
+   "country": "NL",
+   "views": 3280
+  },
+  {
+   "country": "SE",
+   "views": 594
+  },
+  {
+   "country": "US",
+   "views": 588
+  },
+  {
+   "country": "GB",
+   "views": 517
+  },
+  {
+   "country": "IN",
+   "views": 506
+  },
+  {
+   "country": "BE",
+   "views": 361
+  },
+  {
+   "country": "NO",
+   "views": 287
+  },
+  {
+   "country": "DK",
+   "views": 206
+  },
+  {
+   "country": "DE",
+   "views": 149
+  },
+  {
+   "country": "FI",
+   "views": 144
+  },
+  {
+   "country": "ZA",
+   "views": 144
+  },
+  {
+   "country": "MY",
+   "views": 115
+  },
+  {
+   "country": "AE",
+   "views": 105
+  },
+  {
+   "country": "AL",
+   "views": 104
+  },
+  {
+   "country": "PH",
+   "views": 91
+  },
+  {
+   "country": "CA",
+   "views": 90
+  },
+  {
+   "country": "JP",
+   "views": 86
+  },
+  {
+   "country": "SA",
+   "views": 58
+  },
+  {
+   "country": "IL",
+   "views": 38
+  },
+  {
+   "country": "GR",
+   "views": 34
+  },
+  {
+   "country": "LB",
+   "views": 32
+  },
+  {
+   "country": "PL",
+   "views": 31
+  },
+  {
+   "country": "KE",
+   "views": 22
+  },
+  {
+   "country": "AU",
+   "views": 19
+  },
+  {
+   "country": "FR",
+   "views": 16
+  },
+  {
+   "country": "BG",
+   "views": 15
+  },
+  {
+   "country": "QA",
+   "views": 14
+  },
+  {
+   "country": "GE",
+   "views": 13
+  },
+  {
+   "country": "CH",
+   "views": 0
+  },
+  {
+   "country": "CZ",
+   "views": 0
+  },
+  {
+   "country": "ID",
+   "views": 0
+  },
+  {
+   "country": "IQ",
+   "views": 0
+  },
+  {
+   "country": "IT",
+   "views": 0
+  },
+  {
+   "country": "KR",
+   "views": 0
+  },
+  {
+   "country": "LV",
+   "views": 0
+  },
+  {
+   "country": "MX",
+   "views": 0
+  },
+  {
+   "country": "UZ",
+   "views": 0
+  }
+ ],
+ "countries_by_video": {
+  "xcv6V464RUI": [],
+  "yhoPO3oXV0c": [
+   {
+    "country": "NL",
+    "views": 214
+   },
+   {
+    "country": "US",
+    "views": 153
+   },
+   {
+    "country": "SE",
+    "views": 93
+   },
+   {
+    "country": "GB",
+    "views": 80
+   },
+   {
+    "country": "BE",
+    "views": 45
+   },
+   {
+    "country": "IN",
+    "views": 43
+   },
+   {
+    "country": "NO",
+    "views": 40
+   },
+   {
+    "country": "DK",
+    "views": 23
+   },
+   {
+    "country": "FR",
+    "views": 16
+   },
+   {
+    "country": "AE",
+    "views": 14
+   },
+   {
+    "country": "AU",
+    "views": 13
+   },
+   {
+    "country": "GE",
+    "views": 13
+   },
+   {
+    "country": "QA",
+    "views": 13
+   },
+   {
+    "country": "MY",
+    "views": 12
+   }
+  ],
+  "m29K4zJBZN0": [
+   {
+    "country": "NL",
+    "views": 220
+   },
+   {
+    "country": "FI",
+    "views": 0
+   },
+   {
+    "country": "GB",
+    "views": 0
+   }
+  ],
+  "t7xr_mGQwO8": [
+   {
+    "country": "IN",
+    "views": 74
+   },
+   {
+    "country": "US",
+    "views": 41
+   },
+   {
+    "country": "NL",
+    "views": 20
+   },
+   {
+    "country": "GB",
+    "views": 16
+   }
+  ],
+  "gFWbJg7HSdc": [],
+  "5X7N03P5aYw": [
+   {
+    "country": "NL",
+    "views": 65
+   },
+   {
+    "country": "JP",
+    "views": 0
+   },
+   {
+    "country": "KR",
+    "views": 0
+   }
+  ],
+  "ndq0Qs673fo": [
+   {
+    "country": "NL",
+    "views": 52
+   }
+  ],
+  "1uU2Np1L9gg": [
+   {
+    "country": "NL",
+    "views": 72
+   }
+  ],
+  "HRTEGWWDQ14": [
+   {
+    "country": "ID",
+    "views": 0
+   }
+  ],
+  "13Ru0DIF5jY": [
+   {
+    "country": "NL",
+    "views": 70
+   },
+   {
+    "country": "SE",
+    "views": 43
+   },
+   {
+    "country": "FI",
+    "views": 36
+   },
+   {
+    "country": "DK",
+    "views": 0
+   },
+   {
+    "country": "IL",
+    "views": 0
+   },
+   {
+    "country": "IQ",
+    "views": 0
+   },
+   {
+    "country": "LV",
+    "views": 0
+   },
+   {
+    "country": "NO",
+    "views": 0
+   }
+  ],
+  "aieURViKykw": [
+   {
+    "country": "NL",
+    "views": 81
+   },
+   {
+    "country": "AL",
+    "views": 79
+   },
+   {
+    "country": "GR",
+    "views": 34
+   },
+   {
+    "country": "SE",
+    "views": 32
+   },
+   {
+    "country": "IL",
+    "views": 19
+   },
+   {
+    "country": "DK",
+    "views": 0
+   }
+  ],
+  "Y_cr0oPihaQ": [
+   {
+    "country": "NL",
+    "views": 282
+   }
+  ],
+  "dsDrRMKAfkY": [
+   {
+    "country": "NL",
+    "views": 162
+   },
+   {
+    "country": "SE",
+    "views": 41
+   },
+   {
+    "country": "NO",
+    "views": 29
+   },
+   {
+    "country": "GB",
+    "views": 28
+   },
+   {
+    "country": "CA",
+    "views": 26
+   }
+  ],
+  "s7lS7zTNwa0": [
+   {
+    "country": "NL",
+    "views": 115
+   }
+  ],
+  "sOABxY6_arY": [
+   {
+    "country": "IN",
+    "views": 68
+   },
+   {
+    "country": "SE",
+    "views": 46
+   },
+   {
+    "country": "NL",
+    "views": 37
+   },
+   {
+    "country": "DK",
+    "views": 32
+   },
+   {
+    "country": "LB",
+    "views": 28
+   },
+   {
+    "country": "FI",
+    "views": 26
+   },
+   {
+    "country": "BE",
+    "views": 25
+   },
+   {
+    "country": "NO",
+    "views": 24
+   },
+   {
+    "country": "ZA",
+    "views": 24
+   }
+  ]
+ }
+}
