@@ -21,3 +21,7 @@ Independent review: one-second test PASS, verdict FIX (1 High, 5 Medium, 7 Low; 
 ## T06 + T07 – 24 Dec
 Independent review: both FIX, no wrong numbers. T06: detached arm in the tattoo gag (now Leo's own forearm), tag under caption, floating sign (now held), LEO label. T07: brains labelled with the wrong Arjun (each now has his own portrait), note text, gifts over the face, "(a rough decade)" joke for the white hair, closet doors/candle continuity. All fixed in one round, checked by the maker. Lines "who" 206 and "guy" 235 wpm left (short lines).
 T04 + T05 scheduled on YouTube 24 Dec (FOxMxD21e4g today 16:00, OfSGAdeEAiU Fri 16:00); old RLJzIdhzRIo + Q6j3-TnCYko set to private. Uploads as ≤3.8 MB re-encodes (SSIM .99) through Chrome file_upload. Facebook: T04 Reel picked by the user, scheduled 24 Dec 16:00.
+
+## Long 14 remake – 24 Dec
+Independent review: spoken numbers all correct; FIX for 2 High (group chart not starting at 0, 3 s empty scene), 6 Medium, 8 Low. All 16 fixed in one round, checked by the maker. Full texts read before the render (Woolley 2017 S1, Woolley 2025). 4:57, 1080p, −14 LUFS. Thumbnails: the "others in gray" idea was dropped (bad look, and misleading: nobody lost).
+YouTube: T06 YVdZgGN7f6Q (Sat 16:00), T07 MrX3RU1TvC8 (Sun 16:00) scheduled 24 Dec; old MvyBrsvy5I0 + LCumJMnmRok private.

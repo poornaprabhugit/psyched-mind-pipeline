@@ -67,3 +67,13 @@ _Everything learned while making the regifting Short (8 versions, 2 own reviews,
 
 ## Upload facts
 - YouTube can't swap the file of a scheduled video: unschedule the old one, upload the new one. Automatic upload doesn't work yet (missing permission), so the user or a Chrome session uploads.
+
+## Added 24 Dec 2026 (after T05–T07 and the first long in this style)
+- **Reusable now:** `sets.js` + `sets2.js` (closet, couch, brain, bubbles, buttons, study credit), `build.sh <name> <out>`, `<name>.events.py` for sound, `grid.sh` (Shorts) / `gridl.sh` (16:9), `long14.html` as the 16:9 template, extra character `fut` (older Arjun).
+- **Charts start at zero** and say what the number measures. A cut axis makes a small gap look big (both long-video charts failed on this).
+- **No empty openings:** something is on screen in the first 0.3 s of every scene, also while the voice is still leading in.
+- **A label never covers a face, a caption or another label.** Check every scene at the start, middle and end, not only at the keyword.
+- **Arms and props:** no loose limbs; signs are held or hang from something; misses land on the floor.
+- **Say whose data it is:** "at the start / after a year" when people dropped out. "Same shoppers" can be misread as the earlier group.
+- **An either/or question** before the follow joke, same question in the pinned comment.
+- **Uploading:** Chrome can attach files up to 3.8 MB. Shorts are re-encoded for that (two-pass x264, animation tune, SSIM ≥ .99); long videos are picked by the user. New one scheduled first, old one set to private after. **Facebook: the user picks the file, one Reel per session, no scripted file input.**
