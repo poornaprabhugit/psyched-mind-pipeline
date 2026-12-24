@@ -1,0 +1,123 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "A",
+   "text": "One more episode? Arjun says, \"I can't.\" Maya says, \"I don't.\" One of them, is still awake at three.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "hook",
+     "One more episode?"
+    ],
+    [
+     "cant",
+     "Arjun says, \"I can't.\""
+    ],
+    [
+     "dont",
+     "Maya says, \"I don't.\""
+    ],
+    [
+     "three",
+     "One of them, is still awake at three."
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "text": "So, researchers gave thirty women, all working on a health goal, one phrase to use for ten days. Ten of them said, \"I can't.\" Ten said, \"I don't.\" A third group, got a different phrase. So, who was still going at the end?",
+   "rate": "-8%",
+   "lines": [
+    [
+     "give",
+     "So, researchers gave thirty women, all working on a health goal, one phrase to use for ten days."
+    ],
+    [
+     "ten",
+     "Ten of them said, \"I can't.\" Ten said, \"I don't.\""
+    ],
+    [
+     "third",
+     "A third group, got a different phrase."
+    ],
+    [
+     "who",
+     "So, who was still going at the end?"
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "text": "\"I can't\"? One woman. \"I don't\"? Eight!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "one",
+     "\"I can't\"? One woman."
+    ],
+    [
+     "eight",
+     "\"I don't\"? Eight!"
+    ]
+   ]
+  },
+  {
+   "id": "D",
+   "text": "It's a tiny study, so please, don't get it tattooed.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "tiny",
+     "It's a tiny study, so please, don't get it tattooed."
+    ]
+   ]
+  },
+  {
+   "id": "E",
+   "text": "One reason: \"I can't\" sounds like somebody else's rule. \"I don't\" sounds like yours!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "rule",
+     "One reason: \"I can't\" sounds like somebody else's rule."
+    ],
+    [
+     "yours",
+     "\"I don't\" sounds like yours!"
+    ]
+   ]
+  },
+  {
+   "id": "F",
+   "text": "So, Arjun tries it. \"I don't watch one more episode!\" He watches the trailer.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "try",
+     "So, Arjun tries it. \"I don't watch one more episode!\""
+    ],
+    [
+     "trailer",
+     "He watches the trailer."
+    ]
+   ]
+  },
+  {
+   "id": "G",
+   "text": "So, which do you say: \"I can't\", or \"I don't\"? Tell us below! And you? You don't scroll past us. You follow!",
+   "rate": "-9%",
+   "lines": [
+    [
+     "ask",
+     "So, which do you say: \"I can't\", or \"I don't\"? Tell us below!"
+    ],
+    [
+     "fin",
+     "And you? You don't scroll past us. You follow!"
+    ]
+   ]
+  }
+ ]
+}

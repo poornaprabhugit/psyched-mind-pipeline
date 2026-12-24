@@ -1,0 +1,422 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "C1a",
+   "text": "It's December thirty-first. Three friends, three resolutions... and one bet: the loser cooks dinner for everyone. Arjun writes: stop scrolling in bed. Maya writes: start dancing, every morning.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c1_1",
+     "It's December thirty-first. Three friends, three resolutions... and one bet: the loser cooks dinner for everyone."
+    ],
+    [
+     "c1_2",
+     "Arjun writes: stop scrolling in bed."
+    ],
+    [
+     "c1_3",
+     "Maya writes: start dancing, every morning."
+    ]
+   ]
+  },
+  {
+   "id": "C1b",
+   "text": "And Leo? Leo has a forty-seven-page plan. With tabs. So, who's still going next December? A year-long study, of more than a thousand New Year's resolutions, gives us some clues. And it might change what you write down this week.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c1_4",
+     "And Leo? Leo has a forty-seven-page plan. With tabs."
+    ],
+    [
+     "c1_5",
+     "So, who's still going next December?"
+    ],
+    [
+     "c1_6",
+     "A year-long study, of more than a thousand New Year's resolutions, gives us some clues. And it might change what you write down this week."
+    ]
+   ]
+  },
+  {
+   "id": "C1c",
+   "text": "But first: what's yours? Is it about stopping something... or starting something? Hold on to that.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c1_7",
+     "But first: what's yours? Is it about stopping something... or starting something? Hold on to that."
+    ]
+   ]
+  },
+  {
+   "id": "C2a",
+   "text": "January! Everybody's amazing. Arjun's phone sleeps in the kitchen. Maya's dancing.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c2_1",
+     "January! Everybody's amazing."
+    ],
+    [
+     "c2_2",
+     "Arjun's phone sleeps in the kitchen."
+    ],
+    [
+     "c2_3",
+     "Maya's dancing."
+    ]
+   ]
+  },
+  {
+   "id": "C2b",
+   "text": "Leo has laminated his plan. And that's normal. In the study, researchers in Sweden checked in with most of the people every month. In January, about nine in ten of those who answered, said they were on track.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c2_4",
+     "Leo has laminated his plan."
+    ],
+    [
+     "c2_5",
+     "And that's normal. In the study, researchers in Sweden checked in with most of the people every month."
+    ],
+    [
+     "c2_6",
+     "In January, about nine in ten of those who answered, said they were on track."
+    ]
+   ]
+  },
+  {
+   "id": "C2c",
+   "text": "By December? Fifty-five percent. Now, be careful with that number. People graded themselves, and many stopped answering along the way. But more than half of those who did answer, said they'd made it. A whole year!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c2_7",
+     "By December? Fifty-five percent."
+    ],
+    [
+     "c2_8",
+     "Now, be careful with that number. People graded themselves, and many stopped answering along the way."
+    ],
+    [
+     "c2_9",
+     "But more than half of those who did answer, said they'd made it. A whole year!"
+    ]
+   ]
+  },
+  {
+   "id": "C2d",
+   "text": "So, what was different about them?",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c2_10",
+     "So, what was different about them?"
+    ]
+   ]
+  },
+  {
+   "id": "C3a",
+   "text": "It's February. Eleven at night. Arjun's rule says: don't scroll. So he lies there... not scrolling. Thinking about scrolling.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c3_1",
+     "It's February. Eleven at night."
+    ],
+    [
+     "c3_2",
+     "Arjun's rule says: don't scroll. So he lies there... not scrolling."
+    ],
+    [
+     "c3_3",
+     "Thinking about scrolling."
+    ]
+   ]
+  },
+  {
+   "id": "C3b",
+   "text": "Here's one way to see his problem: \"stop\" tells him what not to do. It doesn't tell him what to do instead. In the study, fifty-nine percent of people with a \"start\" goal, said they'd succeeded. With a \"stop\" goal? Forty-seven.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c3_4",
+     "Here's one way to see his problem: \"stop\" tells him what not to do. It doesn't tell him what to do instead."
+    ],
+    [
+     "c3_5",
+     "In the study, fifty-nine percent of people with a \"start\" goal, said they'd succeeded."
+    ],
+    [
+     "c3_6",
+     "With a \"stop\" goal? Forty-seven."
+    ]
+   ]
+  },
+  {
+   "id": "C3c",
+   "text": "It's a small gap. And people picked their own goals, so it doesn't prove the word made the difference. But it's a clue. So, Arjun changes one word. Not, \"stop scrolling\"... \"start reading in bed!\" He falls asleep on page two. Still counts.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c3_7",
+     "It's a small gap. And people picked their own goals, so it doesn't prove the word made the difference. But it's a clue."
+    ],
+    [
+     "c3_8",
+     "So, Arjun changes one word. Not, \"stop scrolling\"... \"start reading in bed!\""
+    ],
+    [
+     "c3_9",
+     "He falls asleep on page two. Still counts."
+    ]
+   ]
+  },
+  {
+   "id": "C4a",
+   "text": "Meanwhile, Leo has weekly targets. Backup targets. And a target, for making targets. Surely, the person with the most help wins? The researchers tested that. They split people into three groups.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c4_1",
+     "Meanwhile, Leo has weekly targets. Backup targets. And a target, for making targets."
+    ],
+    [
+     "c4_2",
+     "Surely, the person with the most help wins?"
+    ],
+    [
+     "c4_3",
+     "The researchers tested that. They split people into three groups."
+    ]
+   ]
+  },
+  {
+   "id": "C4b",
+   "text": "One got just the basics. One got some help: they named a person to support them. And one got the full package: support, plus detailed goal-setting, smaller goals along the way, and extra emails.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c4_4",
+     "One got just the basics."
+    ],
+    [
+     "c4_5",
+     "One got some help: they named a person to support them."
+    ],
+    [
+     "c4_6",
+     "And one got the full package: support, plus detailed goal-setting, smaller goals along the way, and extra emails."
+    ]
+   ]
+  },
+  {
+   "id": "C4c",
+   "text": "And the winner was... the middle group! The gap was small, and the full package did no better than the basics. Why? The researchers can only guess. Maybe every extra goal is one more chance to miss. Maybe it was just too much.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c4_7",
+     "And the winner was... the middle group!"
+    ],
+    [
+     "c4_8",
+     "The gap was small, and the full package did no better than the basics."
+    ],
+    [
+     "c4_9",
+     "Why? The researchers can only guess. Maybe every extra goal is one more chance to miss. Maybe it was just too much."
+    ]
+   ]
+  },
+  {
+   "id": "C4d",
+   "text": "Leo misses one target in March. Then, the backup target. By April, the plan has a new job: it's holding up the table.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c4_10",
+     "Leo misses one target in March. Then, the backup target."
+    ],
+    [
+     "c4_11",
+     "By April, the plan has a new job: it's holding up the table."
+    ]
+   ]
+  },
+  {
+   "id": "C5a",
+   "text": "Quick resolution for you: start watching one of these a week. There's a button for that. It's much shorter than Leo's plan.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c5_1",
+     "Quick resolution for you: start watching one of these a week. There's a button for that."
+    ],
+    [
+     "c5_2",
+     "It's much shorter than Leo's plan."
+    ]
+   ]
+  },
+  {
+   "id": "C6a",
+   "text": "And then, there's Maya. Dancing. Badly. Every single morning. She isn't thinking about next year. She just likes it. In a small study of New Year's resolutions, two months in, how important the goal felt didn't predict who'd stuck with it.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c6_1",
+     "And then, there's Maya. Dancing. Badly. Every single morning."
+    ],
+    [
+     "c6_2",
+     "She isn't thinking about next year. She just likes it."
+    ],
+    [
+     "c6_3",
+     "In a small study of New Year's resolutions, two months in, how important the goal felt didn't predict who'd stuck with it."
+    ]
+   ]
+  },
+  {
+   "id": "C6b",
+   "text": "How much people enjoyed doing it, did! A newer study followed resolutions in the US for a whole year, and saw the same pattern. Then a study in China, with Lunar New Year goals, saw it a month later.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c6_4",
+     "How much people enjoyed doing it, did!"
+    ],
+    [
+     "c6_5",
+     "A newer study followed resolutions in the US for a whole year, and saw the same pattern."
+    ],
+    [
+     "c6_6",
+     "Then a study in China, with Lunar New Year goals, saw it a month later."
+    ]
+   ]
+  },
+  {
+   "id": "C6c",
+   "text": "And in one experiment, when an app was described as a fun game, instead of a useful tool, people used it more over the next day. So, enjoyment isn't just a bonus. It may be part of what keeps you going.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c6_7",
+     "And in one experiment, when an app was described as a fun game, instead of a useful tool, people used it more over the next day."
+    ],
+    [
+     "c6_8",
+     "So, enjoyment isn't just a bonus. It may be part of what keeps you going."
+    ]
+   ]
+  },
+  {
+   "id": "C7a",
+   "text": "So, it's December thirty-first, again. Who won? Maya's still dancing. Arjun's on book... three.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c7_1",
+     "So, it's December thirty-first, again. Who won?"
+    ],
+    [
+     "c7_2",
+     "Maya's still dancing."
+    ],
+    [
+     "c7_3",
+     "Arjun's on book... three."
+    ]
+   ]
+  },
+  {
+   "id": "C7b",
+   "text": "And Leo threw out forty-six pages. He kept one line: play guitar with Arjun, every Sunday. So, nobody lost! Which means... nobody cooks. They order takeout.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c7_4",
+     "And Leo threw out forty-six pages. He kept one line: play guitar with Arjun, every Sunday."
+    ],
+    [
+     "c7_5",
+     "So, nobody lost! Which means... nobody cooks."
+    ],
+    [
+     "c7_6",
+     "They order takeout."
+    ]
+   ]
+  },
+  {
+   "id": "C7c",
+   "text": "Now, that's our cartoon, not the data. But in the research, the resolutions that lasted were linked to three things. Starting something, not just stopping. A simple plan with one supporter, not a giant one.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c7_7",
+     "Now, that's our cartoon, not the data. But in the research, the resolutions that lasted were linked to three things."
+    ],
+    [
+     "c7_8",
+     "Starting something, not just stopping."
+    ],
+    [
+     "c7_9",
+     "A simple plan with one supporter, not a giant one."
+    ]
+   ]
+  },
+  {
+   "id": "C7d",
+   "text": "And enjoying it now, not only the result.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c7_10",
+     "And enjoying it now, not only the result."
+    ]
+   ]
+  },
+  {
+   "id": "C8a",
+   "text": "So, back to yours. If it says \"stop\", try this: write down what you'll start instead. Make it something you'd actually enjoy. Then, tell one friend.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c8_1",
+     "So, back to yours. If it says \"stop\", try this: write down what you'll start instead."
+    ],
+    [
+     "c8_2",
+     "Make it something you'd actually enjoy."
+    ],
+    [
+     "c8_3",
+     "Then, tell one friend."
+    ]
+   ]
+  },
+  {
+   "id": "C8b",
+   "text": "It's not a guarantee. It's just a better first draft. And if that friend has a forty-seven-page plan... send them this video.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "c8_4",
+     "It's not a guarantee. It's just a better first draft."
+    ],
+    [
+     "c8_5",
+     "And if that friend has a forty-seven-page plan... send them this video."
+    ]
+   ]
+  }
+ ]
+}

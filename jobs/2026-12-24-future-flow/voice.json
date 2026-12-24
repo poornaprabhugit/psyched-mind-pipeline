@@ -1,0 +1,122 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "volume": "+0%",
+ "items": [
+  {
+   "id": "A",
+   "text": "The messy closet? That's a job for future Arjun! But... who is that guy?",
+   "rate": "-8%",
+   "lines": [
+    [
+     "hook",
+     "The messy closet?"
+    ],
+    [
+     "job",
+     "That's a job for future Arjun!"
+    ],
+    [
+     "guy",
+     "But... who is that guy?"
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "text": "So, researchers scanned the brains of eighteen students, and asked about two people: you, now... and you, in ten years.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "scan",
+     "So, researchers scanned the brains of eighteen students, and asked about two people:"
+    ],
+    [
+     "now",
+     "you, now..."
+    ],
+    [
+     "later",
+     "and you, in ten years."
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "text": "One area, that's linked to thinking about yourself, was busier for \"me, now\"... than for \"me, later\".",
+   "rate": "-8%",
+   "lines": [
+    [
+     "area",
+     "One area, that's linked to thinking about yourself, was busier for \"me, now\"..."
+    ],
+    [
+     "less",
+     "than for \"me, later\"."
+    ]
+   ]
+  },
+  {
+   "id": "D",
+   "text": "Almost like future you, is somebody else!",
+   "rate": "-8%",
+   "lines": [
+    [
+     "else",
+     "Almost like future you, is somebody else!"
+    ]
+   ]
+  },
+  {
+   "id": "E",
+   "text": "And the bigger that drop, the more people tended to take a small reward now, over a bigger one later.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "drop",
+     "And the bigger that drop, the more people tended to take a small reward now, over a bigger one later."
+    ]
+   ]
+  },
+  {
+   "id": "F",
+   "text": "Only eighteen students, so it's a clue, not proof.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "clue",
+     "Only eighteen students, so it's a clue, not proof."
+    ]
+   ]
+  },
+  {
+   "id": "G",
+   "text": "Meanwhile, future Arjun has opened the closet. He'd like a word.",
+   "rate": "-8%",
+   "lines": [
+    [
+     "mean",
+     "Meanwhile, future Arjun has opened the closet."
+    ],
+    [
+     "word",
+     "He'd like a word."
+    ]
+   ]
+  },
+  {
+   "id": "H",
+   "text": "So, the messy closet: do it now, or leave it to future you? Tell us below! And do future you a favor: follow us now. They'll thank you!",
+   "rate": "-9%",
+   "lines": [
+    [
+     "ask",
+     "So, the messy closet: do it now, or leave it to future you? Tell us below!"
+    ],
+    [
+     "fin",
+     "And do future you a favor: follow us now. They'll thank you!"
+    ]
+   ]
+  }
+ ]
+}
