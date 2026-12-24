@@ -39,7 +39,7 @@ function who(n,x,y,s,o={}){const k=CAST[n],ph=n.length*1.7+n.charCodeAt(0),br=Ma
   if(n=='sam'){ln([[-15,-362],[-19,-290]],5,k.topD);ln([[15,-362],[19,-290]],5,k.topD);c.beginPath();c.roundRect(-58,-226,116,66,18);fs(k.topD,0)}
   c.beginPath();c.roundRect(-25,-436,50,58,14);fs(HUM.P[k.p].skinD,0);
   at(0,-512+br*.5,1.1,(o.tilt||0)+Math.sin(T*1.3+ph)*.018,()=>{head(k,o,ph)});
-  if(!o.back&&!o.behind)arm(-94,-338,L[0],L[1],k);
+  if(!o.back&&!o.behind&&!o.noL)arm(-94,-338,L[0],L[1],k);
   if(o.hold){const L2=R;at(L2[0],L2[1],1,0,o.hold)}
   arm(94,-338,R[0],R[1],k);c.restore()})}
 function head(k,o,ph){const p=HUM.P[k.p],[lx,ly]=o.look||[0,0],b=o.brow||0,m=o.mouth||'smile',big=o.big||1;HUM.set(c,T+ph);
