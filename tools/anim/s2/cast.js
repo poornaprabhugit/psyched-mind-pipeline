@@ -11,7 +11,8 @@ const pl=(p,f,l=7,s,z=1)=>{c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.mov
 const ln=(p,w,s)=>{pl(p,0,w,s,0)};
 const cu=(a,b,d,w,s)=>{c.beginPath();c.moveTo(...a);c.quadraticCurveTo(...b,...d);fs(0,w,s)};
 const tx=(s,x,y,z,f='#fff',o=0,font='Anton',al='center')=>{c.font=`${z}px "${font}"`;c.textAlign=al;c.textBaseline='middle';c.lineJoin='round';if(o){c.lineWidth=o;c.strokeStyle=O;c.strokeText(s,x,y)}c.fillStyle=f;c.fillText(s,x,y)};
-const CAST={sam:{p:'man',top:'#E8A93A',topD:'#C98A1F',skin:'#B07A52',leg:'#3A4B78'},maya:{p:'woman',top:'#FF7A6B',topD:'#E05A4D',skin:'#E5B48F',leg:'#46407A'},zoe:{p:'leo',top:'#2FA58C',topD:'#1F8470',skin:'#7A4B30',leg:'#4A4458'}};
+const CAST={sam:{p:'man',top:'#E8A93A',topD:'#C98A1F',skin:'#B07A52',leg:'#3A4B78'},maya:{p:'woman',top:'#FF7A6B',topD:'#E05A4D',skin:'#E5B48F',leg:'#46407A'},fut:{p:'old',top:'#8A7A5A',topD:'#6F6146',skin:'#A87450',leg:'#3E3A4E'},zoe:{p:'leo',top:'#2FA58C',topD:'#1F8470',skin:'#7A4B30',leg:'#4A4458'}};
+HUM.P.old={skin:'#A87450',skinD:'#8A5C3C',hair:'#A9A9B8',shirt:'#8A7A5A',shirtD:'#6F6146',lip:'#7A4038',iris:'#2A1A12',style:'man'};
 HUM.P.leo={skin:'#7A4B30',skinD:'#5F3821',hair:'#15100E',shirt:'#2FA58C',shirtD:'#1F8470',lip:'#5A2A22',iris:'#20130D',style:'man'};
 // two real bones: shoulder -> elbow -> wrist. The elbow always points down/outward, like a person's.
 function arm(sx,sy,hx,hy,k){const side=Math.sign(sx)||1,dx=hx-sx,dy=hy-sy,d=Math.max(1,Math.hypot(dx,dy)),B=Math.max(100,d/2+1.5),h=Math.sqrt(Math.max(0,B*B-d*d/4)),nx=-dy/d,ny=dx/d,mx=sx+dx/2,my=sy+dy/2;
@@ -48,7 +49,7 @@ function head(k,o,ph){const p=HUM.P[k.p],[lx,ly]=o.look||[0,0],b=o.brow||0,m=o.m
  if(k.p!='maya'&&p.style=='man')el(78,-46,13,34,p.hair,0,-.25);
  HUM.face(p,e,lx,ly,((T+ph)%3.7)<.11);HUM.hairFront(p);
  if(k.p=='leo'){for(let i=0;i<9;i++)el(-72+i*18,-96-Math.sin((i+.5)/9*3.14)*26,20,20,p.hair,0);for(const d of [-1,1]){c.beginPath();c.roundRect(d*35-31,-31,62,50,17);fs(0,6,'#F6D27A')}ln([[-5,-12],[5,-12]],6,'#F6D27A')}
- if(m=='wavy'){c.fillStyle='#fff';}
+ if(k.p=='old'){for(const d of [-1,1]){c.beginPath();c.moveTo(d*2,24);c.quadraticCurveTo(d*30,14,d*46,38);c.quadraticCurveTo(d*24,40,d*2,34);c.closePath();fs('#A9A9B8',0);ln([[d*62,-2],[d*72,-8]],3,'#8A5C3C');ln([[d*62,6],[d*73,6]],3,'#8A5C3C')}}
  if(o.sweat)for(let i=0;i<3;i++){const u=((T*1.1+i*.37)%1),sx=[-112,114,-100][i];at(sx,-95+u*110,1,0,()=>{c.globalAlpha*=1-u*u;c.beginPath();c.moveTo(0,-20);c.quadraticCurveTo(20,8,0,14);c.quadraticCurveTo(-20,8,0,-20);fs('#8fe0ff',4)})}
  if(o.tears)for(const q of [-1,1])for(let i=0;i<5;i++){const u=((T*1.6+i/5)%1);el(q*(48+u*85),8-Math.sin(u*3.1)*60+u*130,12,15,'#7fd6ff',4)}}
 function tag(x,y,s,r,to,from,o={}){at(x,y,s,r,()=>{pl([[-150,0],[-105,-85],[190,-85],[190,85],[-105,85]],o.f||'#FFF6DE',8);el(-104,0,15,15,O,0);tx(o.raw?to:'TO: '+to,48,-34,48,O);tx(o.raw?from:'FROM: '+from,48,32,o.raw?64:48,o.hot||'#D8283C')})}

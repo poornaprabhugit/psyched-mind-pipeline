@@ -1,0 +1,17 @@
+// shared bits added 24 Dec: study credit, speech bubble, buttons, couch/TV, brain, scanner
+const IDX='Inter Display ExtraBold';
+const src=(k,s,y=168)=>{if(k<=0)return;c.save();c.globalAlpha*=k;c.font='37px "'+IDX+'"';const q=c.measureText(s).width+70;rr(540-q/2,y,q,78,39,'rgba(29,26,43,.78)',0);tx(s,540,y+41,37,'#fff',0,IDX);c.restore()};
+const bub=(x,y,k,s,z,tail,f='#fff',col=O)=>pop(x,y,k,()=>{const L=s.split('|');c.font=z+'px Anton';const q=Math.max(...L.map(a=>c.measureText(a).width))+70,h=L.length*z*1.12+44;pl([[tail*30-26,h/2-14],[tail*30+26,h/2-14],[tail*70,h/2+54]],f,9);rr(-q/2,-h/2,q,h,34,f,9);c.fillStyle=f;c.fillRect(tail*30-22,h/2-20,44,18);L.forEach((a,i)=>tx(a,0,(i-(L.length-1)/2)*z*1.12+4,z,col))});
+const btn=(x,y,k,a,b,f,s=1)=>pop(x,y,k,()=>at(0,0,s,0,()=>{rr(-220,-105,440,210,30,f,12);const ft=(q,z,f)=>{c.font=z+'px "'+f+'"';return Math.min(z,z*385/c.measureText(q).width)};tx(a,0,b?-24:6,ft(a,112,'Anton'),'#fff');if(b)tx(b,0,64,ft(b,39,IDX),'#FFE58A',0,IDX)}));
+const hook2=(t,a,b)=>at(540,300,1+.05*Math.exp(-t*6),-.015,()=>{rr(-490,-132,980,264,30,'#FFD21F',11);const f=(s,y,col)=>{let z=106;c.font=z+'px Anton';z=Math.min(z,z*900/c.measureText(s).width);tx(s,0,y,z,col)};f(a,-48,O);f(b,66,'#D8283C')});
+const night=()=>{wall('#1B1E4B','#343A86','#2A2352');rr(90,520,250,330,14,'#0E1033',10);el(215,640,52,52,'#FFF3B0',0);el(236,628,46,46,'#0E1033',0);for(let i=0;i<7;i++)el(120+(i*61)%190,550+(i*83)%260,5,5,'#fff',0);ln([[215,520],[215,850]],7)};
+const couchB=y=>{rr(70,y-520,940,470,70,'#8B4F9F',12)};
+const couchF=y=>{rr(30,y-250,1020,330,50,'#A864BC',12);rr(-10,y-330,130,410,50,'#8B4F9F',12);rr(960,y-330,130,410,50,'#8B4F9F',12)};
+const glow=(a=.25)=>{c.save();c.globalAlpha=a*(.8+.2*Math.sin(T*13)*Math.sin(T*5));const g=c.createLinearGradient(0,1920,0,600);g.addColorStop(0,'#7FC8FF');g.addColorStop(1,'rgba(127,200,255,0)');c.fillStyle=g;c.fillRect(0,0,W,H);c.restore()};
+const popcorn=(x,y,s=1)=>at(x,y,s,0,()=>{for(let i=0;i<9;i++)el(-56+i*14,-118-(i%3)*16,20,18,i%2?'#FFF6DE':'#FFE9A8',5);pl([[-70,-110],[70,-110],[50,0],[-50,0]],'#fff',9);for(const d of [-40,0,40])pl([[d-9,-106],[d+9,-106],[d*.75+7,-4],[d*.75-7,-4]],'#E0263F',0)});
+const person=(x,y,s,skin,top,o={})=>at(x,y,s,0,()=>{c.save();c.globalAlpha*=o.a??1;c.beginPath();c.arc(0,52,42,Math.PI,0);c.closePath();fs(top,7);el(0,-12,29,29,skin,7);c.beginPath();c.arc(0,-18,31,Math.PI,0);c.closePath();fs(o.hair||'#3A2418',5);rr(-33,-22,11,34,5,o.hair||'#3A2418',0);rr(22,-22,11,34,5,o.hair||'#3A2418',0);if(o.z)tx('z',40,-46,46,'#fff',8);c.restore()});
+const SK=['#E5B48F','#7A4B30','#B07A52','#F0C9A8'],HR=['#3A2418','#15100E','#6B3E22','#241812'];
+// side-view brain; glow 0..1 on the self region
+const brain=(x,y,s,g,col='#FFB3C7')=>at(x,y,s,0,()=>{c.beginPath();c.moveTo(-170,20);c.bezierCurveTo(-190,-90,-110,-150,-30,-140);c.bezierCurveTo(60,-170,170,-110,170,-10);c.bezierCurveTo(180,50,120,80,70,70);c.bezierCurveTo(40,110,-20,100,-40,70);c.bezierCurveTo(-110,90,-165,70,-170,20);c.closePath();fs(col,11);
+ for(const p of [[[-60,-130],[-20,-70],[-70,-30]],[[30,-140],[60,-80],[20,-40]],[[110,-100],[90,-40],[140,-20]],[[-20,40],[30,10],[80,40]]])cu(p[0],p[1],p[2],8,'#C9708C');rr(20,78,46,70,16,col,10);
+ if(g>0){c.save();const G=c.createRadialGradient(-112,-34,4,-112,-34,40+90*g);G.addColorStop(0,'rgba(255,225,40,'+g+')');G.addColorStop(1,'rgba(255,190,0,0)');c.fillStyle=G;c.fillRect(-260,-190,300,310);c.restore();el(-112,-34,26+12*g,22+10*g,g>.5?'#FFD21F':'#E8C46A',7)}});
