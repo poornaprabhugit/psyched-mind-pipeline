@@ -1,0 +1,57 @@
+[
+{
+"w": "January",
+"start": 0.109,
+"end": 0.815
+},
+{
+"w": "Everybody's",
+"start": 1.25,
+"end": 1.712
+},
+{
+"w": "amazing",
+"start": 1.712,
+"end": 2.378
+},
+{
+"w": "Arjun's",
+"start": 2.812,
+"end": 3.315
+},
+{
+"w": "phone",
+"start": 3.315,
+"end": 3.668
+},
+{
+"w": "sleeps",
+"start": 3.682,
+"end": 4.226
+},
+{
+"w": "in",
+"start": 4.239,
+"end": 4.307
+},
+{
+"w": "the",
+"start": 4.307,
+"end": 4.375
+},
+{
+"w": "kitchen",
+"start": 4.389,
+"end": 4.81
+},
+{
+"w": "Maya's",
+"start": 5.245,
+"end": 5.625
+},
+{
+"w": "dancing",
+"start": 5.625,
+"end": 6.209
+}
+]
