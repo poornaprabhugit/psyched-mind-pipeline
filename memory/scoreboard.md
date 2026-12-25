@@ -402,3 +402,6 @@ _Stats 18 Dec 07:37 UTC (Analytics to ~15 Dec). Full report: batches/2026-12-19/
 
 ## Decided 18 Dec 2026 (user): batch 2026-12-19 scripts APPROVED
 - User approved the scripts for 21–27 Dec ("Yes approved", ~14:30 Amsterdam): long 13 Mon 21 gifts, long 14 Sat 26 resolutions, Shorts T01–T07 as delivered (T02 working-paper source not objected to – kept). Clip search started right after approval (jobs/2026-12-19-long13, -shorts, -long14). Open for the user: trial option 1/2/3, click-stage stop-rule diff, phone/habit breakout follow-ups, Studio numbers.
+
+## Decided 25 Dec 2026 (user, evening): batch 2026-12-26 PAUSED – not approved
+- Muse has scheduled the videos for 28 Dec – 3 Jan and 4–10 Jan. No voice, animation, clip search, render or upload for batches/2026-12-26 (+ -long). Scripts kept as a reserve; the user restarts Claude production here if needed.
