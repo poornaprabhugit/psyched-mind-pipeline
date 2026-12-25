@@ -111,3 +111,8 @@ Doc: https://claude.ai/artifact/D5T761tdtjDStuY8mu3KYw
 - Older, re-seen (not new): 1 Oct 2026 "Prioritizing original content on Shorts" (re-uploads of other creators' videos lose reach; original narrated Shorts not targeted). https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/
 - Not reached: the Insider videos themselves (only via PPC Land). Search depth: standard.
 **Upload compliance: OK** (manual Studio uploads; own scripts/studies, every clip used once; "Altered content: No" stays right).
+
+## 2026-12-25 – weekly research check (batch 2026-12-26)
+- No relevant change 18–25 Dec. YouTube blog: only an 18 Dec music post (https://blog.youtube/?hl=en). Shorts Related video still needs a public/unlisted target (https://support.google.com/youtube/answer/14075157). YPP 2027 post unchanged (https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/). AI disclosure page unchanged (https://support.google.com/youtube/answer/14328491). Inauthentic content policy last noted Jul 2025 (https://support.google.com/youtube/answer/1311392). Data API 21 Dec: posts.statistics.impressionCount only (https://developers.google.com/youtube/v3/revision_history) → upload compliance unchanged.
+- 22 Dec: TeamYouTube acknowledged fluctuating Shorts view counts (https://x.com/TeamYouTube/status/2135260436555559140) – cause/fix unconfirmed.
+- Press (Notebookcheck, not YouTube): new YPP terms must be accepted in Studio by 31 Jan 2027.
