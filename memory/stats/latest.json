@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-25T07:38:25.825197+00:00",
+ "collected_at": "2026-12-25T13:59:28.849109+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
@@ -11,6 +11,81 @@
   }
  },
  "videos": [
+  {
+   "id": "SNz2rNG5yHA",
+   "title": "New year, new plan \u2014 how long will it really take?",
+   "published": "2026-12-25T10:49:59Z",
+   "privacy": "private",
+   "publish_at": "2026-12-31T15:00:00Z",
+   "duration": "PT19S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "NajwomWbgMw",
+   "title": "The dot that vanishes",
+   "published": "2026-12-25T10:47:51Z",
+   "privacy": "private",
+   "publish_at": "2026-12-30T15:00:00Z",
+   "duration": "PT25S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "T4hEp5CBPwE",
+   "title": "Your resolution is missing two words",
+   "published": "2026-12-25T10:45:19Z",
+   "privacy": "private",
+   "publish_at": "2026-12-29T15:00:00Z",
+   "duration": "PT19S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "oK2KeUKZC6M",
+   "title": "Rate this personality reading",
+   "published": "2026-12-25T10:43:30Z",
+   "privacy": "private",
+   "publish_at": "2026-12-28T15:00:00Z",
+   "duration": "PT26S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "AvdAi5HKi80",
+   "title": "Spot what changed \ud83d\udc40",
+   "published": "2026-12-25T10:41:21Z",
+   "privacy": "private",
+   "publish_at": "2026-12-27T15:00:00Z",
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "4euj6Dje2MY",
    "title": "One of These Words Was Never There \ud83e\udde0",
@@ -64,11 +139,11 @@
    "publish_at": null,
    "duration": "PT28S",
    "statistics": {
-    "viewCount": "101",
+    "viewCount": "104",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    }
   },
   {
@@ -214,7 +289,7 @@
    "publish_at": null,
    "duration": "PT24S",
    "statistics": {
-    "viewCount": "6",
+    "viewCount": "7",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -244,7 +319,7 @@
    "publish_at": null,
    "duration": "PT5M10S",
    "statistics": {
-    "viewCount": "84",
+    "viewCount": "94",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -685,81 +760,6 @@
     "favoriteCount": "0",
     "commentCount": "0"
    }
-  },
-  {
-   "id": "13Ru0DIF5jY",
-   "title": "Can getting paid to work out make you keep going? \ud83c\udfcb\ufe0f",
-   "published": "2026-12-07T15:00:16Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT17S",
-   "statistics": {
-    "viewCount": "679",
-    "likeCount": "3",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "aieURViKykw",
-   "title": "How many times do you really check your phone? \ud83d\udcf1",
-   "published": "2026-12-07T11:00:18Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT22S",
-   "statistics": {
-    "viewCount": "898",
-    "likeCount": "5",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "1"
-   }
-  },
-  {
-   "id": "Y_cr0oPihaQ",
-   "title": "What happens if you let a coin flip decide? \ud83e\ude99",
-   "published": "2026-12-06T15:00:29Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT20S",
-   "statistics": {
-    "viewCount": "295",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "JBORinJ_cL0",
-   "title": "Why chasing the best option can feel worse \ud83d\udd0d",
-   "published": "2026-12-06T11:00:23Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT18S",
-   "statistics": {
-    "viewCount": "59",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "dXNECsz5S50",
-   "title": "Why You Can't Stop Scrolling (Dopamine vs Habit)",
-   "published": "2026-12-05T17:00:12Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT5M15S",
-   "statistics": {
-    "viewCount": "15",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "1"
-   }
   }
  ],
  "per_video": [
@@ -774,30 +774,6 @@
    "comments": 0,
    "shares": 0,
    "subscribersGained": 2
-  },
-  {
-   "video": "aieURViKykw",
-   "views": 898,
-   "engagedViews": 243,
-   "estimatedMinutesWatched": 55,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 43.75,
-   "likes": 5,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "13Ru0DIF5jY",
-   "views": 679,
-   "engagedViews": 143,
-   "estimatedMinutesWatched": 47,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 81.05,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 1
   },
   {
    "video": "m29K4zJBZN0",
@@ -819,18 +795,6 @@
    "averageViewDuration": 12,
    "averageViewPercentage": 55.7,
    "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "Y_cr0oPihaQ",
-   "views": 295,
-   "engagedViews": 40,
-   "estimatedMinutesWatched": 19,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 103.38000000000001,
-   "likes": 0,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0
@@ -932,18 +896,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "JBORinJ_cL0",
-   "views": 59,
-   "engagedViews": 13,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 96.77,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "A4W81qQEjyk",
    "views": 57,
    "engagedViews": 16,
@@ -1010,18 +962,6 @@
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 57,
    "averageViewPercentage": 18.47,
-   "likes": 1,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "dXNECsz5S50",
-   "views": 15,
-   "engagedViews": 8,
-   "estimatedMinutesWatched": 14,
-   "averageViewDuration": 107,
-   "averageViewPercentage": 34.11,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -1727,72 +1667,6 @@
    {
     "country": "ID",
     "views": 0
-   }
-  ],
-  "13Ru0DIF5jY": [
-   {
-    "country": "NL",
-    "views": 70
-   },
-   {
-    "country": "SE",
-    "views": 43
-   },
-   {
-    "country": "FI",
-    "views": 36
-   },
-   {
-    "country": "DK",
-    "views": 0
-   },
-   {
-    "country": "IL",
-    "views": 0
-   },
-   {
-    "country": "IQ",
-    "views": 0
-   },
-   {
-    "country": "LV",
-    "views": 0
-   },
-   {
-    "country": "NO",
-    "views": 0
-   }
-  ],
-  "aieURViKykw": [
-   {
-    "country": "NL",
-    "views": 81
-   },
-   {
-    "country": "AL",
-    "views": 79
-   },
-   {
-    "country": "GR",
-    "views": 34
-   },
-   {
-    "country": "SE",
-    "views": 32
-   },
-   {
-    "country": "IL",
-    "views": 19
-   },
-   {
-    "country": "DK",
-    "views": 0
-   }
-  ],
-  "Y_cr0oPihaQ": [
-   {
-    "country": "NL",
-    "views": 282
    }
   ]
  }
