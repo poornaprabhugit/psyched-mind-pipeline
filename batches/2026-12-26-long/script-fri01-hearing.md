@@ -8,6 +8,8 @@ _Animated with Arjun, Maya and Leo, 16:9, template `tools/anim/s2/long14.html` (
 
 **The one open question (set in the first 10 s, answered at the end):** if 19 of 20 people heard a sound that wasn't there – who did the hearing: your ears, or your brain?
 
+**Title:** Your Brain Is Guessing What You Hear and Read
+
 ## Packaging first
 
 **20 title variants:** 1 Your Brain Fills In Sounds You Never Heard · 2 Why You Hear Words That Aren't There · 3 Your Brain Is Guessing What You Hear · 4 How Your Brain Hears Missing Sounds · 5 19 of 20 People Heard a Sound That Wasn't There · 6 Your Ears Don't Hear Everything (Your Brain Does) · 7 Why You Can Read Jumbled Words (and the Catch) · 8 Why Repeated Speech Turns Into Song · 9 The Sound Your Brain Made Up · 10 Can You Trust What You Hear? · 11 Your Brain Edits Every Sentence You Hear · 12 4 Tests That Show Your Brain Is Guessing · 13 Why Bouba Is Round (and Other Brain Tricks) · 14 What You Hear Is Your Brain's Best Guess · 15 Hearing Is Guessing: 4 Tests to Try · 16 Why Your Brain Fills the Gaps in Speech · 17 You Didn't Hear That – Your Brain Did · 18 The Missing Sound Nobody Noticed · 19 How Your Brain Fixes What You Hear · 20 Psychology of People Who Hear Words That Aren't There
