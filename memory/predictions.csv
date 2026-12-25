@@ -72,3 +72,10 @@ batch,id,topic,youtube_id,angle,slot,predicted,predicted_reason,day1_views,day7_
 2026-12-19,t05,Gift cards spent on treats,Q6j3-TnCYko,gifts (tied → long 13 gifts),Fri 25 Dec 16:00,medium,Christmas Day timing; holiday traffic unknown,,,,,,"tied; b+c; NOT PUBLISHED – Muse week (user 24 Dec), Claude versions private"
 2026-12-19,t06,I don't vs I can't,MvyBrsvy5I0,habits (tied → long 14 resolutions),Sat 26 Dec 16:00,medium,say-it-now self-test on resolution weekend; tiny sample,,,,,,"tied; b+c; NOT PUBLISHED – Muse week (user 24 Dec), Claude versions private"
 2026-12-19,t07,Future self feels like someone else,LCumJMnmRok,habits (tied → long 14 resolutions),Sun 27 Dec 16:00,medium,2-s self-test + brain finding; abstract topic,,,,,,"tied; a+b; NOT PUBLISHED – Muse week (user 24 Dec), Claude versions private"
+2026-12-26,t01,I don't vs I can't (reuse),YVdZgGN7f6Q,habits (→ long A resolutions),Mon 28 Dec 16:00,medium,say-it-now test in resolution week; tiny sample,,,,,,"animated cast; b+c; reuse of 24 Dec build"
+2026-12-26,t02,Future self feels like a stranger (reuse),MrX3RU1TvC8,habits (→ long A resolutions),Tue 29 Dec 16:00,low,abstract brain-scan topic; 18 students,,,,,,"animated cast; a+b; reuse"
+2026-12-26,t03,Habits stay behind when you move,,habits (→ long A resolutions),Wed 30 Dec 16:00,medium,everyday moment but no number contrast,,,,,,animated cast; a+c
+2026-12-26,t04,Talk to yourself as you,,habits (→ long A resolutions),Thu 31 Dec 16:00,medium,say-it-now test on New Year's Eve; small effect; holiday traffic unknown,,,,,,animated cast; b+c
+2026-12-26,t05,Speech-to-song illusion,,words & sound (→ long B hearing),Fri 1 Jan 16:00,high,live self-test on the words & sound theme (5 of 5 ≥ 438),,,,,,animated cast; a+b; New Year's Day
+2026-12-26,t06,Bouba or kiki,,words & sound (→ long B hearing),Sat 2 Jan 16:00,high,pick-before-reveal self-test; language question invites comments,,,,,,animated cast; a+b
+2026-12-26,t07,Jumbled letters cost,,words & sound (→ long B hearing),Sun 3 Jan 16:00,high,viewer reads live + famous myth twist,,,,,,animated cast; a+b
