@@ -1,16 +1,46 @@
 {
- "collected_at": "2026-12-25T13:59:28.849109+00:00",
+ "collected_at": "2026-12-26T13:23:02.983290+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "17306",
+   "viewCount": "18230",
    "subscriberCount": "16",
    "hiddenSubscriberCount": false,
-   "videoCount": "90"
+   "videoCount": "92"
   }
  },
  "videos": [
+  {
+   "id": "k8AmFxmyds0",
+   "title": "Why Your Memory Invents Details (Try the Word Test)",
+   "published": "2026-12-26T11:00:02Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT6M56S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "GDPojiW6GdU",
+   "title": "Which Gift Is Heavier? Pick Before the Reveal \ud83c\udf81",
+   "published": "2026-12-25T15:00:30Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "890",
+    "likeCount": "6",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "2"
+   }
+  },
   {
    "id": "SNz2rNG5yHA",
    "title": "New year, new plan \u2014 how long will it really take?",
@@ -102,36 +132,6 @@
    }
   },
   {
-   "id": "k8AmFxmyds0",
-   "title": "Why Your Memory Invents Details (Try the Word Test)",
-   "published": "2026-12-24T20:51:58Z",
-   "privacy": "private",
-   "publish_at": "2026-12-26T11:00:00Z",
-   "duration": "PT6M56S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "GDPojiW6GdU",
-   "title": "Which Gift Is Heavier? Pick Before the Reveal \ud83c\udf81",
-   "published": "2026-12-24T20:48:46Z",
-   "privacy": "private",
-   "publish_at": "2026-12-25T15:00:00Z",
-   "duration": "PT22S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
    "id": "D6zJn8QIZJ0",
    "title": "Say the Color, Not the Word \ud83c\udfa8",
    "published": "2026-12-24T15:00:07Z",
@@ -139,7 +139,7 @@
    "publish_at": null,
    "duration": "PT28S",
    "statistics": {
-    "viewCount": "104",
+    "viewCount": "123",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -319,7 +319,7 @@
    "publish_at": null,
    "duration": "PT5M10S",
    "statistics": {
-    "viewCount": "94",
+    "viewCount": "95",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -424,7 +424,7 @@
    "publish_at": null,
    "duration": "PT21S",
    "statistics": {
-    "viewCount": "643",
+    "viewCount": "644",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -514,7 +514,7 @@
    "publish_at": null,
    "duration": "PT19S",
    "statistics": {
-    "viewCount": "202",
+    "viewCount": "203",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -765,7 +765,7 @@
  "per_video": [
   {
    "video": "yhoPO3oXV0c",
-   "views": 1006,
+   "views": 1005,
    "engagedViews": 705,
    "estimatedMinutesWatched": 178,
    "averageViewDuration": 14,
@@ -908,6 +908,18 @@
    "subscribersGained": 0
   },
   {
+   "video": "7XNJK5Ykdvc",
+   "views": 53,
+   "engagedViews": 17,
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 57,
+   "averageViewPercentage": 18.44,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "KLBZZRDbmjc",
    "views": 53,
    "engagedViews": 13,
@@ -932,6 +944,18 @@
    "subscribersGained": 0
   },
   {
+   "video": "e0FdkCaqK6A",
+   "views": 24,
+   "engagedViews": 11,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 73,
+   "averageViewPercentage": 24.55,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "gWvCXGWcLTQ",
    "views": 24,
    "engagedViews": 3,
@@ -944,26 +968,14 @@
    "subscribersGained": 0
   },
   {
-   "video": "e0FdkCaqK6A",
-   "views": 22,
-   "engagedViews": 10,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 49,
-   "averageViewPercentage": 16.66,
+   "video": "D3N9cmPXvN4",
+   "views": 14,
+   "engagedViews": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 19.77,
    "likes": 0,
    "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "7XNJK5Ykdvc",
-   "views": 15,
-   "engagedViews": 9,
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 57,
-   "averageViewPercentage": 18.47,
-   "likes": 1,
-   "comments": 1,
    "shares": 0,
    "subscribersGained": 0
   },
@@ -1029,7 +1041,7 @@
   },
   {
    "video": "qz-rbYNAzIU",
-   "views": 6,
+   "views": 7,
    "engagedViews": 0,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 0,
@@ -1325,7 +1337,7 @@
   },
   {
    "day": "2026-12-21",
-   "views": 16,
+   "views": 15,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 2
   },
@@ -1334,18 +1346,24 @@
    "views": 191,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 19
+  },
+  {
+   "day": "2026-12-23",
+   "views": 55,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 14
   }
  ],
  "traffic_sources": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 15936,
+   "views": 15951,
    "averageViewDuration": 15
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 729,
-   "averageViewDuration": 13
+   "views": 731,
+   "averageViewDuration": 15
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -1359,8 +1377,8 @@
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 77,
-   "averageViewDuration": 97
+   "views": 113,
+   "averageViewDuration": 85
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
@@ -1374,13 +1392,13 @@
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 25,
+   "views": 26,
    "averageViewDuration": 49
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 5,
-   "averageViewDuration": 42
+   "views": 6,
+   "averageViewDuration": 36
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -1539,6 +1557,7 @@
   }
  ],
  "countries_by_video": {
+  "GDPojiW6GdU": [],
   "D6zJn8QIZJ0": [],
   "xcv6V464RUI": [
    {
