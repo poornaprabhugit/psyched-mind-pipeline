@@ -132,3 +132,17 @@ Pattern: Short list-habit titles "N habits [group] follow" and "secret behind [e
 | You'll Never Scroll Again After Watching This. (aNTVoMhf9wU, 3 Dec) | Ella Ringrose (323K) | 9,655 = 4.4x | bold promise "You'll never X again" | "It's midnight. You said 'one more video' an hour ago." (everyday moment) | thumb not viewable (curl 403, WebFetch not permitted) | 2:36 | Short/mid |
 | Watch This Before 2027 | Reprogram Your Mind in 30 Days (tXpJMWj-VVo, 29 Nov) | Dr Amiett Kumar (1.09M) | 240,405 = 27.4x | "Watch this before [date]" + time-boxed N days | "What if the next 30 days could change the way you experience 2027?" | thumb not viewable (curl 403, WebFetch not permitted) | 13:14 | Long |
 Pattern: time-boxed / seasonal framing ("before 2027", "30 days") and "N habits [group]" keep winning; Psych2Go keeps hitting 4-5x with emotional "what X feels like" animated longs.
+
+## 2026-12-27 (scout run)
+
+| video | channel (subs) | views vs median | title pattern | hook (title + first desc line) | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| 10 Habits to Make 2027 Your Best Year Yet (2ssukFhcQ68, 21 Dec) | Ali Abdaal (6.72M) | 308,671 = 13.3x | "N habits to make [next year] your best" | first desc line is a sponsor plug (Brilliant) | thumb not viewable (i.ytimg.com blocked) | 17:52 | Long |
+| Habits You Need To STOP DOING This Year (XHsabpeRjBk, 23 Dec) | Daily Stoic (2.08M) | 92,063 = 15.5x | "Habits you need to STOP" negative list | first desc line promotes the 2027 New Year challenge | thumb not viewable (i.ytimg.com blocked) | 11:20 | Long |
+| James Clear, Jessie Itzler, & Dr. Rangan Chaterjee on How to Make 2027 the BEST Year of Your Life (XaXZBdHCdCA, 20 Dec) | Daily Stoic (2.08M) | 47,841 = 8.1x | named experts + "how to make 2027 the BEST year" | first desc line promotes the 2027 New Year challenge | thumb not viewable (i.ytimg.com blocked) | 56:25 | Long (podcast compilation) |
+| Never Ignore These 5 Signs (ACRoyLXTf8U, 24 Dec) | Satveer Singh (126K) | 405,247 = 8.3x | "Never ignore these N signs" warning list | no description; hashtags in title (Hindi) | thumb not viewable (i.ytimg.com blocked) | 0:51 | Short |
+| Man to Man 6 Rules (ogynmo2UYzI, 21 Dec) | Satveer Singh (126K) | 395,378 = 8.1x | "[audience] to [audience] N rules" | no description; hashtags in title (Hindi) | thumb not viewable (i.ytimg.com blocked) | 0:47 | Short |
+| 3 Study Rules Jo Aapki Padhai Badal Denge (s5GWB-BS1pw, 20 Dec) | YT Growth Learn (270K) | 351,356 = 6.4x | "N rules that will change your [study]" (Hinglish) | title repeated; third rule withheld from the video (per desc) | thumb not viewable (i.ytimg.com blocked) | 0:51 | Short |
+| Start These 27 Habits in 2027 & Change Your Life! (OAV488oF82g, 20 Dec) | Penguin Shilajit (116K, brand) | 51,507 = 4.1x | "Start these N habits in [year]" | "Want to make 2027 your healthiest and most productive year?" | thumb not viewable (i.ytimg.com blocked) | 0:11 | Short (list to pause on; inferred from 11 s / 27 items) |
+| MAKE 2027 YOUR BEST YEAR (XFKL7VtfC7A, 21 Dec) | Build with Nithin (351K) | 587,168 = 3.9x | "MAKE [year] YOUR BEST YEAR" command | no description | thumb not viewable (i.ytimg.com blocked) | 0:40 | Short |
+Pattern: "2027" in the title is in 4 of 8 outliers; numbered habit/rule lists in 5 of 8. Thumbnails not judged this run.
