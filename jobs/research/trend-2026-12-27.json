@@ -1,0 +1,22 @@
+{
+ "video_queries": [
+  "how to build habits",
+  "why you quit your goals",
+  "how to stop staying up late",
+  "how to use your phone less",
+  "dopamine detox"
+ ],
+ "regions": ["US", "IN", "GB"],
+ "video_duration": "any",
+ "published_after": "2026-12-20T00:00:00Z",
+ "handles": ["Psych2go", "BrainyDose", "TopThink", "ZackDFilms", "Inkexplainer96"],
+ "min_subs": 100000,
+ "max_channels": 20,
+ "uploads": 30,
+ "idea_queries": ["delayed gratification", "how to build discipline"],
+ "idea_duration": "medium",
+ "idea_published_after": "2025-12-27T00:00:00Z",
+ "idea_ratio": 5,
+ "idea_min_subs": 1000,
+ "idea_max_subs": 100000
+}
