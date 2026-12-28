@@ -1,16 +1,61 @@
 {
- "collected_at": "2026-12-27T13:32:36.028626+00:00",
+ "collected_at": "2026-12-28T16:54:20.977665+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "18272",
+   "viewCount": "18396",
    "subscriberCount": "16",
    "hiddenSubscriberCount": false,
-   "videoCount": "93"
+   "videoCount": "95"
   }
  },
  "videos": [
+  {
+   "id": "oK2KeUKZC6M",
+   "title": "Rate this personality reading",
+   "published": "2026-12-28T15:00:30Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT26S",
+   "statistics": {
+    "viewCount": "4",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "cK191GqGlME",
+   "title": "Why You Miss What's Right in Front of You (Inattentional Blindness)",
+   "published": "2026-12-28T08:59:40Z",
+   "privacy": "private",
+   "publish_at": "2026-12-29T11:00:00Z",
+   "duration": "PT6M16S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "AvdAi5HKi80",
+   "title": "Spot what changed \ud83d\udc40",
+   "published": "2026-12-27T15:00:39Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "4euj6Dje2MY",
    "title": "One of These Words Was Never There \ud83e\udde0",
@@ -19,8 +64,8 @@
    "publish_at": null,
    "duration": "PT25S",
    "statistics": {
-    "viewCount": "24",
-    "likeCount": "0",
+    "viewCount": "30",
+    "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -93,36 +138,6 @@
    "privacy": "private",
    "publish_at": "2026-12-29T15:00:00Z",
    "duration": "PT19S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "oK2KeUKZC6M",
-   "title": "Rate this personality reading",
-   "published": "2026-12-25T10:43:30Z",
-   "privacy": "private",
-   "publish_at": "2026-12-28T15:00:00Z",
-   "duration": "PT26S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "AvdAi5HKi80",
-   "title": "Spot what changed \ud83d\udc40",
-   "published": "2026-12-25T10:41:21Z",
-   "privacy": "private",
-   "publish_at": "2026-12-27T15:00:00Z",
-   "duration": "PT22S",
    "statistics": {
     "viewCount": "0",
     "likeCount": "0",
@@ -304,7 +319,7 @@
    "publish_at": null,
    "duration": "PT23S",
    "statistics": {
-    "viewCount": "164",
+    "viewCount": "165",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -409,7 +424,7 @@
    "publish_at": null,
    "duration": "PT27S",
    "statistics": {
-    "viewCount": "1005",
+    "viewCount": "1006",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -745,21 +760,6 @@
     "favoriteCount": "0",
     "commentCount": "0"
    }
-  },
-  {
-   "id": "HRTEGWWDQ14",
-   "title": "Why do you eat more when there's more variety? \ud83e\udd6a",
-   "published": "2026-12-08T11:00:15Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT22S",
-   "statistics": {
-    "viewCount": "222",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
   }
  ],
  "per_video": [
@@ -776,12 +776,24 @@
    "subscribersGained": 2
   },
   {
+   "video": "GDPojiW6GdU",
+   "views": 890,
+   "engagedViews": 489,
+   "estimatedMinutesWatched": 129,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 66.85,
+   "likes": 6,
+   "comments": 2,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "m29K4zJBZN0",
-   "views": 643,
-   "engagedViews": 124,
+   "views": 644,
+   "engagedViews": 125,
    "estimatedMinutesWatched": 37,
    "averageViewDuration": 12,
-   "averageViewPercentage": 60.370000000000005,
+   "averageViewPercentage": 59.92999999999999,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -800,20 +812,8 @@
    "subscribersGained": 0
   },
   {
-   "video": "HRTEGWWDQ14",
-   "views": 222,
-   "engagedViews": 37,
-   "estimatedMinutesWatched": 325,
-   "averageViewDuration": 267,
-   "averageViewPercentage": 1213.87,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "gFWbJg7HSdc",
-   "views": 202,
+   "views": 203,
    "engagedViews": 68,
    "estimatedMinutesWatched": 16,
    "averageViewDuration": 11,
@@ -873,13 +873,13 @@
   },
   {
    "video": "D6zJn8QIZJ0",
-   "views": 102,
-   "engagedViews": 52,
-   "estimatedMinutesWatched": 12,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 42.52,
+   "views": 121,
+   "engagedViews": 60,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 43.18,
    "likes": 1,
-   "comments": 0,
+   "comments": 1,
    "shares": 0,
    "subscribersGained": 0
   },
@@ -897,11 +897,11 @@
   },
   {
    "video": "7XNJK5Ykdvc",
-   "views": 85,
-   "engagedViews": 21,
-   "estimatedMinutesWatched": 26,
-   "averageViewDuration": 68,
-   "averageViewPercentage": 22.18,
+   "views": 94,
+   "engagedViews": 20,
+   "estimatedMinutesWatched": 22,
+   "averageViewDuration": 58,
+   "averageViewPercentage": 18.89,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -1385,47 +1385,53 @@
   },
   {
    "day": "2026-12-23",
-   "views": 55,
+   "views": 53,
    "subscribersGained": 1,
-   "estimatedMinutesWatched": 14
+   "estimatedMinutesWatched": 8
   },
   {
    "day": "2026-12-24",
    "views": 139,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 22
+  },
+  {
+   "day": "2026-12-25",
+   "views": 922,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 132
   }
  ],
  "traffic_sources": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 16049,
+   "views": 16932,
    "averageViewDuration": 15
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 735,
+   "views": 756,
    "averageViewDuration": 15
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 143,
-   "averageViewDuration": 83
-  },
-  {
-   "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 138,
-   "averageViewDuration": 61
+   "views": 152,
+   "averageViewDuration": 82
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 136,
+   "views": 141,
    "averageViewDuration": 12
   },
   {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 139,
+   "averageViewDuration": 60
+  },
+  {
    "insightTrafficSourceType": "NOTIFICATION",
-   "views": 43,
-   "averageViewDuration": 51
+   "views": 45,
+   "averageViewDuration": 49
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -1451,19 +1457,19 @@
  "countries": [
   {
    "country": "NL",
-   "views": 3408
+   "views": 3618
   },
   {
    "country": "SE",
-   "views": 594
+   "views": 683
+  },
+  {
+   "country": "GB",
+   "views": 588
   },
   {
    "country": "US",
    "views": 588
-  },
-  {
-   "country": "GB",
-   "views": 517
   },
   {
    "country": "IN",
@@ -1471,35 +1477,39 @@
   },
   {
    "country": "BE",
-   "views": 361
+   "views": 417
   },
   {
    "country": "NO",
-   "views": 287
+   "views": 320
   },
   {
    "country": "DK",
-   "views": 206
+   "views": 239
+  },
+  {
+   "country": "FI",
+   "views": 169
   },
   {
    "country": "DE",
    "views": 149
   },
   {
-   "country": "FI",
-   "views": 144
+   "country": "CA",
+   "views": 145
   },
   {
    "country": "ZA",
    "views": 144
   },
   {
-   "country": "MY",
-   "views": 115
+   "country": "AE",
+   "views": 126
   },
   {
-   "country": "AE",
-   "views": 105
+   "country": "MY",
+   "views": 115
   },
   {
    "country": "AL",
@@ -1510,12 +1520,12 @@
    "views": 91
   },
   {
-   "country": "CA",
-   "views": 90
-  },
-  {
    "country": "JP",
    "views": 86
+  },
+  {
+   "country": "GR",
+   "views": 71
   },
   {
    "country": "SA",
@@ -1524,10 +1534,6 @@
   {
    "country": "IL",
    "views": 38
-  },
-  {
-   "country": "GR",
-   "views": 34
   },
   {
    "country": "LB",
@@ -1540,6 +1546,10 @@
   {
    "country": "KE",
    "views": 22
+  },
+  {
+   "country": "LV",
+   "views": 20
   },
   {
    "country": "AU",
@@ -1586,10 +1596,6 @@
    "views": 0
   },
   {
-   "country": "LV",
-   "views": 0
-  },
-  {
    "country": "MX",
    "views": 0
   },
@@ -1599,7 +1605,52 @@
   }
  ],
  "countries_by_video": {
-  "GDPojiW6GdU": [],
+  "GDPojiW6GdU": [
+   {
+    "country": "NL",
+    "views": 205
+   },
+   {
+    "country": "SE",
+    "views": 88
+   },
+   {
+    "country": "GB",
+    "views": 64
+   },
+   {
+    "country": "BE",
+    "views": 52
+   },
+   {
+    "country": "CA",
+    "views": 51
+   },
+   {
+    "country": "GR",
+    "views": 36
+   },
+   {
+    "country": "DK",
+    "views": 33
+   },
+   {
+    "country": "NO",
+    "views": 33
+   },
+   {
+    "country": "FI",
+    "views": 25
+   },
+   {
+    "country": "AE",
+    "views": 21
+   },
+   {
+    "country": "LV",
+    "views": 20
+   }
+  ],
   "D6zJn8QIZJ0": [
    {
     "country": "NL",
@@ -1727,12 +1778,6 @@
    {
     "country": "NL",
     "views": 72
-   }
-  ],
-  "HRTEGWWDQ14": [
-   {
-    "country": "ID",
-    "views": 0
    }
   ]
  }
