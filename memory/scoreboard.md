@@ -421,3 +421,6 @@ _Stats 18 Dec 07:37 UTC (Analytics to ~15 Dec). Full report: batches/2026-12-19/
 
 ## Decided 25 Dec 2026 (user, evening): batch 2026-12-26 PAUSED – not approved
 - Muse has scheduled the videos for 28 Dec – 3 Jan and 4–10 Jan. No voice, animation, clip search, render or upload for batches/2026-12-26 (+ -long). Scripts kept as a reserve; the user restarts Claude production here if needed.
+
+## 30 Dec 2026 (user): female voice audition
+- Round 1 (free Microsoft voices, energetic McGurk Short + long opening; jobs/2026-12-30-female-audition): user prefers **Emma (en-US-EmmaMultilingualNeural)** – also the widest pitch range of the US voices (11.5 semitones vs 7.7–9.1; Christopher 10.1). Target style (user): enthusiastic, energetic, strong modulation, "like the Alux narrator, not a clone". Emma tunings sent (jobs/2026-12-30-emma-tuning: +6%, +14%, pitch +6 Hz, pitch −6 Hz). **Not yet the default voice**; round 2 with ElevenLabs/Gemini TTS needs an API key secret from the user.
