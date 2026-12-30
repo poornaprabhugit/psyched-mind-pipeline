@@ -146,3 +146,17 @@ Pattern: time-boxed / seasonal framing ("before 2027", "30 days") and "N habits 
 | Start These 27 Habits in 2027 & Change Your Life! (OAV488oF82g, 20 Dec) | Penguin Shilajit (116K, brand) | 51,507 = 4.1x | "Start these N habits in [year]" | "Want to make 2027 your healthiest and most productive year?" | thumb not viewable (i.ytimg.com blocked) | 0:11 | Short (list to pause on; inferred from 11 s / 27 items) |
 | MAKE 2027 YOUR BEST YEAR (XFKL7VtfC7A, 21 Dec) | Build with Nithin (351K) | 587,168 = 3.9x | "MAKE [year] YOUR BEST YEAR" command | no description | thumb not viewable (i.ytimg.com blocked) | 0:40 | Short |
 Pattern: "2027" in the title is in 4 of 8 outliers; numbered habit/rule lists in 5 of 8. Thumbnails not judged this run.
+
+## 2026-12-30 (scout run)
+
+| video | channel (subs) | views vs median | title pattern | hook (title + first desc line) | thumbnail | length | format |
+|---|---|---|---|---|---|---|---|
+| 10/10 tiny powerful habits that will make your 2027 much happier (c_oQA_K8WUY, 24 Dec) | Abhasa - Mental Health (714K) | 2,684,630 = 36.2x | score + "N tiny habits that will make your [next year] happier" | title; desc opens "Send it to someone who needs a gentler 2027!" | thumb not viewable (i.ytimg.com blocked) | 2:38 | Short |
+| Luck Got to the Money First — But Hard Work Was the Only One Still Digging (xhI_6bWBL9Q, 26 Dec) | Boyce Watkins (391K) | 34,338 = 25.7x | personified-traits fable | "Four diggers race to the vault: Talent, Money, Hard Work, and Luck." | thumb not viewable (i.ytimg.com blocked) | 0:13 | Short |
+| 99% of Rich People Do This: Money-Making Habits & Opportunities (NKFpb-sSI-Q, 25 Dec) | Prakhar Gupta (2.94M) | 591,165 = 20.6x (2.1k-view Shorts skew median; 1.7x long median) | "99% of [group] do this" + guest | "Welcome to PGX #238" | thumb not viewable (i.ytimg.com blocked) | 101:39 | Long (podcast, Hindi) |
+| 30 din mein exam ki poori taiyari kaise karein? (OrwHnHYgu6c, 23 Dec) | Noir mind (109K) | 316,998 = 12.5x | "How to [result] in just 30 days?" | "30 Days Before Exams – Follow This Secret Study Plan!" | thumb not viewable (i.ytimg.com blocked) | 0:51 | Short (Hindi) |
+| Same Paycheck, Four Habits — Only One Man Hits $100K (lPrue-uvH0g, 24 Dec) | Boyce Watkins (391K) | 15,891 = 11.9x | same start, N people, different endings | "Four men. Same salary. Four completely different endings." | thumb not viewable (i.ytimg.com blocked) | 0:21 | Short |
+| Study 10+hrs By This Method (JMjUfSJGlnw, 29 Dec) | Prakhar Gupta (2.94M) | 159,470 = 5.6x | big number + "by this method" | title repeated; podcast clip | thumb not viewable (i.ytimg.com blocked) | 0:43 | Short (Hindi) |
+| 90-90-1 RULE (FtExvvjoi_Y, 25 Dec) | The Mindset Mentor Podcast (1.12M) | 32,641 = 3.8x | named numeric rule | "Feeling stuck? It's time to take back control." | thumb not viewable (i.ytimg.com blocked) | 0:30 | Short |
+| Habits That Quietly Transformed My Life (fP30nqm0_FU, 24 Dec) | The Mindset Mentor Podcast (1.12M) | 29,323 = 3.5x | "Habits that quietly [changed X]" | desc opens with a 30-day challenge plug; "What if seven simple daily habits could completely trans..." | thumb not viewable (i.ytimg.com blocked) | 15:51 | Long |
+Pattern: number + small habit/rule + 2027 wins (Abhasa 36x); several outliers are contrast stories or time-boxed study plans; Psych2Go, TopThink, BrainyDose, Ink Explainer had no 3x upload since 23 Dec. Thumbnails not judged this run.
