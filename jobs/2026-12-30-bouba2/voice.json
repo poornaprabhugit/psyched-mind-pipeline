@@ -1,0 +1,32 @@
+{
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "+6Hz",
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "a_intro",
+   "text": "Quick, point at bouba! Ready?"
+  },
+  {
+   "id": "b_three",
+   "text": "Three!"
+  },
+  {
+   "id": "c_two",
+   "text": "Two!"
+  },
+  {
+   "id": "d_one",
+   "text": "One!"
+  },
+  {
+   "id": "e_now",
+   "text": "Now!"
+  },
+  {
+   "id": "f_rest",
+   "text": "Most people pick the round one. Researchers tested nine hundred seventeen people, in twenty-five languages. Seventy-two percent matched both: bouba is round, and kiki is spiky! But these words mean nothing... so how did your brain know? Hindi wasn't in the study. So, does it work in yours? Tell us below!"
+  }
+ ]
+}
