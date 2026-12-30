@@ -1,0 +1,47 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "f1_rate00_short",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "+6Hz",
+   "text": "Okay, try this right now! Watch the lips, and listen... bah, bah, bah. Did you hear it? The sound is \"bah\" \u2014 but the lips are saying \"gah\"! And lots of people hear... \"dah\"! Your eyes just changed what your ears heard! In one study of three hundred sixty people, some never heard it at all \u2014 and others heard it every single time. So which one are you? Tell me in the comments!"
+  },
+  {
+   "id": "f1_rate00_long",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "+6Hz",
+   "text": "Have you ever had a song stuck in your head for days? You know the one \u2014 you didn't choose it, you don't even like it, and yet... there it is, again! So today, we're finding out why your brain keeps hitting replay, and what researchers found when they finally looked closely."
+  },
+  {
+   "id": "f2_rate04_short",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz",
+   "text": "Okay, try this right now! Watch the lips, and listen... bah, bah, bah. Did you hear it? The sound is \"bah\" \u2014 but the lips are saying \"gah\"! And lots of people hear... \"dah\"! Your eyes just changed what your ears heard! In one study of three hundred sixty people, some never heard it at all \u2014 and others heard it every single time. So which one are you? Tell me in the comments!"
+  },
+  {
+   "id": "f2_rate04_long",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz",
+   "text": "Have you ever had a song stuck in your head for days? You know the one \u2014 you didn't choose it, you don't even like it, and yet... there it is, again! So today, we're finding out why your brain keeps hitting replay, and what researchers found when they finally looked closely."
+  },
+  {
+   "id": "f3_rate07_short",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+7%",
+   "pitch": "+6Hz",
+   "text": "Okay, try this right now! Watch the lips, and listen... bah, bah, bah. Did you hear it? The sound is \"bah\" \u2014 but the lips are saying \"gah\"! And lots of people hear... \"dah\"! Your eyes just changed what your ears heard! In one study of three hundred sixty people, some never heard it at all \u2014 and others heard it every single time. So which one are you? Tell me in the comments!"
+  },
+  {
+   "id": "f3_rate07_long",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+7%",
+   "pitch": "+6Hz",
+   "text": "Have you ever had a song stuck in your head for days? You know the one \u2014 you didn't choose it, you don't even like it, and yet... there it is, again! So today, we're finding out why your brain keeps hitting replay, and what researchers found when they finally looked closely."
+  }
+ ]
+}
