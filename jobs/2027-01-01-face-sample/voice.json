@@ -1,0 +1,103 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "01",
+   "text": "One of these faces is very, very wrong. Can you tell which one?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "02",
+   "text": "Easy! They're both upside down.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "03",
+   "text": "Besides that, Arjun.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "04",
+   "text": "Hmm... they both look fine to me.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "05",
+   "text": "Then pick one! Left, or right? Three... two... one...",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "06",
+   "text": "Left. Final answer.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "07",
+   "text": "Okay. Let's flip them!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "08",
+   "text": "Whoa! What happened to her?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "09",
+   "text": "Nothing! She looked like that the whole time. Her eyes and her mouth are upside down.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "10",
+   "text": "So why did she look fine?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "11",
+   "text": "Your brain is great with faces, when they're the right way up. Turn one over, and it can miss that the parts don't fit.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "12",
+   "text": "It's called the Thatcher illusion, because the first face was Margaret Thatcher's.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "13",
+   "text": "So, from now on... I only take selfies upside down.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "14",
+   "text": "Good idea. Did you pick left, or right? Tell us below!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  }
+ ]
+}
