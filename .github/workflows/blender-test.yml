@@ -3,23 +3,44 @@ on:
   push:
     branches: [blender-test]
     paths: ["tools/blender/**", ".github/workflows/blender-test.yml"]
+concurrency: {group: blender-test, cancel-in-progress: true}
 permissions:
   contents: write
 jobs:
-  t:
+  render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: {n: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: |
-          sudo apt-get update -q && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 ffmpeg
-          mkdir -p out; (pip install -q bpy && python tools/blender/speed.py) 2>&1 | tail -25 | tee out/log.txt || true
+          sudo apt-get update -q >/dev/null; sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 ffmpeg >/dev/null
+          pip install -q bpy
+          curl -sL https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o /tmp/r.zip && unzip -q /tmp/r.zip -d /tmp
+          mkdir -p tools/blender/cues
+          for i in 01 02 03; do ffmpeg -v error -y -i assets/voice/2027-01-01-face-sample/$i.mp3 /tmp/$i.wav; /tmp/Rhubarb-Lip-Sync-1.13.0-Linux/rhubarb -q -f json /tmp/$i.wav -o tools/blender/cues/$i.json; done
+          python tools/blender/mkscene.py
       - run: |
-          curl -sL https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o r.zip && unzip -q r.zip
-          ffmpeg -v error -y -i assets/voice/2027-01-01-face-sample/09.mp3 v.wav
-          time ./Rhubarb-Lip-Sync-1.13.0-Linux/rhubarb -f json -q v.wav -o out/mouth.json || true
+          F=$(python -c "import json;print(int(json.load(open('tools/blender/scene.json'))['end']*24))"); N=${{ matrix.n }}
+          SPP=40 python tools/blender/talk.py -- frames $((F*N/18)) $((F*(N+1)/18)) out 2>&1 | grep -vE "Synchroniz|Updating" | tail -40
+          cp tools/blender/scene.json tools/blender/voice.wav out/; ls out | wc -l
+      - uses: actions/upload-artifact@v4
+        with: {name: "f${{ matrix.n }}", path: out, retention-days: 1, compression-level: 0}
+  join:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: all, merge-multiple: true}
       - run: |
+          mkdir -p results-blender; ls all | wc -l | tee results-blender/count.txt
+          ffmpeg -v error -y -framerate 24 -i all/f%04d.jpg -c:v libx264 -crf 14 -pix_fmt yuv420p results-blender/scene.mp4
+          cp all/scene.json all/voice.wav results-blender/
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          mkdir -p results-blender && cp out/* results-blender/ && git add results-blender && git commit -qm "blender speed test result" && git push -q origin HEAD:blender-test-result -f
+          git add results-blender && git commit -qm "talking scene" && git push -qf origin HEAD:blender-test-result
