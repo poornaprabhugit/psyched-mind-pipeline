@@ -1,16 +1,31 @@
 {
- "collected_at": "2027-01-01T07:38:14.932897+00:00",
+ "collected_at": "2027-01-01T15:06:28.866464+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "18406",
+   "viewCount": "18421",
    "subscriberCount": "16",
    "hiddenSubscriberCount": false,
-   "videoCount": "99"
+   "videoCount": "100"
   }
  },
  "videos": [
+  {
+   "id": "I81eghXDN8o",
+   "title": "Still Going in June? Guess the % \ud83c\udfaf",
+   "published": "2027-01-01T15:00:26Z",
+   "privacy": "public",
+   "publish_at": null,
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "G_GCPHvdzSE",
    "title": "Your Brain Knows This Made-Up Word \ud83d\udc46",
@@ -469,7 +484,7 @@
    "publish_at": null,
    "duration": "PT22S",
    "statistics": {
-    "viewCount": "438",
+    "viewCount": "441",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -499,7 +514,7 @@
    "publish_at": null,
    "duration": "PT22S",
    "statistics": {
-    "viewCount": "24",
+    "viewCount": "25",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -741,21 +756,6 @@
    "statistics": {
     "viewCount": "57",
     "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "kfuqj4kLIkE",
-   "title": "Does a Dopamine Detox Actually Work? (3 Studies)",
-   "published": "2026-12-08T17:00:20Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT4M53S",
-   "statistics": {
-    "viewCount": "8",
-    "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -1034,18 +1034,6 @@
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 6,
    "averageViewPercentage": 30,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "kfuqj4kLIkE",
-   "views": 8,
-   "engagedViews": 6,
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 51,
-   "averageViewPercentage": 17.5,
    "likes": 0,
    "comments": 0,
    "shares": 0,
