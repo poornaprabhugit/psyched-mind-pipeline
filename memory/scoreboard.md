@@ -431,3 +431,6 @@ _Stats 18 Dec 07:37 UTC (Analytics to ~15 Dec). Full report: batches/2026-12-19/
 
 ## 30 Dec 2026 (user): female voice audition
 - Round 1 (free Microsoft voices, energetic McGurk Short + long opening; jobs/2026-12-30-female-audition): user prefers **Emma (en-US-EmmaMultilingualNeural)** – also the widest pitch range of the US voices (11.5 semitones vs 7.7–9.1; Christopher 10.1). Target style (user): enthusiastic, energetic, strong modulation, "like the Alux narrator, not a clone". Emma tunings sent (jobs/2026-12-30-emma-tuning: +6%, +14%, pitch +6 Hz, pitch −6 Hz). **Not yet the default voice**; round 2 with ElevenLabs/Gemini TTS needs an API key secret from the user.
+
+## Decided 2 Jan 2027 (user, 10:52): scripts 2–8 Jan APPROVED – 7 Shorts + long 1 (time speeds up, Tue 5 Jan); long 2 not made this week
+- The face Short (Sat 2 Jan 16:00) is made first as the talking test; the rest starts only after the user has seen it.

@@ -1,0 +1,61 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "01",
+   "text": "One of these faces is very wrong. Left, or right?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "02",
+   "text": "Easy! They're both upside down.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "03",
+   "text": "Pick! Three... two... one... flip!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "04",
+   "text": "Whoa! What happened to her?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "05",
+   "text": "Nothing! Her eyes and mouth were like that the whole time.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "06",
+   "text": "She looked fine!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "07",
+   "text": "Your brain reads faces best the right way up. Turn one over, and it can miss what doesn't fit.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "08",
+   "text": "New rule: I only take selfies upside down!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  }
+ ]
+}
