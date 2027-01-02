@@ -1,16 +1,136 @@
 {
- "collected_at": "2027-01-02T06:30:24.828690+00:00",
+ "collected_at": "2027-01-02T13:52:12.956457+00:00",
  "note": "Analytics data lags 1-3 days",
  "channel": {
   "title": "ThePsychedMindHQ",
   "statistics": {
-   "viewCount": "18421",
+   "viewCount": "18464",
    "subscriberCount": "16",
    "hiddenSubscriberCount": false,
    "videoCount": "100"
   }
  },
  "videos": [
+  {
+   "id": "yxeOYy1PvuU",
+   "title": "One Pen or Two? Close Your Eyes and Try It \ud83e\udd1e",
+   "published": "2027-01-02T12:01:57Z",
+   "privacy": "private",
+   "publish_at": "2027-01-06T15:00:00Z",
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "OWOsxLJHc6U",
+   "title": "Pick a Number From 0 to 9. I'll Guess It \ud83d\udd22",
+   "published": "2027-01-02T12:01:52Z",
+   "privacy": "private",
+   "publish_at": "2027-01-05T15:00:00Z",
+   "duration": "PT22S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "9PwZkPPVjMw",
+   "title": "Why Time Speeds Up as You Get Older (and How to Slow It Down)",
+   "published": "2027-01-02T12:01:21Z",
+   "privacy": "private",
+   "publish_at": "2027-01-05T11:00:00Z",
+   "duration": "PT3M51S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "FiDxFQWbGhw",
+   "title": "Which Table Is Longer? Pick Before the Reveal \ud83d\udccf",
+   "published": "2027-01-02T12:01:16Z",
+   "privacy": "private",
+   "publish_at": "2027-01-07T15:00:00Z",
+   "duration": "PT25S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "3IM68E5i8IM",
+   "title": "Which Square Is Darker? Pick Before the Reveal \ud83d\udd32",
+   "published": "2027-01-02T12:01:12Z",
+   "privacy": "private",
+   "publish_at": "2027-01-03T15:00:00Z",
+   "duration": "PT20S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "UypkXsv175w",
+   "title": "You Have 3 Seconds to Answer This \ud83d\udc18",
+   "published": "2027-01-02T12:01:07Z",
+   "privacy": "private",
+   "publish_at": "2027-01-04T15:00:00Z",
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "D2dwIYZ2kW8",
+   "title": "Don't Think of a White Bear for 5 Seconds \ud83d\udc3b\u200d\u2744\ufe0f",
+   "published": "2027-01-02T12:01:02Z",
+   "privacy": "private",
+   "publish_at": "2027-01-08T15:00:00Z",
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "5YuJqwCT1x0",
+   "title": "Which Face Is Wrong? Pick Before the Flip \ud83d\ude43",
+   "published": "2027-01-02T10:28:23Z",
+   "privacy": "private",
+   "publish_at": "2027-01-02T15:00:00Z",
+   "duration": "PT24S",
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
   {
    "id": "I81eghXDN8o",
    "title": "Still Going in June? Guess the % \ud83c\udfaf",
@@ -640,126 +760,6 @@
     "favoriteCount": "0",
     "commentCount": "0"
    }
-  },
-  {
-   "id": "ndq0Qs673fo",
-   "title": "Why do you take less food with tongs than a spoon? \ud83e\udd57",
-   "published": "2026-12-12T11:00:28Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT24S",
-   "statistics": {
-    "viewCount": "138",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "ZrYt_F1YwDA",
-   "title": "Would checking email less make you less stressed? \ud83d\udce7",
-   "published": "2026-12-11T15:00:16Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT23S",
-   "statistics": {
-    "viewCount": "14",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "dLDKLGPXusk",
-   "title": "Why do you want to buy more when you're hungry? \ud83d\udecd\ufe0f",
-   "published": "2026-12-11T11:00:13Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT21S",
-   "statistics": {
-    "viewCount": "14",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "e0FdkCaqK6A",
-   "title": "Psychology of People Who Always Wait Until the Last Minute",
-   "published": "2026-12-10T17:00:08Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT4M58S",
-   "statistics": {
-    "viewCount": "26",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "1uU2Np1L9gg",
-   "title": "Does a phone on the table make your dinner less fun? \ud83c\udf7d\ufe0f",
-   "published": "2026-12-10T15:00:25Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT18S",
-   "statistics": {
-    "viewCount": "169",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "cpbiZVRolyc",
-   "title": "Can a prize make your kid like drawing less? \ud83c\udfa8",
-   "published": "2026-12-10T11:00:35Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT22S",
-   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "IeWpyvOMLHo",
-   "title": "What happens when you quit Facebook for 4 weeks? \ud83d\udcf5",
-   "published": "2026-12-09T15:00:34Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT19S",
-   "statistics": {
-    "viewCount": "99",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
-  },
-  {
-   "id": "A4W81qQEjyk",
-   "title": "Why do you grab cake when your mind is busy? \ud83c\udf70",
-   "published": "2026-12-09T11:00:38Z",
-   "privacy": "public",
-   "publish_at": null,
-   "duration": "PT21S",
-   "statistics": {
-    "viewCount": "57",
-    "likeCount": "1",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   }
   }
  ],
  "per_video": [
@@ -836,18 +836,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "1uU2Np1L9gg",
-   "views": 169,
-   "engagedViews": 39,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 59.28,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "xcv6V464RUI",
    "views": 165,
    "engagedViews": 36,
@@ -856,18 +844,6 @@
    "averageViewPercentage": 50.690000000000005,
    "likes": 1,
    "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "ndq0Qs673fo",
-   "views": 138,
-   "engagedViews": 36,
-   "estimatedMinutesWatched": 12,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 74.96,
-   "likes": 0,
-   "comments": 0,
    "shares": 0,
    "subscribersGained": 0
   },
@@ -884,18 +860,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "IeWpyvOMLHo",
-   "views": 99,
-   "engagedViews": 27,
-   "estimatedMinutesWatched": 11,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 115.79000000000002,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "7XNJK5Ykdvc",
    "views": 93,
    "engagedViews": 20,
@@ -904,18 +868,6 @@
    "averageViewPercentage": 18.89,
    "likes": 1,
    "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "A4W81qQEjyk",
-   "views": 57,
-   "engagedViews": 16,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 67.01,
-   "likes": 1,
-   "comments": 0,
    "shares": 0,
    "subscribersGained": 0
   },
@@ -938,18 +890,6 @@
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 15,
    "averageViewPercentage": 62.72,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "e0FdkCaqK6A",
-   "views": 26,
-   "engagedViews": 13,
-   "estimatedMinutesWatched": 20,
-   "averageViewDuration": 84,
-   "averageViewPercentage": 28.51,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -986,30 +926,6 @@
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 12,
    "averageViewPercentage": 57.38999999999999,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "ZrYt_F1YwDA",
-   "views": 14,
-   "engagedViews": 2,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 94.78,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "dLDKLGPXusk",
-   "views": 14,
-   "engagedViews": 4,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 161.85,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -1842,18 +1758,6 @@
    {
     "country": "KR",
     "views": 0
-   }
-  ],
-  "ndq0Qs673fo": [
-   {
-    "country": "NL",
-    "views": 52
-   }
-  ],
-  "1uU2Np1L9gg": [
-   {
-    "country": "NL",
-    "views": 72
    }
   ]
  }
