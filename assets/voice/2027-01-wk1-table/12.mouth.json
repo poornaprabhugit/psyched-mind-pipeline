@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "soundFile": "/tmp/a.wav",
+    "duration": 1.87
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.13, "value": "A" },
+    { "start": 0.13, "end": 0.42, "value": "B" },
+    { "start": 0.42, "end": 0.50, "value": "A" },
+    { "start": 0.50, "end": 0.62, "value": "C" },
+    { "start": 0.62, "end": 0.69, "value": "B" },
+    { "start": 0.69, "end": 0.83, "value": "E" },
+    { "start": 0.83, "end": 1.04, "value": "B" },
+    { "start": 1.04, "end": 1.87, "value": "X" }
+  ]
+}

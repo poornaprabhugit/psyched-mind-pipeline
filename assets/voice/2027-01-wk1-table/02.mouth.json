@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "soundFile": "/tmp/a.wav",
+    "duration": 1.96
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.14, "value": "X" },
+    { "start": 0.14, "end": 0.23, "value": "H" },
+    { "start": 0.23, "end": 0.37, "value": "C" },
+    { "start": 0.37, "end": 0.51, "value": "B" },
+    { "start": 0.51, "end": 0.92, "value": "X" },
+    { "start": 0.92, "end": 1.07, "value": "B" },
+    { "start": 1.07, "end": 1.14, "value": "C" },
+    { "start": 1.14, "end": 1.28, "value": "B" },
+    { "start": 1.28, "end": 1.35, "value": "C" },
+    { "start": 1.35, "end": 1.49, "value": "F" },
+    { "start": 1.49, "end": 1.56, "value": "C" },
+    { "start": 1.56, "end": 1.63, "value": "B" },
+    { "start": 1.63, "end": 1.96, "value": "X" }
+  ]
+}
