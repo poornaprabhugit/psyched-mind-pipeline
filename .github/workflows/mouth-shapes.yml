@@ -1,0 +1,24 @@
+name: mouth-shapes
+# push jobs/mouth/<name>.txt -> mouth shapes (Rhubarb Lip Sync) for every assets/voice/<name>/*.mp3, saved as <id>.mouth.json
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/mouth/*.txt"]
+permissions:
+  contents: write
+jobs:
+  shapes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: |
+          sudo apt-get update -q >/dev/null; sudo apt-get install -yq ffmpeg >/dev/null
+          curl -sL https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o /tmp/r.zip && unzip -q /tmp/r.zip -d /tmp
+          for j in $(git diff --name-only HEAD~1 HEAD -- 'jobs/mouth/*.txt'); do n=$(basename "$j" .txt)
+            for f in assets/voice/$n/*.mp3; do b=${f%.mp3}; ffmpeg -v error -y -i "$f" /tmp/a.wav
+              python3 -c "import json,sys;print(' '.join(w['w'] for w in json.load(open(sys.argv[1]))))" "$b.words.json" > /tmp/d.txt
+              /tmp/Rhubarb-Lip-Sync-1.13.0-Linux/rhubarb -q -f json -d /tmp/d.txt /tmp/a.wav -o "$b.mouth.json"; done; done
+          git config user.name "pipeline-bot"; git config user.email "pipeline@users.noreply.github.com"
+          git add assets/voice; git commit -qm "mouth shapes" && git pull -q --rebase origin main && git push -q origin HEAD:main
