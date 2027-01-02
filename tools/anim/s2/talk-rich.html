@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf8><canvas id=v width=1560 height=855></canvas><script src=rich.js></script><script src=talk-data.js></script><script>
+const x=v.getContext('2d',{alpha:false});x.scale(1.5,1.5);const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,sm=t=>{t=cl(t);return t*t*(3-2*t)},bump=(t,d=.4)=>t>0&&t<d?Math.sin(t/d*Math.PI):0;
+// shape -> [width, opening, smile, rounded]
+const MS={A:[.84,0,.2,0],B:[1.02,.14,.45,0],C:[1,.42,.4,0],D:[1.08,.78,.42,0],E:[.72,.5,.05,.4],F:[.42,.3,0,1],G:[.88,.07,.25,0],H:[.95,.4,.3,0],X:[.95,0,.55,0]};
+const nz=s=>s.toLowerCase().replace(/[^a-z0-9]/g,''),w=(id,a,n=0)=>TD.words.filter(q=>q.id==id&&nz(q.w)==a)[n].s;
+function mouth(n,t){t+=.045;const q=TD.cues.filter(z=>z[1]==n);let i=-1;while(i+1<q.length&&q[i+1][0]<=t)i++;if(i<0)return null;const a=i?q[i-1][2]:'X',b=q[i][2];if(a=='X'&&b=='X')return null;const k=sm((t-q[i][0])/.07);if(b=='X'&&t-q[i][0]>.16)return null;return MS[a].map((m,j)=>mix(m,MS[b][j],k))}
+const say=(n,t)=>{let on=-9;for(const q of TD.words)if(TD.lines[q.id].who==n&&q.s<=t)on=q.s;return on};
+// pose: eased between lines
+const PO={
+ '01':[t=>({yaw:.55,pitch:.35,look:[.3,-.8],up:3}),t=>({yaw:-.12,look:[0,0],up:4,R:t>.45&&t<w('01','can')?[178,mix(330,150,sm((t-.45)/.3))+5*Math.sin(t*7),'point']:t>=w('01','can')?[178,mix(150,165,1),'open']:null,L:t>w('01','can')?[-172,mix(340,175,sm((t-w('01','can'))/.25)),'open']:null})],
+ '02':[t=>({yaw:t<w('02','theyre')?.5:.12,look:t<w('02','theyre')?[.45,0]:[0,0],grin:1,up:6,L:[-196,mix(340,140,sm((t-TD.lines['02'].a)/.25)),'point'],jump:12*bump(t-TD.lines['02'].a,.3)}),t=>({yaw:-.55,look:[-.5,0],lid:.3,brow:.25})],
+ '03':[t=>({yaw:.5,look:[.5,0],grin:1,up:4}),t=>({yaw:-.6,look:[-.5,0],lid:.34,brow:.7,tilt:-.03})],
+ '04':[t=>({yaw:t<w('04','both')?.35:.15,pitch:.4,look:[.1,-.8],up:7,tilt:.05,R:[186,mix(340,178,sm((t-TD.lines['04'].a)/.3)),'open'],L:[-196,mix(340,178,sm((t-TD.lines['04'].a)/.3)),'open']}),t=>({yaw:-.5,look:[-.45,0],lid:.22,up:3})]};
+const KS=['yaw','pitch','tilt','up','brow','lid'];const DEF={yaw:0,pitch:0,tilt:0,up:0,brow:0,lid:.14};
+function pose(n,t){const ids=Object.keys(TD.lines).filter(k=>PO[k]);let i=ids.findLastIndex(k=>TD.lines[k].a<=t+.06);if(i<0)i=0;const g=j=>({...DEF,...PO[ids[j]][n=='sam'?0:1](t)}),b=g(i);if(i){const a=g(i-1),k=sm((t+.06-TD.lines[ids[i]].a)/.32);for(const q of KS)b[q]=mix(a[q],b[q],k);if(a.look&&b.look)b.look=b.look.map((z,j)=>mix(a.look[j],z,sm(k*1.6)))}
+ const m=mouth(n,t);if(m){b.m=m;const e=bump(t-say(n,t),.24);b.jump=(b.jump||0)+4*e;b.pitch-=.10*e;b.up+=2*e;b.tilt+=.022*Math.sin(t*3.2)}return b}
+function draw(t){const g=x.createLinearGradient(0,0,0,570);g.addColorStop(0,'#2A3FA8');g.addColorStop(1,'#101B5C');x.fillStyle=g;x.fillRect(0,0,1040,570);for(const [a,b,r] of [[60,420,150],[985,210,140],[520,520,120]]){x.beginPath();x.arc(a,b+4*Math.sin(t+a),r,0,7);x.fillStyle='rgba(50,190,210,.26)';x.fill()}
+ RICH.draw(x,t,'A',278,268,1.1,pose('sam',t));RICH.draw(x,t,'M',765,270,1.1,pose('maya',t))}
+window.READY=1</script>
