@@ -3,14 +3,14 @@ from lib import F
 AL={k:{c['i']:c for c in v} for k,v in pickle.load(open('/home/claude/pup/al.pkl','rb')).items()}
 BASE={'A':508,'M':487};MC={'A':(205,216),'M':(514,233)}
 # mouth shape -> source frame
-V={'A':dict(X=508,A=995,B=458,C=1000,D=998,E=1009,F=1002,G=1010,H=997),'M':dict(X=487,A=321,B=755,C=335,D=1093,E=331,F=329,G=319,H=333)}
+V={'A':dict(X=508,A=995,B=458,C=1000,D=998,E=1009,F=1002,G=1010,H=997),'M':dict(X=487,A=321,B=755,C=335,D=317,E=83,F=329,G=319,H=333)}
 bg=lambda i:np.array(F[i]).astype(np.float32)
 def ell(cx,cy,a,b,f,top=None):
     y,x=np.mgrid[0:388,0:720].astype(np.float32);d=np.sqrt(((x-cx)/a)**2+((y-cy)/b)**2);m=np.clip((1-d)*min(a,b)/f+.5,0,1)
     if top is not None:m*=np.clip((y-top)/5,0,1)
     return m[...,None]
 # lower face: below the nose down to just under the chin
-MM={'A':ell(205,229,60,40,9,199),'M':ell(515,239,58,35,9,216)}
+MM={'A':ell(204,226,80,46,20,197),'M':ell(516,234,74,42,18,203)}
 SHIFT={}
 def donor(k,i):
     c=AL[k][i];w=c['w'].copy();al=cv2.warpAffine(bg(i),w,(720,388),flags=cv2.INTER_CUBIC|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE);return al
@@ -33,27 +33,50 @@ def prep():
     for k,ref,fr,(cx,cy,a_,b_) in (('A',527,(528,529,530),(203,160,92,40)),('M',509,(510,511,512),(518,178,78,34))):
         w=AL[k][ref]['w'];LIB[k,'blink']=[cv2.warpAffine(bg(i),w,(720,388),flags=cv2.INTER_CUBIC|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REPLICATE) for i in fr];LIB[k,'eye']=ell(cx,cy,a_,b_,8)
 prep()
-Y,X=np.mgrid[0:388,0:720].astype(np.float32)
-NK={'A':(203,250),'M':(520,262)};HD={'A':(203,140,150,150),'M':(524,150,140,150)}
-WT={}
+# 2) real in-between shapes: motion (optical flow) between every pair of mouths
+BX={'A':(112,176,300,284),'M':(430,184,604,288)}
+DIS=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM);DIS.setFinestScale(0);FL={}
+def flow(k,a,b):
+    if (k,a,b) not in FL:
+        x0,y0,x1,y1=BX[k];g=[cv2.resize(cv2.cvtColor(np.clip(LIB[k,v][y0:y1,x0:x1],0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY),None,fx=2,fy=2) for v in (a,b)]
+        f=DIS.calc(g[0],g[1],None);FL[k,a,b]=cv2.GaussianBlur(cv2.resize(f,(x1-x0,y1-y0))/2,(0,0),2.2)
+    return FL[k,a,b]
+def morph(k,a,b,t):
+    if a==b or t<=.02:return LIB[k,a]
+    if t>=.98:return LIB[k,b]
+    x0,y0,x1,y1=BX[k];gy,gx=np.mgrid[0:y1-y0,0:x1-x0].astype(np.float32);fa,fb=flow(k,a,b),flow(k,b,a)
+    A=cv2.remap(LIB[k,a][y0:y1,x0:x1],gx-t*fa[...,0],gy-t*fa[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE);B=cv2.remap(LIB[k,b][y0:y1,x0:x1],gx-(1-t)*fb[...,0],gy-(1-t)*fb[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+    u=np.clip((t-.25)/.5,0,1);o=LIB[k,a].copy();o[y0:y1,x0:x1]=A*(1-u)+B*u;return o
+Y,X=np.mgrid[0:388,0:720].astype(np.float32);GA=lambda cx,cy,a,b:np.exp(-((X-cx)/a)**2-((Y-cy)/b)**2);SS=lambda a,b,v:(lambda q:q*q*(3-2*q))(np.clip((v-a)/(b-a),0,1))
+NK={'A':(203,252),'M':(518,262)};HD={'A':(203,140,150,150),'M':(524,150,140,150)}
+FC={'A':(204,176,100,98),'M':(516,188,92,94)}          # face ball: centre + radii, for turning the head
+BR={'A':[(160,124),(243,121)],'M':[(486,142),(560,142)]};EYL={'A':[],'M':[(486,194),(558,194)]};CHK={'A':[(150,206),(262,204)],'M':[(470,214),(566,214)]}
+CHIN={'A':(205,252),'M':(514,258)}
+WT={};TW={}
 for k in 'AM':
-    cx,cy,a_,b_=HD[k];d=np.sqrt(((X-cx)/a_)**2+((Y-cy)/b_)**2);w=np.clip((1.12-d)/.35,0,1);low=np.clip((NK[k][1]+26-Y)/46,0,1);WT[k]=w*w*(3-2*w)*low*low*(3-2*low)
-def warp(img,pose):
+    cx,cy,a_,b_=HD[k];d=np.sqrt(((X-cx)/a_)**2+((Y-cy)/b_)**2);w=SS(0,1,(1.14-d)/.38);low=SS(0,1,(NK[k][1]+30-Y)/56);WT[k]=w*low
+    cx,cy,a_,b_=FC[k];d2=((X-cx)/a_)**2+((Y-cy)/b_)**2;TW[k]=np.clip(1-d2,0,1)**.8
+BRW={k:sum(GA(x,y,34,15) for x,y in BR[k]) for k in 'AM'};EYW={k:sum([GA(x,y,24,9) for x,y in EYL[k]],0*X) for k in 'AM'};CKW={k:sum(GA(x,y,22,18) for x,y in CHK[k]) for k in 'AM'};CNW={k:GA(CHIN[k][0],CHIN[k][1],58,24) for k in 'AM'}
+def warp(img,P):
     mx,my=X.copy(),Y.copy()
     for k in 'AM':
-        tilt,dx,dy,sc=pose[k];nx,ny=NK[k];c,s=math.cos(-tilt),math.sin(-tilt);x=(X-dx-nx)/sc;y=(Y-dy-ny)/sc;w=WT[k];mx+=w*(nx+c*x-s*y-X);my+=w*(ny+s*x+c*y-Y)
+        p=P[k];nx,ny=NK[k];c,s=math.cos(-p['tilt']),math.sin(-p['tilt']);x=(X-p['dx']-nx)/p['sc'];y=(Y-p['dy']-ny)/p['sc'];w=WT[k];mx+=w*(nx+c*x-s*y-X);my+=w*(ny+s*x+c*y-Y)
+        mx-=TW[k]*p['yaw']*13;my-=TW[k]*p['pitch']*9                      # turn / nod
+        my+=BRW[k]*p['brow']*5.5                                            # eyebrows up
+        my+=EYW[k]*p['smile']*3.0+CKW[k]*p['smile']*3.2;mx+=CKW[k]*np.sign(FC[k][0]-X)*p['smile']*1.6   # cheeks + lower lids
+        my-=CNW[k]*p['jaw']*3.5
     return cv2.remap(img,mx,my,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
-def render(st):   # st[k]=dict(a=shape,b=shape,k=mix,blink=0..1,pose=(tilt,dx,dy,scale))
+def render(st):   # st[k]=dict(a,b=mouth shapes,k=mix,blink=0..1,tilt,dx,dy,sc,yaw,pitch,brow,smile,jaw)
     im=B0.copy()
     for k in 'AM':
-        s=st[k];d=LIB[k,s['b']] if s['k']>=1 else LIB[k,s['a']]*(1-s['k'])+LIB[k,s['b']]*s['k'];im=im*(1-MM[k])+d*MM[k]
+        s=st[k];d=morph(k,s['a'],s['b'],s['k']);im=im*(1-MM[k])+d*MM[k]
         if s['blink']>0:
             e=LIB[k,'blink'];z=e[min(len(e)-1,int(s['blink']*len(e)))];m=LIB[k,'eye'];im=im*(1-m)+z*m
-    im=warp(im,{k:st[k]['pose'] for k in 'AM'})[2:382]
+    im=warp(im,st)[2:382]
     o=cv2.resize(np.clip(im,0,255),None,fx=1.5,fy=1.5,interpolation=cv2.INTER_LANCZOS4)[:,20:1060];o=o+.45*(o-cv2.GaussianBlur(o,(0,0),1.6));return np.clip(o,0,255).astype(np.uint8)
+Z=dict(tilt=0,dx=0,dy=0,sc=1,yaw=0,pitch=0,brow=0,smile=0,jaw=0,blink=0,a='X',b='X',k=1)
 if __name__=='__main__':
     r=[]
-    for v in 'XABCDEFGH':
-        z=dict(a=v,b=v,k=1,blink=0,pose=(0,0,0,1));r.append(cv2.resize(render({'A':z,'M':z}),(780,428)));cv2.putText(r[-1],v,(10,30),0,1,(0,255,255),2)
-    z=dict(a='X',b='X',k=1,blink=.99,pose=(.05,0,0,1));r[0]=np.vstack([r[0][:214],r[0][214:]]);r.append(cv2.resize(render({'A':z,'M':z}),(780,428)));r+= [r[0]*0]*2
-    cv2.imwrite('shapes.png',np.vstack([np.hstack(r[i:i+3]) for i in range(0,12,3)]))
+    for z in (dict(a='D',b='D'),dict(a='X',b='D',k=.5),dict(a='E',b='E'),dict(a='D',b='E',k=.5),dict(a='F',b='F'),dict(a='A',b='C',k=.5),dict(yaw=1,brow=1,a='C',b='C'),dict(yaw=-1,a='D',b='D',jaw=1),dict(pitch=1,smile=1,brow=-.6)):
+        z={**Z,**z};r.append(cv2.resize(render({'A':z,'M':z}),(780,428)))
+    cv2.imwrite('shapes.png',np.vstack([np.hstack(r[i:i+3]) for i in range(0,9,3)]))

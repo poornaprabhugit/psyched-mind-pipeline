@@ -49,24 +49,59 @@ cues.sort(key=lambda q:q[0])
 open(S2+'talk-data.js','w').write('const TD='+json.dumps(dict(lines={i:dict(who='sam' if WHO.get(i) else 'maya',a=L[i] if i!='01' else 0,b=L[i+'e']) for i in ids},words=[dict(id=q['id'],w=q['w'],s=q['s']) for q in W],cues=cues,end=END,fl=fl)))
 print('END',round(END,2),'cues',len(cues),'line5 at',round(L['05'],2))
 sys.path.insert(0,'/home/claude/pup');import puppet
+from scipy.ndimage import gaussian_filter1d as gf
 CU={k:[q for q in cues if q[1]==n] for k,n in (('A','sam'),('M','maya'))}
-rng=np.random.default_rng(4);BL={k:list(np.cumsum(rng.uniform(1.9,3.6,30))+d) for k,d in (('A',-.6),('M',-1.3))}
+PR=dict(X=9,D=6,E=6,F=5,A=5,C=4,H=2,G=2,B=1)
+def calm(q,mn=.15):   # one mouth shape per syllable or so: fold very short shapes into their neighbours
+    g=[]
+    for n,(t,_,v) in enumerate(q):
+        e=q[n+1][0] if n+1<len(q) else END+1
+        if g and g[-1][2]==v:g[-1][1]=e
+        else:g.append([t,e,v])
+    if g[0][0]>0:g.insert(0,[0,g[0][0],'X'])
+    while 1:
+        sh=[(PR[x[2]],x[1]-x[0],n) for n,x in enumerate(g) if x[1]-x[0]<mn and 0<n<len(g)-1]
+        if not sh:break
+        n=min(sh)[2];a,b,c=g[n-1],g[n],g[n+1];m=(b[0]+b[1])/2
+        if a[2]=='X' and c[2]!='X':m=b[0]
+        if c[2]=='X' and a[2]!='X':m=b[1]
+        a[1]=c[0]=m;g.pop(n)
+        if g[n-1][2]==g[n][2]:g[n-1][1]=g[n][1];g.pop(n)
+    return g
+SG={k:calm(CU[k]) for k in 'AM'};TR=.15
+print('mouth shapes before/after',{k:(len(CU[k]),len(SG[k])) for k in 'AM'})
 def shape(k,t):
-    t+=.04;q=CU[k];n=-1
-    while n+1<len(q) and q[n+1][0]<=t:n+=1
-    if n<0:return 'X','X',1
-    return (q[n-1][2] if n else 'X'),q[n][2],min(1,(t-q[n][0]+1/60)/.05)
+    g=SG[k];t+=.02;n=next((i for i,x in enumerate(g) if x[0]<=t<x[1]),len(g)-1);a=g[n]
+    for p,q_,b in ((n-1,n,a[0]),(n,n+1,a[1])):
+        if 0<=p and q_<len(g):
+            d=min(TR,g[p][1]-g[p][0],g[q_][1]-g[q_][0])
+            if abs(t-b)<d/2:u=(t-b)/d+.5;return g[p][2],g[q_][2],u*u*(3-2*u)
+    return a[2],a[2],1
+# slow acting tracks at 60 per second
+RT=60;NT=int((END+1)*RT);tt=np.arange(NT)/RT;rng=np.random.default_rng(4);BL={k:list(np.cumsum(rng.uniform(2.0,3.8,30))+d) for k,d in (('A',-.5),('M',-1.3))}
+OP=dict(X=0,A=0,B=.25,C=.6,D=1,E=.75,F=.3,G=.1,H=.55);AC={}
+STRESS={'very','wrong','which','easy','both','upside','that','hmm','fine','pick','left','right','three','two','one','final','flip','whoa','what','nothing','whole','eyes','mouth','why','brain','great','over','miss','thatcher','selfies','good','tell'}
+for k in 'AM':
+    tk=np.zeros(NT);ea=np.zeros(NT);br=np.zeros(NT);yw=np.zeros(NT);pt=np.zeros(NT);sm=np.zeros(NT);ti=np.zeros(NT);jw=np.array([(lambda a,b,u:OP[a]*(1-u)+OP[b]*u)(*shape(k,x)) for x in tt]);sd=1 if k=='A' else -1
+    for i in ids:
+        a,b=int(max(0,L[i]-.12)*RT),int((L[i+'e']+.12)*RT);mine=WHO.get(i,'M')==k
+        if mine:
+            tk[a:b]=1;yw[a:b]=sd*.05;sm[a:b]=.25
+            if TX[i].rstrip().endswith('?'):br[a:b]+=.55;ti[a:b]+=.035*sd
+        else:yw[a:b]=sd*.95;sm[a:b]=.45;ti[a:b]+=.03*sd
+    if k=='A':
+        a,b=int(L['02']*RT),int(L['02e']*RT);sm[a:b]=.9;br[a:b]+=.5;a,b=int(L['04']*RT),int(L['04e']*RT);ti[a:b]+=.06;br[a:b]+=.35;yw[a:b]=.45;sm[a:b]=0
+    else:
+        a,b=int((L['03']-.25)*RT),int((L['03e']+.2)*RT);yw[a:b]=-.95;br[a:b]-=.7;ti[a:b]-=.05;sm[a:b]=.1
+    for q in W:
+        if WHO.get(q['id'],'M')==k and nz(q['w']) in STRESS:
+            a=int(q['s']*RT);b=int((q['e']+.05)*RT);br[a:b]+=.65;pt[a:b]+=.9;ea[a:b]+=1
+    noise=lambda sg,am:am*gf(rng.normal(size=NT),sg*RT)*math.sqrt(sg*RT*3.5)
+    AC[k]=dict(tilt=gf(ti,.20*RT)+noise(.7,.012)+gf(tk,.2*RT)*noise(.33,.014),dx=noise(.9,1.1),dy=-1.6*gf(tk,.25*RT)-2.2*gf(ea,.09*RT)+.9*np.sin(tt*2.0+sd),sc=1+.010*gf(tk,.25*RT)+.006*gf(ea,.1*RT),yaw=gf(yw,.16*RT)+gf(tk,.2*RT)*noise(.45,.22),pitch=gf(pt,.10*RT)*.8+noise(.8,.10),brow=np.clip(gf(br,.085*RT)+noise(.6,.12),-1,1.25),smile=gf(sm,.2*RT),jaw=gf(jw,.03*RT))
 def talk2d(t):
-    st={}
+    st={};n=min(NT-1,int(round(t*RT)))
     for k in 'AM':
-        a,b,m=shape(k,t);ln=[i for i in ids if (WHO.get(i,'M')==k)];tk=max([0]+[min(1,(t-L[i]+.15)/.25,(L[i+'e']+.25-t)/.25) for i in ln if L[i]-.15<t<L[i+'e']+.25]);sd=1 if k=='A' else -1
-        on=max([-9]+[q['s'] for q in W if q['id'] in ln and q['s']<=t]);hit=math.sin(min(1,(t-on)/.26)*math.pi) if t-on<.26 else 0
-        idle=math.sin(t*1.25+(0 if k=='A' else 2))
-        tilt=.018*idle+tk*(.030*math.sin(t*2.7+sd)+.006*hit)+(1-tk)*.045*sd
-        if k=='A' and L['02']<t<L['02e']:tilt-=.05
-        if k=='M' and L['03']<t<L['03e']+.3:tilt-=.045
-        if k=='A' and L['04']<t<L['04e']:tilt+=.07
-        bl=min([9]+[abs(t-x) for x in BL[k]]);st[k]=dict(a=a,b=b,k=m,blink=max(0,1-bl/.10)*.99 if bl<.10 else 0,pose=(tilt,1.2*idle,1.1*math.sin(t*2.1)-3.0*hit*tk-1.5*tk,1+.012*tk+.006*hit*tk))
+        a,b,m=shape(k,t);bl=min([9]+[abs(t-x) for x in BL[k]]);st[k]=dict({q:float(v[n]) for q,v in AC[k].items()},a=a,b=b,k=m,blink=max(0,1-bl/.12)*.99 if bl<.12 else 0)
     return puppet.render(st)
 # ---- assets
 D='/usr/share/fonts/truetype/google-fonts/Poppins-'
