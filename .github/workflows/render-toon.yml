@@ -1,0 +1,30 @@
+name: render-toon
+# push jobs/toon/<name>.txt -> frames of tools/anim/toon/week scene <name>, 20 parts in parallel, each saved on branch results/toon-<name>-<part>
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/toon/*.txt"]
+permissions:
+  contents: write
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2, sparse-checkout: "tools/anim/toon/week\njobs/toon"}
+      - run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- 'jobs/toon/*.txt' | xargs -n1 basename | sed 's/.txt//'); mkdir -p ~/.fonts; cp tools/anim/toon/week/fonts/* ~/.fonts/; fc-cache -f
+          sudo apt-get update -q >/dev/null; sudo apt-get install -yq ffmpeg >/dev/null; pip install -q playwright pillow
+          cd tools/anim/toon/week; mkdir -p /tmp/o
+          for n in $f; do
+            python render.py $n $(( ${{ matrix.i }} * 2 )) 40 & python render.py $n $(( ${{ matrix.i }} * 2 + 1 )) 40 & wait
+            mv out/$n.p*.mp4 /tmp/o/
+          done
+          cd /tmp/o; ls -la; git init -q -b x; git config user.name pipeline-bot; git config user.email pipeline@users.noreply.github.com; git add -A; git commit -qm "toon part ${{ matrix.i }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" x:refs/heads/results/toon-${{ matrix.i }}

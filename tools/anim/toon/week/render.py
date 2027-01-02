@@ -2,7 +2,7 @@ import sys,base64,subprocess,json
 from playwright.sync_api import sync_playwright
 n=sys.argv[1];E=json.load(open(f'out/{n}.json'))['END']
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--allow-file-access-from-files']);g=b.new_page();g.on('pageerror',lambda e:print('ERR',n,e));g.goto(f'file:///home/claude/week/{"pageL" if n=="long" else "page"}.html?n={n}');g.evaluate('ready')
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--allow-file-access-from-files']);g=b.new_page();g.on('pageerror',lambda e:print('ERR',n,e));g.goto(f'file://{__import__("os").getcwd()}/{'pageL' if n=='long' else 'page'}.html?n={n}');g.evaluate('ready')
     json.dump(g.evaluate('SCENE.ev||[]'),open(f'out/{n}.ev.json','w'))
     if sys.argv[2]=='still':
         from PIL import Image;import io
