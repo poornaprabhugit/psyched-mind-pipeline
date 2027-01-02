@@ -1,0 +1,61 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "01",
+   "text": "For five seconds, don't think of a white bear. Go!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "02",
+   "text": "Easy! Pizza. Pizza. Pizza... with a bear.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "03",
+   "text": "That's one!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "04",
+   "text": "He's eating my pizza!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "05",
+   "text": "In one experiment, people tried this for five minutes. The bear came back about once a minute.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "06",
+   "text": "So how do I stop?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "07",
+   "text": "Think of one other thing instead. In the study, a red car helped later on.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "08",
+   "text": "Okay. Red car... The bear is driving!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  }
+ ]
+}

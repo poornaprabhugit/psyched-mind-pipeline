@@ -1,0 +1,68 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "01",
+   "text": "Which table is longer? Left, or right?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "02",
+   "text": "Left! That's a runway.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "06",
+   "text": "Now I take this tabletop, turn it... and drop it on the other one.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "07",
+   "text": "It fits?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "08",
+   "text": "Perfectly! Same shape, same size.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "09",
+   "text": "But it still looks longer!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "10",
+   "text": "It will, even now that you know. One reason: your brain sees a real table going back into space, and stretches it.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "11",
+   "text": "So my couch will fit!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "12",
+   "text": "Please, measure it.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  }
+ ]
+}

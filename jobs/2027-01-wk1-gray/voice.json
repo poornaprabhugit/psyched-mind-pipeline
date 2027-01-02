@@ -1,0 +1,68 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "01",
+   "text": "Which square is darker? A, or B?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "02",
+   "text": "A! I'd bet my lunch.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "03",
+   "text": "Last chance!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "07",
+   "text": "Now I hide the rest.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "08",
+   "text": "They're... the same?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "09",
+   "text": "Exactly the same gray! B sits in a shadow. Your brain corrects for that, so you see it lighter.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "10",
+   "text": "So my brain edits what I see?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "11",
+   "text": "And it doesn't tell you.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "12",
+   "text": "It also owes me lunch!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  }
+ ]
+}

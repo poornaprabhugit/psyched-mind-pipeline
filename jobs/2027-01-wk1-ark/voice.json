@@ -1,0 +1,75 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "01",
+   "text": "Quick! How many animals of each kind did Moses take on the ark?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "02",
+   "text": "Two!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "03",
+   "text": "Are you sure?",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "07",
+   "text": "Two! Everybody knows that.",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "08",
+   "text": "It was Noah.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "09",
+   "text": "You said Moses!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "10",
+   "text": "I did! In one study, people fell for questions like this about half the time, even when they knew the right answer.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "11",
+   "text": "Why?",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "12",
+   "text": "One idea: Moses sounds close enough, so your brain lets it slide.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "13",
+   "text": "That's how I read contracts!",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz"
+  }
+ ]
+}
