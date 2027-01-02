@@ -2,6 +2,7 @@ import json,subprocess,sys,cv2,math,numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from functools import lru_cache
 SRC='/mnt/user-data/uploads/fb6a10b6-1000180201.mp4';V='/home/claude/psyched-mind-pipeline/assets/voice/2027-01-01-face-sample/';R=48000;FPS=30
+SLOW=.88
 WHO={'02':'A','04':'A','06':'A','08':'A','10':'A','13':'A'}
 TX={i['id']:i['text'] for i in json.load(open('/home/claude/psyched-mind-pipeline/jobs/2027-01-01-face-sample/voice.json'))['items']}
 GAP={'01':.15,'02':.1,'03':.12,'04':.15,'05':.1,'06':.15,'07':1.0,'08':.2,'09':.3,'10':.15,'11':.25,'12':.2,'13':.35,'14':.6}
@@ -11,7 +12,10 @@ def rd(p):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac
 def put(a,s,e,t):
     b=a[int(max(0,s)*R):int(e*R)].copy();b[:240]*=np.linspace(0,1,240);b[-720:]*=np.linspace(1,0,720);aud.append((t,b))
 for i,g in GAP.items():
-    a=rd(V+i+'.mp3');q=a[abs(a)>.02];a=a*(.11/np.sqrt((q**2).mean()));B=json.load(open(V+i+'.words.json'))
+    a=rd(V+i+'.mp3')
+    if i in WHO:a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(R),'-ac','1','-i','-','-af',f'atempo={SLOW}','-f','f32le','-'],input=a.tobytes(),capture_output=True,check=True).stdout,np.float32)
+    q=a[abs(a)>.02];a=a*(.11/np.sqrt((q**2).mean()));B=json.load(open(V+i+'.words.json'))
+    if i in WHO:B=[dict(z,start=z['start']/SLOW,end=z['end']/SLOW) for z in B]
     ws=[];k=0
     for w in TX[i].split():   # map punctuation back on
         s='';st=B[k]['start']
@@ -52,6 +56,13 @@ sys.path.insert(0,'/home/claude/pup');import puppet
 from scipy.ndimage import gaussian_filter1d as gf
 CU={k:[q for q in cues if q[1]==n] for k,n in (('A','sam'),('M','maya'))}
 PR=dict(X=9,D=6,E=6,F=5,A=5,C=4,H=2,G=2,B=1)
+# Arjun: mouth shapes written by hand per word (the automatic ones were too few on his short lines)
+AW=dict(easy='BHB',theyre='HC',both='AEH',upside='DADH',down='HDE',hmm='A',they='HB',look='HF',fine='GDH',to='F',me='AB',left='HCG',final='GDH',answer='DH',whoa='FE',what='FD',happened='DAH',her='E',so='HEF',why='FD',did='HB',she='FB',**{'from':'GDA'},now='HDE',on='DH',i='DB',only='EHB',take='HB',selfies='CGB')
+CU['A']=[]
+for n,z in enumerate([z for z in W if z['id'] in WHO]):
+    sh=AW[nz(z['w'])];d=(z['e']-z['s'])/len(sh);CU['A']+=[[z['s']-.03+d*m,'sam',v] for m,v in enumerate(sh)]
+    nxt=next((y for y in W if y['id']==z['id'] and y['s']>z['s']+.01),None)
+    if nxt is None or nxt['s']-z['e']>.16:CU['A'].append([z['e']+.05,'sam','X'])
 def calm(q,mn=.15):   # one mouth shape per syllable or so: fold very short shapes into their neighbours
     g=[]
     for n,(t,_,v) in enumerate(q):
@@ -68,10 +79,10 @@ def calm(q,mn=.15):   # one mouth shape per syllable or so: fold very short shap
         a[1]=c[0]=m;g.pop(n)
         if g[n-1][2]==g[n][2]:g[n-1][1]=g[n][1];g.pop(n)
     return g
-SG={k:calm(CU[k]) for k in 'AM'};TR=.15
+SG={'A':calm(CU['A'],.075),'M':calm(CU['M'])};TRK={'A':.10,'M':.15}
 print('mouth shapes before/after',{k:(len(CU[k]),len(SG[k])) for k in 'AM'})
 def shape(k,t):
-    g=SG[k];t+=.02;n=next((i for i,x in enumerate(g) if x[0]<=t<x[1]),len(g)-1);a=g[n]
+    TR=TRK[k];g=SG[k];t+=.02;n=next((i for i,x in enumerate(g) if x[0]<=t<x[1]),len(g)-1);a=g[n]
     for p,q_,b in ((n-1,n,a[0]),(n,n+1,a[1])):
         if 0<=p and q_<len(g):
             d=min(TR,g[p][1]-g[p][0],g[q_][1]-g[q_][0])
@@ -97,11 +108,12 @@ for k in 'AM':
         if WHO.get(q['id'],'M')==k and nz(q['w']) in STRESS:
             a=int(q['s']*RT);b=int((q['e']+.05)*RT);br[a:b]+=.65;pt[a:b]+=.9;ea[a:b]+=1
     noise=lambda sg,am:am*gf(rng.normal(size=NT),sg*RT)*math.sqrt(sg*RT*3.5)
-    AC[k]=dict(tilt=gf(ti,.20*RT)+noise(.7,.012)+gf(tk,.2*RT)*noise(.33,.014),dx=noise(.9,1.1),dy=-1.6*gf(tk,.25*RT)-2.2*gf(ea,.09*RT)+.9*np.sin(tt*2.0+sd),sc=1+.010*gf(tk,.25*RT)+.006*gf(ea,.1*RT),yaw=gf(yw,.16*RT)+gf(tk,.2*RT)*noise(.45,.22),pitch=gf(pt,.10*RT)*.8+noise(.8,.10),brow=np.clip(gf(br,.085*RT)+noise(.6,.12),-1,1.25),smile=gf(sm,.2*RT),jaw=gf(jw,.03*RT))
+    AC[k]=dict(cam=gf(tk,.22*RT),tilt=gf(ti,.20*RT)+noise(.7,.012)+gf(tk,.2*RT)*noise(.33,.014),dx=noise(.9,1.1),dy=-1.6*gf(tk,.25*RT)-2.2*gf(ea,.09*RT)+.9*np.sin(tt*2.0+sd),sc=1+.010*gf(tk,.25*RT)+.006*gf(ea,.1*RT),yaw=gf(yw,.16*RT)+gf(tk,.2*RT)*noise(.45,.22),pitch=gf(pt,.10*RT)*.8+noise(.8,.10),brow=np.clip(gf(br,.085*RT)+noise(.6,.12),-1,1.25),smile=gf(sm,.2*RT),jaw=gf(jw,.03*RT)*(1.7 if k=='A' else 1))
 def talk2d(t):
     st={};n=min(NT-1,int(round(t*RT)))
     for k in 'AM':
         a,b,m=shape(k,t);bl=min([9]+[abs(t-x) for x in BL[k]]);st[k]=dict({q:float(v[n]) for q,v in AC[k].items()},a=a,b=b,k=m,blink=max(0,1-bl/.12)*.99 if bl<.12 else 0)
+    za,zm=AC['A']['cam'][n],AC['M']['cam'][n];st['cam']=(1+.17*za+.05*zm,.27*za/(za+zm+1e-6)+.74*zm/(za+zm+1e-6) if za+zm>1e-3 else .5,.52)
     return puppet.render(st)
 # ---- assets
 D='/usr/share/fonts/truetype/google-fonts/Poppins-'
