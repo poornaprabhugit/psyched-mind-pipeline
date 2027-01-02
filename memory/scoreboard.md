@@ -437,3 +437,7 @@ _Stats 18 Dec 07:37 UTC (Analytics to ~15 Dec). Full report: batches/2026-12-19/
 
 ## 2 Jan 2027: week 3–8 Jan rendered (Claude toon look)
 6 Shorts + long "Why Time Speeds Up" (3:50) rendered and delivered; NOT scheduled until the user says so. Cloud render: push `jobs/toon/<name>.txt` (several names in one push is fine) → workflow `render-toon` (20 runners, ~6 min incl. the 3:50 long) → branches `results/toon-0..19`; join with `tools/anim/toon/week/join.sh` / `joinL.sh`.
+
+### Uploaded 2 Jan 2027 (user OK 12:59)
+YouTube: Sun 3 3IM68E5i8IM · Mon 4 UypkXsv175w · Tue 5 OWOsxLJHc6U · Wed 6 yxeOYy1PvuU · Thu 7 FiDxFQWbGhw · Fri 8 D2dwIYZ2kW8 (Shorts 16:00) · long Tue 5 12:00 9PwZkPPVjMw (A/B: title + thumbnail). Facebook: same six Reels, 16:00. First check: stayed-to-watch % vs the 32.4% of the last 28 days.
+Upload lesson: the user multi-selects all files once in Studio and once in Business Suite's bulk reel upload (up to 50, scheduling per row); Claude does the rest in Chrome.
