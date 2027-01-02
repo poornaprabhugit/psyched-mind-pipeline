@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "soundFile": "/tmp/a.wav",
+    "duration": 5.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.13, "value": "X" },
+    { "start": 0.13, "end": 0.25, "value": "C" },
+    { "start": 0.25, "end": 0.39, "value": "B" },
+    { "start": 0.39, "end": 0.81, "value": "C" },
+    { "start": 0.81, "end": 1.22, "value": "X" },
+    { "start": 1.22, "end": 1.33, "value": "F" },
+    { "start": 1.33, "end": 1.40, "value": "C" },
+    { "start": 1.40, "end": 1.54, "value": "B" },
+    { "start": 1.54, "end": 1.62, "value": "A" },
+    { "start": 1.62, "end": 1.67, "value": "C" },
+    { "start": 1.67, "end": 1.79, "value": "H" },
+    { "start": 1.79, "end": 1.86, "value": "C" },
+    { "start": 1.86, "end": 2.00, "value": "B" },
+    { "start": 2.00, "end": 2.08, "value": "A" },
+    { "start": 2.08, "end": 2.19, "value": "C" },
+    { "start": 2.19, "end": 2.26, "value": "B" },
+    { "start": 2.26, "end": 2.40, "value": "G" },
+    { "start": 2.40, "end": 2.54, "value": "E" },
+    { "start": 2.54, "end": 2.75, "value": "C" },
+    { "start": 2.75, "end": 2.89, "value": "E" },
+    { "start": 2.89, "end": 3.10, "value": "B" },
+    { "start": 3.10, "end": 3.52, "value": "X" },
+    { "start": 3.52, "end": 3.58, "value": "H" },
+    { "start": 3.58, "end": 3.71, "value": "C" },
+    { "start": 3.71, "end": 3.99, "value": "B" },
+    { "start": 3.99, "end": 4.13, "value": "H" },
+    { "start": 4.13, "end": 4.27, "value": "C" },
+    { "start": 4.27, "end": 4.69, "value": "B" },
+    { "start": 4.69, "end": 4.83, "value": "F" },
+    { "start": 4.83, "end": 5.18, "value": "B" },
+    { "start": 5.18, "end": 5.52, "value": "X" }
+  ]
+}
