@@ -1,0 +1,40 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "pick",
+   "text": "Pick one, now!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "three",
+   "text": "Three!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "two",
+   "text": "Two!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "one",
+   "text": "One!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "flip",
+   "text": "And... flip!",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "+6Hz"
+  }
+ ]
+}
