@@ -3,7 +3,7 @@ from lib import F
 AL={k:{c['i']:c for c in v} for k,v in pickle.load(open('/home/claude/pup/al.pkl','rb')).items()}
 BASE={'A':508,'M':487};MC={'A':(205,216),'M':(514,233)}
 # mouth shape -> source frame
-V={'A':dict(X=508,A=995,B=478,C=451,D=450,E=1008,F=1013,G=1010,H=1018),'M':dict(X=487,A=321,B=755,C=335,D=317,E=83,F=329,G=319,H=333)}
+V={'A':dict(X=508,A=995,B=458,C=1000,D=998,E=1009,F=1002,G=1010,H=997),'M':dict(X=487,A=321,B=755,C=335,D=317,E=83,F=329,G=319,H=333)}
 bg=lambda i:np.array(F[i]).astype(np.float32)
 def ell(cx,cy,a,b,f,top=None):
     y,x=np.mgrid[0:388,0:720].astype(np.float32);d=np.sqrt(((x-cx)/a)**2+((y-cy)/b)**2);m=np.clip((1-d)*min(a,b)/f+.5,0,1)
@@ -73,7 +73,7 @@ def render(st):   # st[k]=dict(a,b=mouth shapes,k=mix,blink=0..1,tilt,dx,dy,sc,y
         if s['blink']>0:
             e=LIB[k,'blink'];z=e[min(len(e)-1,int(s['blink']*len(e)))];m=LIB[k,'eye'];im=im*(1-m)+z*m
     im=warp(im,st)[2:382]
-    z,cx,cy=st.get('cam',(1,.5,.5));S_=1.5*z;M=np.float32([[S_,0,-20*z-(z-1)*cx*1040],[0,S_,-(z-1)*cy*570]]);o=cv2.warpAffine(np.clip(im,0,255).astype(np.float32),M,(1040,570),flags=cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REPLICATE);o=o+.45*(o-cv2.GaussianBlur(o,(0,0),1.6));return np.clip(o,0,255).astype(np.uint8)
+    o=cv2.resize(np.clip(im,0,255),None,fx=1.5,fy=1.5,interpolation=cv2.INTER_LANCZOS4)[:,20:1060];o=o+.45*(o-cv2.GaussianBlur(o,(0,0),1.6));return np.clip(o,0,255).astype(np.uint8)
 Z=dict(tilt=0,dx=0,dy=0,sc=1,yaw=0,pitch=0,brow=0,smile=0,jaw=0,blink=0,a='X',b='X',k=1)
 if __name__=='__main__':
     r=[]
