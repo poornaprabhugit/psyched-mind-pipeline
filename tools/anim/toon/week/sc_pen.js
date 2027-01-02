@@ -12,8 +12,8 @@ const hand=(c,dy=0)=>{x.save();x.translate(0,dy);x.beginPath();x.roundRect(400,9
 return{under:1,bg:['#D3FBF0','#34CDB5'],low:['#FFB3D1','#E85A95'],desk:['#8B6BF0','#6241D0','#DDD0FF'],
 ev:[[.02,'pop'],[W('01','cross'),'slide'],[W('03','closed'),'pop'],[W('03','touch'),'thud'],[a_('04'),'boing'],[W('05','eyes'),'whoosh'],[a_('07'),'pop'],[W('07','two'),'slide'],[a_('09'),'ding'],[a_('10'),'boing']],
 top(t){const T3=a_('03'),T4=a_('04'),T5=W('05','eyes'),T7=a_('07'),T9=a_('09'),T10=a_('10');
- if(t<T9-.05){const c=t<W('01','cross')-.1?(t<.5?1:1-sm((t-.5)/.3)):sm((t-W('01','cross')+.1)/.5);const two=W('07','usually');
- if(t<two-.1){const touch=t<W('03','touch')?(t<.5?1:1-sm((t-.5)/.3)):sm((t-W('03','touch'))/.4);const sp=t>T4-.1&&t<T5?1:t>=T5?1-sm((t-T5)/.3):0,w=sp*(70+14*Math.sin(t*5));const Y=mix(390,470,touch);if(sp>0){pen(540-w,Y,.72);pen(540+w,Y,.72)}else pen(540,Y);hand(c);
+ if(t<T9-.05){const c=t<W('01','cross')-.1?(1-sm((t-W('01','cross'))/.3)):sm((t-W('01','cross')+.1)/.5);const two=W('07','usually');
+ if(t<two-.1){const touch=t<W('03','touch')?(1-sm((t-W('01','cross'))/.3)):sm((t-W('03','touch'))/.4);const sp=t>T4-.1&&t<T5?1:t>=T5?1-sm((t-T5)/.3):0,w=sp*(70+14*Math.sin(t*5));const Y=mix(390,470,touch);if(sp>0){pen(540-w,Y,.72);pen(540+w,Y,.72)}else pen(540,Y);hand(c);
   if(t>T7&&sp<=0){const k=pop(t,T7);for(const[X,Y,d]of[[500,500,-1],[580,505,1]]){x.beginPath();x.arc(540+d*36,505,54*k,d<0?Math.PI*.55:-Math.PI*.45,d<0?Math.PI*1.45:Math.PI*.45);x.lineWidth=13;x.strokeStyle='#FF2D46';x.stroke()}at(235,560,k,0,()=>{txt('OUTSIDE',0,0,54,'#FF2D46','#fff',14);emo('👉',130,60,90)});at(850,560,k,0,()=>{txt('OUTSIDE',0,0,54,'#FF2D46','#fff',14);emo('👈',-130,60,90)})}}
  else{const k=sm((t-two+.1)/.35);hand(1-k);pen(mix(540,375,k),460);pen(mix(540,655,k),460);}
  if(t<W('01','cross')&&t<2)pl('1 PEN OR 2?',110);else if(t>=T3&&t<T4)pl(t>W('03','how')?'HOW MANY PENS?':'EYES CLOSED!',90);else if(t>=T4&&t<T5)pl('IT FEELS LIKE 2!',92,pop(t,T4));else if(t>=T5&&t<T7)pl('ONLY 1 PEN!',100,pop(t,T5));else if(t>=two)pl('USUALLY = 2 THINGS',84,pop(t,two))}

@@ -434,3 +434,6 @@ _Stats 18 Dec 07:37 UTC (Analytics to ~15 Dec). Full report: batches/2026-12-19/
 
 ## Decided 2 Jan 2027 (user, 10:52): scripts 2–8 Jan APPROVED – 7 Shorts + long 1 (time speeds up, Tue 5 Jan); long 2 not made this week
 - The face Short (Sat 2 Jan 16:00) is made first as the talking test; the rest starts only after the user has seen it.
+
+## 2 Jan 2027: week 3–8 Jan rendered (Claude toon look)
+6 Shorts + long "Why Time Speeds Up" (3:50) rendered and delivered; NOT scheduled until the user says so. Cloud render: push `jobs/toon/<name>.txt` (several names in one push is fine) → workflow `render-toon` (20 runners, ~6 min incl. the 3:50 long) → branches `results/toon-0..19`; join with `tools/anim/toon/week/join.sh` / `joinL.sh`.
