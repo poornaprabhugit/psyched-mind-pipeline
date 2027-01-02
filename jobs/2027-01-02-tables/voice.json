@@ -1,0 +1,19 @@
+{
+ "volume": "+40%",
+ "items": [
+  {
+   "id": "n1",
+   "text": "Same shape. Same size. Nothing was stretched.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  },
+  {
+   "id": "n2",
+   "text": "Your brain sees a table going away from you, so it makes it look longer.",
+   "voice": "en-US-EmmaMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "+6Hz"
+  }
+ ]
+}
