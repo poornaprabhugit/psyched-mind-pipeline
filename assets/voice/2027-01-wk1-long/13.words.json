@@ -1,0 +1,57 @@
+[
+{
+"w": "Something",
+"start": 0.083,
+"end": 0.483
+},
+{
+"w": "else",
+"start": 0.495,
+"end": 0.731
+},
+{
+"w": "mattered",
+"start": 0.743,
+"end": 1.085
+},
+{
+"w": "more",
+"start": 1.097,
+"end": 1.356
+},
+{
+"w": "for",
+"start": 1.368,
+"end": 1.509
+},
+{
+"w": "how",
+"start": 1.521,
+"end": 1.686
+},
+{
+"w": "fast",
+"start": 1.698,
+"end": 2.052
+},
+{
+"w": "time",
+"start": 2.064,
+"end": 2.299
+},
+{
+"w": "feels",
+"start": 2.311,
+"end": 2.877
+},
+{
+"w": "Feeling",
+"start": 3.255,
+"end": 3.644
+},
+{
+"w": "rushed",
+"start": 3.656,
+"end": 4.139
+}
+]
